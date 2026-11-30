@@ -1,0 +1,4249 @@
+{
+  "sourceBlob": "7b313ed5d1c13a77b7beaaead330669964b20b71",
+  "sourcePath": "data/master/brands/legacy_generic_pbu.json",
+  "reviewScope": "DTC meaning and proposed translations only; no vehicle fitment or repair instructions",
+  "sources": {
+    "audi": {
+      "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10243913-9999.pdf",
+      "sha256": "bab5e899e2ea1dfdeffe33bb219061d5dac642b7a87f68d60a8fc432dbc0ae71"
+    },
+    "autel": {
+      "url": "https://autel.com/u/cms/www/201910/151158279dbd.pdf",
+      "sha256": "60dc073872ca753109afd86815eba2d9d187de70451f73796efbe58c3579b4e5"
+    },
+    "gmEGR": {
+      "url": "https://gsi.ext.gm.com/gmspo/mode6/pdf/2002/2002file8.pdf",
+      "sha256": "8ff16dfb21f302f9e35fea54cfb1f6f4cbbc406a3b6a6ac721469de8654fc828"
+    },
+    "gmO2": {
+      "url": "https://gsi.ext.gm.com/gmspo/mode6/pdf/2011/11OBDG06%20Engine%20Diagnostics.pdf",
+      "sha256": "ab36272720616eeae96d62306245c03f0382336087f6aa9a836350372b0a4133"
+    },
+    "gmPump": {
+      "url": "https://gsi.ext.gm.com/gmspo/mode6/pdf/2005/2005file13.pdf",
+      "sha256": "5c7fe62f9df03c32a307646109a0a632bd37bcd806d5758d9aec46e06ab68a28"
+    },
+    "hella": {
+      "url": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+      "sha256": "8267bbff2637c1ceb243c5bdf4f0060ce55384b240cd4cb1b6d8c8701e1a3e0e"
+    }
+  },
+  "proposed": [
+    {
+      "code": "P0013",
+      "pointer": "/entries/65",
+      "original": {
+        "en": "b) “B” Camshaft Position – Actuator Circuit Bank 1",
+        "ar": "إشارة موضع عمود الكامات",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة مشغّل موضع عمود كامات العادم B في مجموعة الأسطوانات 1",
+        "sv": "Fel eller avbrott i kretsen för avgaskamaxelns lägesställdon B på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0013",
+          "pdfPage": 21
+        },
+        {
+          "source": "hella",
+          "lookup": "P0013"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0013",
+          "pdfPage": 212
+        }
+      ],
+      "noteAr": "أُعيدت دلالة المشغّل B ودارة العادم ومجموعة الأسطوانات 1 إلى الترجمتين."
+    },
+    {
+      "code": "P0041",
+      "pointer": "/entries/93",
+      "original": {
+        "en": "O2 Sensor Signals Swapped Bank 1 Sensor 2/ Bank 2 Sensor 2",
+        "ar": "اشارة متفاوتة من حساس الأوكسجين الضفة 2 الحساس2- الضفة 2 الحساس2",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارتا حساسي الأكسجين متبادلتان بين الحساس 2 في مجموعة الأسطوانات 1 والحساس 2 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Signalerna från lambdasonderna är förväxlade mellan sond 2 på cylinderbank 1 och sond 2 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0041",
+          "pdfPage": 22
+        },
+        {
+          "source": "hella",
+          "lookup": "P0041"
+        },
+        {
+          "source": "gmO2",
+          "lookup": "P0041",
+          "pdfPage": 4
+        }
+      ],
+      "noteAr": "تُفرّق الصياغة بين المجموعتين 1 و2، وتثبت رقم الحساس 2 في كلتيهما."
+    },
+    {
+      "code": "P0201",
+      "pointer": "/entries/253",
+      "original": {
+        "en": "Injector Circuit/Open . Cylinder 1",
+        "ar": "دارة الحقن لبخاخات البنزين الأسطوانة الاولى",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 1",
+        "sv": "Fel eller avbrott i insprutarens krets för cylinder 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0201",
+          "pdfPage": 28
+        },
+        {
+          "source": "hella",
+          "lookup": "P0201"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0201",
+          "pdfPage": 221
+        }
+      ]
+    },
+    {
+      "code": "P0202",
+      "pointer": "/entries/254",
+      "original": {
+        "en": "Injector Circuit/Open . Cylinder 2",
+        "ar": "دارة الحقن لبخاخات البنزين الأسطوانة الثانية",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 2",
+        "sv": "Fel eller avbrott i insprutarens krets för cylinder 2"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0202",
+          "pdfPage": 28
+        },
+        {
+          "source": "hella",
+          "lookup": "P0202"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0202",
+          "pdfPage": 221
+        }
+      ]
+    },
+    {
+      "code": "P0203",
+      "pointer": "/entries/255",
+      "original": {
+        "en": "Injector Circuit/Open . Cylinder 3",
+        "ar": "دارة الحقن لبخاخات البنزين الأسطوانة الثالثة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 3",
+        "sv": "Fel eller avbrott i insprutarens krets för cylinder 3"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0203",
+          "pdfPage": 28
+        },
+        {
+          "source": "hella",
+          "lookup": "P0203"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0203",
+          "pdfPage": 221
+        }
+      ]
+    },
+    {
+      "code": "P0204",
+      "pointer": "/entries/256",
+      "original": {
+        "en": "Injector Circuit/Open . Cylinder 4",
+        "ar": "دارة الحقن لبخاخات البنزين الأسطوانة الرابعة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 4",
+        "sv": "Fel eller avbrott i insprutarens krets för cylinder 4"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0204",
+          "pdfPage": 28
+        },
+        {
+          "source": "hella",
+          "lookup": "P0204"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0204",
+          "pdfPage": 221
+        }
+      ]
+    },
+    {
+      "code": "P0205",
+      "pointer": "/entries/257",
+      "original": {
+        "en": "Injector Circuit/Open . Cylinder 5",
+        "ar": "دارة الحقن لبخاخات البنزين الأسطوانة الخامسة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 5",
+        "sv": "Fel eller avbrott i insprutarens krets för cylinder 5"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0205",
+          "pdfPage": 28
+        },
+        {
+          "source": "hella",
+          "lookup": "P0205"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0205",
+          "pdfPage": 222
+        }
+      ]
+    },
+    {
+      "code": "P0206",
+      "pointer": "/entries/258",
+      "original": {
+        "en": "Injector Circuit/Open . Cylinder 6",
+        "ar": "دارة الحقن لبخاخات البنزين الأسطوانة السادسة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 6",
+        "sv": "Fel eller avbrott i insprutarens krets för cylinder 6"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0206",
+          "pdfPage": 28
+        },
+        {
+          "source": "hella",
+          "lookup": "P0206"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0206",
+          "pdfPage": 222
+        }
+      ]
+    },
+    {
+      "code": "P0207",
+      "pointer": "/entries/259",
+      "original": {
+        "en": "Injector Circuit/Open . Cylinder 7",
+        "ar": "دارة الحقن لبخاخات البنزين الأسطوانة السابعة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 7",
+        "sv": "Fel eller avbrott i insprutarens krets för cylinder 7"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0207",
+          "pdfPage": 28
+        },
+        {
+          "source": "hella",
+          "lookup": "P0207"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0207",
+          "pdfPage": 258
+        }
+      ]
+    },
+    {
+      "code": "P0208",
+      "pointer": "/entries/260",
+      "original": {
+        "en": "Injector Circuit/Open . Cylinder 8",
+        "ar": "دارة الحقن لبخاخات البنزين الأسطوانة الثامنة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 8",
+        "sv": "Fel eller avbrott i insprutarens krets för cylinder 8"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0208",
+          "pdfPage": 28
+        },
+        {
+          "source": "hella",
+          "lookup": "P0208"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0208",
+          "pdfPage": 258
+        }
+      ]
+    },
+    {
+      "code": "P0209",
+      "pointer": "/entries/261",
+      "original": {
+        "en": "Injector Circuit/Open . Cylinder 9",
+        "ar": "دارة الحقن لبخاخات البنزين الأسطوانة التاسعة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 9",
+        "sv": "Fel eller avbrott i insprutarens krets för cylinder 9"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0209",
+          "pdfPage": 28
+        },
+        {
+          "source": "hella",
+          "lookup": "P0209"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0209",
+          "pdfPage": 300
+        }
+      ]
+    },
+    {
+      "code": "P0210",
+      "pointer": "/entries/262",
+      "original": {
+        "en": "Injector Circuit/Open . Cylinder 10",
+        "ar": "دارة الحقن لبخاخات البنزين الأسطوانة العاشرة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 10",
+        "sv": "Fel eller avbrott i insprutarens krets för cylinder 10"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0210",
+          "pdfPage": 28
+        },
+        {
+          "source": "hella",
+          "lookup": "P0210"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0210",
+          "pdfPage": 300
+        }
+      ]
+    },
+    {
+      "code": "P0261",
+      "pointer": "/entries/313",
+      "original": {
+        "en": "Cylinder 1 Injector Circuit Low",
+        "ar": "بخاخ الأول",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة حاقن الأسطوانة 1",
+        "sv": "Låg signal i insprutarens krets för cylinder 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0261",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0261"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0261",
+          "pdfPage": 223
+        }
+      ]
+    },
+    {
+      "code": "P0262",
+      "pointer": "/entries/314",
+      "original": {
+        "en": "Cylinder 1 Injector Circuit High",
+        "ar": "بخاخ الأول",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة حاقن الأسطوانة 1",
+        "sv": "Hög signal i insprutarens krets för cylinder 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0262",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0262"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0262",
+          "pdfPage": 223
+        }
+      ]
+    },
+    {
+      "code": "P0263",
+      "pointer": "/entries/315",
+      "original": {
+        "en": "Cylinder 1 Contribution/Balance",
+        "ar": "عطل في الاسطوانة الأولى(بخاخ اشتعال الخ…",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في مساهمة الأسطوانة 1 في عزم المحرك مقارنة ببقية الأسطوانات",
+        "sv": "Avvikande bidrag från cylinder 1 vid cylinderbalanskontrollen"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0263",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0263"
+        }
+      ]
+    },
+    {
+      "code": "P0264",
+      "pointer": "/entries/316",
+      "original": {
+        "en": "Cylinder 2 Injector Circuit Low",
+        "ar": "بخاخ الثاني",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة حاقن الأسطوانة 2",
+        "sv": "Låg signal i insprutarens krets för cylinder 2"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0264",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0264"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0264",
+          "pdfPage": 223
+        }
+      ]
+    },
+    {
+      "code": "P0265",
+      "pointer": "/entries/317",
+      "original": {
+        "en": "Cylinder 2 Injector Circuit High",
+        "ar": "بخاخ الثاني",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة حاقن الأسطوانة 2",
+        "sv": "Hög signal i insprutarens krets för cylinder 2"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0265",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0265"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0265",
+          "pdfPage": 223
+        }
+      ]
+    },
+    {
+      "code": "P0266",
+      "pointer": "/entries/318",
+      "original": {
+        "en": "Cylinder 2 Contribution/Balance",
+        "ar": "عطل في الأسطوانة الثانية (بخاخ أواشتعال.",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في مساهمة الأسطوانة 2 في عزم المحرك مقارنة ببقية الأسطوانات",
+        "sv": "Avvikande bidrag från cylinder 2 vid cylinderbalanskontrollen"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0266",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0266"
+        }
+      ]
+    },
+    {
+      "code": "P0267",
+      "pointer": "/entries/319",
+      "original": {
+        "en": "Cylinder 3 Injector Circuit Low",
+        "ar": "بخاخ ثالث",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة حاقن الأسطوانة 3",
+        "sv": "Låg signal i insprutarens krets för cylinder 3"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0267",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0267"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0267",
+          "pdfPage": 223
+        }
+      ]
+    },
+    {
+      "code": "P0268",
+      "pointer": "/entries/320",
+      "original": {
+        "en": "Cylinder 3 Injector Circuit High",
+        "ar": "بخاخ ثالث",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة حاقن الأسطوانة 3",
+        "sv": "Hög signal i insprutarens krets för cylinder 3"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0268",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0268"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0268",
+          "pdfPage": 223
+        }
+      ]
+    },
+    {
+      "code": "P0269",
+      "pointer": "/entries/321",
+      "original": {
+        "en": "Cylinder 3 Contribution/Balance",
+        "ar": "عطل في الأسطوانة الثالثة (بخاخ أواشتعال.",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في مساهمة الأسطوانة 3 في عزم المحرك مقارنة ببقية الأسطوانات",
+        "sv": "Avvikande bidrag från cylinder 3 vid cylinderbalanskontrollen"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0269",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0269"
+        }
+      ]
+    },
+    {
+      "code": "P0270",
+      "pointer": "/entries/322",
+      "original": {
+        "en": "Cylinder 4 Injector Circuit Low",
+        "ar": "بخاخ رابع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة حاقن الأسطوانة 4",
+        "sv": "Låg signal i insprutarens krets för cylinder 4"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0270",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0270"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0270",
+          "pdfPage": 223
+        }
+      ]
+    },
+    {
+      "code": "P0271",
+      "pointer": "/entries/323",
+      "original": {
+        "en": "Cylinder 4 Injector Circuit High",
+        "ar": "بخاخ رابع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة حاقن الأسطوانة 4",
+        "sv": "Hög signal i insprutarens krets för cylinder 4"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0271",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0271"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0271",
+          "pdfPage": 223
+        }
+      ]
+    },
+    {
+      "code": "P0272",
+      "pointer": "/entries/324",
+      "original": {
+        "en": "Cylinder 4 Contribution/Balance",
+        "ar": "عطل في الأسطوانة الرابعة (بخاخ اشتعال الخ…",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في مساهمة الأسطوانة 4 في عزم المحرك مقارنة ببقية الأسطوانات",
+        "sv": "Avvikande bidrag från cylinder 4 vid cylinderbalanskontrollen"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0272",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0272"
+        }
+      ]
+    },
+    {
+      "code": "P0273",
+      "pointer": "/entries/325",
+      "original": {
+        "en": "Cylinder 5 Injector Circuit Low",
+        "ar": "بخاخ خامس",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة حاقن الأسطوانة 5",
+        "sv": "Låg signal i insprutarens krets för cylinder 5"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0273",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0273"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0273",
+          "pdfPage": 224
+        }
+      ]
+    },
+    {
+      "code": "P0274",
+      "pointer": "/entries/326",
+      "original": {
+        "en": "Cylinder 5 Injector Circuit High",
+        "ar": "بخاخ خامس",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة حاقن الأسطوانة 5",
+        "sv": "Hög signal i insprutarens krets för cylinder 5"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0274",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0274"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0274",
+          "pdfPage": 224
+        }
+      ]
+    },
+    {
+      "code": "P0275",
+      "pointer": "/entries/327",
+      "original": {
+        "en": "Cylinder 5 Contribution/Balance",
+        "ar": "عطل في الأسطوانة الخامسة (بخاخ اشتعال الخ…",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في مساهمة الأسطوانة 5 في عزم المحرك مقارنة ببقية الأسطوانات",
+        "sv": "Avvikande bidrag från cylinder 5 vid cylinderbalanskontrollen"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0275",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0275"
+        }
+      ]
+    },
+    {
+      "code": "P0276",
+      "pointer": "/entries/328",
+      "original": {
+        "en": "Cylinder 6 Injector Circuit Low",
+        "ar": "بخاخ سادس",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة حاقن الأسطوانة 6",
+        "sv": "Låg signal i insprutarens krets för cylinder 6"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0276",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0276"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0276",
+          "pdfPage": 224
+        }
+      ]
+    },
+    {
+      "code": "P0277",
+      "pointer": "/entries/329",
+      "original": {
+        "en": "Cylinder 6 Injector Circuit High",
+        "ar": "بخاخ سادس",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة حاقن الأسطوانة 6",
+        "sv": "Hög signal i insprutarens krets för cylinder 6"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0277",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0277"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0277",
+          "pdfPage": 224
+        }
+      ]
+    },
+    {
+      "code": "P0278",
+      "pointer": "/entries/330",
+      "original": {
+        "en": "Cylinder 6 Contribution/Balance",
+        "ar": "عطل في الأسطوانة السادسة (بخاخ اشتعال الخ…",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في مساهمة الأسطوانة 6 في عزم المحرك مقارنة ببقية الأسطوانات",
+        "sv": "Avvikande bidrag från cylinder 6 vid cylinderbalanskontrollen"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0278",
+          "pdfPage": 30
+        },
+        {
+          "source": "hella",
+          "lookup": "P0278"
+        }
+      ]
+    },
+    {
+      "code": "P0279",
+      "pointer": "/entries/331",
+      "original": {
+        "en": "Cylinder 7 Injector Circuit Low",
+        "ar": "بخاخ سابع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة حاقن الأسطوانة 7",
+        "sv": "Låg signal i insprutarens krets för cylinder 7"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0279",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0279"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0279",
+          "pdfPage": 260
+        }
+      ]
+    },
+    {
+      "code": "P0280",
+      "pointer": "/entries/332",
+      "original": {
+        "en": "Cylinder 7 Injector Circuit High",
+        "ar": "بخاخ سابع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة حاقن الأسطوانة 7",
+        "sv": "Hög signal i insprutarens krets för cylinder 7"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0280",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0280"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0280",
+          "pdfPage": 260
+        }
+      ]
+    },
+    {
+      "code": "P0281",
+      "pointer": "/entries/333",
+      "original": {
+        "en": "Cylinder 7 Contribution/Balance",
+        "ar": "عطل في الأسطوانة السابعة (بخاخ اشتعال الخ…",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في مساهمة الأسطوانة 7 في عزم المحرك مقارنة ببقية الأسطوانات",
+        "sv": "Avvikande bidrag från cylinder 7 vid cylinderbalanskontrollen"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0281",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0281"
+        }
+      ]
+    },
+    {
+      "code": "P0282",
+      "pointer": "/entries/334",
+      "original": {
+        "en": "Cylinder 8 Injector Circuit Low",
+        "ar": "بخاخ ثامن",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة حاقن الأسطوانة 8",
+        "sv": "Låg signal i insprutarens krets för cylinder 8"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0282",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0282"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0282",
+          "pdfPage": 260
+        }
+      ]
+    },
+    {
+      "code": "P0283",
+      "pointer": "/entries/335",
+      "original": {
+        "en": "Cylinder 8 Injector Circuit High",
+        "ar": "بخاخ ثامن",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة حاقن الأسطوانة 8",
+        "sv": "Hög signal i insprutarens krets för cylinder 8"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0283",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0283"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0283",
+          "pdfPage": 260
+        }
+      ]
+    },
+    {
+      "code": "P0284",
+      "pointer": "/entries/336",
+      "original": {
+        "en": "Cylinder 8 Contribution/Balance",
+        "ar": "عطل في الأسطوانة الثامنة (بخاخ اشتعال الخ…",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في مساهمة الأسطوانة 8 في عزم المحرك مقارنة ببقية الأسطوانات",
+        "sv": "Avvikande bidrag från cylinder 8 vid cylinderbalanskontrollen"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0284",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0284"
+        }
+      ]
+    },
+    {
+      "code": "P0285",
+      "pointer": "/entries/337",
+      "original": {
+        "en": "Cylinder 9 Injector Circuit Low",
+        "ar": "بخاخ تاسع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة حاقن الأسطوانة 9",
+        "sv": "Låg signal i insprutarens krets för cylinder 9"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0285",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0285"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0285",
+          "pdfPage": 301
+        }
+      ]
+    },
+    {
+      "code": "P0286",
+      "pointer": "/entries/338",
+      "original": {
+        "en": "Cylinder 9 Injector Circuit High",
+        "ar": "بخاخ تاسع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة حاقن الأسطوانة 9",
+        "sv": "Hög signal i insprutarens krets för cylinder 9"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0286",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0286"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0286",
+          "pdfPage": 301
+        }
+      ]
+    },
+    {
+      "code": "P0287",
+      "pointer": "/entries/339",
+      "original": {
+        "en": "Cylinder 9 Contribution/Balance",
+        "ar": "عطل في الأسطوانة التاسعة (بخاخ اشتعال الخ…",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في مساهمة الأسطوانة 9 في عزم المحرك مقارنة ببقية الأسطوانات",
+        "sv": "Avvikande bidrag från cylinder 9 vid cylinderbalanskontrollen"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0287",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0287"
+        }
+      ]
+    },
+    {
+      "code": "P0288",
+      "pointer": "/entries/340",
+      "original": {
+        "en": "Cylinder 10 Injector Circuit Low",
+        "ar": "بخاخ عاشر",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة حاقن الأسطوانة 10",
+        "sv": "Låg signal i insprutarens krets för cylinder 10"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0288",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0288"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0288",
+          "pdfPage": 301
+        }
+      ]
+    },
+    {
+      "code": "P0289",
+      "pointer": "/entries/341",
+      "original": {
+        "en": "Cylinder 10 Injector Circuit High",
+        "ar": "بخاخ عاشر",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة حاقن الأسطوانة 10",
+        "sv": "Hög signal i insprutarens krets för cylinder 10"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0289",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0289"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0289",
+          "pdfPage": 301
+        }
+      ]
+    },
+    {
+      "code": "P0290",
+      "pointer": "/entries/342",
+      "original": {
+        "en": "Cylinder 10 Contribution/Balance",
+        "ar": "عطل في الأسطوانة العاشرة (بخاخ اشتعال الخ…",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في مساهمة الأسطوانة 10 في عزم المحرك مقارنة ببقية الأسطوانات",
+        "sv": "Avvikande bidrag från cylinder 10 vid cylinderbalanskontrollen"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0290",
+          "pdfPage": 31
+        },
+        {
+          "source": "hella",
+          "lookup": "P0290"
+        }
+      ]
+    },
+    {
+      "code": "P0421",
+      "pointer": "/entries/467",
+      "original": {
+        "en": "Warm Up Catalyst Efficiency Below Threshold Bank 1",
+        "ar": "حساس البيئة NO2 مشكلة إقلاع مردود احتراق تحت المطلوب",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "كفاءة المحوّل الحفّاز أثناء الإحماء دون الحد المطلوب في مجموعة الأسطوانات 1",
+        "sv": "Katalysatorns verkningsgrad vid uppvärmning är under gränsvärdet på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0421",
+          "pdfPage": 37
+        },
+        {
+          "source": "hella",
+          "lookup": "P0421"
+        },
+        {
+          "source": "audi",
+          "lookup": "P0421",
+          "pdfPage": 268
+        }
+      ]
+    },
+    {
+      "code": "P0423",
+      "pointer": "/entries/469",
+      "original": {
+        "en": "Heated Catalyst Efficiency Below Threshold Bank 1",
+        "ar": "حساس البيئة NO2 عند الحمل الكبير الأاء تحت الحد المطلوب",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "كفاءة المحوّل الحفّاز المسخّن دون الحد المطلوب في مجموعة الأسطوانات 1",
+        "sv": "Den uppvärmda katalysatorns verkningsgrad är under gränsvärdet på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0423",
+          "pdfPage": 37
+        },
+        {
+          "source": "hella",
+          "lookup": "P0423"
+        }
+      ]
+    },
+    {
+      "code": "P0424",
+      "pointer": "/entries/470",
+      "original": {
+        "en": "Heated Catalyst Temperature Below Threshold Bank 1",
+        "ar": "حساس البيئة NO2 درجة حرارة الغاز تحت الحد المطلوب",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "درجة حرارة المحوّل الحفّاز المسخّن دون الحد المطلوب في مجموعة الأسطوانات 1",
+        "sv": "Den uppvärmda katalysatorns temperatur är under gränsvärdet på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0424",
+          "pdfPage": 37
+        },
+        {
+          "source": "hella",
+          "lookup": "P0424"
+        }
+      ]
+    },
+    {
+      "code": "P0425",
+      "pointer": "/entries/471",
+      "original": {
+        "en": "Catalyst Temperature Sensor Bank 1",
+        "ar": "حساس درجة حرارة حساس البيئة (NO2(",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في دارة حساس حرارة المحوّل الحفّاز، الحساس 1 في مجموعة الأسطوانات 1",
+        "sv": "Kretsfel för katalysatorns temperaturgivare 1 på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0425",
+          "pdfPage": 37
+        },
+        {
+          "source": "hella",
+          "lookup": "P0425"
+        }
+      ],
+      "noteAr": "يحدد جدول Autel الحساس 1 في المجموعة 1. اختصر الأرشيف الوصف إلى المجموعة فقط."
+    },
+    {
+      "code": "P0426",
+      "pointer": "/entries/472",
+      "original": {
+        "en": "Catalyst Temperature Sensor Range/Performance Bank 1",
+        "ar": "حساس درجة حرارة حساس البيئة (NO2( اداء غير نظامي",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في نطاق الإشارة أو أداء دارة حساس حرارة المحوّل الحفّاز، الحساس 1 في مجموعة الأسطوانات 1",
+        "sv": "Avvikande signalområde eller funktion i kretsen för katalysatorns temperaturgivare 1 på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0426",
+          "pdfPage": 37
+        },
+        {
+          "source": "hella",
+          "lookup": "P0426"
+        }
+      ],
+      "noteAr": "يحدد جدول Autel الحساس 1 في المجموعة 1. اختصر الأرشيف الوصف إلى المجموعة فقط."
+    },
+    {
+      "code": "P0427",
+      "pointer": "/entries/473",
+      "original": {
+        "en": "Catalyst Temperature Sensor Low Bank 1",
+        "ar": "حساس درجة حرارة حساس البيئة (NO2( جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة حساس حرارة المحوّل الحفّاز، الحساس 1 في مجموعة الأسطوانات 1",
+        "sv": "Låg signal i kretsen för katalysatorns temperaturgivare 1 på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0427",
+          "pdfPage": 37
+        },
+        {
+          "source": "hella",
+          "lookup": "P0427"
+        }
+      ],
+      "noteAr": "يحدد جدول Autel الحساس 1 في المجموعة 1. اختصر الأرشيف الوصف إلى المجموعة فقط."
+    },
+    {
+      "code": "P0428",
+      "pointer": "/entries/474",
+      "original": {
+        "en": "Catalyst Temperature Sensor High Bank 1",
+        "ar": "حساس درجة حرارة حساس البيئة (NO2( جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة حساس حرارة المحوّل الحفّاز، الحساس 1 في مجموعة الأسطوانات 1",
+        "sv": "Hög signal i kretsen för katalysatorns temperaturgivare 1 på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0428",
+          "pdfPage": 37
+        },
+        {
+          "source": "hella",
+          "lookup": "P0428"
+        }
+      ],
+      "noteAr": "يحدد جدول Autel الحساس 1 في المجموعة 1. اختصر الأرشيف الوصف إلى المجموعة فقط."
+    },
+    {
+      "code": "P0429",
+      "pointer": "/entries/475",
+      "original": {
+        "en": "Catalyst Heater Control Circuit Bank 1",
+        "ar": "حساس درجة حرارة حساس البيئة (NO2(",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في دارة التحكم بسخّان المحوّل الحفّاز في مجموعة الأسطوانات 1",
+        "sv": "Fel i styrkretsen för katalysatorvärmaren på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0429",
+          "pdfPage": 37
+        },
+        {
+          "source": "hella",
+          "lookup": "P0429"
+        }
+      ]
+    },
+    {
+      "code": "P0540",
+      "pointer": "/entries/586",
+      "original": {
+        "en": "1) Intake Air Heater “A” Circuit",
+        "ar": "حساس تسخين هواء السحب",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في دارة سخّان هواء السحب A",
+        "sv": "Kretsfel för insugsluftvärmare A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0540",
+          "pdfPage": 41
+        },
+        {
+          "source": "hella",
+          "lookup": "P0540"
+        }
+      ]
+    },
+    {
+      "code": "P0541",
+      "pointer": "/entries/587",
+      "original": {
+        "en": "1) Intake Air Heater “A” Circuit Low",
+        "ar": "حساس تسخين هواء السحب جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة سخّان هواء السحب A",
+        "sv": "Låg signal i kretsen för insugsluftvärmare A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0541",
+          "pdfPage": 41
+        },
+        {
+          "source": "hella",
+          "lookup": "P0541"
+        }
+      ]
+    },
+    {
+      "code": "P0542",
+      "pointer": "/entries/588",
+      "original": {
+        "en": "1) Intake Air Heater “A” Circuit High",
+        "ar": "حساس تسخين هواء السحب جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة سخّان هواء السحب A",
+        "sv": "Hög signal i kretsen för insugsluftvärmare A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0542",
+          "pdfPage": 41
+        },
+        {
+          "source": "hella",
+          "lookup": "P0542"
+        }
+      ]
+    },
+    {
+      "code": "P0543",
+      "pointer": "/entries/589",
+      "original": {
+        "en": "1) Intake Air Heater “A” Circuit Open",
+        "ar": "حساس تسخين هواء السحب دارة مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "انقطاع في دارة سخّان هواء السحب A",
+        "sv": "Avbrott i kretsen för insugsluftvärmare A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0543",
+          "pdfPage": 41
+        },
+        {
+          "source": "hella",
+          "lookup": "P0543"
+        }
+      ]
+    },
+    {
+      "code": "P0578",
+      "pointer": "/entries/624",
+      "original": {
+        "en": "2) Cruise Control Multi-Function Input “A” Circuit Stuck",
+        "ar": "حساس تثبيت السرعة توقف عند سرعة معينة بشكل دائم",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة عالقة في دارة المدخل متعدد الوظائف A لمثبّت السرعة",
+        "sv": "Fastlåst signal i kretsen för farthållarens flerfunktionsingång A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0578",
+          "pdfPage": 42
+        },
+        {
+          "source": "hella",
+          "lookup": "P0578"
+        }
+      ]
+    },
+    {
+      "code": "P0579",
+      "pointer": "/entries/625",
+      "original": {
+        "en": "2) Cruise Control Multi-Function Input “A” Circuit Range/Performance",
+        "ar": "حساس تثبيت السرعة اداء غير نظامي",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في نطاق الإشارة أو الأداء في دارة المدخل متعدد الوظائف A لمثبّت السرعة",
+        "sv": "Avvikande signalområde eller funktion i kretsen för farthållarens flerfunktionsingång A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0579",
+          "pdfPage": 42
+        },
+        {
+          "source": "hella",
+          "lookup": "P0579"
+        }
+      ]
+    },
+    {
+      "code": "P0580",
+      "pointer": "/entries/626",
+      "original": {
+        "en": "2) Cruise Control Multi-Function Input “A” Circuit Low",
+        "ar": "حساس تثبيت السرعة اداء منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة المدخل متعدد الوظائف A لمثبّت السرعة",
+        "sv": "Låg signal i kretsen för farthållarens flerfunktionsingång A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0580",
+          "pdfPage": 42
+        },
+        {
+          "source": "hella",
+          "lookup": "P0580"
+        }
+      ]
+    },
+    {
+      "code": "P0581",
+      "pointer": "/entries/627",
+      "original": {
+        "en": "2) Cruise Control Multi-Function Input “A” Circuit High",
+        "ar": "حساس تثبيت السرعة اداء مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة المدخل متعدد الوظائف A لمثبّت السرعة",
+        "sv": "Hög signal i kretsen för farthållarens flerfunktionsingång A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P0581",
+          "pdfPage": 42
+        },
+        {
+          "source": "hella",
+          "lookup": "P0581"
+        }
+      ]
+    },
+    {
+      "code": "P2088",
+      "pointer": "/entries/1180",
+      "original": {
+        "en": "1) “A” Camshaft Position Actuator Control Circuit Low Bank 1 b)",
+        "ar": "دارة التحكم بالعنصر التنفيذي لعمود الكامات الضفة 1 جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة التحكم بمشغّل موضع عمود الكامات A في مجموعة الأسطوانات 1",
+        "sv": "Låg signal i styrkretsen för kamaxelns lägesställdon A på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2088",
+          "pdfPage": 73
+        },
+        {
+          "source": "hella",
+          "lookup": "P2088"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2088",
+          "pdfPage": 225
+        }
+      ]
+    },
+    {
+      "code": "P2089",
+      "pointer": "/entries/1181",
+      "original": {
+        "en": "1) “A” Camshaft Position Actuator Control Circuit High Bank 1 b)",
+        "ar": "دارة التحكم بالعنصر التنفيذي لعمود الكامات الضفة 1 جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة التحكم بمشغّل موضع عمود الكامات A في مجموعة الأسطوانات 1",
+        "sv": "Hög signal i styrkretsen för kamaxelns lägesställdon A på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2089",
+          "pdfPage": 73
+        },
+        {
+          "source": "hella",
+          "lookup": "P2089"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2089",
+          "pdfPage": 225
+        }
+      ]
+    },
+    {
+      "code": "P2090",
+      "pointer": "/entries/1182",
+      "original": {
+        "en": "1) “B” Camshaft Position Actuator Control Circuit Low Bank 1 c)",
+        "ar": "دارة التحكم بالعنصر التنفيذي لعمود الكامات الضفة 1 جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة التحكم بمشغّل موضع عمود الكامات B في مجموعة الأسطوانات 1",
+        "sv": "Låg signal i styrkretsen för kamaxelns lägesställdon B på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2090",
+          "pdfPage": 73
+        },
+        {
+          "source": "hella",
+          "lookup": "P2090"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2090",
+          "pdfPage": 261
+        }
+      ]
+    },
+    {
+      "code": "P2091",
+      "pointer": "/entries/1183",
+      "original": {
+        "en": "1) “B” Camshaft Position Actuator Control Circuit High Bank 1 c)",
+        "ar": "دارة التحكم بالعنصر التنفيذي لعمود الكامات الضفة 1 جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة التحكم بمشغّل موضع عمود الكامات B في مجموعة الأسطوانات 1",
+        "sv": "Hög signal i styrkretsen för kamaxelns lägesställdon B på cylinderbank 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2091",
+          "pdfPage": 73
+        },
+        {
+          "source": "hella",
+          "lookup": "P2091"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2091",
+          "pdfPage": 261
+        }
+      ]
+    },
+    {
+      "code": "P2092",
+      "pointer": "/entries/1184",
+      "original": {
+        "en": "1) “A” Camshaft Position Actuator Control Circuit Low Bank 2 b)",
+        "ar": "دارة التحكم بالعنصر التنفيذي لعمود الكامات الضفة 1 جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة التحكم بمشغّل موضع عمود الكامات A في مجموعة الأسطوانات 2",
+        "sv": "Låg signal i styrkretsen för kamaxelns lägesställdon A på cylinderbank 2"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2092",
+          "pdfPage": 73
+        },
+        {
+          "source": "hella",
+          "lookup": "P2092"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2092",
+          "pdfPage": 225
+        }
+      ]
+    },
+    {
+      "code": "P2093",
+      "pointer": "/entries/1185",
+      "original": {
+        "en": "1) “A” Camshaft Position Actuator Control Circuit High Bank 2 b)",
+        "ar": "دارة التحكم بالعنصر التنفيذي لعمود الكامات الضفة 1 جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة التحكم بمشغّل موضع عمود الكامات A في مجموعة الأسطوانات 2",
+        "sv": "Hög signal i styrkretsen för kamaxelns lägesställdon A på cylinderbank 2"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2093",
+          "pdfPage": 73
+        },
+        {
+          "source": "hella",
+          "lookup": "P2093"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2093",
+          "pdfPage": 225
+        }
+      ]
+    },
+    {
+      "code": "P2094",
+      "pointer": "/entries/1186",
+      "original": {
+        "en": "1) “B” Camshaft Position Actuator Control Circuit Low Bank 2 c)",
+        "ar": "دارة التحكم بالعنصر التنفيذي لعمود الكامات الضفة 1 جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة التحكم بمشغّل موضع عمود الكامات B في مجموعة الأسطوانات 2",
+        "sv": "Låg signal i styrkretsen för kamaxelns lägesställdon B på cylinderbank 2"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2094",
+          "pdfPage": 73
+        },
+        {
+          "source": "hella",
+          "lookup": "P2094"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2094",
+          "pdfPage": 262
+        }
+      ]
+    },
+    {
+      "code": "P2095",
+      "pointer": "/entries/1187",
+      "original": {
+        "en": "1) “B” Camshaft Position Actuator Control Circuit High Bank 2 c)",
+        "ar": "دارة التحكم بالعنصر التنفيذي لعمود الكامات الضفة 1 جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة التحكم بمشغّل موضع عمود الكامات B في مجموعة الأسطوانات 2",
+        "sv": "Hög signal i styrkretsen för kamaxelns lägesställdon B på cylinderbank 2"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2095",
+          "pdfPage": 73
+        },
+        {
+          "source": "hella",
+          "lookup": "P2095"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2095",
+          "pdfPage": 262
+        }
+      ]
+    },
+    {
+      "code": "P2100",
+      "pointer": "/entries/1192",
+      "original": {
+        "en": "1) Throttle Actuator Control Motor Circuit/Open",
+        "ar": "موتور حساس رفع الدورة دارة مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة محرك تشغيل الخانق A",
+        "sv": "Fel eller avbrott i kretsen för gasspjällets ställmotor A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2100",
+          "pdfPage": 75
+        },
+        {
+          "source": "hella",
+          "lookup": "P2100"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2100",
+          "pdfPage": 361
+        }
+      ]
+    },
+    {
+      "code": "P2101",
+      "pointer": "/entries/1193",
+      "original": {
+        "en": "1) Throttle Actuator Control Motor Circuit Range/Performance",
+        "ar": "موتور حساس رفع الدورة اداء غير نظامي",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في نطاق الإشارة أو أداء دارة محرك تشغيل الخانق A",
+        "sv": "Avvikande signalområde eller funktion i kretsen för gasspjällets ställmotor A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2101",
+          "pdfPage": 75
+        },
+        {
+          "source": "hella",
+          "lookup": "P2101"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2101",
+          "pdfPage": 240
+        }
+      ]
+    },
+    {
+      "code": "P2102",
+      "pointer": "/entries/1194",
+      "original": {
+        "en": "1) Throttle Actuator Control Motor Circuit Low",
+        "ar": "موتور حساس رفع الدورة جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة محرك تشغيل الخانق A",
+        "sv": "Låg signal i kretsen för gasspjällets ställmotor A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2102",
+          "pdfPage": 75
+        },
+        {
+          "source": "hella",
+          "lookup": "P2102"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2102",
+          "pdfPage": 361
+        }
+      ]
+    },
+    {
+      "code": "P2103",
+      "pointer": "/entries/1195",
+      "original": {
+        "en": "1) Throttle Actuator Control Motor Circuit High",
+        "ar": "موتور حساس رفع الدورة جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة محرك تشغيل الخانق A",
+        "sv": "Hög signal i kretsen för gasspjällets ställmotor A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2103",
+          "pdfPage": 75
+        },
+        {
+          "source": "hella",
+          "lookup": "P2103"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2103",
+          "pdfPage": 362
+        }
+      ]
+    },
+    {
+      "code": "P2104",
+      "pointer": "/entries/1196",
+      "original": {
+        "en": "1) Throttle Actuator Control System – Forced Idle",
+        "ar": "موتور حساس رفع الدورة دوران لاحمل إجباري",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "نظام التحكم بالخانق يفرض تشغيل المحرك على سرعة الخمول",
+        "sv": "Gasspjällsstyrningen begränsar motorn till tomgång"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2104",
+          "pdfPage": 75
+        },
+        {
+          "source": "hella",
+          "lookup": "P2104"
+        }
+      ]
+    },
+    {
+      "code": "P2105",
+      "pointer": "/entries/1197",
+      "original": {
+        "en": "1) Throttle Actuator Control System – Forced Engine Shutdown",
+        "ar": "حساس دعسة البنزين – المحرك مجبر على التوقف عن العمل",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "نظام التحكم بالخانق يفرض إيقاف المحرك",
+        "sv": "Gasspjällsstyrningen tvingar motorn att stängas av"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2105",
+          "pdfPage": 75
+        },
+        {
+          "source": "hella",
+          "lookup": "P2105"
+        }
+      ]
+    },
+    {
+      "code": "P2106",
+      "pointer": "/entries/1198",
+      "original": {
+        "en": "1) Throttle Actuator Control System – Forced Limited Power",
+        "ar": "حساس دعسة البنزين – طاقة محدودة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "نظام التحكم بالخانق يحدّ من قدرة المحرك",
+        "sv": "Gasspjällsstyrningen begränsar motoreffekten"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2106",
+          "pdfPage": 75
+        },
+        {
+          "source": "hella",
+          "lookup": "P2106"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2106",
+          "pdfPage": 240
+        }
+      ]
+    },
+    {
+      "code": "P2107",
+      "pointer": "/entries/1199",
+      "original": {
+        "en": "1) Throttle Actuator Control Module Processor",
+        "ar": "عطل لوحة في التحكم باشارة حساس رفع الدورة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في معالج وحدة التحكم بمشغّل الخانق",
+        "sv": "Fel i processorn i gasspjällets styrenhet"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2107",
+          "pdfPage": 75
+        },
+        {
+          "source": "hella",
+          "lookup": "P2107"
+        }
+      ]
+    },
+    {
+      "code": "P2108",
+      "pointer": "/entries/1200",
+      "original": {
+        "en": "1) Throttle Actuator Control Module Performance",
+        "ar": "عطل لوحة في التحكم باشارة حساس رفع الدورة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في أداء وحدة التحكم بمشغّل الخانق",
+        "sv": "Avvikande funktion hos gasspjällets styrenhet"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2108",
+          "pdfPage": 75
+        },
+        {
+          "source": "hella",
+          "lookup": "P2108"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2108",
+          "pdfPage": 328
+        }
+      ]
+    },
+    {
+      "code": "P2109",
+      "pointer": "/entries/1201",
+      "original": {
+        "en": "1) Throttle/Pedal Position Sensor “A” Minimum Stop Performance",
+        "ar": "حساس دعسة البنزين أو صمام الخنق اداء غير نظامي عند اللاحمل",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في قراءة حساس موضع الخانق أو الدواسة A عند نهاية المشوار الدنيا",
+        "sv": "Avvikande funktion hos lägesgivare A för gasspjäll eller gaspedal vid det nedre ändläget"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2109",
+          "pdfPage": 75
+        },
+        {
+          "source": "hella",
+          "lookup": "P2109"
+        }
+      ]
+    },
+    {
+      "code": "P2110",
+      "pointer": "/entries/1202",
+      "original": {
+        "en": "1) Throttle Actuator Control System – Forced Limited RPM",
+        "ar": "حساس رفع الدورة توقف عند دوران اجباري",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "نظام التحكم بالخانق يفرض حدّاً على سرعة دوران المحرك (RPM)",
+        "sv": "Gasspjällsstyrningen begränsar motorvarvtalet (RPM)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2110",
+          "pdfPage": 76
+        },
+        {
+          "source": "hella",
+          "lookup": "P2110"
+        }
+      ]
+    },
+    {
+      "code": "P2111",
+      "pointer": "/entries/1203",
+      "original": {
+        "en": "1) Throttle Actuator Control System – Stuck Open",
+        "ar": "حساس رفع الدورة توقف في موضع مفتوح",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "نظام تشغيل الخانق عالق في وضع الفتح",
+        "sv": "Gasspjället har fastnat i öppet läge"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2111",
+          "pdfPage": 76
+        },
+        {
+          "source": "hella",
+          "lookup": "P2111"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2111",
+          "pdfPage": 362
+        }
+      ]
+    },
+    {
+      "code": "P2112",
+      "pointer": "/entries/1204",
+      "original": {
+        "en": "1) Throttle Actuator Control System – Stuck Closed",
+        "ar": "حساس رفع الدورة توقف في موضع مغلق",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "نظام تشغيل الخانق عالق في وضع الإغلاق",
+        "sv": "Gasspjället har fastnat i stängt läge"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2112",
+          "pdfPage": 76
+        },
+        {
+          "source": "hella",
+          "lookup": "P2112"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2112",
+          "pdfPage": 362
+        }
+      ]
+    },
+    {
+      "code": "P2118",
+      "pointer": "/entries/1210",
+      "original": {
+        "en": "1) Throttle Actuator Control Motor Current Range/Performance",
+        "ar": "موتور حساس رفع الدورة اداء غير نظامي",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "تيار محرك تشغيل الخانق خارج النطاق المتوقع أو لا يستجيب كما هو متوقع",
+        "sv": "Gasspjällets ställmotor har avvikande strömvärde eller strömrespons"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2118",
+          "pdfPage": 76
+        },
+        {
+          "source": "hella",
+          "lookup": "P2118"
+        }
+      ]
+    },
+    {
+      "code": "P2119",
+      "pointer": "/entries/1211",
+      "original": {
+        "en": "1) Throttle Actuator Control Throttle Body Range/Performance",
+        "ar": "حساس رفع الدورة اداء غير نظامي",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "نطاق حركة صفيحة الخانق أو استجابتها داخل جسم الخانق خارج الحدود المتوقعة",
+        "sv": "Spjällets rörelseområde eller respons i spjällhuset avviker från det förväntade"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2119",
+          "pdfPage": 76
+        },
+        {
+          "source": "hella",
+          "lookup": "P2119"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2119",
+          "pdfPage": 281
+        }
+      ]
+    },
+    {
+      "code": "P2141",
+      "pointer": "/entries/1233",
+      "original": {
+        "en": "2) Exhaust Gas Recirculation Throttle Control Circuit Low",
+        "ar": "حساس تدوير غازات العادم (EGR) جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة التحكم A بخانق نظام إعادة تدوير غازات العادم (EGR)",
+        "sv": "Låg signal i styrkrets A för avgasåterföringens spjäll (EGR)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2141",
+          "pdfPage": 76
+        },
+        {
+          "source": "hella",
+          "lookup": "P2141"
+        },
+        {
+          "source": "gmEGR",
+          "lookup": "P2141",
+          "pdfPage": 9
+        }
+      ],
+      "noteAr": "يصف الكود دارة التحكم بالخانق في نظام EGR. بقي النص السابق الذي يسميه حساساً في حقل الأصل."
+    },
+    {
+      "code": "P2142",
+      "pointer": "/entries/1234",
+      "original": {
+        "en": "2) Exhaust Gas Recirculation Throttle Control Circuit High",
+        "ar": "حساس تدوير غازات العادم (EGR) جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة التحكم A بخانق نظام إعادة تدوير غازات العادم (EGR)",
+        "sv": "Hög signal i styrkrets A för avgasåterföringens spjäll (EGR)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2142",
+          "pdfPage": 76
+        },
+        {
+          "source": "hella",
+          "lookup": "P2142"
+        },
+        {
+          "source": "gmEGR",
+          "lookup": "P2142",
+          "pdfPage": 9
+        }
+      ],
+      "noteAr": "يصف الكود دارة التحكم بالخانق في نظام EGR. بقي النص السابق الذي يسميه حساساً في حقل الأصل."
+    },
+    {
+      "code": "P2231",
+      "pointer": "/entries/1323",
+      "original": {
+        "en": "1) O2 Sensor Signal Circuit Shorted to Heater Circuit Bank 1 Sensor 1",
+        "ar": "حساس الأوكسجين – اشارة مقصورة على دارة التسخين الضفة 1 الحساس1",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "قصر بين دارة إشارة حساس الأكسجين ودارة سخّانه، الحساس 1 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Kortslutning mellan lambdasondens signalkrets och värmarkrets, sond 1 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2231",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2231"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2231",
+          "pdfPage": 282
+        }
+      ]
+    },
+    {
+      "code": "P2232",
+      "pointer": "/entries/1324",
+      "original": {
+        "en": "1) O2 Sensor Signal Circuit Shorted to Heater Circuit Bank 1 Sensor 2",
+        "ar": "حساس الأوكسجين – اشارة مقصورة على دارة التسخين الضفة 1 الحساس2",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "قصر بين دارة إشارة حساس الأكسجين ودارة سخّانه، الحساس 2 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Kortslutning mellan lambdasondens signalkrets och värmarkrets, sond 2 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2232",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2232"
+        },
+        {
+          "source": "gmO2",
+          "lookup": "P2232",
+          "pdfPage": 54
+        }
+      ]
+    },
+    {
+      "code": "P2233",
+      "pointer": "/entries/1325",
+      "original": {
+        "en": "1) O2 Sensor Signal Circuit Shorted to Heater Circuit Bank 1 Sensor 3",
+        "ar": "حساس الأوكسجين – اشارة مقصورة على دارة التسخين الضفة 1 الحساس3",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "قصر بين دارة إشارة حساس الأكسجين ودارة سخّانه، الحساس 3 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Kortslutning mellan lambdasondens signalkrets och värmarkrets, sond 3 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2233",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2233"
+        }
+      ]
+    },
+    {
+      "code": "P2234",
+      "pointer": "/entries/1326",
+      "original": {
+        "en": "1) O2 Sensor Signal Circuit Shorted to Heater Circuit Bank 2 Sensor 1",
+        "ar": "حساس الأوكسجين – اشارة مقصورة على دارة التسخين الضفة 2 الحساس1",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "قصر بين دارة إشارة حساس الأكسجين ودارة سخّانه، الحساس 1 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Kortslutning mellan lambdasondens signalkrets och värmarkrets, sond 1 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2234",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2234"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2234",
+          "pdfPage": 282
+        }
+      ]
+    },
+    {
+      "code": "P2235",
+      "pointer": "/entries/1327",
+      "original": {
+        "en": "1) O2 Sensor Signal Circuit Shorted to Heater Circuit Bank 2 Sensor 2",
+        "ar": "حساس الأوكسجين – اشارة مقصورة على دارة التسخين الضفة 2 الحساس2",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "قصر بين دارة إشارة حساس الأكسجين ودارة سخّانه، الحساس 2 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Kortslutning mellan lambdasondens signalkrets och värmarkrets, sond 2 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2235",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2235"
+        },
+        {
+          "source": "gmO2",
+          "lookup": "P2235",
+          "pdfPage": 54
+        }
+      ]
+    },
+    {
+      "code": "P2236",
+      "pointer": "/entries/1328",
+      "original": {
+        "en": "1) O2 Sensor Signal Circuit Shorted to Heater Circuit Bank 2 Sensor 3",
+        "ar": "حساس الأوكسجين – اشارة مقصورة على دارة التسخين الضفة 2 الحساس3",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "قصر بين دارة إشارة حساس الأكسجين ودارة سخّانه، الحساس 3 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Kortslutning mellan lambdasondens signalkrets och värmarkrets, sond 3 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2236",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2236"
+        }
+      ]
+    },
+    {
+      "code": "P2237",
+      "pointer": "/entries/1329",
+      "original": {
+        "en": "2) O2 Sensor Positive Current Control Circuit/Open Bank 1 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن الموجب الضفة 1 حساس1 دارة مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة التحكم بالتيار الموجب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Fel eller avbrott i kretsen för reglering av positiv ström för lambdasond 1 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2237",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2237"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2237",
+          "pdfPage": 242
+        }
+      ]
+    },
+    {
+      "code": "P2238",
+      "pointer": "/entries/1330",
+      "original": {
+        "en": "2) O2 Sensor Positive Current Control Circuit Low Bank 1 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن الموجب الضفة 1 حساس1 جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة التحكم بالتيار الموجب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Låg signal i kretsen för reglering av positiv ström för lambdasond 1 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2238",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2238"
+        }
+      ]
+    },
+    {
+      "code": "P2239",
+      "pointer": "/entries/1331",
+      "original": {
+        "en": "2) O2 Sensor Positive Current Control Circuit High Bank 1 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن الموجب الضفة 1 حساس1 جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة التحكم بالتيار الموجب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Hög signal i kretsen för reglering av positiv ström för lambdasond 1 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2239",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2239"
+        }
+      ]
+    },
+    {
+      "code": "P2240",
+      "pointer": "/entries/1332",
+      "original": {
+        "en": "2) O2 Sensor Positive Current Control Circuit/Open Bank 2 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن الموجب الضفة 2 حساس1 دارة مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة التحكم بالتيار الموجب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Fel eller avbrott i kretsen för reglering av positiv ström för lambdasond 1 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2240",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2240"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2240",
+          "pdfPage": 242
+        }
+      ]
+    },
+    {
+      "code": "P2241",
+      "pointer": "/entries/1333",
+      "original": {
+        "en": "2) O2 Sensor Positive Current Control Circuit Low Bank 2 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن الموجب الضفة 2 حساس1 جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة التحكم بالتيار الموجب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Låg signal i kretsen för reglering av positiv ström för lambdasond 1 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2241",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2241"
+        }
+      ]
+    },
+    {
+      "code": "P2242",
+      "pointer": "/entries/1334",
+      "original": {
+        "en": "2) O2 Sensor Positive Current Control Circuit High Bank 2 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن الموجب الضفة 2 حساس1 جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة التحكم بالتيار الموجب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Hög signal i kretsen för reglering av positiv ström för lambdasond 1 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2242",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2242"
+        }
+      ]
+    },
+    {
+      "code": "P2243",
+      "pointer": "/entries/1335",
+      "original": {
+        "en": "2) O2 Sensor Reference Voltage Circuit/Open Bank 1 Sensor 1",
+        "ar": "دارة التحكم بالجهد الكهربائي لحساس الأوكسجين الضفة 1 حساس 1 دارة مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة الجهد المرجعي لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Fel eller avbrott i kretsen för referensspänning för lambdasond 1 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2243",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2243"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2243",
+          "pdfPage": 242
+        }
+      ]
+    },
+    {
+      "code": "P2244",
+      "pointer": "/entries/1336",
+      "original": {
+        "en": "2) O2 Sensor Reference Voltage Performance Bank 1 Sensor 1",
+        "ar": "دارة التحكم بالجهد الكهربائي لحساس الأوكسجين الضفة 1 حساس 1 اداء غير نظامي",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في أداء دارة الجهد المرجعي لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Avvikande funktion i kretsen för referensspänning för lambdasond 1 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2244",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2244"
+        }
+      ]
+    },
+    {
+      "code": "P2245",
+      "pointer": "/entries/1337",
+      "original": {
+        "en": "2) O2 Sensor Reference Voltage Circuit Low Bank 1 Sensor 1",
+        "ar": "دارة التحكم بالجهد الكهربائي لحساس الأوكسجين الضفة 1 حساس 1 جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة الجهد المرجعي لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Låg signal i kretsen för referensspänning för lambdasond 1 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2245",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2245"
+        }
+      ]
+    },
+    {
+      "code": "P2246",
+      "pointer": "/entries/1338",
+      "original": {
+        "en": "2) O2 Sensor Reference Voltage Circuit High Bank 1 Sensor 1",
+        "ar": "دارة التحكم بالجهد الكهربائي لحساس الأوكسجين الضفة 1 حساس 1 جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة الجهد المرجعي لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Hög signal i kretsen för referensspänning för lambdasond 1 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2246",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2246"
+        }
+      ]
+    },
+    {
+      "code": "P2247",
+      "pointer": "/entries/1339",
+      "original": {
+        "en": "2) O2 Sensor Reference Voltage Circuit/Open Bank 2 Sensor 1",
+        "ar": "دارة التحكم بالجهد الكهربائي لحساس الأوكسجين الضفة 2 حساس 1 دارة مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة الجهد المرجعي لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Fel eller avbrott i kretsen för referensspänning för lambdasond 1 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2247",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2247"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2247",
+          "pdfPage": 242
+        }
+      ]
+    },
+    {
+      "code": "P2248",
+      "pointer": "/entries/1340",
+      "original": {
+        "en": "2) O2 Sensor Reference Voltage Performance Bank 2 Sensor 1",
+        "ar": "دارة التحكم بالجهد الكهربائي لحساس الأوكسجين الضفة2 حساس 1 اداء غير نظامي",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في أداء دارة الجهد المرجعي لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Avvikande funktion i kretsen för referensspänning för lambdasond 1 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2248",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2248"
+        }
+      ]
+    },
+    {
+      "code": "P2249",
+      "pointer": "/entries/1341",
+      "original": {
+        "en": "2) O2 Sensor Reference Voltage Circuit Low Bank 2 Sensor 1",
+        "ar": "دارة التحكم بالجهد الكهربائي لحساس الأوكسجين الضفة 2 حساس 1 جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة الجهد المرجعي لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Låg signal i kretsen för referensspänning för lambdasond 1 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2249",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2249"
+        }
+      ]
+    },
+    {
+      "code": "P2250",
+      "pointer": "/entries/1342",
+      "original": {
+        "en": "2) O2 Sensor Reference Voltage Circuit High Bank 2 Sensor 1",
+        "ar": "دارة التحكم بالجهد الكهربائي لحساس الأوكسجين الضفة 2 حساس 1 جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة الجهد المرجعي لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Hög signal i kretsen för referensspänning för lambdasond 1 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2250",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2250"
+        }
+      ]
+    },
+    {
+      "code": "P2251",
+      "pointer": "/entries/1343",
+      "original": {
+        "en": "2) O2 Sensor Negative Current Control Circuit/Open Bank 1 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن السالب الضفة 1 حساس1 دارة مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة التحكم بالتيار السالب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Fel eller avbrott i kretsen för reglering av negativ ström för lambdasond 1 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2251",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2251"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2251",
+          "pdfPage": 242
+        }
+      ]
+    },
+    {
+      "code": "P2252",
+      "pointer": "/entries/1344",
+      "original": {
+        "en": "2) O2 Sensor Negative Current Control Circuit Low Bank 1 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن السالب الضفة 1 حساس1 جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة التحكم بالتيار السالب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Låg signal i kretsen för reglering av negativ ström för lambdasond 1 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2252",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2252"
+        }
+      ]
+    },
+    {
+      "code": "P2253",
+      "pointer": "/entries/1345",
+      "original": {
+        "en": "2) O2 Sensor Negative Current Control Circuit High Bank 1 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن السالب الضفة 1 حساس1 جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة التحكم بالتيار السالب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 1 (O2)",
+        "sv": "Hög signal i kretsen för reglering av negativ ström för lambdasond 1 på cylinderbank 1 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2253",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2253"
+        }
+      ]
+    },
+    {
+      "code": "P2254",
+      "pointer": "/entries/1346",
+      "original": {
+        "en": "2) O2 Sensor Negative Current Control Circuit/Open Bank 2 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن السالب الضفة 2 حساس1 دارة مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة التحكم بالتيار السالب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Fel eller avbrott i kretsen för reglering av negativ ström för lambdasond 1 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2254",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2254"
+        },
+        {
+          "source": "audi",
+          "lookup": "P2254",
+          "pdfPage": 242
+        }
+      ]
+    },
+    {
+      "code": "P2255",
+      "pointer": "/entries/1347",
+      "original": {
+        "en": "2) O2 Sensor Negative Current Control Circuit Low Bank 2 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن السالب الضفة 2 حساس1 جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة التحكم بالتيار السالب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Låg signal i kretsen för reglering av negativ ström för lambdasond 1 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2255",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2255"
+        }
+      ]
+    },
+    {
+      "code": "P2256",
+      "pointer": "/entries/1348",
+      "original": {
+        "en": "2) O2 Sensor Negative Current Control Circuit High Bank 2 Sensor 1",
+        "ar": "دارة التحم بتيار حساس الأوكسجن السالب الضفة 2 حساس1 جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة التحكم بالتيار السالب لحساس الأكسجين، الحساس 1 في مجموعة الأسطوانات 2 (O2)",
+        "sv": "Hög signal i kretsen för reglering av negativ ström för lambdasond 1 på cylinderbank 2 (O2)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2256",
+          "pdfPage": 79
+        },
+        {
+          "source": "hella",
+          "lookup": "P2256"
+        }
+      ]
+    },
+    {
+      "code": "P2505",
+      "pointer": "/entries/1493",
+      "original": {
+        "en": "1) ECM/PCM Power Input Signal",
+        "ar": "مدخل طاقة لوحة المحرك الكهربائية",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في إشارة دخل التغذية الكهربائية لوحدة التحكم بالمحرك أو بمجموعة نقل الحركة (ECM/PCM)",
+        "sv": "Fel på matningssignalen till motorns eller drivlinans styrenhet (ECM/PCM)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2505",
+          "pdfPage": 84
+        },
+        {
+          "source": "hella",
+          "lookup": "P2505"
+        }
+      ]
+    },
+    {
+      "code": "P2506",
+      "pointer": "/entries/1494",
+      "original": {
+        "en": "1) ECM/PCM Power Input Signal Range/Performance",
+        "ar": "مدخل طاقة لوحة المحرك الكهربائية اداء غير نظامي",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في نطاق أو أداء إشارة دخل التغذية الكهربائية لوحدة التحكم بالمحرك أو بمجموعة نقل الحركة (ECM/PCM)",
+        "sv": "Avvikande signalområde eller funktion hos matningssignalen till motorns eller drivlinans styrenhet (ECM/PCM)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2506",
+          "pdfPage": 84
+        },
+        {
+          "source": "hella",
+          "lookup": "P2506"
+        }
+      ]
+    },
+    {
+      "code": "P2507",
+      "pointer": "/entries/1495",
+      "original": {
+        "en": "1) ECM/PCM Power Input Signal Low",
+        "ar": "مدخل طاقة لوحة المحرك الكهربائية جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "انخفاض إشارة دخل التغذية الكهربائية لوحدة التحكم بالمحرك أو بمجموعة نقل الحركة (ECM/PCM)",
+        "sv": "Låg matningssignal till motorns eller drivlinans styrenhet (ECM/PCM)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2507",
+          "pdfPage": 84
+        },
+        {
+          "source": "hella",
+          "lookup": "P2507"
+        }
+      ]
+    },
+    {
+      "code": "P2508",
+      "pointer": "/entries/1496",
+      "original": {
+        "en": "1) ECM/PCM Power Input Signal High",
+        "ar": "مدخل طاقة لوحة المحرك الكهربائية جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "ارتفاع إشارة دخل التغذية الكهربائية لوحدة التحكم بالمحرك أو بمجموعة نقل الحركة (ECM/PCM)",
+        "sv": "Hög matningssignal till motorns eller drivlinans styrenhet (ECM/PCM)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2508",
+          "pdfPage": 84
+        },
+        {
+          "source": "hella",
+          "lookup": "P2508"
+        }
+      ]
+    },
+    {
+      "code": "P2509",
+      "pointer": "/entries/1497",
+      "original": {
+        "en": "1) ECM/PCM Power Input Signal Intermittent",
+        "ar": "مدخل طاقة لوحة المحرك الكهربائية اداء غير متوافق",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "تقطّع إشارة دخل التغذية الكهربائية لوحدة التحكم بالمحرك أو بمجموعة نقل الحركة (ECM/PCM)",
+        "sv": "Intermittent matningssignal till motorns eller drivlinans styrenhet (ECM/PCM)"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2509",
+          "pdfPage": 84
+        },
+        {
+          "source": "hella",
+          "lookup": "P2509"
+        }
+      ]
+    },
+    {
+      "code": "P2604",
+      "pointer": "/entries/1570",
+      "original": {
+        "en": "1) Intake Air Heater “A” Circuit Range/Performance",
+        "ar": "حساس تسخين هواء السحب اداء غير نظامي",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في نطاق الإشارة أو أداء دارة سخّان هواء السحب A",
+        "sv": "Avvikande signalområde eller funktion i kretsen för insugsluftvärmare A"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2604",
+          "pdfPage": 88
+        },
+        {
+          "source": "hella",
+          "lookup": "P2604"
+        }
+      ]
+    },
+    {
+      "code": "P2605",
+      "pointer": "/entries/1571",
+      "original": {
+        "en": "1) Intake Air Heater “A” Circuit/Open",
+        "ar": "حساس تسخين هواء السحب دارة مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "انقطاع في دارة سخّان هواء السحب B",
+        "sv": "Avbrott i kretsen för insugsluftvärmare B"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2605",
+          "pdfPage": 88
+        },
+        {
+          "source": "hella",
+          "lookup": "P2605"
+        }
+      ],
+      "noteAr": "يسمي الأرشيف السخّان A. يتفق مرجعا Autel وHELLA على B. بقي الإنجليزي الأصلي محفوظاً وأُثبت التصحيح في المقترحين.",
+      "proposedEnglishDisplay": "Intake air heater B: open circuit"
+    },
+    {
+      "code": "P2606",
+      "pointer": "/entries/1572",
+      "original": {
+        "en": "1) Intake Air Heater “B” Circuit Range/Performance",
+        "ar": "حساس تسخين هواء السحب",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في نطاق الإشارة أو أداء دارة سخّان هواء السحب B",
+        "sv": "Avvikande signalområde eller funktion i kretsen för insugsluftvärmare B"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2606",
+          "pdfPage": 88
+        },
+        {
+          "source": "hella",
+          "lookup": "P2606"
+        }
+      ]
+    },
+    {
+      "code": "P2607",
+      "pointer": "/entries/1573",
+      "original": {
+        "en": "1) Intake Air Heater “B” Circuit Low",
+        "ar": "حساس تسخين هواء السحب جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة سخّان هواء السحب B",
+        "sv": "Låg signal i kretsen för insugsluftvärmare B"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2607",
+          "pdfPage": 88
+        },
+        {
+          "source": "hella",
+          "lookup": "P2607"
+        }
+      ]
+    },
+    {
+      "code": "P2608",
+      "pointer": "/entries/1574",
+      "original": {
+        "en": "1) Intake Air Heater “B” Circuit High",
+        "ar": "حساس تسخين هواء السحب جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة سخّان هواء السحب B",
+        "sv": "Hög signal i kretsen för insugsluftvärmare B"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2608",
+          "pdfPage": 88
+        },
+        {
+          "source": "hella",
+          "lookup": "P2608"
+        }
+      ]
+    },
+    {
+      "code": "P2609",
+      "pointer": "/entries/1575",
+      "original": {
+        "en": "1) Intake Air Heater System Performance",
+        "ar": "حساس تسخين هواء السحب دارة مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في أداء نظام تسخين هواء السحب",
+        "sv": "Avvikande funktion hos systemet för uppvärmning av insugsluften"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P2609",
+          "pdfPage": 88
+        },
+        {
+          "source": "hella",
+          "lookup": "P2609"
+        }
+      ]
+    },
+    {
+      "code": "P3405",
+      "pointer": "/entries/1745",
+      "original": {
+        "en": "Cylinder 1 Exhaust Valve Control Circuit/Open",
+        "ar": "الاسطوانة الاولى دارة التحكم بصباب العادم مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة التحكم بصمام العادم للأسطوانة 1",
+        "sv": "Fel eller avbrott i styrkretsen för avgasventilen på cylinder 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P3405",
+          "pdfPage": 95
+        },
+        {
+          "source": "hella",
+          "lookup": "P3405"
+        }
+      ]
+    },
+    {
+      "code": "P3406",
+      "pointer": "/entries/1746",
+      "original": {
+        "en": "Cylinder 1 Exhaust Valve Control Performance",
+        "ar": "الاسطوانة الاولى دارة التحكم بصباب العادم أداء غير فعال",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في أداء دارة التحكم بصمام العادم للأسطوانة 1",
+        "sv": "Avvikande funktion i styrkretsen för avgasventilen på cylinder 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P3406",
+          "pdfPage": 95
+        },
+        {
+          "source": "hella",
+          "lookup": "P3406"
+        }
+      ]
+    },
+    {
+      "code": "P3407",
+      "pointer": "/entries/1747",
+      "original": {
+        "en": "Cylinder 1 Exhaust Valve Control Circuit Low",
+        "ar": "الاسطوانة الاولى دارة التحكم بصباب العادم جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة التحكم بصمام العادم للأسطوانة 1",
+        "sv": "Låg signal i styrkretsen för avgasventilen på cylinder 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P3407",
+          "pdfPage": 96
+        },
+        {
+          "source": "hella",
+          "lookup": "P3407"
+        }
+      ]
+    },
+    {
+      "code": "P3408",
+      "pointer": "/entries/1748",
+      "original": {
+        "en": "Cylinder 1 Exhaust Valve Control Circuit High",
+        "ar": "الاسطوانة الاولى دارة التحكم بصباب العادم جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة التحكم بصمام العادم للأسطوانة 1",
+        "sv": "Hög signal i styrkretsen för avgasventilen på cylinder 1"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P3408",
+          "pdfPage": 96
+        },
+        {
+          "source": "hella",
+          "lookup": "P3408"
+        }
+      ]
+    },
+    {
+      "code": "P3413",
+      "pointer": "/entries/1753",
+      "original": {
+        "en": "Cylinder 2 Exhaust Valve Control Circuit/Open",
+        "ar": "الاسطوانة الثانية دارة التحكم بصباب العادم مفتوحة",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل أو انقطاع في دارة التحكم بصمام العادم للأسطوانة 2",
+        "sv": "Fel eller avbrott i styrkretsen för avgasventilen på cylinder 2"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P3413",
+          "pdfPage": 96
+        },
+        {
+          "source": "hella",
+          "lookup": "P3413"
+        }
+      ]
+    },
+    {
+      "code": "P3414",
+      "pointer": "/entries/1754",
+      "original": {
+        "en": "Cylinder 2 Exhaust Valve Control Performance",
+        "ar": "الاسطوانة الثانية دارة التحكم بصباب العادم أداء غير فعال",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "خلل في أداء دارة التحكم بصمام العادم للأسطوانة 2",
+        "sv": "Avvikande funktion i styrkretsen för avgasventilen på cylinder 2"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P3414",
+          "pdfPage": 96
+        },
+        {
+          "source": "hella",
+          "lookup": "P3414"
+        }
+      ]
+    },
+    {
+      "code": "P3415",
+      "pointer": "/entries/1755",
+      "original": {
+        "en": "Cylinder 2 Exhaust Valve Control Circuit Low",
+        "ar": "الاسطوانة الثانية دارة التحكم بصباب العادم جهد منخفض",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة منخفضة في دارة التحكم بصمام العادم للأسطوانة 2",
+        "sv": "Låg signal i styrkretsen för avgasventilen på cylinder 2"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P3415",
+          "pdfPage": 96
+        },
+        {
+          "source": "hella",
+          "lookup": "P3415"
+        }
+      ]
+    },
+    {
+      "code": "P3416",
+      "pointer": "/entries/1756",
+      "original": {
+        "en": "Cylinder 2 Exhaust Valve Control Circuit High",
+        "ar": "الاسطوانة الثانية دارة التحكم بصباب العادم جهد مرتفع",
+        "sv": null
+      },
+      "proposed": {
+        "ar": "إشارة مرتفعة في دارة التحكم بصمام العادم للأسطوانة 2",
+        "sv": "Hög signal i styrkretsen för avgasventilen på cylinder 2"
+      },
+      "evidence": [
+        {
+          "source": "autel",
+          "lookup": "P3416",
+          "pdfPage": 96
+        },
+        {
+          "source": "hella",
+          "lookup": "P3416"
+        }
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "code": "B1101",
+      "pointer": "/entries/0",
+      "original": {
+        "en": "Battery voltage too high",
+        "ar": "فولت البطارية مرتفع جدا",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1102",
+      "pointer": "/entries/1",
+      "original": {
+        "en": "Battery voltage too low",
+        "ar": "فولت البطارية منخفض جدا",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1111",
+      "pointer": "/entries/2",
+      "original": {
+        "en": "Battery voltage too high",
+        "ar": "جهد البطارية مرتفع",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1112",
+      "pointer": "/entries/3",
+      "original": {
+        "en": "Battery voltage too low",
+        "ar": "جهد البطارية منخفض",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1328",
+      "pointer": "/entries/4",
+      "original": {
+        "en": "Electronic frontal sensor left side defect",
+        "ar": "خطأ في حساس الصدمة الامامي الايسر",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1329",
+      "pointer": "/entries/5",
+      "original": {
+        "en": "Electronic frontal sensor left communication error",
+        "ar": "خطأ في حساس الصدمة الامامي الايسر ( خطأ اتصال)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1330",
+      "pointer": "/entries/6",
+      "original": {
+        "en": "Electronic frontal sensor left side wrong ID",
+        "ar": "خطأ في حساس الصدمة الامامي الايسر (خطأ تعريف )",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1333",
+      "pointer": "/entries/7",
+      "original": {
+        "en": "Electronic frontal sensor right side defect",
+        "ar": "خطأ في حساس الصدمة الامامي الايمن",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1334",
+      "pointer": "/entries/8",
+      "original": {
+        "en": "Electronic frontal sensor right communication error",
+        "ar": "خطأ في حساس الصدمة الامامي الايمن ( خطأ اتصال)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1335",
+      "pointer": "/entries/9",
+      "original": {
+        "en": "Electronic frontal sensor right side wrong ID",
+        "ar": "خطأ في حساس الصدمة الامامي الايمن (خطأ تعريف )",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1346",
+      "pointer": "/entries/10",
+      "original": {
+        "en": "Driver airbag (DAB), Resistance too high",
+        "ar": "بالون السائق مقاومة مرتفعة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1347",
+      "pointer": "/entries/11",
+      "original": {
+        "en": "Driver airbag (DAB), Resistance too low",
+        "ar": "بالون السائق مقاومة منخفضة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1349",
+      "pointer": "/entries/13",
+      "original": {
+        "en": "Driver airbag (DAB), Short to Battery",
+        "ar": "بالون السائق قصر مع البطارية",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1352",
+      "pointer": "/entries/14",
+      "original": {
+        "en": "Passenger airbag (PAB), Resistance too high",
+        "ar": "بالون الراكب المسافر مقاومة مرتفعة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1353",
+      "pointer": "/entries/15",
+      "original": {
+        "en": "Passenger airbag (PAB), Resistance too low",
+        "ar": "بالون الراكب المسافر مقاومة منخفضة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1355",
+      "pointer": "/entries/17",
+      "original": {
+        "en": "Passenger airbag (PAB), Short to Battery",
+        "ar": "بالون الراكب المسافر قصر مع البطارية",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1361",
+      "pointer": "/entries/18",
+      "original": {
+        "en": "Driver seat belt pretensioner (DBPT), Resistance too high",
+        "ar": "بالون السائق المتوضع على حزام الامان ,مقاومة مرتفعة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1362",
+      "pointer": "/entries/19",
+      "original": {
+        "en": "Driver seat belt pretensioner (DBPT), Resistance too low",
+        "ar": "بالون السائق المتوضع على حزام الامان , مقاومة منخفض ة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1364",
+      "pointer": "/entries/21",
+      "original": {
+        "en": "Driver seat belt pretensioner (DBPT), Short Battery",
+        "ar": "بالون السائق المتوضع على حزام الامان , قصر مع البطارية",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1367",
+      "pointer": "/entries/22",
+      "original": {
+        "en": "Passenger seat belt prestensioner (PBPT), Resistance too high",
+        "ar": "بالون الراكب الجانبي المتوضع على حزام الامان , مقاومة مرتفعة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1368",
+      "pointer": "/entries/23",
+      "original": {
+        "en": "Passenger seat belt prestensioner (PBPT), Resistance too low",
+        "ar": "بالون الراكب الجانبي المتوضع على حزام الامان , مقاومة منخفضة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1370",
+      "pointer": "/entries/25",
+      "original": {
+        "en": "Passenger seat belt prestensioner (PBPT), Short to Battery",
+        "ar": "بالون الراكب الجانبي المتوضع على حزام الامان , قصر معالبطارية",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1372",
+      "pointer": "/entries/26",
+      "original": {
+        "en": "Short between Driver and Passenger inflator circuits",
+        "ar": "قصر في دارة بالون هواء السائق والبالون الجانبي",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1378",
+      "pointer": "/entries/27",
+      "original": {
+        "en": "Driver side airbag (DSAB), Resistance too High",
+        "ar": "بالون السائق الجانبي المتوضع على الشمعة , مقاومة مرتفعة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1379",
+      "pointer": "/entries/28",
+      "original": {
+        "en": "Driver side airbag (DSAB), Resistance t0o Low",
+        "ar": "بالون السائق الجانبي المتوضع على الشمعة , مقاومة منخفضة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1380",
+      "pointer": "/entries/29",
+      "original": {
+        "en": "Driver side airbag (DSAB), Short to GND",
+        "ar": "بالون السائق الجانبي المتوضع على الشمعة , لا يوجد تأريض",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1381",
+      "pointer": "/entries/30",
+      "original": {
+        "en": "Driver side airbag (DSAB), Short to Battery",
+        "ar": "بالون السائق الجانبي المتوضع على الشمعة قصر مع البطارية",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1382",
+      "pointer": "/entries/31",
+      "original": {
+        "en": "Passenger side airbag (PSAB), Resistance too high",
+        "ar": "بالون الراكب المسافر الجانبي المتوضع على الشمعة , مقاومة مرتفعة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1383",
+      "pointer": "/entries/32",
+      "original": {
+        "en": "Passenger side airbag (PSAB), Resistance too low",
+        "ar": "بالون الراكب المسافر الجانبي المتوضع على الشمعة , مقاومة منخفضة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1384",
+      "pointer": "/entries/33",
+      "original": {
+        "en": "Passenger side airbag (PSAB), Short to GND",
+        "ar": "بالون الراكب المسافر الجانبي المتوضع على الشمعة , لا يوجد تأريض",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1385",
+      "pointer": "/entries/34",
+      "original": {
+        "en": "Passenger side airbag (PSAB), Short to Battery",
+        "ar": "بالون الراكب المسافر الجانبي المتوضع على الشمعة , قصر مع البطارية",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1400",
+      "pointer": "/entries/35",
+      "original": {
+        "en": "Satellite left side sensor defect",
+        "ar": "حساس الاشارة عن بعد التابع لنظام البوالين الهوائية ( الجانب الايسر)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1401",
+      "pointer": "/entries/36",
+      "original": {
+        "en": "Satellite sensor left side short to GND",
+        "ar": "حساس الاشارة عن بعد التابع لنظام البوالين الهوائية , لا يوجد تأريض ( الجانب الايسر)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1402",
+      "pointer": "/entries/37",
+      "original": {
+        "en": "Satellite sensor left side open/short to battery",
+        "ar": "حساس الاشارة عن بعد التابع لنظام البوالين الهوائية قصر مع البطارية ( الجانب الايسر)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1403",
+      "pointer": "/entries/38",
+      "original": {
+        "en": "Satellite right side sensor defect",
+        "ar": "حساس الاشارة عن بعد التابع لنظام البوالين الهوائية (الجانب الايمن)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1404",
+      "pointer": "/entries/39",
+      "original": {
+        "en": "Satellire sensor right side short to GND",
+        "ar": "حساس الاشارة عن بعد التابع لنظام البوالين الهوائية لا يوجد تأريض (الجانب الايمن)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1405",
+      "pointer": "/entries/40",
+      "original": {
+        "en": "Satellire sensor right side open/short to battery",
+        "ar": "حساس الاشارة عن بعد التابع لنظام البوالين الهوائية قصر مع البطارية (الجانب الايمن)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1409",
+      "pointer": "/entries/41",
+      "original": {
+        "en": "Satellite left side sensor communication error",
+        "ar": "حساس الاشارة عن بعد التابع لنظام البوالين الهوائية(الجانب الايسر) , خطأ في الاتصال",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1410",
+      "pointer": "/entries/42",
+      "original": {
+        "en": "Satellite right side sensor communication error",
+        "ar": "حساس الاشارة عن بعد التابع لنظام البوالين الهوائية(الجانب الايمن) , خطأ في الاتصال",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1511",
+      "pointer": "/entries/43",
+      "original": {
+        "en": "Driver seat belt buckle switch open/short to battery",
+        "ar": "حساس وضع حزام الامان للسائق",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1512",
+      "pointer": "/entries/44",
+      "original": {
+        "en": "Driver seat belt buckle switch short to GND",
+        "ar": "حساس وضع حزام الامان للسائق",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1513",
+      "pointer": "/entries/45",
+      "original": {
+        "en": "Passenger seat belt buckle switch open/short to battery",
+        "ar": "حساس وضع حزام الامان للراكب المسافر",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1514",
+      "pointer": "/entries/46",
+      "original": {
+        "en": "Passenger seat belt buckle switch short to GND",
+        "ar": "حساس وضع حزام الامان للراكب المسافر",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1620",
+      "pointer": "/entries/47",
+      "original": {
+        "en": "Airbag unit internal failure",
+        "ar": "عطل داخلي في لوحة الإيرباغ",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1650",
+      "pointer": "/entries/48",
+      "original": {
+        "en": "SRSCM crash recorded",
+        "ar": "تسجيل حادث على لوحة الايرباغ",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1655",
+      "pointer": "/entries/49",
+      "original": {
+        "en": "Side airbag crash recorded",
+        "ar": "تسجيل حادث على لوحة الايرباغ البالون الجابنبي",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1657",
+      "pointer": "/entries/50",
+      "original": {
+        "en": "Crash recorded-Belt pretensioner only",
+        "ar": "تسجيل حادث على لوحة الايرباغ ( بالون حزام الامان )",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "B1661",
+      "pointer": "/entries/51",
+      "original": {
+        "en": "Parameter configuration missing/incorrect (replace ECU)",
+        "ar": "عدم مطابقة مع لوحة المحرك",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1123",
+      "pointer": "/entries/1076",
+      "original": {
+        "en": "Fuel Trim Additive, System Too Rich",
+        "ar": "خزان البنزين الزائد , شحنة البنزين غنية جدا",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1124",
+      "pointer": "/entries/1077",
+      "original": {
+        "en": "Fuel Trim Additive, System Too Lean",
+        "ar": "خزان البنزين الزائد , شحنة البنزين فقيرة جدا",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1127",
+      "pointer": "/entries/1078",
+      "original": {
+        "en": "Fuel Trim Multiplicative, System Too Rich",
+        "ar": "خزان الوقود متعدد المهام , شحنة غنية",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1128",
+      "pointer": "/entries/1079",
+      "original": {
+        "en": "Fuel Trim Multiplicative, System Too Lean",
+        "ar": "خزان الوقود متعدد المهام , شحنة فقيرة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "evidence": [
+        {
+          "source": "gmPump",
+          "lookup": "P1128",
+          "pdfPage": 20
+        }
+      ],
+      "noteAr": "الأرشيف يصف تصحيح مزيج الوقود، بينما تورد وثيقة GM للمحرك L66 لعام 2005 هذا الرقم في فحص معقولية حساس ضغط مجمّع السحب MAP. يتوقف اختيار المعنى على تحديد المركبة ووحدة التحكم.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1140",
+      "pointer": "/entries/1080",
+      "original": {
+        "en": "Load Monitoring Signal Not Rational",
+        "ar": "اشارة المراقبة التابعة للحمل غير نظامية",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1400",
+      "pointer": "/entries/1081",
+      "original": {
+        "en": "Manifold Differential Pressure Sensor Logic",
+        "ar": "حساس ضغط المنيفولد التفاضلي",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1510",
+      "pointer": "/entries/1082",
+      "original": {
+        "en": "Idle Speed Control Actuator Opening Circuit Shorted",
+        "ar": "حساس رفع الدورة (دارة مفتوحة أو مقصورة)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1513",
+      "pointer": "/entries/1083",
+      "original": {
+        "en": "Idle Speed Control Actuator Opening Circuit Open",
+        "ar": "حساس رفع الدورة (دارة مفتوحة أو مقصورة)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1552",
+      "pointer": "/entries/1084",
+      "original": {
+        "en": "Idle Speed Control Actuator Closing Circuit Shorted",
+        "ar": "حساس رفع الدورة (دارة مغلقة أو مقصورة)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1553",
+      "pointer": "/entries/1085",
+      "original": {
+        "en": "Idle Speed Control Actuator Closing Circuit Open",
+        "ar": "حساس رفع الدورة (دارة مغلقة أو مقصورة)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1586",
+      "pointer": "/entries/1086",
+      "original": {
+        "en": "Encoding Signal Not Rational",
+        "ar": "اشارة فك التشفيرة غير نظامية",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1605",
+      "pointer": "/entries/1087",
+      "original": {
+        "en": "Rough Road Sensor Malfunction",
+        "ar": "عطل في حساس الطرق الوعرة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1606",
+      "pointer": "/entries/1088",
+      "original": {
+        "en": "Rough Road Sensor Not Rational",
+        "ar": "حساس الطرقة الوعرة فيه أداء غير نظامي",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1611",
+      "pointer": "/entries/1089",
+      "original": {
+        "en": "Malfunction Indicator Lamp Request Signal Low",
+        "ar": "ضوء فحص المحرك على التابلو (اشارة ضعفية)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1613",
+      "pointer": "/entries/1090",
+      "original": {
+        "en": "Malfunction Indicator Lamp Request Signal High",
+        "ar": "ضوء فحص المحرك على التابلو (اشارة قوية )",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1614",
+      "pointer": "/entries/1091",
+      "original": {
+        "en": "Malfunction Indicator Lamp Request Signal High",
+        "ar": "ضوء فحص المحرك على التابلو (اشارة ضعفية)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1624",
+      "pointer": "/entries/1092",
+      "original": {
+        "en": "Transaxle System Malfunction",
+        "ar": "عطل في نظام نقل السرعة أو في علبة السرعة",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1665",
+      "pointer": "/entries/1093",
+      "original": {
+        "en": "Power Stage Group “A” Malfunction",
+        "ar": "عطل في جزء النقل a من المحرك (محركات v 6 أو 8)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    },
+    {
+      "code": "P1670",
+      "pointer": "/entries/1094",
+      "original": {
+        "en": "Power Stage Group “B” Malfunction",
+        "ar": "عطل في جزء النقل b من المحرك (محركات v 6 أو 8)",
+        "sv": null
+      },
+      "hold": "manufacturer-and-control-unit-unidentified",
+      "needed": "دليل المصنع الذي يربط هذا الكود بوحدة التحكم والمركبة المعنيتين؛ يلزم تحديد السوق وسنوات الانطباق حيث يختلف التعريف.",
+      "scopeReference": "bosch-code-classification"
+    }
+  ],
+  "reviewStatus": "pending-owner-and-technical-approval",
+  "originalSourceURL": "https://github.com/dtcnexis/DTC-Nexis-Updates/blob/1fc1a9bd78e3a180321c290183cd9d1aeb07b299/data/master/brands/legacy_generic_pbu.json",
+  "deferredScopeReferences": {
+    "bosch-code-classification": {
+      "url": "https://www.boschdiagnostics.com/sites/default/files/documents/573916%2520OBD1150%2520MNL_EN%2520Rev%2520B.pdf#page=9",
+      "pdfPage": 9,
+      "section": "OBD1150 Info Scan, code format",
+      "supports": "B1xxx and P1xxx are manufacturer-specific. Use the pinned archive and each record pointer for the original wording. Manufacturer-specific vehicle applicability is unresolved."
+    }
+  }
+}
