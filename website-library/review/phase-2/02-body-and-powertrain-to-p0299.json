@@ -1,0 +1,3093 @@
+{
+  "status": "review-only",
+  "archive": "data/master/brands/legacy_generic_pbu.json",
+  "blob": "7b313ed5d1c13a77b7beaaead330669964b20b71",
+  "summary": {
+    "records": 244,
+    "svDrafts": 244,
+    "arDrafts": 244,
+    "arWithDocumentedCorrections": 48,
+    "displayEnglishCorrections": 0,
+    "deferred": 1,
+    "lookupsBySource": {
+      "autel": 243,
+      "hella": 243,
+      "kia-acu": 1
+    }
+  },
+  "records": [
+    {
+      "code": "B2500",
+      "pointer": "/entries/52",
+      "proposed": {
+        "sv": "Fel på varningslampan",
+        "ar": "خلل في مصباح التحذير"
+      },
+      "evidence": {
+        "kia-acu": "Sedona (VQ), request 9, B2500 / AWL"
+      },
+      "hold": "Manufacturer-specific body code. Identify the vehicle and reporting module and obtain its OEM definition. The Kia chart verifies one ACU application only."
+    },
+    {
+      "code": "P0001",
+      "pointer": "/entries/53",
+      "proposed": {
+        "sv": "Bränslemängdsregulator – fel eller avbrott i styrkretsen",
+        "ar": "منظّم كمية الوقود – خلل أو انقطاع في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0001"
+      }
+    },
+    {
+      "code": "P0002",
+      "pointer": "/entries/54",
+      "proposed": {
+        "sv": "Bränslemängdsregulator – avvikande signalområde eller funktion i styrkretsen",
+        "ar": "منظّم كمية الوقود – خلل في نطاق إشارة دارة التحكم أو أدائها"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0002"
+      }
+    },
+    {
+      "code": "P0003",
+      "pointer": "/entries/55",
+      "proposed": {
+        "sv": "Bränslemängdsregulator – låg signal i styrkretsen",
+        "ar": "منظّم كمية الوقود – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0003"
+      }
+    },
+    {
+      "code": "P0004",
+      "pointer": "/entries/56",
+      "proposed": {
+        "sv": "Bränslemängdsregulator – hög signal i styrkretsen",
+        "ar": "منظّم كمية الوقود – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0004"
+      }
+    },
+    {
+      "code": "P0005",
+      "pointer": "/entries/57",
+      "proposed": {
+        "sv": "Bränsleavstängningsventil A – fel eller avbrott i styrkretsen",
+        "ar": "صمام قطع الوقود A – خلل أو انقطاع في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0005"
+      },
+      "arCorrections": [
+        "restore-latin-designator",
+        "fuel-shutoff"
+      ]
+    },
+    {
+      "code": "P0006",
+      "pointer": "/entries/58",
+      "proposed": {
+        "sv": "Bränsleavstängningsventil A – låg signal i styrkretsen",
+        "ar": "صمام قطع الوقود A – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0006"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0007",
+      "pointer": "/entries/59",
+      "proposed": {
+        "sv": "Bränsleavstängningsventil A – hög signal i styrkretsen",
+        "ar": "صمام قطع الوقود A – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0007"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0008",
+      "pointer": "/entries/60",
+      "proposed": {
+        "sv": "Motorns lägessynkronisering – avvikande funktion – cylinderbank 1",
+        "ar": "نظام تزامن موضع المحرك – خلل في الأداء – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0008"
+      }
+    },
+    {
+      "code": "P0009",
+      "pointer": "/entries/61",
+      "proposed": {
+        "sv": "Motorns lägessynkronisering – avvikande funktion – cylinderbank 2",
+        "ar": "نظام تزامن موضع المحرك – خلل في الأداء – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0009"
+      }
+    },
+    {
+      "code": "P0010",
+      "pointer": "/entries/62",
+      "proposed": {
+        "sv": "Lägesställdon för kamaxel A – kretsfel eller avbrott – cylinderbank 1",
+        "ar": "مشغّل موضع عمود الكامات A – خلل أو انقطاع في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0010"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0012",
+      "pointer": "/entries/64",
+      "proposed": {
+        "sv": "Kamaxel A, för sen ventiltid – cylinderbank 1",
+        "ar": "توقيت عمود الكامات A متأخر أكثر من اللازم – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0012"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0014",
+      "pointer": "/entries/66",
+      "proposed": {
+        "sv": "Kamaxel B, för tidig ventiltid eller avvikande systemfunktion – cylinderbank 1",
+        "ar": "توقيت عمود الكامات B متقدم أكثر من اللازم أو أداء النظام غير طبيعي – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0014"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0015",
+      "pointer": "/entries/67",
+      "proposed": {
+        "sv": "Kamaxel B, för sen ventiltid – cylinderbank 1",
+        "ar": "توقيت عمود الكامات B متأخر أكثر من اللازم – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0015"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0017",
+      "pointer": "/entries/69",
+      "proposed": {
+        "sv": "Avvikelse mellan vevaxelns och kamaxelns lägen – cylinderbank 1, givare B",
+        "ar": "عدم تطابق موضع عمود المرفق مع موضع عمود الكامات – مجموعة الأسطوانات 1، الحساس B"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0017"
+      }
+    },
+    {
+      "code": "P0018",
+      "pointer": "/entries/70",
+      "proposed": {
+        "sv": "Avvikelse mellan vevaxelns och kamaxelns lägen – cylinderbank 2, givare A",
+        "ar": "عدم تطابق موضع عمود المرفق مع موضع عمود الكامات – مجموعة الأسطوانات 2، الحساس A"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0018"
+      }
+    },
+    {
+      "code": "P0019",
+      "pointer": "/entries/71",
+      "proposed": {
+        "sv": "Avvikelse mellan vevaxelns och kamaxelns lägen – cylinderbank 2, givare B",
+        "ar": "عدم تطابق موضع عمود المرفق مع موضع عمود الكامات – مجموعة الأسطوانات 2، الحساس B"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0019"
+      }
+    },
+    {
+      "code": "P0020",
+      "pointer": "/entries/72",
+      "proposed": {
+        "sv": "Lägesställdon för kamaxel A – kretsfel eller avbrott – cylinderbank 2",
+        "ar": "مشغّل موضع عمود الكامات A – خلل أو انقطاع في الدارة – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0020"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0021",
+      "pointer": "/entries/73",
+      "proposed": {
+        "sv": "Kamaxel A, för tidig ventiltid eller avvikande systemfunktion – cylinderbank 2",
+        "ar": "توقيت عمود الكامات A متقدم أكثر من اللازم أو أداء النظام غير طبيعي – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0021"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0022",
+      "pointer": "/entries/74",
+      "proposed": {
+        "sv": "Kamaxel A, för sen ventiltid – cylinderbank 2",
+        "ar": "توقيت عمود الكامات A متأخر أكثر من اللازم – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0022"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0023",
+      "pointer": "/entries/75",
+      "proposed": {
+        "sv": "Lägesställdon för kamaxel B – kretsfel eller avbrott – cylinderbank 2",
+        "ar": "مشغّل موضع عمود الكامات B – خلل أو انقطاع في الدارة – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0023"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0024",
+      "pointer": "/entries/76",
+      "proposed": {
+        "sv": "Kamaxel B, för tidig ventiltid eller avvikande systemfunktion – cylinderbank 2",
+        "ar": "توقيت عمود الكامات B متقدم أكثر من اللازم أو أداء النظام غير طبيعي – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0024"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0025",
+      "pointer": "/entries/77",
+      "proposed": {
+        "sv": "Kamaxel B, för sen ventiltid – cylinderbank 2",
+        "ar": "توقيت عمود الكامات B متأخر أكثر من اللازم – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0025"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0026",
+      "pointer": "/entries/78",
+      "proposed": {
+        "sv": "Magnetventil för insugsventilstyrning – avvikande signalområde eller funktion i kretsen – cylinderbank 1",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام السحب – خلل في نطاق إشارة الدارة أو أدائها – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0026"
+      }
+    },
+    {
+      "code": "P0027",
+      "pointer": "/entries/79",
+      "proposed": {
+        "sv": "Magnetventil för avgasventilstyrning – avvikande signalområde eller funktion i kretsen – cylinderbank 1",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام العادم – خلل في نطاق إشارة الدارة أو أدائها – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0027"
+      }
+    },
+    {
+      "code": "P0028",
+      "pointer": "/entries/80",
+      "proposed": {
+        "sv": "Magnetventil för insugsventilstyrning – avvikande signalområde eller funktion i kretsen – cylinderbank 2",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام السحب – خلل في نطاق إشارة الدارة أو أدائها – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0028"
+      }
+    },
+    {
+      "code": "P0029",
+      "pointer": "/entries/81",
+      "proposed": {
+        "sv": "Magnetventil för avgasventilstyrning – avvikande signalområde eller funktion i kretsen – cylinderbank 2",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام العادم – خلل في نطاق إشارة الدارة أو أدائها – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0029"
+      }
+    },
+    {
+      "code": "P0030",
+      "pointer": "/entries/82",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – fel i styrkretsen – cylinderbank 1, givare 1",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – خلل في دارة التحكم – مجموعة الأسطوانات 1، الحساس 1"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0030"
+      }
+    },
+    {
+      "code": "P0031",
+      "pointer": "/entries/83",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – låg signal i styrkretsen – cylinderbank 1, givare 1",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة منخفضة في دارة التحكم – مجموعة الأسطوانات 1، الحساس 1"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0031"
+      }
+    },
+    {
+      "code": "P0032",
+      "pointer": "/entries/84",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – hög signal i styrkretsen – cylinderbank 1, givare 1",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة مرتفعة في دارة التحكم – مجموعة الأسطوانات 1، الحساس 1"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0032"
+      }
+    },
+    {
+      "code": "P0033",
+      "pointer": "/entries/85",
+      "proposed": {
+        "sv": "Förbikopplingsventil för turbo eller kompressor – fel i styrkretsen",
+        "ar": "صمام تجاوز الشاحن التوربيني أو الميكانيكي – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0033"
+      }
+    },
+    {
+      "code": "P0034",
+      "pointer": "/entries/86",
+      "proposed": {
+        "sv": "Förbikopplingsventil för turbo eller kompressor – låg signal i styrkretsen",
+        "ar": "صمام تجاوز الشاحن التوربيني أو الميكانيكي – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0034"
+      }
+    },
+    {
+      "code": "P0035",
+      "pointer": "/entries/87",
+      "proposed": {
+        "sv": "Förbikopplingsventil för turbo eller kompressor – hög signal i styrkretsen",
+        "ar": "صمام تجاوز الشاحن التوربيني أو الميكانيكي – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0035"
+      }
+    },
+    {
+      "code": "P0036",
+      "pointer": "/entries/88",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – fel i styrkretsen – cylinderbank 1, givare 2",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – خلل في دارة التحكم – مجموعة الأسطوانات 1، الحساس 2"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0036"
+      }
+    },
+    {
+      "code": "P0037",
+      "pointer": "/entries/89",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – låg signal i styrkretsen – cylinderbank 1, givare 2",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة منخفضة في دارة التحكم – مجموعة الأسطوانات 1، الحساس 2"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0037"
+      }
+    },
+    {
+      "code": "P0038",
+      "pointer": "/entries/90",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – hög signal i styrkretsen – cylinderbank 1, givare 2",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة مرتفعة في دارة التحكم – مجموعة الأسطوانات 1، الحساس 2"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0038"
+      }
+    },
+    {
+      "code": "P0039",
+      "pointer": "/entries/91",
+      "proposed": {
+        "sv": "Förbikopplingsventil för turbo eller kompressor – avvikande signalområde eller funktion i styrkretsen",
+        "ar": "صمام تجاوز الشاحن التوربيني أو الميكانيكي – خلل في نطاق إشارة دارة التحكم أو أدائها"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0039"
+      }
+    },
+    {
+      "code": "P0040",
+      "pointer": "/entries/92",
+      "proposed": {
+        "sv": "Förväxlade signaler från O2-sonderna på bank 1, sond 1 och cylinderbank 2, givare 1",
+        "ar": "تبادل إشارتي حساسي الأكسجين O2 بين مجموعة الأسطوانات 1، الحساس 1، ومجموعة الأسطوانات 2، الحساس 1"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0040"
+      }
+    },
+    {
+      "code": "P0042",
+      "pointer": "/entries/94",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – fel i styrkretsen – cylinderbank 1, givare 3",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – خلل في دارة التحكم – مجموعة الأسطوانات 1، الحساس 3"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0042"
+      }
+    },
+    {
+      "code": "P0043",
+      "pointer": "/entries/95",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – låg signal i styrkretsen – cylinderbank 1, givare 3",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة منخفضة في دارة التحكم – مجموعة الأسطوانات 1، الحساس 3"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0043"
+      }
+    },
+    {
+      "code": "P0044",
+      "pointer": "/entries/96",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – hög signal i styrkretsen – cylinderbank 1, givare 3",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة مرتفعة في دارة التحكم – مجموعة الأسطوانات 1، الحساس 3"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0044"
+      }
+    },
+    {
+      "code": "P0045",
+      "pointer": "/entries/97",
+      "proposed": {
+        "sv": "Magnetventil för laddtrycksreglering (turbo eller kompressor) (beteckning A) – kretsfel eller avbrott",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم ضغط الشحن التوربيني أو الميكانيكي (المعرّف A) – خلل أو انقطاع في الدارة"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0045"
+      }
+    },
+    {
+      "code": "P0046",
+      "pointer": "/entries/98",
+      "proposed": {
+        "sv": "Magnetventil för laddtrycksreglering (turbo eller kompressor) (beteckning A) – avvikande signalområde eller funktion i kretsen",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم ضغط الشحن التوربيني أو الميكانيكي (المعرّف A) – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0046"
+      }
+    },
+    {
+      "code": "P0047",
+      "pointer": "/entries/99",
+      "proposed": {
+        "sv": "Magnetventil för laddtrycksreglering (turbo eller kompressor) (beteckning A) – låg signal i kretsen",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم ضغط الشحن التوربيني أو الميكانيكي (المعرّف A) – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0047"
+      }
+    },
+    {
+      "code": "P0048",
+      "pointer": "/entries/100",
+      "proposed": {
+        "sv": "Magnetventil för laddtrycksreglering (turbo eller kompressor) (beteckning A) – hög signal i kretsen",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم ضغط الشحن التوربيني أو الميكانيكي (المعرّف A) – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0048"
+      }
+    },
+    {
+      "code": "P0049",
+      "pointer": "/entries/101",
+      "proposed": {
+        "sv": "För högt turbinvarvtal i överladdningssystemet",
+        "ar": "سرعة دوران التوربين في نظام الشحن أعلى من الحد"
+      },
+      "evidence": {
+        "autel": 22,
+        "hella": "P0049"
+      }
+    },
+    {
+      "code": "P0050",
+      "pointer": "/entries/102",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – fel i styrkretsen – cylinderbank 2, givare 1",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – خلل في دارة التحكم – مجموعة الأسطوانات 2، الحساس 1"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0050"
+      }
+    },
+    {
+      "code": "P0051",
+      "pointer": "/entries/103",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – låg signal i styrkretsen – cylinderbank 2, givare 1",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة منخفضة في دارة التحكم – مجموعة الأسطوانات 2، الحساس 1"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0051"
+      }
+    },
+    {
+      "code": "P0052",
+      "pointer": "/entries/104",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – hög signal i styrkretsen – cylinderbank 2, givare 1",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة مرتفعة في دارة التحكم – مجموعة الأسطوانات 2، الحساس 1"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0052"
+      }
+    },
+    {
+      "code": "P0053",
+      "pointer": "/entries/105",
+      "proposed": {
+        "sv": "Värmarresistans i uppvärmd lambdasond (HO2S) – cylinderbank 1, givare 1",
+        "ar": "مقاومة سخّان حساس الأكسجين المسخّن (HO2S) – مجموعة الأسطوانات 1، الحساس 1"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0053"
+      }
+    },
+    {
+      "code": "P0054",
+      "pointer": "/entries/106",
+      "proposed": {
+        "sv": "Värmarresistans i uppvärmd lambdasond (HO2S) – cylinderbank 1, givare 2",
+        "ar": "مقاومة سخّان حساس الأكسجين المسخّن (HO2S) – مجموعة الأسطوانات 1، الحساس 2"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0054"
+      }
+    },
+    {
+      "code": "P0055",
+      "pointer": "/entries/107",
+      "proposed": {
+        "sv": "Värmarresistans i uppvärmd lambdasond (HO2S) – cylinderbank 1, givare 3",
+        "ar": "مقاومة سخّان حساس الأكسجين المسخّن (HO2S) – مجموعة الأسطوانات 1، الحساس 3"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0055"
+      }
+    },
+    {
+      "code": "P0056",
+      "pointer": "/entries/108",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – fel i styrkretsen – cylinderbank 2, givare 2",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – خلل في دارة التحكم – مجموعة الأسطوانات 2، الحساس 2"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0056"
+      }
+    },
+    {
+      "code": "P0057",
+      "pointer": "/entries/109",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – låg signal i styrkretsen – cylinderbank 2, givare 2",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة منخفضة في دارة التحكم – مجموعة الأسطوانات 2، الحساس 2"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0057"
+      }
+    },
+    {
+      "code": "P0058",
+      "pointer": "/entries/110",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – hög signal i styrkretsen – cylinderbank 2, givare 2",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة مرتفعة في دارة التحكم – مجموعة الأسطوانات 2، الحساس 2"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0058"
+      }
+    },
+    {
+      "code": "P0059",
+      "pointer": "/entries/111",
+      "proposed": {
+        "sv": "Värmarresistans i uppvärmd lambdasond (HO2S) – cylinderbank 2, givare 1",
+        "ar": "مقاومة سخّان حساس الأكسجين المسخّن (HO2S) – مجموعة الأسطوانات 2، الحساس 1"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0059"
+      }
+    },
+    {
+      "code": "P0060",
+      "pointer": "/entries/112",
+      "proposed": {
+        "sv": "Värmarresistans i uppvärmd lambdasond (HO2S) – cylinderbank 2, givare 2",
+        "ar": "مقاومة سخّان حساس الأكسجين المسخّن (HO2S) – مجموعة الأسطوانات 2، الحساس 2"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0060"
+      }
+    },
+    {
+      "code": "P0061",
+      "pointer": "/entries/113",
+      "proposed": {
+        "sv": "Värmarresistans i uppvärmd lambdasond (HO2S) – cylinderbank 2, givare 3",
+        "ar": "مقاومة سخّان حساس الأكسجين المسخّن (HO2S) – مجموعة الأسطوانات 2، الحساس 3"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0061"
+      }
+    },
+    {
+      "code": "P0062",
+      "pointer": "/entries/114",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – fel i styrkretsen – cylinderbank 2, givare 3",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – خلل في دارة التحكم – مجموعة الأسطوانات 2، الحساس 3"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0062"
+      }
+    },
+    {
+      "code": "P0063",
+      "pointer": "/entries/115",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – låg signal i styrkretsen – cylinderbank 2, givare 3",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة منخفضة في دارة التحكم – مجموعة الأسطوانات 2، الحساس 3"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0063"
+      }
+    },
+    {
+      "code": "P0064",
+      "pointer": "/entries/116",
+      "proposed": {
+        "sv": "Värmare i uppvärmd lambdasond (HO2S) – hög signal i styrkretsen – cylinderbank 2, givare 3",
+        "ar": "سخّان حساس الأكسجين المسخّن (HO2S) – إشارة مرتفعة في دارة التحكم – مجموعة الأسطوانات 2، الحساس 3"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0064"
+      }
+    },
+    {
+      "code": "P0065",
+      "pointer": "/entries/117",
+      "proposed": {
+        "sv": "Styrning av luftassisterad insprutare – avvikande arbetsområde eller funktion",
+        "ar": "التحكم بالحاقن المساعد بالهواء – خلل في النطاق أو الأداء"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0065"
+      }
+    },
+    {
+      "code": "P0066",
+      "pointer": "/entries/118",
+      "proposed": {
+        "sv": "Fel eller låg signal i styrkretsen för luftassisterad insprutare",
+        "ar": "خلل أو إشارة منخفضة في دارة التحكم بالحاقن المساعد بالهواء"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0066"
+      }
+    },
+    {
+      "code": "P0067",
+      "pointer": "/entries/119",
+      "proposed": {
+        "sv": "Luftassisterad insprutare – hög signal i styrkretsen",
+        "ar": "الحاقن المساعد بالهواء – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0067"
+      }
+    },
+    {
+      "code": "P0068",
+      "pointer": "/entries/120",
+      "proposed": {
+        "sv": "MAP-/MAF-signalen stämmer inte med gasspjällets läge",
+        "ar": "عدم توافق إشارة MAP أو MAF مع موضع الخانق"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0068"
+      }
+    },
+    {
+      "code": "P0069",
+      "pointer": "/entries/121",
+      "proposed": {
+        "sv": "Insugets absoluttryck stämmer inte med barometertrycket",
+        "ar": "عدم توافق الضغط المطلق في مجمّع السحب مع الضغط الجوي"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0069"
+      }
+    },
+    {
+      "code": "P0070",
+      "pointer": "/entries/122",
+      "proposed": {
+        "sv": "Givare för omgivningsluftens temperatur – fel i kretsen",
+        "ar": "حساس درجة حرارة الهواء المحيط – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0070"
+      }
+    },
+    {
+      "code": "P0071",
+      "pointer": "/entries/123",
+      "proposed": {
+        "sv": "Givare för omgivningsluftens temperatur – avvikande arbetsområde eller funktion",
+        "ar": "حساس درجة حرارة الهواء المحيط – خلل في النطاق أو الأداء"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0071"
+      }
+    },
+    {
+      "code": "P0072",
+      "pointer": "/entries/124",
+      "proposed": {
+        "sv": "Givare för omgivningsluftens temperatur – låg signal i kretsen",
+        "ar": "حساس درجة حرارة الهواء المحيط – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0072"
+      }
+    },
+    {
+      "code": "P0073",
+      "pointer": "/entries/125",
+      "proposed": {
+        "sv": "Givare för omgivningsluftens temperatur – hög signal i kretsen",
+        "ar": "حساس درجة حرارة الهواء المحيط – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0073"
+      }
+    },
+    {
+      "code": "P0074",
+      "pointer": "/entries/126",
+      "proposed": {
+        "sv": "Givare för omgivningsluftens temperatur – intermittent kretsfel",
+        "ar": "حساس درجة حرارة الهواء المحيط – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0074"
+      }
+    },
+    {
+      "code": "P0075",
+      "pointer": "/entries/127",
+      "proposed": {
+        "sv": "Magnetventil för insugsventilstyrning – fel i kretsen – cylinderbank 1",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام السحب – خلل في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0075"
+      }
+    },
+    {
+      "code": "P0076",
+      "pointer": "/entries/128",
+      "proposed": {
+        "sv": "Magnetventil för insugsventilstyrning – låg signal i kretsen – cylinderbank 1",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام السحب – إشارة منخفضة في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0076"
+      }
+    },
+    {
+      "code": "P0077",
+      "pointer": "/entries/129",
+      "proposed": {
+        "sv": "Magnetventil för insugsventilstyrning – hög signal i kretsen – cylinderbank 1",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام السحب – إشارة مرتفعة في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0077"
+      }
+    },
+    {
+      "code": "P0078",
+      "pointer": "/entries/130",
+      "proposed": {
+        "sv": "Magnetventil för avgasventilstyrning – fel i kretsen – cylinderbank 1",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام العادم – خلل في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0078"
+      }
+    },
+    {
+      "code": "P0079",
+      "pointer": "/entries/131",
+      "proposed": {
+        "sv": "Magnetventil för avgasventilstyrning – låg signal i kretsen – cylinderbank 1",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام العادم – إشارة منخفضة في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 23,
+        "hella": "P0079"
+      }
+    },
+    {
+      "code": "P0080",
+      "pointer": "/entries/132",
+      "proposed": {
+        "sv": "Magnetventil för avgasventilstyrning – hög signal i kretsen – cylinderbank 1",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام العادم – إشارة مرتفعة في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0080"
+      }
+    },
+    {
+      "code": "P0081",
+      "pointer": "/entries/133",
+      "proposed": {
+        "sv": "Magnetventil för insugsventilstyrning – fel i kretsen – cylinderbank 2",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام السحب – خلل في الدارة – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0081"
+      }
+    },
+    {
+      "code": "P0082",
+      "pointer": "/entries/134",
+      "proposed": {
+        "sv": "Magnetventil för insugsventilstyrning – låg signal i kretsen – cylinderbank 2",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام السحب – إشارة منخفضة في الدارة – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0082"
+      }
+    },
+    {
+      "code": "P0083",
+      "pointer": "/entries/135",
+      "proposed": {
+        "sv": "Magnetventil för insugsventilstyrning – hög signal i kretsen – cylinderbank 2",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام السحب – إشارة مرتفعة في الدارة – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0083"
+      }
+    },
+    {
+      "code": "P0084",
+      "pointer": "/entries/136",
+      "proposed": {
+        "sv": "Magnetventil för avgasventilstyrning – fel i kretsen – cylinderbank 2",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام العادم – خلل في الدارة – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0084"
+      }
+    },
+    {
+      "code": "P0085",
+      "pointer": "/entries/137",
+      "proposed": {
+        "sv": "Magnetventil för avgasventilstyrning – låg signal i kretsen – cylinderbank 2",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام العادم – إشارة منخفضة في الدارة – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0085"
+      }
+    },
+    {
+      "code": "P0086",
+      "pointer": "/entries/138",
+      "proposed": {
+        "sv": "Magnetventil för avgasventilstyrning – hög signal i kretsen – cylinderbank 2",
+        "ar": "الصمام الكهرومغناطيسي للتحكم بصمام العادم – إشارة مرتفعة في الدارة – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0086"
+      }
+    },
+    {
+      "code": "P0088",
+      "pointer": "/entries/140",
+      "proposed": {
+        "sv": "Tryck i bränsleskena eller bränslesystem – över gränsvärdet",
+        "ar": "ضغط مسطرة الوقود أو نظام الوقود – فوق الحد"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0088"
+      }
+    },
+    {
+      "code": "P0089",
+      "pointer": "/entries/141",
+      "proposed": {
+        "sv": "Bränsletrycksregulator 1 – avvikande funktion",
+        "ar": "منظّم ضغط الوقود 1 – خلل في الأداء"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0089"
+      }
+    },
+    {
+      "code": "P0090",
+      "pointer": "/entries/142",
+      "proposed": {
+        "sv": "Bränsletrycksregulator 1 – fel eller avbrott i styrkretsen",
+        "ar": "منظّم ضغط الوقود 1 – خلل أو انقطاع في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0090"
+      }
+    },
+    {
+      "code": "P0091",
+      "pointer": "/entries/143",
+      "proposed": {
+        "sv": "Bränsletrycksregulator 1 – låg signal i styrkretsen",
+        "ar": "منظّم ضغط الوقود 1 – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0091"
+      }
+    },
+    {
+      "code": "P0092",
+      "pointer": "/entries/144",
+      "proposed": {
+        "sv": "Bränsletrycksregulator 1 – hög signal i styrkretsen",
+        "ar": "منظّم ضغط الوقود 1 – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0092"
+      }
+    },
+    {
+      "code": "P0093",
+      "pointer": "/entries/145",
+      "proposed": {
+        "sv": "Stort läckage i bränslesystemet",
+        "ar": "تسرّب كبير في نظام الوقود"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0093"
+      }
+    },
+    {
+      "code": "P0094",
+      "pointer": "/entries/146",
+      "proposed": {
+        "sv": "Litet läckage i bränslesystemet",
+        "ar": "تسرّب صغير في نظام الوقود"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0094"
+      }
+    },
+    {
+      "code": "P0095",
+      "pointer": "/entries/147",
+      "proposed": {
+        "sv": "Temperaturgivare 2 för insugsluft – fel i kretsen – cylinderbank 1",
+        "ar": "حساس درجة حرارة هواء السحب 2 – خلل في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0095"
+      }
+    },
+    {
+      "code": "P0096",
+      "pointer": "/entries/148",
+      "proposed": {
+        "sv": "Temperaturgivare 2 för insugsluft – avvikande signalområde eller funktion i kretsen – cylinderbank 1",
+        "ar": "حساس درجة حرارة هواء السحب 2 – خلل في نطاق إشارة الدارة أو أدائها – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0096"
+      }
+    },
+    {
+      "code": "P0097",
+      "pointer": "/entries/149",
+      "proposed": {
+        "sv": "Temperaturgivare 2 för insugsluft – låg signal i kretsen – cylinderbank 1",
+        "ar": "حساس درجة حرارة هواء السحب 2 – إشارة منخفضة في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0097"
+      }
+    },
+    {
+      "code": "P0098",
+      "pointer": "/entries/150",
+      "proposed": {
+        "sv": "Temperaturgivare 2 för insugsluft – hög signal i kretsen – cylinderbank 1",
+        "ar": "حساس درجة حرارة هواء السحب 2 – إشارة مرتفعة في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0098"
+      }
+    },
+    {
+      "code": "P0099",
+      "pointer": "/entries/151",
+      "proposed": {
+        "sv": "Temperaturgivare 2 för insugsluft – intermittent eller oregelbunden kretssignal – cylinderbank 1",
+        "ar": "حساس درجة حرارة هواء السحب 2 – إشارة متقطّعة أو غير منتظمة في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0099"
+      }
+    },
+    {
+      "code": "P0100",
+      "pointer": "/entries/152",
+      "proposed": {
+        "sv": "Mätning av luftmassflöde eller luftvolymflöde (beteckning A) – fel i kretsen",
+        "ar": "قياس التدفق الكتلي أو الحجمي للهواء (المعرّف A) – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0100"
+      }
+    },
+    {
+      "code": "P0102",
+      "pointer": "/entries/154",
+      "proposed": {
+        "sv": "Mätning av luftmassflöde eller luftvolymflöde (beteckning A) – låg insignal i kretsen",
+        "ar": "قياس التدفق الكتلي أو الحجمي للهواء (المعرّف A) – إشارة دخل منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0102"
+      }
+    },
+    {
+      "code": "P0103",
+      "pointer": "/entries/155",
+      "proposed": {
+        "sv": "Mätning av luftmassflöde eller luftvolymflöde (beteckning A) – hög insignal i kretsen",
+        "ar": "قياس التدفق الكتلي أو الحجمي للهواء (المعرّف A) – إشارة دخل مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0103"
+      }
+    },
+    {
+      "code": "P0104",
+      "pointer": "/entries/156",
+      "proposed": {
+        "sv": "Mätning av luftmassflöde eller luftvolymflöde (beteckning A) – intermittent kretsfel",
+        "ar": "قياس التدفق الكتلي أو الحجمي للهواء (المعرّف A) – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0104"
+      }
+    },
+    {
+      "code": "P0105",
+      "pointer": "/entries/157",
+      "proposed": {
+        "sv": "Absoluttryck i insuget eller barometertryck – fel i kretsen",
+        "ar": "الضغط المطلق في مجمّع السحب أو الضغط الجوي – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0105"
+      }
+    },
+    {
+      "code": "P0107",
+      "pointer": "/entries/159",
+      "proposed": {
+        "sv": "Absoluttryck i insuget eller barometertryck – låg insignal i kretsen",
+        "ar": "الضغط المطلق في مجمّع السحب أو الضغط الجوي – إشارة دخل منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0107"
+      }
+    },
+    {
+      "code": "P0108",
+      "pointer": "/entries/160",
+      "proposed": {
+        "sv": "Absoluttryck i insuget eller barometertryck – hög insignal i kretsen",
+        "ar": "الضغط المطلق في مجمّع السحب أو الضغط الجوي – إشارة دخل مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0108"
+      }
+    },
+    {
+      "code": "P0109",
+      "pointer": "/entries/161",
+      "proposed": {
+        "sv": "Absoluttryck i insuget eller barometertryck – intermittent kretsfel",
+        "ar": "الضغط المطلق في مجمّع السحب أو الضغط الجوي – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0109"
+      }
+    },
+    {
+      "code": "P0110",
+      "pointer": "/entries/162",
+      "proposed": {
+        "sv": "Temperaturgivare 1 för insugsluft – fel i kretsen – cylinderbank 1",
+        "ar": "حساس درجة حرارة هواء السحب 1 – خلل في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0110"
+      }
+    },
+    {
+      "code": "P0111",
+      "pointer": "/entries/163",
+      "proposed": {
+        "sv": "Temperaturgivare 1 för insugsluft – avvikande signalområde eller funktion i kretsen – cylinderbank 1",
+        "ar": "حساس درجة حرارة هواء السحب 1 – خلل في نطاق إشارة الدارة أو أدائها – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0111"
+      }
+    },
+    {
+      "code": "P0112",
+      "pointer": "/entries/164",
+      "proposed": {
+        "sv": "Temperaturgivare 1 för insugsluft – låg signal i kretsen – cylinderbank 1",
+        "ar": "حساس درجة حرارة هواء السحب 1 – إشارة منخفضة في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0112"
+      }
+    },
+    {
+      "code": "P0113",
+      "pointer": "/entries/165",
+      "proposed": {
+        "sv": "Temperaturgivare 1 för insugsluft – hög signal i kretsen – cylinderbank 1",
+        "ar": "حساس درجة حرارة هواء السحب 1 – إشارة مرتفعة في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0113"
+      }
+    },
+    {
+      "code": "P0114",
+      "pointer": "/entries/166",
+      "proposed": {
+        "sv": "Temperaturgivare 1 för insugsluft – intermittent kretsfel – cylinderbank 1",
+        "ar": "حساس درجة حرارة هواء السحب 1 – خلل متقطّع في الدارة – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0114"
+      }
+    },
+    {
+      "code": "P0115",
+      "pointer": "/entries/167",
+      "proposed": {
+        "sv": "Motorns kylvätsketemperaturgivare 1 – fel i kretsen",
+        "ar": "حساس درجة حرارة سائل تبريد المحرك 1 – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0115"
+      }
+    },
+    {
+      "code": "P0116",
+      "pointer": "/entries/168",
+      "proposed": {
+        "sv": "Motorns kylvätsketemperaturgivare 1 – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس درجة حرارة سائل تبريد المحرك 1 – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0116"
+      }
+    },
+    {
+      "code": "P0117",
+      "pointer": "/entries/169",
+      "proposed": {
+        "sv": "Motorns kylvätsketemperaturgivare 1 – låg signal i kretsen",
+        "ar": "حساس درجة حرارة سائل تبريد المحرك 1 – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0117"
+      }
+    },
+    {
+      "code": "P0119",
+      "pointer": "/entries/171",
+      "proposed": {
+        "sv": "Motorns kylvätsketemperaturgivare 1 – intermittent kretsfel",
+        "ar": "حساس درجة حرارة سائل تبريد المحرك 1 – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0119"
+      }
+    },
+    {
+      "code": "P0120",
+      "pointer": "/entries/172",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare A för gasspjäll eller gaspedal – fel i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود A – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0120"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0121",
+      "pointer": "/entries/173",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare A för gasspjäll eller gaspedal – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود A – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0121"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0122",
+      "pointer": "/entries/174",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare A för gasspjäll eller gaspedal – låg signal i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود A – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0122"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0123",
+      "pointer": "/entries/175",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare A för gasspjäll eller gaspedal – hög signal i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود A – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0123"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0124",
+      "pointer": "/entries/176",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare A för gasspjäll eller gaspedal – intermittent kretsfel",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود A – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0124"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0125",
+      "pointer": "/entries/177",
+      "proposed": {
+        "sv": "Kylvätskan är för kall för återkopplad bränslereglering",
+        "ar": "حرارة سائل التبريد أدنى مما يلزم لتنظيم الوقود بالتغذية الراجعة"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0125"
+      }
+    },
+    {
+      "code": "P0126",
+      "pointer": "/entries/178",
+      "proposed": {
+        "sv": "Kylvätsketemperaturen är otillräcklig för stabil drift",
+        "ar": "درجة حرارة سائل التبريد غير كافية لاستقرار التشغيل"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0126"
+      }
+    },
+    {
+      "code": "P0127",
+      "pointer": "/entries/179",
+      "proposed": {
+        "sv": "Insugsluftens temperatur – över gränsvärdet",
+        "ar": "درجة حرارة هواء السحب – فوق الحد"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0127"
+      }
+    },
+    {
+      "code": "P0129",
+      "pointer": "/entries/181",
+      "proposed": {
+        "sv": "Barometertryck – under gränsvärdet",
+        "ar": "الضغط الجوي – دون الحد"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0129"
+      }
+    },
+    {
+      "code": "P0130",
+      "pointer": "/entries/182",
+      "proposed": {
+        "sv": "Lambdasond (O2) – fel i kretsen – cylinderbank 1, givare 1",
+        "ar": "حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 1، الحساس 1"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0130"
+      }
+    },
+    {
+      "code": "P0131",
+      "pointer": "/entries/183",
+      "proposed": {
+        "sv": "Lambdasond (O2) – låg spänning i kretsen – cylinderbank 1, givare 1",
+        "ar": "حساس الأكسجين (O2) – جهد منخفض في الدارة – مجموعة الأسطوانات 1، الحساس 1"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0131"
+      }
+    },
+    {
+      "code": "P0132",
+      "pointer": "/entries/184",
+      "proposed": {
+        "sv": "Lambdasond (O2) – hög spänning i kretsen – cylinderbank 1, givare 1",
+        "ar": "حساس الأكسجين (O2) – جهد مرتفع في الدارة – مجموعة الأسطوانات 1، الحساس 1"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0132"
+      }
+    },
+    {
+      "code": "P0134",
+      "pointer": "/entries/186",
+      "proposed": {
+        "sv": "Lambdasond (O2) – ingen signalaktivitet i kretsen – cylinderbank 1, givare 1",
+        "ar": "حساس الأكسجين (O2) – لم يُرصد نشاط للإشارة في الدارة – مجموعة الأسطوانات 1، الحساس 1"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0134"
+      }
+    },
+    {
+      "code": "P0135",
+      "pointer": "/entries/187",
+      "proposed": {
+        "sv": "Lambdasondens värmare (O2) – fel i kretsen – cylinderbank 1, givare 1",
+        "ar": "سخّان حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 1، الحساس 1"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0135"
+      }
+    },
+    {
+      "code": "P0136",
+      "pointer": "/entries/188",
+      "proposed": {
+        "sv": "Lambdasond (O2) – fel i kretsen – cylinderbank 1, givare 2",
+        "ar": "حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 1، الحساس 2"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0136"
+      }
+    },
+    {
+      "code": "P0137",
+      "pointer": "/entries/189",
+      "proposed": {
+        "sv": "Lambdasond (O2) – låg spänning i kretsen – cylinderbank 1, givare 2",
+        "ar": "حساس الأكسجين (O2) – جهد منخفض في الدارة – مجموعة الأسطوانات 1، الحساس 2"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0137"
+      }
+    },
+    {
+      "code": "P0138",
+      "pointer": "/entries/190",
+      "proposed": {
+        "sv": "Lambdasond (O2) – hög spänning i kretsen – cylinderbank 1, givare 2",
+        "ar": "حساس الأكسجين (O2) – جهد مرتفع في الدارة – مجموعة الأسطوانات 1، الحساس 2"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0138"
+      }
+    },
+    {
+      "code": "P0139",
+      "pointer": "/entries/191",
+      "proposed": {
+        "sv": "Lambdasond (O2) – långsam signalrespons – cylinderbank 1, givare 2",
+        "ar": "حساس الأكسجين (O2) – بطء استجابة الإشارة في الدارة – مجموعة الأسطوانات 1، الحساس 2"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0139"
+      }
+    },
+    {
+      "code": "P0140",
+      "pointer": "/entries/192",
+      "proposed": {
+        "sv": "Lambdasond (O2) – ingen signalaktivitet i kretsen – cylinderbank 1, givare 2",
+        "ar": "حساس الأكسجين (O2) – لم يُرصد نشاط للإشارة في الدارة – مجموعة الأسطوانات 1، الحساس 2"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0140"
+      }
+    },
+    {
+      "code": "P0141",
+      "pointer": "/entries/193",
+      "proposed": {
+        "sv": "Lambdasondens värmare (O2) – fel i kretsen – cylinderbank 1, givare 2",
+        "ar": "سخّان حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 1، الحساس 2"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0141"
+      }
+    },
+    {
+      "code": "P0142",
+      "pointer": "/entries/194",
+      "proposed": {
+        "sv": "Lambdasond (O2) – fel i kretsen – cylinderbank 1, givare 3",
+        "ar": "حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 1، الحساس 3"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0142"
+      }
+    },
+    {
+      "code": "P0143",
+      "pointer": "/entries/195",
+      "proposed": {
+        "sv": "Lambdasond (O2) – låg spänning i kretsen – cylinderbank 1, givare 3",
+        "ar": "حساس الأكسجين (O2) – جهد منخفض في الدارة – مجموعة الأسطوانات 1، الحساس 3"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0143"
+      }
+    },
+    {
+      "code": "P0144",
+      "pointer": "/entries/196",
+      "proposed": {
+        "sv": "Lambdasond (O2) – hög spänning i kretsen – cylinderbank 1, givare 3",
+        "ar": "حساس الأكسجين (O2) – جهد مرتفع في الدارة – مجموعة الأسطوانات 1، الحساس 3"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0144"
+      }
+    },
+    {
+      "code": "P0145",
+      "pointer": "/entries/197",
+      "proposed": {
+        "sv": "Lambdasond (O2) – långsam signalrespons – cylinderbank 1, givare 3",
+        "ar": "حساس الأكسجين (O2) – بطء استجابة الإشارة في الدارة – مجموعة الأسطوانات 1، الحساس 3"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0145"
+      }
+    },
+    {
+      "code": "P0146",
+      "pointer": "/entries/198",
+      "proposed": {
+        "sv": "Lambdasond (O2) – ingen signalaktivitet i kretsen – cylinderbank 1, givare 3",
+        "ar": "حساس الأكسجين (O2) – لم يُرصد نشاط للإشارة في الدارة – مجموعة الأسطوانات 1، الحساس 3"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0146"
+      }
+    },
+    {
+      "code": "P0147",
+      "pointer": "/entries/199",
+      "proposed": {
+        "sv": "Lambdasondens värmare (O2) – fel i kretsen – cylinderbank 1, givare 3",
+        "ar": "سخّان حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 1، الحساس 3"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0147"
+      }
+    },
+    {
+      "code": "P0148",
+      "pointer": "/entries/200",
+      "proposed": {
+        "sv": "Fel i bränsletillförseln",
+        "ar": "خلل في إمداد الوقود"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0148"
+      }
+    },
+    {
+      "code": "P0149",
+      "pointer": "/entries/201",
+      "proposed": {
+        "sv": "Felaktig tidpunkt för bränsleinsprutning",
+        "ar": "خلل في توقيت حقن الوقود"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0149"
+      }
+    },
+    {
+      "code": "P0150",
+      "pointer": "/entries/202",
+      "proposed": {
+        "sv": "Lambdasond (O2) – fel i kretsen – cylinderbank 2, givare 1",
+        "ar": "حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 2، الحساس 1"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0150"
+      }
+    },
+    {
+      "code": "P0151",
+      "pointer": "/entries/203",
+      "proposed": {
+        "sv": "Lambdasond (O2) – låg spänning i kretsen – cylinderbank 2, givare 1",
+        "ar": "حساس الأكسجين (O2) – جهد منخفض في الدارة – مجموعة الأسطوانات 2، الحساس 1"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0151"
+      }
+    },
+    {
+      "code": "P0152",
+      "pointer": "/entries/204",
+      "proposed": {
+        "sv": "Lambdasond (O2) – hög spänning i kretsen – cylinderbank 2, givare 1",
+        "ar": "حساس الأكسجين (O2) – جهد مرتفع في الدارة – مجموعة الأسطوانات 2، الحساس 1"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0152"
+      }
+    },
+    {
+      "code": "P0153",
+      "pointer": "/entries/205",
+      "proposed": {
+        "sv": "Lambdasond (O2) – långsam signalrespons – cylinderbank 2, givare 1",
+        "ar": "حساس الأكسجين (O2) – بطء استجابة الإشارة في الدارة – مجموعة الأسطوانات 2، الحساس 1"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0153"
+      }
+    },
+    {
+      "code": "P0154",
+      "pointer": "/entries/206",
+      "proposed": {
+        "sv": "Lambdasond (O2) – ingen signalaktivitet i kretsen – cylinderbank 2, givare 1",
+        "ar": "حساس الأكسجين (O2) – لم يُرصد نشاط للإشارة في الدارة – مجموعة الأسطوانات 2، الحساس 1"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0154"
+      }
+    },
+    {
+      "code": "P0155",
+      "pointer": "/entries/207",
+      "proposed": {
+        "sv": "Lambdasondens värmare (O2) – fel i kretsen – cylinderbank 2, givare 1",
+        "ar": "سخّان حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 2، الحساس 1"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0155"
+      }
+    },
+    {
+      "code": "P0156",
+      "pointer": "/entries/208",
+      "proposed": {
+        "sv": "Lambdasond (O2) – fel i kretsen – cylinderbank 2, givare 2",
+        "ar": "حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 2، الحساس 2"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0156"
+      }
+    },
+    {
+      "code": "P0157",
+      "pointer": "/entries/209",
+      "proposed": {
+        "sv": "Lambdasond (O2) – låg spänning i kretsen – cylinderbank 2, givare 2",
+        "ar": "حساس الأكسجين (O2) – جهد منخفض في الدارة – مجموعة الأسطوانات 2، الحساس 2"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0157"
+      }
+    },
+    {
+      "code": "P0158",
+      "pointer": "/entries/210",
+      "proposed": {
+        "sv": "Lambdasond (O2) – hög spänning i kretsen – cylinderbank 2, givare 2",
+        "ar": "حساس الأكسجين (O2) – جهد مرتفع في الدارة – مجموعة الأسطوانات 2، الحساس 2"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0158"
+      }
+    },
+    {
+      "code": "P0159",
+      "pointer": "/entries/211",
+      "proposed": {
+        "sv": "Lambdasond (O2) – långsam signalrespons – cylinderbank 2, givare 2",
+        "ar": "حساس الأكسجين (O2) – بطء استجابة الإشارة في الدارة – مجموعة الأسطوانات 2، الحساس 2"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0159"
+      }
+    },
+    {
+      "code": "P0160",
+      "pointer": "/entries/212",
+      "proposed": {
+        "sv": "Lambdasond (O2) – ingen signalaktivitet i kretsen – cylinderbank 2, givare 2",
+        "ar": "حساس الأكسجين (O2) – لم يُرصد نشاط للإشارة في الدارة – مجموعة الأسطوانات 2، الحساس 2"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0160"
+      }
+    },
+    {
+      "code": "P0161",
+      "pointer": "/entries/213",
+      "proposed": {
+        "sv": "Lambdasondens värmare (O2) – fel i kretsen – cylinderbank 2, givare 2",
+        "ar": "سخّان حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 2، الحساس 2"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0161"
+      }
+    },
+    {
+      "code": "P0162",
+      "pointer": "/entries/214",
+      "proposed": {
+        "sv": "Lambdasond (O2) – fel i kretsen – cylinderbank 2, givare 3",
+        "ar": "حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 2، الحساس 3"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0162"
+      }
+    },
+    {
+      "code": "P0163",
+      "pointer": "/entries/215",
+      "proposed": {
+        "sv": "Lambdasond (O2) – låg spänning i kretsen – cylinderbank 2, givare 3",
+        "ar": "حساس الأكسجين (O2) – جهد منخفض في الدارة – مجموعة الأسطوانات 2، الحساس 3"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0163"
+      }
+    },
+    {
+      "code": "P0164",
+      "pointer": "/entries/216",
+      "proposed": {
+        "sv": "Lambdasond (O2) – hög spänning i kretsen – cylinderbank 2, givare 3",
+        "ar": "حساس الأكسجين (O2) – جهد مرتفع في الدارة – مجموعة الأسطوانات 2، الحساس 3"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0164"
+      }
+    },
+    {
+      "code": "P0165",
+      "pointer": "/entries/217",
+      "proposed": {
+        "sv": "Lambdasond (O2) – långsam signalrespons – cylinderbank 2, givare 3",
+        "ar": "حساس الأكسجين (O2) – بطء استجابة الإشارة في الدارة – مجموعة الأسطوانات 2، الحساس 3"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0165"
+      }
+    },
+    {
+      "code": "P0166",
+      "pointer": "/entries/218",
+      "proposed": {
+        "sv": "Lambdasond (O2) – ingen signalaktivitet i kretsen – cylinderbank 2, givare 3",
+        "ar": "حساس الأكسجين (O2) – لم يُرصد نشاط للإشارة في الدارة – مجموعة الأسطوانات 2، الحساس 3"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0166"
+      }
+    },
+    {
+      "code": "P0167",
+      "pointer": "/entries/219",
+      "proposed": {
+        "sv": "Lambdasondens värmare (O2) – fel i kretsen – cylinderbank 2, givare 3",
+        "ar": "سخّان حساس الأكسجين (O2) – خلل في الدارة – مجموعة الأسطوانات 2، الحساس 3"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0167"
+      }
+    },
+    {
+      "code": "P0168",
+      "pointer": "/entries/220",
+      "proposed": {
+        "sv": "Bränsletemperatur – över gränsvärdet",
+        "ar": "درجة حرارة الوقود – فوق الحد"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0168"
+      }
+    },
+    {
+      "code": "P0169",
+      "pointer": "/entries/221",
+      "proposed": {
+        "sv": "Felaktig bränslesammansättning",
+        "ar": "تركيبة الوقود غير صحيحة"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0169"
+      }
+    },
+    {
+      "code": "P0170",
+      "pointer": "/entries/222",
+      "proposed": {
+        "sv": "Bränslekorrigering – cylinderbank 1",
+        "ar": "تصحيح كمية الوقود – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0170"
+      }
+    },
+    {
+      "code": "P0173",
+      "pointer": "/entries/225",
+      "proposed": {
+        "sv": "Bränslekorrigering – cylinderbank 2",
+        "ar": "تصحيح كمية الوقود – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0173"
+      }
+    },
+    {
+      "code": "P0176",
+      "pointer": "/entries/228",
+      "proposed": {
+        "sv": "Givare för bränslesammansättning – fel i kretsen",
+        "ar": "حساس تركيبة الوقود – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0176"
+      }
+    },
+    {
+      "code": "P0177",
+      "pointer": "/entries/229",
+      "proposed": {
+        "sv": "Givare för bränslesammansättning – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس تركيبة الوقود – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0177"
+      }
+    },
+    {
+      "code": "P0178",
+      "pointer": "/entries/230",
+      "proposed": {
+        "sv": "Givare för bränslesammansättning – låg signal i kretsen",
+        "ar": "حساس تركيبة الوقود – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0178"
+      }
+    },
+    {
+      "code": "P0179",
+      "pointer": "/entries/231",
+      "proposed": {
+        "sv": "Givare för bränslesammansättning – hög signal i kretsen",
+        "ar": "حساس تركيبة الوقود – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0179"
+      }
+    },
+    {
+      "code": "P0180",
+      "pointer": "/entries/232",
+      "proposed": {
+        "sv": "Bränsletemperaturgivare A – fel i kretsen",
+        "ar": "حساس درجة حرارة الوقود A – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0180"
+      },
+      "arCorrections": [
+        "fuel-temperature"
+      ]
+    },
+    {
+      "code": "P0181",
+      "pointer": "/entries/233",
+      "proposed": {
+        "sv": "Bränsletemperaturgivare A – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس درجة حرارة الوقود A – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0181"
+      }
+    },
+    {
+      "code": "P0182",
+      "pointer": "/entries/234",
+      "proposed": {
+        "sv": "Bränsletemperaturgivare A – låg signal i kretsen",
+        "ar": "حساس درجة حرارة الوقود A – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0182"
+      }
+    },
+    {
+      "code": "P0183",
+      "pointer": "/entries/235",
+      "proposed": {
+        "sv": "Bränsletemperaturgivare A – hög signal i kretsen",
+        "ar": "حساس درجة حرارة الوقود A – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0183"
+      }
+    },
+    {
+      "code": "P0184",
+      "pointer": "/entries/236",
+      "proposed": {
+        "sv": "Bränsletemperaturgivare A – intermittent kretsfel",
+        "ar": "حساس درجة حرارة الوقود A – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0184"
+      }
+    },
+    {
+      "code": "P0185",
+      "pointer": "/entries/237",
+      "proposed": {
+        "sv": "Bränsletemperaturgivare B – fel i kretsen",
+        "ar": "حساس درجة حرارة الوقود B – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0185"
+      }
+    },
+    {
+      "code": "P0186",
+      "pointer": "/entries/238",
+      "proposed": {
+        "sv": "Bränsletemperaturgivare B – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس درجة حرارة الوقود B – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0186"
+      }
+    },
+    {
+      "code": "P0187",
+      "pointer": "/entries/239",
+      "proposed": {
+        "sv": "Bränsletemperaturgivare B – låg signal i kretsen",
+        "ar": "حساس درجة حرارة الوقود B – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0187"
+      }
+    },
+    {
+      "code": "P0188",
+      "pointer": "/entries/240",
+      "proposed": {
+        "sv": "Bränsletemperaturgivare B – hög signal i kretsen",
+        "ar": "حساس درجة حرارة الوقود B – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0188"
+      }
+    },
+    {
+      "code": "P0189",
+      "pointer": "/entries/241",
+      "proposed": {
+        "sv": "Bränsletemperaturgivare B – intermittent kretsfel",
+        "ar": "حساس درجة حرارة الوقود B – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0189"
+      }
+    },
+    {
+      "code": "P0190",
+      "pointer": "/entries/242",
+      "proposed": {
+        "sv": "Tryckgivare för bränsleskenan (beteckning A) – fel i kretsen",
+        "ar": "حساس ضغط مسطرة الوقود (المعرّف A) – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0190"
+      }
+    },
+    {
+      "code": "P0191",
+      "pointer": "/entries/243",
+      "proposed": {
+        "sv": "Tryckgivare för bränsleskenan (beteckning A) – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس ضغط مسطرة الوقود (المعرّف A) – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0191"
+      }
+    },
+    {
+      "code": "P0192",
+      "pointer": "/entries/244",
+      "proposed": {
+        "sv": "Tryckgivare för bränsleskenan (beteckning A) – låg signal i kretsen",
+        "ar": "حساس ضغط مسطرة الوقود (المعرّف A) – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0192"
+      }
+    },
+    {
+      "code": "P0193",
+      "pointer": "/entries/245",
+      "proposed": {
+        "sv": "Tryckgivare för bränsleskenan (beteckning A) – hög signal i kretsen",
+        "ar": "حساس ضغط مسطرة الوقود (المعرّف A) – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0193"
+      }
+    },
+    {
+      "code": "P0194",
+      "pointer": "/entries/246",
+      "proposed": {
+        "sv": "Tryckgivare för bränsleskenan (beteckning A) – intermittent kretsfel",
+        "ar": "حساس ضغط مسطرة الوقود (المعرّف A) – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0194"
+      }
+    },
+    {
+      "code": "P0195",
+      "pointer": "/entries/247",
+      "proposed": {
+        "sv": "Temperaturgivare för motorolja – fel i kretsen",
+        "ar": "حساس درجة حرارة زيت المحرك – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0195"
+      }
+    },
+    {
+      "code": "P0196",
+      "pointer": "/entries/248",
+      "proposed": {
+        "sv": "Temperaturgivare för motorolja – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس درجة حرارة زيت المحرك – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0196"
+      }
+    },
+    {
+      "code": "P0197",
+      "pointer": "/entries/249",
+      "proposed": {
+        "sv": "Temperaturgivare för motorolja – låg signal i kretsen",
+        "ar": "حساس درجة حرارة زيت المحرك – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0197"
+      }
+    },
+    {
+      "code": "P0198",
+      "pointer": "/entries/250",
+      "proposed": {
+        "sv": "Temperaturgivare för motorolja – hög signal i kretsen",
+        "ar": "حساس درجة حرارة زيت المحرك – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0198"
+      }
+    },
+    {
+      "code": "P0199",
+      "pointer": "/entries/251",
+      "proposed": {
+        "sv": "Temperaturgivare för motorolja – intermittent kretsfel",
+        "ar": "حساس درجة حرارة زيت المحرك – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0199"
+      }
+    },
+    {
+      "code": "P0200",
+      "pointer": "/entries/252",
+      "proposed": {
+        "sv": "Bränsleinsprutare – kretsfel eller avbrott",
+        "ar": "حاقن الوقود – خلل أو انقطاع في الدارة"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0200"
+      }
+    },
+    {
+      "code": "P0211",
+      "pointer": "/entries/263",
+      "proposed": {
+        "sv": "Fel eller avbrott i insprutarkretsen för cylinder 11",
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 11"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0211"
+      }
+    },
+    {
+      "code": "P0212",
+      "pointer": "/entries/264",
+      "proposed": {
+        "sv": "Fel eller avbrott i insprutarkretsen för cylinder 12",
+        "ar": "خلل أو انقطاع في دارة حاقن الأسطوانة 12"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0212"
+      }
+    },
+    {
+      "code": "P0213",
+      "pointer": "/entries/265",
+      "proposed": {
+        "sv": "Kallstartsinsprutare 1",
+        "ar": "حاقن بدء التشغيل البارد 1"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0213"
+      }
+    },
+    {
+      "code": "P0214",
+      "pointer": "/entries/266",
+      "proposed": {
+        "sv": "Kallstartsinsprutare 2",
+        "ar": "حاقن بدء التشغيل البارد 2"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0214"
+      }
+    },
+    {
+      "code": "P0215",
+      "pointer": "/entries/267",
+      "proposed": {
+        "sv": "Magnetventil för motoravstängning",
+        "ar": "الصمام الكهرومغناطيسي لإيقاف المحرك"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0215"
+      }
+    },
+    {
+      "code": "P0216",
+      "pointer": "/entries/268",
+      "proposed": {
+        "sv": "Styrning av insprutningstidpunkten – fel i styrkretsen",
+        "ar": "التحكم بتوقيت الحقن – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 28,
+        "hella": "P0216"
+      }
+    },
+    {
+      "code": "P0217",
+      "pointer": "/entries/269",
+      "proposed": {
+        "sv": "Motorns kylvätska är för varm",
+        "ar": "درجة حرارة سائل تبريد المحرك مرتفعة أكثر من اللازم"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0217"
+      }
+    },
+    {
+      "code": "P0218",
+      "pointer": "/entries/270",
+      "proposed": {
+        "sv": "Växellådsoljan är för varm",
+        "ar": "درجة حرارة سائل ناقل الحركة مرتفعة أكثر من اللازم"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0218"
+      }
+    },
+    {
+      "code": "P0219",
+      "pointer": "/entries/271",
+      "proposed": {
+        "sv": "Motorns varvtalsgräns har överskridits",
+        "ar": "تجاوز سرعة دوران المحرك الحد المسموح"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0219"
+      }
+    },
+    {
+      "code": "P0220",
+      "pointer": "/entries/272",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare B för gasspjäll eller gaspedal – fel i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود B – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0220"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0221",
+      "pointer": "/entries/273",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare B för gasspjäll eller gaspedal – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود B – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0221"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0222",
+      "pointer": "/entries/274",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare B för gasspjäll eller gaspedal – låg signal i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود B – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0222"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0223",
+      "pointer": "/entries/275",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare B för gasspjäll eller gaspedal – hög signal i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود B – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0223"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0224",
+      "pointer": "/entries/276",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare B för gasspjäll eller gaspedal – intermittent kretsfel",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود B – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0224"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0225",
+      "pointer": "/entries/277",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare C för gasspjäll eller gaspedal – fel i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود C – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0225"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0226",
+      "pointer": "/entries/278",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare C för gasspjäll eller gaspedal – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود C – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0226"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0227",
+      "pointer": "/entries/279",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare C för gasspjäll eller gaspedal – låg signal i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود C – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0227"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0228",
+      "pointer": "/entries/280",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare C för gasspjäll eller gaspedal – hög signal i kretsen",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود C – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0228"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0229",
+      "pointer": "/entries/281",
+      "proposed": {
+        "sv": "Lägesgivare eller lägesbrytare C för gasspjäll eller gaspedal – intermittent kretsfel",
+        "ar": "حساس أو مفتاح موضع الخانق أو دواسة الوقود C – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0229"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0230",
+      "pointer": "/entries/282",
+      "proposed": {
+        "sv": "Bränslepumpens primärsida – fel i kretsen",
+        "ar": "الجانب الأولي لمضخة الوقود – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0230"
+      }
+    },
+    {
+      "code": "P0231",
+      "pointer": "/entries/283",
+      "proposed": {
+        "sv": "Bränslepumpens sekundärsida – låg signal i kretsen",
+        "ar": "الجانب الثانوي لمضخة الوقود – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0231"
+      }
+    },
+    {
+      "code": "P0232",
+      "pointer": "/entries/284",
+      "proposed": {
+        "sv": "Bränslepumpens sekundärsida – hög signal i kretsen",
+        "ar": "الجانب الثانوي لمضخة الوقود – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0232"
+      }
+    },
+    {
+      "code": "P0233",
+      "pointer": "/entries/285",
+      "proposed": {
+        "sv": "Bränslepumpens sekundärsida – intermittent kretsfel",
+        "ar": "الجانب الثانوي لمضخة الوقود – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0233"
+      }
+    },
+    {
+      "code": "P0235",
+      "pointer": "/entries/287",
+      "proposed": {
+        "sv": "Laddtrycksgivare A för turbo eller kompressor – fel i kretsen",
+        "ar": "حساس ضغط الشحن A للشاحن التوربيني أو الميكانيكي – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0235"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0236",
+      "pointer": "/entries/288",
+      "proposed": {
+        "sv": "Laddtrycksgivare A för turbo eller kompressor – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس ضغط الشحن A للشاحن التوربيني أو الميكانيكي – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0236"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0237",
+      "pointer": "/entries/289",
+      "proposed": {
+        "sv": "Laddtrycksgivare A för turbo eller kompressor – låg signal i kretsen",
+        "ar": "حساس ضغط الشحن A للشاحن التوربيني أو الميكانيكي – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0237"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0238",
+      "pointer": "/entries/290",
+      "proposed": {
+        "sv": "Laddtrycksgivare A för turbo eller kompressor – hög signal i kretsen",
+        "ar": "حساس ضغط الشحن A للشاحن التوربيني أو الميكانيكي – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0238"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0239",
+      "pointer": "/entries/291",
+      "proposed": {
+        "sv": "Laddtrycksgivare B för turbo eller kompressor – fel i kretsen",
+        "ar": "حساس ضغط الشحن B للشاحن التوربيني أو الميكانيكي – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0239"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0240",
+      "pointer": "/entries/292",
+      "proposed": {
+        "sv": "Laddtrycksgivare B för turbo eller kompressor – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس ضغط الشحن B للشاحن التوربيني أو الميكانيكي – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0240"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0241",
+      "pointer": "/entries/293",
+      "proposed": {
+        "sv": "Laddtrycksgivare B för turbo eller kompressor – låg signal i kretsen",
+        "ar": "حساس ضغط الشحن B للشاحن التوربيني أو الميكانيكي – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0241"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0242",
+      "pointer": "/entries/294",
+      "proposed": {
+        "sv": "Laddtrycksgivare B för turbo eller kompressor – hög signal i kretsen",
+        "ar": "حساس ضغط الشحن B للشاحن التوربيني أو الميكانيكي – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0242"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0243",
+      "pointer": "/entries/295",
+      "proposed": {
+        "sv": "Magnetventil A för överladdningens wastegate",
+        "ar": "الصمام الكهرومغناطيسي A لبوابة تصريف ضغط الشحن"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0243"
+      }
+    },
+    {
+      "code": "P0244",
+      "pointer": "/entries/296",
+      "proposed": {
+        "sv": "Magnetventil A för överladdningens wastegate – avvikande arbetsområde eller funktion",
+        "ar": "الصمام الكهرومغناطيسي A لبوابة تصريف ضغط الشحن – خلل في النطاق أو الأداء"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0244"
+      }
+    },
+    {
+      "code": "P0245",
+      "pointer": "/entries/297",
+      "proposed": {
+        "sv": "Magnetventil A för överladdningens wastegate – låg nivå",
+        "ar": "الصمام الكهرومغناطيسي A لبوابة تصريف ضغط الشحن – مستوى منخفض"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0245"
+      }
+    },
+    {
+      "code": "P0246",
+      "pointer": "/entries/298",
+      "proposed": {
+        "sv": "Magnetventil A för överladdningens wastegate – hög nivå",
+        "ar": "الصمام الكهرومغناطيسي A لبوابة تصريف ضغط الشحن – مستوى مرتفع"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0246"
+      }
+    },
+    {
+      "code": "P0247",
+      "pointer": "/entries/299",
+      "proposed": {
+        "sv": "Magnetventil B för överladdningens wastegate",
+        "ar": "الصمام الكهرومغناطيسي B لبوابة تصريف ضغط الشحن"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0247"
+      }
+    },
+    {
+      "code": "P0248",
+      "pointer": "/entries/300",
+      "proposed": {
+        "sv": "Magnetventil B för överladdningens wastegate – avvikande arbetsområde eller funktion",
+        "ar": "الصمام الكهرومغناطيسي B لبوابة تصريف ضغط الشحن – خلل في النطاق أو الأداء"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0248"
+      }
+    },
+    {
+      "code": "P0249",
+      "pointer": "/entries/301",
+      "proposed": {
+        "sv": "Magnetventil B för överladdningens wastegate – låg nivå",
+        "ar": "الصمام الكهرومغناطيسي B لبوابة تصريف ضغط الشحن – مستوى منخفض"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0249"
+      }
+    },
+    {
+      "code": "P0250",
+      "pointer": "/entries/302",
+      "proposed": {
+        "sv": "Magnetventil B för överladdningens wastegate – hög nivå",
+        "ar": "الصمام الكهرومغناطيسي B لبوابة تصريف ضغط الشحن – مستوى مرتفع"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0250"
+      }
+    },
+    {
+      "code": "P0251",
+      "pointer": "/entries/303",
+      "proposed": {
+        "sv": "Insprutningspumpens mängdreglering A (kam/rotor/insprutare)",
+        "ar": "تنظيم كمية الوقود A في مضخة الحقن (كامة/دوّار/حاقن)"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0251"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0252",
+      "pointer": "/entries/304",
+      "proposed": {
+        "sv": "Avvikande arbetsområde eller funktion i insprutningspumpens mängdreglering A (kam/rotor/insprutare)",
+        "ar": "خلل في نطاق أو أداء تنظيم كمية الوقود A في مضخة الحقن (كامة/دوّار/حاقن)"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0252"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0253",
+      "pointer": "/entries/305",
+      "proposed": {
+        "sv": "Låg signal för insprutningspumpens mängdreglering A (kam/rotor/insprutare)",
+        "ar": "إشارة منخفضة لتنظيم كمية الوقود A في مضخة الحقن (كامة/دوّار/حاقن)"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0253"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0254",
+      "pointer": "/entries/306",
+      "proposed": {
+        "sv": "Hög signal för insprutningspumpens mängdreglering A (kam/rotor/insprutare)",
+        "ar": "إشارة مرتفعة لتنظيم كمية الوقود A في مضخة الحقن (كامة/دوّار/حاقن)"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0254"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0255",
+      "pointer": "/entries/307",
+      "proposed": {
+        "sv": "Intermittent signal för insprutningspumpens mängdreglering A (kam/rotor/insprutare)",
+        "ar": "إشارة متقطعة لتنظيم كمية الوقود A في مضخة الحقن (كامة/دوّار/حاقن)"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0255"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0256",
+      "pointer": "/entries/308",
+      "proposed": {
+        "sv": "Insprutningspumpens mängdreglering B (kam/rotor/insprutare)",
+        "ar": "تنظيم كمية الوقود B في مضخة الحقن (كامة/دوّار/حاقن)"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0256"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0257",
+      "pointer": "/entries/309",
+      "proposed": {
+        "sv": "Avvikande arbetsområde eller funktion i insprutningspumpens mängdreglering B (kam/rotor/insprutare)",
+        "ar": "خلل في نطاق أو أداء تنظيم كمية الوقود B في مضخة الحقن (كامة/دوّار/حاقن)"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0257"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0258",
+      "pointer": "/entries/310",
+      "proposed": {
+        "sv": "Låg signal för insprutningspumpens mängdreglering B (kam/rotor/insprutare)",
+        "ar": "إشارة منخفضة لتنظيم كمية الوقود B في مضخة الحقن (كامة/دوّار/حاقن)"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0258"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0259",
+      "pointer": "/entries/311",
+      "proposed": {
+        "sv": "Hög signal för insprutningspumpens mängdreglering B (kam/rotor/insprutare)",
+        "ar": "إشارة مرتفعة لتنظيم كمية الوقود B في مضخة الحقن (كامة/دوّار/حاقن)"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0259"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0260",
+      "pointer": "/entries/312",
+      "proposed": {
+        "sv": "Intermittent signal för insprutningspumpens mängdreglering B (kam/rotor/insprutare)",
+        "ar": "إشارة متقطعة لتنظيم كمية الوقود B في مضخة الحقن (كامة/دوّار/حاقن)"
+      },
+      "evidence": {
+        "autel": 30,
+        "hella": "P0260"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0291",
+      "pointer": "/entries/343",
+      "proposed": {
+        "sv": "Insprutare för cylinder 11 – låg signal i kretsen",
+        "ar": "حاقن الأسطوانة 11 – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 31,
+        "hella": "P0291"
+      }
+    },
+    {
+      "code": "P0292",
+      "pointer": "/entries/344",
+      "proposed": {
+        "sv": "Insprutare för cylinder 11 – hög signal i kretsen",
+        "ar": "حاقن الأسطوانة 11 – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 31,
+        "hella": "P0292"
+      }
+    },
+    {
+      "code": "P0293",
+      "pointer": "/entries/345",
+      "proposed": {
+        "sv": "Avvikande effektbidrag från cylinder 11 vid balanskontroll",
+        "ar": "خلل في مساهمة الأسطوانة 11 في عزم المحرك عند فحص توازن الأسطوانات"
+      },
+      "evidence": {
+        "autel": 31,
+        "hella": "P0293"
+      }
+    },
+    {
+      "code": "P0294",
+      "pointer": "/entries/346",
+      "proposed": {
+        "sv": "Insprutare för cylinder 12 – låg signal i kretsen",
+        "ar": "حاقن الأسطوانة 12 – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 31,
+        "hella": "P0294"
+      },
+      "arCorrections": [
+        "injector-circuit-low"
+      ]
+    },
+    {
+      "code": "P0295",
+      "pointer": "/entries/347",
+      "proposed": {
+        "sv": "Insprutare för cylinder 12 – hög signal i kretsen",
+        "ar": "حاقن الأسطوانة 12 – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 31,
+        "hella": "P0295"
+      }
+    },
+    {
+      "code": "P0296",
+      "pointer": "/entries/348",
+      "proposed": {
+        "sv": "Avvikande effektbidrag från cylinder 12 vid balanskontroll",
+        "ar": "خلل في مساهمة الأسطوانة 12 في عزم المحرك عند فحص توازن الأسطوانات"
+      },
+      "evidence": {
+        "autel": 31,
+        "hella": "P0296"
+      }
+    },
+    {
+      "code": "P0297",
+      "pointer": "/entries/349",
+      "proposed": {
+        "sv": "Fordonets hastighetsgräns har överskridits",
+        "ar": "تجاوزت سرعة المركبة الحد المسموح"
+      },
+      "evidence": {
+        "autel": 31,
+        "hella": "P0297"
+      }
+    },
+    {
+      "code": "P0298",
+      "pointer": "/entries/350",
+      "proposed": {
+        "sv": "Motoroljan är för varm",
+        "ar": "ارتفاع درجة حرارة زيت المحرك فوق الحد"
+      },
+      "evidence": {
+        "autel": 31,
+        "hella": "P0298"
+      }
+    }
+  ]
+}
