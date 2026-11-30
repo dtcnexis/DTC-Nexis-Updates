@@ -1,0 +1,34 @@
+{
+  "sources": {
+    "autel": {
+      "url": "https://autel.com/u/cms/www/201910/151158279dbd.pdf",
+      "sha256": "60dc073872ca753109afd86815eba2d9d187de70451f73796efbe58c3579b4e5"
+    },
+    "hella": {
+      "url": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+      "sha256": "8267bbff2637c1ceb243c5bdf4f0060ce55384b240cd4cb1b6d8c8701e1a3e0e"
+    },
+    "audi": {
+      "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10243913-9999.pdf",
+      "sha256": "bab5e899e2ea1dfdeffe33bb219061d5dac642b7a87f68d60a8fc432dbc0ae71"
+    },
+    "kia-acu": {
+      "url": "https://static.nhtsa.gov/odi/inv/2019/INRD-EA19001-76580.pdf"
+    }
+  },
+  "correctionReasons": {
+    "restore-latin-designator": "Restore the diagnostic channel letter in Latin script. Some archive translations use a localized letter or omit it.",
+    "restore-bus-polarity": "Identify the negative bus conductor using the Autel code entry.",
+    "invalid-data-received": "The module received invalid data. The archive instead describes missing communication.",
+    "reductant-not-fuel": "The injected fluid is the exhaust aftertreatment reductant.",
+    "headlamp-level": "The module adjusts beam height, not lamp brightness.",
+    "catalyst-efficiency": "The monitored quantity is catalyst efficiency during warm-up.",
+    "supply-and-ground": "Include both fan power and ground.",
+    "injector-circuit-low": "Restore low circuit signal to the injector designation.",
+    "fuel-temperature": "The measured temperature is that of the fuel.",
+    "throttle-actuator": "Identify throttle actuator control rather than a speed-raising sensor.",
+    "remove-unconfirmed-cause": "Describe the detected condition without assigning a single cause.",
+    "fuel-shutoff": "Identify the shutoff valve, not fuel compensation.",
+    "vss-output": "Restore vehicle speed signal output and its designation."
+  }
+}
