@@ -38,3 +38,11 @@ Website pushes/merge/deployment remain blocked pending an approved portable inte
 This document is saved on the existing Updates review branch `release/first-1969-dtc`, not main or website-data. The reviewed workflow publishes only from main, so a push here is a review save, not publication. Confirm its commit with `git ls-remote origin refs/heads/release/first-1969-dtc`; the commit containing this file is the continuation checkpoint.
 
 No website runtime, design, data-channel content, GitLab deployment, hosting, permissions, or Google Drive archives changed. The live website was not revalidated and no deployment is claimed. No backups were downloaded or modified. Repository checkouts are working copies, not new archive copies.
+
+## Cloud continuation after 17c7352
+
+Continue on Updates `review/technical-library-20261216` (forked from the verified #31 checkpoint 17c7352) and Web `experimental/cloud-library` (based on 1ccc2ac). This keeps the separate library review out of PR #31. The previous note about saving on the release branch applies only to the initial audit. No merge or publication.
+
+Web commit 6c3e0744a57c7fe2cc4cd1577cace93642157425 verified on GitHub. `npm run check:cloud` passed including the index, fixed UI guard, V1 evidence and all 70 original website Git blobs. 66 pre-import hashes matched. The remaining 4 differences at import are listed in qa/CLOUD_INTEGRITY.md. Relocation test passed and rejected missing, changed, linked and escaping files. Full external rehash requires the original tree via --originals. The unchanged premerge gate still fails in the protected unit test at the missing Windows path. Cloud review saves are authorized, release is blocked.
+
+The December 15 and 16 review files are absent from Web main. Verified both small incremental archives against their original SHA-256 files and checked their CRC and all 48 + 19 manifest entries. Reuse scoped content only. Protected visual and server changes and V4 proposals remain outside this branch. Next step is to validate the 72 recovered review records and integrate matching into approved card slots.
