@@ -1,3 +1,15 @@
+# Three specification batches — MASTER-LIBRARY-20261217
+
+Latest runtime **02a5a4cf645d9b10c28109f4a4376279257ab4ad**; latest technical content **38e949ccb84bd078723278e8d483b36aaad2c935**. Continued from 7cedf68/76b661a without replaying previous work. Three tested batches added **31 structured numeric specifications inside the cards**, with exact model/year/market/engine/gearbox and explicit equipment constraints. The earlier 11 manufacturer documents and all prior technical values are retained.
+
+Batch 1 added engine/coolant/gearbox values (14); batch 2 fuse/halogen/fastener values (13); batch 3 original trailer/audio electrical protection values (4). Each batch passed six desktop/phone AR/EN/SV scenarios and received a local checkpoint/backup. Final previous-card regressions passed 20/20; matching14, real-record scope31, syntax32/data9/lock112 and publisher3 passed. Linux functional evidence only; Windows release acceptance is outstanding.
+
+[Current report](reviews/specification-batches-20261217/REVIEW_AR.md), [31 specification records for review](reviews/specification-batches-20261217/specification-evidence.json), [deferred source queue](reviews/specification-batches-20261217/pending-review.json), [all 13 sections](reviews/specification-batches-20261217/section-audit.json), [tests](reviews/specification-batches-20261217/tests.json). Candidate remains 2055 channel records, with new specification metadata inside the V70 model; content hash 3903e10b57849499c4f9030eb53f945736eb58856a09729b3c1270cf857e62ee.
+
+Unverified workshop wiring/timing/pinouts/test limits are queued and not activated. General HELLA limits were not represented as V70 sensor specifications; fuse ratings are not sensor terminals/current measurements. No deployment, main merge, channel publication, protection change or blocked-hook bypass. Only sanitized reports/evidence are uploaded; code and data remain local with private recovery packages. Resume from these heads and continue sourcing the queued exact-equipment items without blocking unrelated verified content.
+
+---
+
 # Manufacturer-reference phase — MASTER-LIBRARY-20261217
 
 Latest runtime: **7cedf6863a18fb4b5b888b23b68fb5fa61bd3349** (from verified b8620d2). Latest technical-data commit: **76b661ae3011acd2ff8cf4723183d2aa5fc2b74d**. Source code/data remain local with verified private recovery; only sanitized reports/evidence are uploaded to the authorized review branch.
