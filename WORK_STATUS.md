@@ -1,3 +1,16 @@
+# GitLab connection confirmed; project tools unavailable — 17 December 2026
+
+This checkpoint supersedes the older statements that GitLab is uninstalled or unconnected. The plugin directory now reports **GitLab (Beta): installed=true, ENABLED**. The connection inspector confirms a Primary connection with recorded `api`, `write_repository`, and `openid` scopes. No credential values were requested, read, copied or recorded. ChatGPT's plugin permission remains read actions allowed, changes require confirmation; no setting was changed.
+
+- **Tool availability remains blocked:** this conversation's callable tool inventory exposes no GitLab methods. Installation and recorded scopes do not prove the connected GitLab identity, project access, Maintainer role, protection settings or deployment linkage. No GitLab API request was possible; no denied request was repeated. Do not ask the owner to reconnect again solely because the tools are absent.
+- **Source unchanged:** local Web HEAD is still `dd74ff0dafb378f4b4728e52759d7fa4ad05a729` on `experimental/cloud-library`, with a clean worktree. No redevelopment, test rerun, new backup, Web push, GitLab write, production data change or deployment in this phase. Existing recovery bundles and prior test evidence remain the references.
+- **GitHub administrative UI remains unavailable:** the last attempt to expose the shared desktop returned `Desktop viewer unavailable for this turn`. A mobile browser sign-in does not authenticate the Cloud browser. Existing GitHub integration access does not establish administrative protection access; prior distinct integration/plan errors remain unresolved and were not retried.
+- **Protection remains proposed / unapproved / inactive.** No independent approval or actual GitHub Actions run on dd74ff0 is claimed. Existing independent-review and external enforcement requirements remain mandatory. This documentation save is not a website-code save or activation.
+
+Next step: make the already connected GitLab tools available to this conversation, then perform read-only identity/project/protection/member checks. Refreshing or reopening the conversation may refresh tool availability but is not a verified fix. Do not uninstall/reconnect, broaden scopes, create credentials, recreate code or bypass hooks. Preserve this Cloud workspace and dd74ff0. GitHub administrative enforcement availability and independent final-head review remain separate unresolved prerequisites.
+
+---
+
 # Recovery secured; administrative handoff pending — 17 December 2026
 
 Reference: **DTC-NEXIS-INFRASTRUCTURE-MASTER-20261217**. Current source remains **dd74ff0dafb378f4b4728e52759d7fa4ad05a729** with clean tree `6b4fa5bcd96144b1736238a07a67466dfac6323f`. No code changes or repeat of the 111-test suite in this phase. This section supersedes earlier statements that dd74ff0 has no off-machine recovery package.
