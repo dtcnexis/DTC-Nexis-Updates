@@ -1,3 +1,19 @@
+# GitLab verified; server enforcement still blocked — 17 December 2026
+
+This checkpoint supersedes the older GitLab tool/access blockers. Read the [actual access and activation report](reviews/infrastructure-20261217/ACTIVATION_STATUS_AR.md) and [sanitized API evidence](reviews/infrastructure-20261217/ACCESS_VERIFICATION.json). The prior implementation and recovery evidence remain valid; no code was rebuilt.
+
+- GitLab tools now work: `jamilsy` (45047548), private `waves4it/dtc` (89676666), Maintainer (40). Main is `1ccc2acfea678469ae041c1d285b7d6be277a3e2`, protected, but the account can push directly. Reconnection is not required.
+- The four historical design/feature tags exist but all return `protected=false` on GitLab. Required successful pipeline before merge is false. No main pipeline exists in the visible listing (total 0), no root `.gitlab-ci.yml` at this SHA, and no custom CI path. This does not disprove external Deploy Panel auto-deployment; webhook/protected-rule administration is not exposed by the connector. No GitLab settings or refs changed.
+- GitHub account role is admin, but its managed integration excludes Administration access. Fresh branch metadata reports **both main and experimental/cloud-library unprotected**, with protection disabled and status-check enforcement off. Prior denied protection/rulesets/billing calls were not repeated. The integration permission issue and prior private-repository feature/plan issue remain separate.
+- GitHub collaborator inventory still lists only jamilsy. GitLab also has human Maintainer `omarkara` and Owner `waves4it`, plus a project bot. No independent review/approval of dd74ff0 is established by membership; no new account access, messages or review requests were made.
+- Website remains clean at **dd74ff0dafb378f4b4728e52759d7fa4ad05a729**, tree **6b4fa5bcd96144b1736238a07a67466dfac6323f**; original `.githooks` remains active. Actual GitHub review branch is still **217939f5d0ee77f2b1036f277cbddf8cf7ecc507**. This report save does not save the website code. Existing Drive recovery is unchanged.
+- No repeated 111 tests, new backup, website-code change, V4 activation, bypass push, production-data change or deployment. Server rejection testing and GitHub Actions on dd74ff0 remain **not run**, because no formally approved independently enforced transition is active. A protected GitLab branch permitting direct Maintainer writes is not proof of release admission.
+- GitLab project metadata unexpectedly included a runner-registration credential that appeared in tool output. Its value is omitted from all persisted evidence. Review/reset of that credential is an outstanding security follow-up; no credential mutation was attempted.
+
+**Remaining requirements:** authorized GitHub Administration access limited to Web and confirmation of private-repository protection availability; actual independent final-head approval; an externally controlled pinned verifier/attestor and enforceable GitHub/GitLab write restrictions. GitLab role expansion is not established as necessary. Exact read/write settings and approval boundaries are detailed in the report. Protection remains **proposed / unapproved / inactive**. Do not retry connection setup or bypass the existing gate.
+
+---
+
 # GitLab connection confirmed; project tools unavailable — 17 December 2026
 
 This checkpoint supersedes the older statements that GitLab is uninstalled or unconnected. The plugin directory now reports **GitLab (Beta): installed=true, ENABLED**. The connection inspector confirms a Primary connection with recorded `api`, `write_repository`, and `openid` scopes. No credential values were requested, read, copied or recorded. ChatGPT's plugin permission remains read actions allowed, changes require confirmation; no setting was changed.

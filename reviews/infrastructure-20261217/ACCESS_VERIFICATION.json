@@ -1,0 +1,135 @@
+{
+  "observed_at_utc": "2026-12-17T11:06:40Z",
+  "source": {
+    "local_head": "dd74ff0dafb378f4b4728e52759d7fa4ad05a729",
+    "tree": "6b4fa5bcd96144b1736238a07a67466dfac6323f",
+    "clean": true,
+    "hook_path": ".githooks"
+  },
+  "github": {
+    "repository": "dtcnexis/DTC-Nexis-Web",
+    "account_role": "admin",
+    "account": "jamilsy",
+    "branch_observations": [
+      {
+        "name": "experimental/cloud-library",
+        "sha": "217939f5d0ee77f2b1036f277cbddf8cf7ecc507",
+        "protected": false,
+        "protection_enabled": false,
+        "status_check_enforcement": "off"
+      },
+      {
+        "name": "main",
+        "sha": "1ccc2acfea678469ae041c1d285b7d6be277a3e2",
+        "protected": false,
+        "protection_enabled": false,
+        "status_check_enforcement": "off"
+      }
+    ],
+    "collaborators": [
+      {
+        "login": "jamilsy",
+        "role": "admin"
+      }
+    ],
+    "administration_tool_access": false,
+    "administration_evidence": "Current GitHub fetch tool explicitly excludes Administration for managed installation connections; earlier 403s were not retried."
+  },
+  "gitlab": {
+    "project": {
+      "id": 89676666,
+      "path_with_namespace": "waves4it/dtc",
+      "default_branch": "main",
+      "permissions": {
+        "project_access": {
+          "access_level": 40,
+          "notification_level": 3
+        },
+        "group_access": null
+      },
+      "only_allow_merge_if_pipeline_succeeds": false,
+      "only_allow_merge_if_all_discussions_are_resolved": false,
+      "ci_config_path": "",
+      "auto_devops_enabled": false
+    },
+    "identity": {
+      "username": "jamilsy",
+      "id": "45047548"
+    },
+    "main": {
+      "sha": "1ccc2acfea678469ae041c1d285b7d6be277a3e2",
+      "protected": true,
+      "can_push": true,
+      "developers_can_push": false,
+      "developers_can_merge": false
+    },
+    "members": [
+      {
+        "id": 43081397,
+        "username": "waves4it",
+        "access_level": 50,
+        "state": "active"
+      },
+      {
+        "id": 10921316,
+        "username": "omarkara",
+        "access_level": 40,
+        "state": "active"
+      },
+      {
+        "id": 45047548,
+        "username": "jamilsy",
+        "access_level": 40,
+        "state": "active"
+      },
+      {
+        "id": 45113569,
+        "username": "project_89676666_bot_efb1c90dd842515b636e6cb1d626f505",
+        "access_level": 40,
+        "state": "active"
+      }
+    ],
+    "tags": [
+      {
+        "name": "DTC-NEXIS-WEB-UI-LOCKED-V3",
+        "target": "c75a058aae38e238588404a4819ef081c44d4818",
+        "protected": false
+      },
+      {
+        "name": "DTC-NEXIS-WEB-UI-LOCKED-V2",
+        "target": "9d60f68c1749dda0606fbc8d2b1473b945ff0092",
+        "protected": false
+      },
+      {
+        "name": "DTC-NEXIS-FEATURE-POLICY-V1",
+        "target": "1804a4fea3d3ffdc2a456226791329ada4fdf7f8",
+        "protected": false
+      },
+      {
+        "name": "DTC-NEXIS-WEB-UI-LOCKED-V1",
+        "target": "c7bc817a521210a374d7341c74069a4ad69dc8d1",
+        "protected": false
+      }
+    ],
+    "main_pipeline_count": 0,
+    "root_has_gitlab_ci_yml": false,
+    "settings_tools_available": false,
+    "force_push_and_webhooks": "Not read back: connector exposes no corresponding administration tools. Prior owner-supplied settings are not relabeled as fresh API evidence."
+  },
+  "acceptance": {
+    "transition": "proposed_unapproved_inactive",
+    "independent_review": false,
+    "website_saved_to_github": false,
+    "github_actions_on_candidate": "not_run",
+    "server_rejection_tests": "not_run_no_approved_active_enforcement",
+    "reused_111_local_tests": true,
+    "new_test_runs": 0,
+    "new_backups": 0,
+    "gitlab_writes": 0,
+    "deployment": false
+  },
+  "credential_handling": {
+    "incident": "The project metadata response included runners_token, which appeared in tool output. Its value is deliberately omitted from persisted evidence.",
+    "required_followup": "Review/reset the runner registration token in authorized GitLab administration; no credential mutation performed."
+  }
+}
