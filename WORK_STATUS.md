@@ -1,3 +1,17 @@
+# Manufacturer-reference phase — MASTER-LIBRARY-20261217
+
+Latest runtime: **7cedf6863a18fb4b5b888b23b68fb5fa61bd3349** (from verified b8620d2). Latest technical-data commit: **76b661ae3011acd2ff8cf4723183d2aa5fc2b74d**. Source code/data remain local with verified private recovery; only sanitized reports/evidence are uploaded to the authorized review branch.
+
+Added 11 trilingual, strictly scoped Volvo V70 2016 manufacturer documents: engine performance/coolant and compartment figure, transmission fluid reference, maintenance guidance, fuse-layout source, conditional halogen specifications and illustration, trailer electrical guidance, and media component illustration. Four manufacturer articles contain the original figures; no embedded copies, generated diagrams or inferred workshop pinouts. UK/LB market and engine/gearbox scope are checked explicitly.
+
+Passed: 13 matching tests; 6 AR/EN/SV desktop/phone manufacturer scenarios; 20 previous-card regression cases; syntax32, data9, lock112 and 3 publisher tests. All 13 candidate sections retain their prior records/values (2055 records); new document metadata is attached to the V70 model. Content hash: **0726170672136273489c5203627ccee7874550519e4a74c858753979db8944b9**. Existing master archive integrity passed. No channel publication, main merge, Web push or deployment.
+
+[Phase report](reviews/library-manufacturer-20261217/REVIEW_AR.md), [section audit](reviews/library-manufacturer-20261217/sections-audit.json), [sources](reviews/library-manufacturer-20261217/sources.json), [tests](reviews/library-manufacturer-20261217/tests.json). Recovery packages were restored on the same machine and matched both commit/tree identities; their private locations and URLs are intentionally absent here.
+
+Remaining content: model/equipment-specific workshop wiring, sensor pinouts, timing/fastener procedures, trailer connector pinouts, exact media/camera wiring and the Service and Warranty Booklet schedule. This is partial manufacturer coverage, not library completion. The user-manual illustrations do not establish workshop wiring. Windows visual/release prerequisites and independent technical review remain outstanding. Preserve current protection and the original cards; do not activate unapproved data or repeat restoration.
+
+---
+
 # Library development resumed — 17 December 2026
 
 
