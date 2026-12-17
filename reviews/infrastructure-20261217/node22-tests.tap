@@ -1,0 +1,679 @@
+TAP version 13
+# Subtest: scan checks all new objects and commits
+ok 1 - scan checks all new objects and commits
+  ---
+  duration_ms: 89.37517
+  type: 'test'
+  ...
+# Subtest: credential removed in final commit is still rejected without revealing value
+ok 2 - credential removed in final commit is still rejected without revealing value
+  ---
+  duration_ms: 142.443079
+  type: 'test'
+  ...
+# Subtest: credential filename, even empty, is rejected
+ok 3 - credential filename, even empty, is rejected
+  ---
+  duration_ms: 60.177767
+  type: 'test'
+  ...
+# Subtest: links are rejected
+ok 4 - links are rejected
+  ---
+  duration_ms: 67.701685
+  type: 'test'
+  ...
+# Subtest: divergent reference is rejected
+ok 5 - divergent reference is rejected
+  ---
+  duration_ms: 93.852344
+  type: 'test'
+  ...
+# Subtest: opaque archive is not certified as secret-free
+ok 6 - opaque archive is not certified as secret-free
+  ---
+  duration_ms: 0.484996
+  type: 'test'
+  ...
+# Subtest: large object fails closed
+ok 7 - large object fails closed
+  ---
+  duration_ms: 156.228368
+  type: 'test'
+  ...
+# Subtest: independently sourced exact-head evidence admits review without a deployment write
+ok 8 - independently sourced exact-head evidence admits review without a deployment write
+  ---
+  duration_ms: 26.152642
+  type: 'test'
+  ...
+# Subtest: release rejects candidateJSON
+ok 9 - release rejects candidateJSON
+  ---
+  duration_ms: 3.274803
+  type: 'test'
+  ...
+# Subtest: release rejects self
+ok 10 - release rejects self
+  ---
+  duration_ms: 1.882283
+  type: 'test'
+  ...
+# Subtest: release rejects unknownAuthor
+ok 11 - release rejects unknownAuthor
+  ---
+  duration_ms: 1.490601
+  type: 'test'
+  ...
+# Subtest: release rejects oldReview
+ok 12 - release rejects oldReview
+  ---
+  duration_ms: 1.717156
+  type: 'test'
+  ...
+# Subtest: release rejects dismissed
+ok 13 - release rejects dismissed
+  ---
+  duration_ms: 1.783101
+  type: 'test'
+  ...
+# Subtest: release rejects requestedChanges
+ok 14 - release rejects requestedChanges
+  ---
+  duration_ms: 1.698308
+  type: 'test'
+  ...
+# Subtest: release rejects noPermission
+ok 15 - release rejects noPermission
+  ---
+  duration_ms: 1.51787
+  type: 'test'
+  ...
+# Subtest: release rejects noOwner
+ok 16 - release rejects noOwner
+  ---
+  duration_ms: 2.849592
+  type: 'test'
+  ...
+# Subtest: release rejects revokedOwner
+ok 17 - release rejects revokedOwner
+  ---
+  duration_ms: 1.649749
+  type: 'test'
+  ...
+# Subtest: release rejects oldOwner
+ok 18 - release rejects oldOwner
+  ---
+  duration_ms: 1.516648
+  type: 'test'
+  ...
+# Subtest: release rejects oldHead
+ok 19 - release rejects oldHead
+  ---
+  duration_ms: 1.883394
+  type: 'test'
+  ...
+# Subtest: release rejects wrongRef
+ok 20 - release rejects wrongRef
+  ---
+  duration_ms: 1.517399
+  type: 'test'
+  ...
+# Subtest: release rejects wrongRepo
+ok 21 - release rejects wrongRepo
+  ---
+  duration_ms: 1.250305
+  type: 'test'
+  ...
+# Subtest: release rejects missing
+ok 22 - release rejects missing
+  ---
+  duration_ms: 1.546801
+  type: 'test'
+  ...
+# Subtest: release rejects skipped
+ok 23 - release rejects skipped
+  ---
+  duration_ms: 1.90808
+  type: 'test'
+  ...
+# Subtest: release rejects failed
+ok 24 - release rejects failed
+  ---
+  duration_ms: 1.198171
+  type: 'test'
+  ...
+# Subtest: release rejects wrongApp
+ok 25 - release rejects wrongApp
+  ---
+  duration_ms: 1.163501
+  type: 'test'
+  ...
+# Subtest: release rejects wrongAppOwner
+ok 26 - release rejects wrongAppOwner
+  ---
+  duration_ms: 1.528134
+  type: 'test'
+  ...
+# Subtest: release rejects wrongSHA
+ok 27 - release rejects wrongSHA
+  ---
+  duration_ms: 1.284935
+  type: 'test'
+  ...
+# Subtest: release rejects newerFailure
+ok 28 - release rejects newerFailure
+  ---
+  duration_ms: 0.941541
+  type: 'test'
+  ...
+# Subtest: release rejects noAttestation
+ok 29 - release rejects noAttestation
+  ---
+  duration_ms: 1.435201
+  type: 'test'
+  ...
+# Subtest: release rejects wrongRenderer
+ok 30 - release rejects wrongRenderer
+  ---
+  duration_ms: 1.489038
+  type: 'test'
+  ...
+# Subtest: release rejects missingOriginal
+ok 31 - release rejects missingOriginal
+  ---
+  duration_ms: 1.13473
+  type: 'test'
+  ...
+# Subtest: release rejects headRace
+ok 32 - release rejects headRace
+  ---
+  duration_ms: 2.481633
+  type: 'test'
+  ...
+# Subtest: expired control approval is rejected
+ok 33 - expired control approval is rejected
+  ---
+  duration_ms: 1.542545
+  type: 'test'
+  ...
+# Subtest: digest mismatch rejects control file
+ok 34 - digest mismatch rejects control file
+  ---
+  duration_ms: 1.016179
+  type: 'test'
+  ...
+# Subtest: candidate-local policy is rejected even with a matching digest
+ok 35 - candidate-local policy is rejected even with a matching digest
+  ---
+  duration_ms: 0.909286
+  type: 'test'
+  ...
+# Subtest: group-writable policy is rejected
+ok 36 - group-writable policy is rejected
+  ---
+  duration_ms: 0.845975
+  type: 'test'
+  ...
+# Subtest: canonical Web run verifies current V1-V3 without authorizing release
+ok 37 - canonical Web run verifies current V1-V3 without authorizing release
+  ---
+  duration_ms: 22.976896
+  type: 'test'
+  ...
+# Subtest: server gate rejects skipped
+ok 38 - server gate rejects skipped
+  ---
+  duration_ms: 1.782629
+  type: 'test'
+  ...
+# Subtest: server gate rejects renderer
+ok 39 - server gate rejects renderer
+  ---
+  duration_ms: 7.888106
+  type: 'test'
+  ...
+# Subtest: server gate rejects protected
+ok 40 - server gate rejects protected
+  ---
+  duration_ms: 3.655579
+  type: 'test'
+  ...
+# Subtest: server gate rejects policy
+ok 41 - server gate rejects policy
+  ---
+  duration_ms: 5.911879
+  type: 'test'
+  ...
+# Subtest: server gate rejects newVisual
+ok 42 - server gate rejects newVisual
+  ---
+  duration_ms: 3.968488
+  type: 'test'
+  ...
+# Subtest: server gate rejects symlink
+ok 43 - server gate rejects symlink
+  ---
+  duration_ms: 5.525985
+  type: 'test'
+  ...
+# Subtest: server gate rejects tag
+ok 44 - server gate rejects tag
+  ---
+  duration_ms: 0.630024
+  type: 'test'
+  ...
+# Subtest: server gate rejects incomplete
+ok 45 - server gate rejects incomplete
+  ---
+  duration_ms: 1.857437
+  type: 'test'
+  ...
+# Subtest: server gate rejects workflow
+ok 46 - server gate rejects workflow
+  ---
+  duration_ms: 1.897384
+  type: 'test'
+  ...
+# Subtest: server gate rejects duplicateJob
+ok 47 - server gate rejects duplicateJob
+  ---
+  duration_ms: 0.933951
+  type: 'test'
+  ...
+# Subtest: server gate rejects failedRun
+ok 48 - server gate rejects failedRun
+  ---
+  duration_ms: 0.492917
+  type: 'test'
+  ...
+# Subtest: server gate rejects headRace
+ok 49 - server gate rejects headRace
+  ---
+  duration_ms: 2.119233
+  type: 'test'
+  ...
+# Subtest: wrong repository never posts status
+ok 50 - wrong repository never posts status
+  ---
+  duration_ms: 0.766251
+  type: 'test'
+  ...
+# Subtest: stale head never posts status
+ok 51 - stale head never posts status
+  ---
+  duration_ms: 0.640209
+  type: 'test'
+  ...
+# Subtest: event cannot claim a different API run head
+ok 52 - event cannot claim a different API run head
+  ---
+  duration_ms: 0.843692
+  type: 'test'
+  ...
+# Subtest: database lifecycle is no-op without schema and rejects an unconfigured schema
+ok 53 - database lifecycle is no-op without schema and rejects an unconfigured schema
+  ---
+  duration_ms: 93.620571
+  type: 'test'
+  ...
+# Deploy smoke RSS KiB: 56752 (not proof of container memory-limit enforcement)
+# Subtest: Deploy Panel start listens on 0.0.0.0:3000 and serves through non-loopback IP
+ok 54 - Deploy Panel start listens on 0.0.0.0:3000 and serves through non-loopback IP
+  ---
+  duration_ms: 147.794377
+  type: 'test'
+  ...
+# Subtest: safe review save never authorizes deployment
+ok 55 - safe review save never authorizes deployment
+  ---
+  duration_ms: 6.254886
+  type: 'test'
+  ...
+# Subtest: reject unsafe save {"url":"https://gitlab.com/waves4it/dtc.git"}
+ok 56 - reject unsafe save {"url":"https://gitlab.com/waves4it/dtc.git"}
+  ---
+  duration_ms: 1.256003
+  type: 'test'
+  ...
+# Subtest: reject unsafe save {"url":"https://github.com/dtcnexis/DTC-Nexis-Updates.git"}
+ok 57 - reject unsafe save {"url":"https://github.com/dtcnexis/DTC-Nexis-Updates.git"}
+  ---
+  duration_ms: 0.32736
+  type: 'test'
+  ...
+# Subtest: reject unsafe save {"ref":"refs/heads/main"}
+ok 58 - reject unsafe save {"ref":"refs/heads/main"}
+  ---
+  duration_ms: 2.201341
+  type: 'test'
+  ...
+# Subtest: reject unsafe save {"ref":"refs/heads/website-data"}
+ok 59 - reject unsafe save {"ref":"refs/heads/website-data"}
+  ---
+  duration_ms: 3.471324
+  type: 'test'
+  ...
+# Subtest: reject unsafe save {"ref":"refs/tags/V3"}
+ok 60 - reject unsafe save {"ref":"refs/tags/V3"}
+  ---
+  duration_ms: 2.003252
+  type: 'test'
+  ...
+# Subtest: reject unsafe save {"ref":"refs/heads/review/../main"}
+ok 61 - reject unsafe save {"ref":"refs/heads/review/../main"}
+  ---
+  duration_ms: 2.033109
+  type: 'test'
+  ...
+# Subtest: reject unsafe save {"commit":"0000000000000000000000000000000000000000"}
+ok 62 - reject unsafe save {"commit":"0000000000000000000000000000000000000000"}
+  ---
+  duration_ms: 3.850359
+  type: 'test'
+  ...
+# Subtest: reject unsafe save {"ancestor":false}
+ok 63 - reject unsafe save {"ancestor":false}
+  ---
+  duration_ms: 2.914068
+  type: 'test'
+  ...
+# Subtest: complete trusted evidence is release-ready, not a network write
+ok 64 - complete trusted evidence is release-ready, not a network write
+  ---
+  duration_ms: 0.783976
+  type: 'test'
+  ...
+# Subtest: release rejects inactive
+ok 65 - release rejects inactive
+  ---
+  duration_ms: 0.301733
+  type: 'test'
+  ...
+# Subtest: release rejects unanchored
+ok 66 - release rejects unanchored
+  ---
+  duration_ms: 0.27156
+  type: 'test'
+  ...
+# Subtest: release rejects selfReview
+ok 67 - release rejects selfReview
+  ---
+  duration_ms: 0.201179
+  type: 'test'
+  ...
+# Subtest: release rejects oldReview
+ok 68 - release rejects oldReview
+  ---
+  duration_ms: 0.269717
+  type: 'test'
+  ...
+# Subtest: release rejects skipped
+ok 69 - release rejects skipped
+  ---
+  duration_ms: 0.18792
+  type: 'test'
+  ...
+# Subtest: release rejects failed
+ok 70 - release rejects failed
+  ---
+  duration_ms: 0.170675
+  type: 'test'
+  ...
+# Subtest: release rejects oldTest
+ok 71 - release rejects oldTest
+  ---
+  duration_ms: 0.140332
+  type: 'test'
+  ...
+# Subtest: release rejects untrusted
+ok 72 - release rejects untrusted
+  ---
+  duration_ms: 0.123948
+  type: 'test'
+  ...
+# Subtest: release rejects wrongRenderer
+ok 73 - release rejects wrongRenderer
+  ---
+  duration_ms: 0.669441
+  type: 'test'
+  ...
+# Subtest: release rejects noOwner
+ok 74 - release rejects noOwner
+  ---
+  duration_ms: 0.211284
+  type: 'test'
+  ...
+# Subtest: release rejects oldOwner
+ok 75 - release rejects oldOwner
+  ---
+  duration_ms: 0.154832
+  type: 'test'
+  ...
+# Subtest: release rejects noRestore
+ok 76 - release rejects noRestore
+  ---
+  duration_ms: 0.20859
+  type: 'test'
+  ...
+# Subtest: release rejects wrongTarget
+ok 77 - release rejects wrongTarget
+  ---
+  duration_ms: 0.339237
+  type: 'test'
+  ...
+# Subtest: Git rejects malformed ref refs/heads/review/foo//bar
+ok 78 - Git rejects malformed ref refs/heads/review/foo//bar
+  ---
+  duration_ms: 3.895048
+  type: 'test'
+  ...
+# Subtest: Git rejects malformed ref refs/heads/review/foo/.hidden
+ok 79 - Git rejects malformed ref refs/heads/review/foo/.hidden
+  ---
+  duration_ms: 3.352373
+  type: 'test'
+  ...
+# Subtest: Git rejects malformed ref refs/heads/review/foo.lock/bar
+ok 80 - Git rejects malformed ref refs/heads/review/foo.lock/bar
+  ---
+  duration_ms: 1.869084
+  type: 'test'
+  ...
+# Subtest: Git rejects malformed ref refs/heads/review/a@{b
+ok 81 - Git rejects malformed ref refs/heads/review/a@{b
+  ---
+  duration_ms: 2.302947
+  type: 'test'
+  ...
+# Subtest: Git rejects malformed ref refs/heads/review/a\\b
+ok 82 - Git rejects malformed ref refs/heads/review/a\\b
+  ---
+  duration_ms: 2.062772
+  type: 'test'
+  ...
+# Subtest: reject unknown or inconsistent remote {}
+ok 83 - reject unknown or inconsistent remote {}
+  ---
+  duration_ms: 1.781498
+  type: 'test'
+  ...
+# Subtest: reject unknown or inconsistent remote {"remoteCommit":""}
+ok 84 - reject unknown or inconsistent remote {"remoteCommit":""}
+  ---
+  duration_ms: 2.293644
+  type: 'test'
+  ...
+# Subtest: reject unknown or inconsistent remote {"remoteCommit":"0000000000000000000000000000000000000000"}
+ok 85 - reject unknown or inconsistent remote {"remoteCommit":"0000000000000000000000000000000000000000"}
+  ---
+  duration_ms: 3.082732
+  type: 'test'
+  ...
+# Subtest: reject unknown or inconsistent remote {"remoteCommit":null}
+ok 86 - reject unknown or inconsistent remote {"remoteCommit":null}
+  ---
+  duration_ms: 2.107656
+  type: 'test'
+  ...
+# Subtest: reject unknown or inconsistent remote {"create":true}
+ok 87 - reject unknown or inconsistent remote {"create":true}
+  ---
+  duration_ms: 2.286332
+  type: 'test'
+  ...
+# Subtest: new review ref needs explicit creation and observed absence
+ok 88 - new review ref needs explicit creation and observed absence
+  ---
+  duration_ms: 1.85299
+  type: 'test'
+  ...
+# Subtest: zero release SHA fails closed
+ok 89 - zero release SHA fails closed
+  ---
+  duration_ms: 0.233796
+  type: 'test'
+  ...
+# Subtest: original enforced V2 test is preserved byte for byte
+ok 90 - original enforced V2 test is preserved byte for byte
+  ---
+  duration_ms: 5.014505
+  type: 'test'
+  ...
+# Subtest: portable website verification rejects a modified original logo
+ok 91 - portable website verification rejects a modified original logo
+  ---
+  duration_ms: 2080.046605
+  type: 'test'
+  ...
+# Subtest: archive verification cannot pass without an explicitly supplied original tree
+ok 92 - archive verification cannot pass without an explicitly supplied original tree
+  ---
+  duration_ms: 40.093794
+  type: 'test'
+  ...
+# Subtest: all real datasets load unchanged and retain 37 documented engine records
+ok 93 - all real datasets load unchanged and retain 37 documented engine records
+  ---
+  duration_ms: 69.264554
+  type: 'test'
+  ...
+# Subtest: failure of definitions is isolated, with an empty fallback rather than invented data
+ok 94 - failure of definitions is isolated, with an empty fallback rather than invented data
+  ---
+  duration_ms: 6.227351
+  type: 'test'
+  ...
+# Subtest: failure of swedish is isolated, with an empty fallback rather than invented data
+ok 95 - failure of swedish is isolated, with an empty fallback rather than invented data
+  ---
+  duration_ms: 33.702135
+  type: 'test'
+  ...
+# Subtest: failure of vehicles is isolated, with an empty fallback rather than invented data
+ok 96 - failure of vehicles is isolated, with an empty fallback rather than invented data
+  ---
+  duration_ms: 37.007152
+  type: 'test'
+  ...
+# Subtest: failure of enhanced is isolated, with an empty fallback rather than invented data
+ok 97 - failure of enhanced is isolated, with an empty fallback rather than invented data
+  ---
+  duration_ms: 27.291215
+  type: 'test'
+  ...
+# Subtest: failure of oem is isolated, with an empty fallback rather than invented data
+ok 98 - failure of oem is isolated, with an empty fallback rather than invented data
+  ---
+  duration_ms: 28.689798
+  type: 'test'
+  ...
+# Subtest: failure of sections is isolated, with an empty fallback rather than invented data
+ok 99 - failure of sections is isolated, with an empty fallback rather than invented data
+  ---
+  duration_ms: 32.878479
+  type: 'test'
+  ...
+# Subtest: failure of vehicle-years is isolated, with an empty fallback rather than invented data
+ok 100 - failure of vehicle-years is isolated, with an empty fallback rather than invented data
+  ---
+  duration_ms: 12.761914
+  type: 'test'
+  ...
+# Subtest: failure of ecu-reference is isolated, with an empty fallback rather than invented data
+ok 101 - failure of ecu-reference is isolated, with an empty fallback rather than invented data
+  ---
+  duration_ms: 31.608185
+  type: 'test'
+  ...
+# Subtest: failure of engine-variants is isolated, with an empty fallback rather than invented data
+ok 102 - failure of engine-variants is isolated, with an empty fallback rather than invented data
+  ---
+  duration_ms: 14.283198
+  type: 'test'
+  ...
+# Subtest: malformed engine records are rejected, never displayed as verified names
+ok 103 - malformed engine records are rejected, never displayed as verified names
+  ---
+  duration_ms: 10.865644
+  type: 'test'
+  ...
+# Subtest: retry only requests failed files and retains the exact valid catalogue objects
+ok 104 - retry only requests failed files and retains the exact valid catalogue objects
+  ---
+  duration_ms: 16.86654
+  type: 'test'
+  ...
+# Subtest: a failed refresh preserves verified previous engines and marks retained data explicitly
+ok 105 - a failed refresh preserves verified previous engines and marks retained data explicitly
+  ---
+  duration_ms: 18.975823
+  type: 'test'
+  ...
+# Subtest: empty server catalogues are errors, never accepted as real loaded data
+ok 106 - empty server catalogues are errors, never accepted as real loaded data
+  ---
+  duration_ms: 53.687388
+  type: 'test'
+  ...
+# Verified UI lock and index, V1 evidence for 386 files and 70 Git blobs.
+# Pre-import SHA-256 matches: 66 Differences: dist/interface.css, dist/portal.css, dist/workshop.css, README_AR.md
+# Subtest: requests time out and remain recoverable with a subsequent retry
+ok 107 - requests time out and remain recoverable with a subsequent retry
+  ---
+  duration_ms: 25.196082
+  type: 'test'
+  ...
+# Subtest: documented engines match exact model-year and remain partial, without engine codes
+ok 108 - documented engines match exact model-year and remain partial, without engine codes
+  ---
+  duration_ms: 0.689197
+  type: 'test'
+  ...
+# Subtest: VIN stays excluded from public assistant and search context; multiple codes parse
+ok 109 - VIN stays excluded from public assistant and search context; multiple codes parse
+  ---
+  duration_ms: 0.326863
+  type: 'test'
+  ...
+# Subtest: original PNG assets, logo and design tokens remain unchanged; production data is independently editable
+ok 110 - original PNG assets, logo and design tokens remain unchanged; production data is independently editable
+  ---
+  duration_ms: 101.960285
+  type: 'test'
+  ...
+# Subtest: website checkout, immutable imported blobs and original assets remain verified without external archives
+ok 111 - website checkout, immutable imported blobs and original assets remain verified without external archives
+  ---
+  duration_ms: 2572.672399
+  type: 'test'
+  ...
+1..111
+# tests 111
+# suites 0
+# pass 111
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3652.538574

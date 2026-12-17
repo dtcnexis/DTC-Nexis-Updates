@@ -1,0 +1,158 @@
+{
+  "reference": "DTC-NEXIS-INFRASTRUCTURE-MASTER-20261217",
+  "time_utc": "2026-12-17T09:26:02.949462+00:00",
+  "status": "IMPLEMENTED_LOCALLY_NOT_ACTIVATED",
+  "independent_approval": null,
+  "candidate": "dd74ff0dafb378f4b4728e52759d7fa4ad05a729",
+  "tree": "6b4fa5bcd96144b1736238a07a67466dfac6323f",
+  "previous_candidate": "3b0ede4a77481d93f8f9f1f789db1befd6678175",
+  "remote_web_head": "217939f5d0ee77f2b1036f277cbddf8cf7ecc507",
+  "changed_files": [
+    {
+      "path": ".github/workflows/cloud-review.yml",
+      "bytes": 1448,
+      "sha256": "98aa42c95799ec45cc5e18e42daec48cafd864443680a730579efbcb8a2602d2"
+    },
+    {
+      "path": ".github/workflows/ui-lock-server-gate.yml",
+      "bytes": 894,
+      "sha256": "c40e0da92e2abbadad21057813b4342b259c87e2bce56c90706bef7639780f45"
+    },
+    {
+      "path": ".nvmrc",
+      "bytes": 3,
+      "sha256": "f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56"
+    },
+    {
+      "path": "docs/development/OPERATING_MODEL.md",
+      "bytes": 13958,
+      "sha256": "7970c4d65658bcf19b66db10762339e439a8e87c9d167e98ba9a1a4a600a72a4"
+    },
+    {
+      "path": "github-protection/development-preflight.cjs",
+      "bytes": 1489,
+      "sha256": "d32d8e727d12c689aaa46e5359410f994cd4db742a9d98f0020a6730d64dc7f5"
+    },
+    {
+      "path": "github-protection/local-object-reader.cjs",
+      "bytes": 938,
+      "sha256": "557a1f1597e34bb3d9336472041d08b2f156bb5d62c5aa6fa7937ccb76328f89"
+    },
+    {
+      "path": "github-protection/object-scan.cjs",
+      "bytes": 3233,
+      "sha256": "d6af1c279cc767b51759407638001ab1cfe8dd747bd3c23fbcb4eeaef3c0f1b4"
+    },
+    {
+      "path": "github-protection/object-scan.test.cjs",
+      "bytes": 2649,
+      "sha256": "b744b8f689ea201e44f9a6a98933eae99b7b5a78e3e5cb794de9915e83c0e763"
+    },
+    {
+      "path": "github-protection/release-admission.cjs",
+      "bytes": 6894,
+      "sha256": "67f8a834584f0ba831abc96aa9c526794847e8133c4ab1d4fef5f0e213fae551"
+    },
+    {
+      "path": "github-protection/release-admission.test.cjs",
+      "bytes": 5084,
+      "sha256": "94f9f595029a8b5cd37ed23169619ff426c150bc45d0d251dd90b970d2cfacf5"
+    },
+    {
+      "path": "github-protection/server-gate.test.cjs",
+      "bytes": 1954,
+      "sha256": "37d2bc3dd1b3c058330a58ab162e4506926cf86b48b79d1f8b7ac1ce593a91d3"
+    },
+    {
+      "path": "github-protection/site-integrity.cjs",
+      "bytes": 3975,
+      "sha256": "7faf6b0b56225ebe67945ce311311bfe3a26e9c6ea76eecad1e209d2684d1353"
+    },
+    {
+      "path": "github-protection/test-fixture.cjs",
+      "bytes": 2475,
+      "sha256": "464673b3bc4b0a7c589306ab912251f974d204fd1fbabb4825d35b56bba93aec"
+    },
+    {
+      "path": "github-protection/verify-ui-run.cjs",
+      "bytes": 2235,
+      "sha256": "a7d5bffd8004c31a01986f68d61d005de2add1625c399308406ee51f32e8f483"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1115,
+      "sha256": "bd6e3f36f147ed4c13f9dacde4fe150b49d862ddaf4060e32c6c7d80ef918b0e"
+    },
+    {
+      "path": "qa/transition/deploy-contract.test.mjs",
+      "bytes": 2552,
+      "sha256": "73cae336e1d782b3b7e221cc2982efb4481d23af9a1d34b92baafa326e1bdeec"
+    },
+    {
+      "path": "qa/transition/lifecycle.mjs",
+      "bytes": 2885,
+      "sha256": "4e2ab4a2217bdcf4030a0655903fa844b80d4eeac68d8dc9364e46349765d37c"
+    },
+    {
+      "path": "qa/transition/lifecycle.test.mjs",
+      "bytes": 3119,
+      "sha256": "b31562531cec48491e0b175dbd51e064072f428cdb0a1cdfbb5c0c6e46129e0f"
+    },
+    {
+      "path": "scripts/db-deploy.mjs",
+      "bytes": 535,
+      "sha256": "ae473bf5d194e3f161337066c9083d59a1d20c6024dc8df63cc5923bf0be43ce"
+    }
+  ],
+  "actual_checks": {
+    "commit": "dd74ff0dafb378f4b4728e52759d7fa4ad05a729",
+    "remoteCommit": "217939f5d0ee77f2b1036f277cbddf8cf7ecc507",
+    "scan": {
+      "commit": "dd74ff0dafb378f4b4728e52759d7fa4ad05a729",
+      "remoteCommit": "217939f5d0ee77f2b1036f277cbddf8cf7ecc507",
+      "objectsScanned": 64,
+      "commitsScanned": 4,
+      "patternScanOnly": true,
+      "deploymentAuthorized": false
+    },
+    "integrity": {
+      "commit": "dd74ff0dafb378f4b4728e52759d7fa4ad05a729",
+      "protectedFiles": 112,
+      "archiveVerified": false,
+      "visualApproved": false
+    },
+    "remoteTags": {
+      "refs/heads/experimental/cloud-library": "217939f5d0ee77f2b1036f277cbddf8cf7ecc507",
+      "refs/tags/DTC-NEXIS-FEATURE-POLICY-V1": "1804a4fea3d3ffdc2a456226791329ada4fdf7f8",
+      "refs/tags/DTC-NEXIS-WEB-UI-LOCKED-V1": "c7bc817a521210a374d7341c74069a4ad69dc8d1",
+      "refs/tags/DTC-NEXIS-WEB-UI-LOCKED-V2": "9d60f68c1749dda0606fbc8d2b1473b945ff0092",
+      "refs/tags/DTC-NEXIS-WEB-UI-LOCKED-V3": "c75a058aae38e238588404a4819ef081c44d4818"
+    },
+    "checkedAt": "2026-12-17T09:24:19.473Z",
+    "node": "v22.24.0"
+  },
+  "tests": {
+    "node": "22.24.0",
+    "passed": 111,
+    "failed": 0,
+    "skipped": 0,
+    "log": "node22-tests.tap",
+    "log_sha256": "333e6148e4f5df4f8d1a8dedbe069af24cd7ab0dd8ae6472d3e59865d2fb4cca",
+    "api_tests_are_mocks": true
+  },
+  "preservation": {
+    "new_candidate_on_github": false,
+    "new_candidate_in_drive_bundle": false,
+    "original_bundle_head": "3b0ede4a77481d93f8f9f1f789db1befd6678175",
+    "new_backup_created": false
+  },
+  "github_actions_run": null,
+  "server_enforcement_activated": false,
+  "gitlab_changed": false,
+  "deployed": false,
+  "gitlab_permissions_source": "Owner statement; not independently read through this task connection",
+  "github_classic_protection_read": {
+    "status": 403,
+    "message": "Resource not accessible by integration"
+  }
+}
