@@ -1,3 +1,47 @@
+# Current architecture checkpoint — DTC NEXIS
+
+This section supersedes earlier unknown-platform and local-only-preservation notes.
+
+## Fixed platform ownership and source
+
+- Owner-designated: GitHub for development/code/data/status, GitHub Actions for tests, GitLab `https://gitlab.com/waves4it/dtc.git` for approved releases only, Google Drive for backup/archive. Live URL `https://dtc.waves4it.com/`.
+- Website candidate: **3b0ede4a77481d93f8f9f1f789db1befd6678175**, local `experimental/cloud-library`. Retains a349602 and 6c56fcc without redevelopment. Remote website remains 217939f; the new commits are not on GitHub because the existing pre-push gate has not been bypassed. Candidate source is now preserved off-machine in the verified Drive bundle below.
+- Implemented in Web: `.github/workflows/cloud-review.yml`, `playwright.cloud-review.config.mjs`, `qa/transition/lifecycle.mjs`, its rejection tests and `docs/development/OPERATING_MODEL.md`.
+- The new workflow is a read-only, non-deploying review workflow with branch/path filters, superseded-run cancellation, 15-minute timeout, two workers, no retries and 7-day report retention. It reuses existing tests. No GitHub Actions run has occurred yet: source has not been pushed. Local validation is not Actions evidence.
+- The lifecycle classifier rejects non-development destinations/refs, tags, deletes, non-fast-forward saves; release checks reject inactive/unanchored transitions, self/stale reviews, skipped/failed/untrusted/wrong-head checks, wrong renderer, absent owner approval and missing restore verification. It is a pure candidate validator, not a push command or approval service; inputs must eventually come from a trusted control-plane verifier, never candidate-supplied JSON.
+- **Formal transition remains INACTIVE pending the named technical partner's independent exact-candidate review.** Reviewer identity was requested; none supplied. Existing hooks, V1–V3 approvals, 112-file guard, protected baseline hashes and V4 review status remain untouched. No policy-root change, hook override, --no-verify, alternate API source push, production-data activation or PR #31 merge.
+
+## Verification and economy
+
+- 23/23 lifecycle rejection tests passed. Reused the prior 20/20 full functional results because card/runtime code did not change in this phase.
+- Clean checkout at `/workspace/scratch/cloud-resume-review`, installed from lockfile with npm ci, enabled existing hooks: check:cloud passed, portable suite 22/22 passed, lifecycle23/23 passed. New browser config discovered all 20 existing cases; executed the eight relevant AR/EN/SV/no-car bearing cases on desktop/touch phone: 8/8 passed. No snapshots were refreshed.
+- This was a fresh clone on the current cloud machine, not a second independently provisioned cloud environment. Approved Windows pixel checks and the real full save→Actions→review→GitLab cycle have NOT completed. Do not mark the architecture fixed or release-ready.
+- Local Git packs: Web ~189.02 MiB plus loose objects; Updates ~59.10 MiB plus loose objects. Web reports one 4 KiB worktree-metadata `refs` garbage entry; no cleanup/destructive Git maintenance was attempted. Existing history and 259 tracked image/archive files were not duplicated or rewritten.
+- Plan read returned null. Organization billing usage and repository runner-list APIs both returned **403 Resource not accessible by integration**. The account tier, remaining minutes/storage and runner availability are unverified. Do not infer free/paid limits, repeatedly retry these endpoints or buy services.
+- Live URL GET succeeded: HTTP200, 13004 bytes, SHA-256 `56f80bb3ae6ba1d6663ed9cf3841f004232166faa6555feb998512b3b6915333`. This proves availability only, not its release SHA or GitLab pipeline linkage. GitLab `ls-remote` failed because no HTTPS username/credential was available; no ref/pipeline/hosting change attempted. GitLab connector connection was suggested to obtain project/pipeline read access; it has not been confirmed connected.
+
+## Permanent recovery of unpublished work
+
+Exactly one new small incremental bundle, not another full backup:
+[Drive DTC-NEXIS-3b0ede4-review.bundle](https://drive.google.com/file/d/1V7_LDawH_o5wmCnRms_iHLv3FoBiGV1K/view)
+
+- Parent: existing private owner-controlled DTC-NEXIS-BACKUP folder. No duplicate found before upload. Initial automatic review rejected the upload because folder ownership was unestablished; full metadata then confirmed sole owner and not shared, and the same upload succeeded without changing destination or sharing.
+- Bytes **15568**; SHA-256 **be63ac2f30fcd59e3a9a56cf3c42aeb8398594b08df25445c8b1a001f1926586**. Both size and digest matched Drive metadata after upload.
+- Contains HEAD **3b0ede4a77481d93f8f9f1f789db1befd6678175** and requires base **217939f5d0ee77f2b1036f277cbddf8cf7ecc507**, already on GitHub. `git bundle verify` passed from the clean checkout. Full backups created earlier remain unchanged.
+- Recover in a new cloud checkout: clone Web from GitHub with full history/tags, download the Drive bundle and verify its SHA-256, run `git bundle verify /path/to/bundle`, then `git fetch /path/to/bundle HEAD` and `git switch -c review/recovered-lifecycle FETCH_HEAD`. Verify HEAD equals the full candidate SHA, enable `.githooks`, run npm ci and documented checks. Never substitute main or rebuild cards. An archive is not release authorization.
+
+## Exact remaining interventions
+
+1. Identify the independent technical partner/account to review the candidate policy transition before activation; existing protected hooks remain in force.
+2. Connect GitLab with access to waves4it/dtc to verify its publishing branch/pipeline and existing live mapping. No need to create hosting or a new platform.
+3. An organization administrator must provide/read GitHub billing usage and Actions runner availability; current integration lacks those read permissions. No permission increase was made.
+4. Provide the already approved Windows website renderer or independently approve a formal renderer migration that preserves old baselines. Do not label Linux functional checks as pixel acceptance.
+5. PR #31 and technical data still require their existing independent exact-head approvals; production channel remains unchanged.
+
+Central status is saved on the existing Updates review branch only. Deployment: **NOT PERFORMED**. Safe-save/protection transition: **PREPARED AND LOCALLY TESTED, NOT ACTIVATED**. Latest source is preserved in Drive for recovery even if this cloud session ends.
+
+---
+
 # Current execution status — DTC-NEXIS-MASTER-LIBRARY-20261217
 
 This section supersedes earlier next-step instructions; historical audit follows below.
