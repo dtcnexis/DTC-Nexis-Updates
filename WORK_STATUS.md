@@ -1,3 +1,18 @@
+# Current source-audit continuation — MASTER-LIBRARY-20261217
+
+Code checkpoint **b5861bdb868525350b0a6f5c7e749eb20a41e765**; technical-data checkpoint **426283c308ed48baf57de7a474951ab90b00325d**. Resumed from c36d7d7 / 030db5b without replaying prior work. Three tested batches added **68** manufacturer facts: V70 coolant (14), XC70 electrical protection (18), and V70/XC70 Start/Stop batteries (36). Total **208** unique scoped specifications; all original **140** are identical. The candidate retains **2055 records in 13 sections** and the 11 prior documents. Content hash: **1e5cb2358d9ffd010045795b91156c30a8b1194f9fee60150fb14deb7d63fd6f**.
+
+Start/Stop and steering position are explicit optional vehicle details. Neither equipment nor steering position is inferred from market. Each batch passed six desktop/phone AR/EN/SV browser scenarios. Previous specifications passed 6 scenarios and previous cards passed 20. Matching: 15 tests; actual records: 208; wrong/missing scope checks: 4092; publisher: 3; syntax: 32 modules; production data: 9 datasets; protection: 112 files; master archive: 9589 records / 53 files / 12 diagnostic notes. All prior technical values and protected files are unchanged.
+
+[Arabic report and per-card coverage](reviews/source-audit-batches-20261217/REVIEW_AR.md), [tests](reviews/source-audit-batches-20261217/tests.json), [remaining source requirements](reviews/source-audit-batches-20261217/pending-review.json), [13-section audit](reviews/source-audit-batches-20261217/section-audit.json). Batch checkpoints: code 785f4d8 / data 3085200, code d1a92b1 / data bbd8eed, then the heads above. Each incremental recovery was restored and checked. A complete local archive was also restored in fresh clones without prerequisites: exact commit/tree match, fsck, restored protection, ZIP CRC/member hashes and the 208/140/4092 specification audit all passed. See [recovery verification](reviews/source-audit-batches-20261217/recovery-verification.json).
+
+Remaining workshop wiring, timing, fastener procedures, sensor pinouts/test limits, service schedules and equipment-specific trailer/media wiring are not established by the accessible matching sources. Manufacturer workshop access required sign-in; accessory instructions returned a human-verification challenge; reviewed supplier bulletins did not prove exact kit/engine fitment. No access restriction was bypassed. LHD/manual support-battery dimensions and USB limits remain withheld until the missing equipment variants are established.
+
+Only sanitized reports/evidence may be delivered to the authorized review branch. Private recovery packages stay local. No Web push past the existing blocked gate, main merge, channel publication, deployment, subscription purchase, protected asset change or release approval. Approved Windows verification remains required. This is verified partial coverage, not library completion.
+
+
+---
+
 # Current continuation — MASTER-LIBRARY-20261217
 
 Code/test checkpoint **c36d7d76a827f3d7e4c3533ff6f72186cba537e6**; technical-data checkpoint **030db5bde075731fc0b66e76587297aa978eec0c**. Continued from 02a5a4c/38e949c without replay. Three further tested batches added **109** manufacturer facts: V70 engines 35, XC70 engines 49, XC70 coolant/gearbox/lighting 25. Total structured specifications **140**, previous documents **11**, channel records **2055** across **13** preserved sections. Candidate content hash **88b32b038cc6277362504302c112a48150d81baaeebc35046e0b9d3ef75e9a7f**.

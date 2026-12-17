@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: technical values require exact equipment and suppress conflicting duplicate identities
+ok 1 - technical values require exact equipment and suppress conflicting duplicate identities
+  ---
+  duration_ms: 3.163444
+  type: 'test'
+  ...
+# Subtest: manufacturer documents fail closed for absent/wrong scope, unsupported constraints and unsafe sources
+ok 2 - manufacturer documents fail closed for absent/wrong scope, unsupported constraints and unsafe sources
+  ---
+  duration_ms: 3.352038
+  type: 'test'
+  ...
+# Subtest: DTC research keeps fuel and gearbox context while excluding private fields
+ok 3 - DTC research keeps fuel and gearbox context while excluding private fields
+  ---
+  duration_ms: 1.369142
+  type: 'test'
+  ...
+# Subtest: a supplied engine code excludes records without a verified code
+ok 4 - a supplied engine code excludes records without a verified code
+  ---
+  duration_ms: 1.797767
+  type: 'test'
+  ...
+# Subtest: engine code matching ignores surrounding whitespace and case only
+ok 5 - engine code matching ignores surrounding whitespace and case only
+  ---
+  duration_ms: 0.394164
+  type: 'test'
+  ...
+# Subtest: fuel aliases match case-insensitively without selecting a missing translation
+ok 6 - fuel aliases match case-insensitively without selecting a missing translation
+  ---
+  duration_ms: 0.463398
+  type: 'test'
+  ...
+# Subtest: equal descriptions do not discard distinct sources
+ok 7 - equal descriptions do not discard distinct sources
+  ---
+  duration_ms: 0.363607
+  type: 'test'
+  ...
+# Subtest: invalid scopes never act as general records
+ok 8 - invalid scopes never act as general records
+  ---
+  duration_ms: 0.27889
+  type: 'test'
+  ...
+# Subtest: switching a component clears the previous operation and side
+ok 9 - switching a component clears the previous operation and side
+  ---
+  duration_ms: 0.824732
+  type: 'test'
+  ...
+# Subtest: part links omit VIN and do not infer missing vehicle identity
+ok 10 - part links omit VIN and do not infer missing vehicle identity
+  ---
+  duration_ms: 0.36523
+  type: 'test'
+  ...
+# Subtest: engine and gearbox references require their own code and identity
+ok 11 - engine and gearbox references require their own code and identity
+  ---
+  duration_ms: 2.514356
+  type: 'test'
+  ...
+# Subtest: no competing oil values, stale references after rollback or cross-scope values
+ok 12 - no competing oil values, stale references after rollback or cross-scope values
+  ---
+  duration_ms: 0.385731
+  type: 'test'
+  ...
+# Subtest: oil references need a usable HTTPS source and a non-empty source market
+ok 13 - oil references need a usable HTTPS source and a non-empty source market
+  ---
+  duration_ms: 0.795358
+  type: 'test'
+  ...
+# Subtest: engine, transmission and maintenance dialogs expose only their matching sourced fluids
+ok 14 - engine, transmission and maintenance dialogs expose only their matching sourced fluids
+  ---
+  duration_ms: 7.655609
+  type: 'test'
+  ...
+# Subtest: battery references require confirmed Start/Stop and explicit steering position, never inferred from market
+ok 15 - battery references require confirmed Start/Stop and explicit steering position, never inferred from market
+  ---
+  duration_ms: 1.136221
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 200.39831
