@@ -1,3 +1,27 @@
+# Technical review checkpoint — 17 December 2026
+
+Reference: **DTC-NEXIS-INFRASTRUCTURE-MASTER-20261217**. This section supersedes earlier instructions to activate the candidate merely after naming a reviewer.
+
+**Decision: NOT APPROVED FOR ACTIVATION. Transition remains proposed and inactive; no production authorization.** See the [technical review, evidence, activation requirements and rollback procedure](reviews/infrastructure-20261217/REVIEW_AR.md) and [exact candidate manifest](reviews/infrastructure-20261217/candidate-manifest.json). These are engineering findings, not an independent approval record.
+
+- Identity verified through GitHub: `jamilsy` (account ID 74399489), repository permission `admin`. Codex contributed to this candidate and cannot independently approve its own work or record a human approval. Independent reviewer and approval URL remain absent. The owner's review assignment does not waive independence.
+- Website candidate remains **3b0ede4a77481d93f8f9f1f789db1befd6678175**, tree `0d253fc8def11b56c9858167a2fd0c76b3321757`, retaining 6c56fcc and a349602. All 15 changed files were inspected and hashed. The website worktree is clean; no candidate code, hook, old approval, visual baseline, data or tag was changed in this review.
+- GitHub Web `experimental/cloud-library` still points to **217939f5d0ee77f2b1036f277cbddf8cf7ecc507**. This documentation save in Updates does **not** satisfy the required website code save. No website push was attempted through a bypass. No GitLab/main/website-data write, PR #31 merge or deployment.
+- Existing Drive bundle verified: **15568 bytes**, SHA-256 **be63ac2f30fcd59e3a9a56cf3c42aeb8398594b08df25445c8b1a001f1926586**, `git bundle verify` passed; prerequisite 217939f and HEAD 3b0ede4. [Existing recovery bundle](https://drive.google.com/file/d/1V7_LDawH_o5wmCnRms_iHLv3FoBiGV1K/view). No new bundle, old full archive restoration or card redevelopment.
+- Current `npm run check:cloud` passed. The 112 protected files have no delta from the candidate base. V1–V3 and their policy files remain unchanged; four pre-import byte differences are still reported, not hidden. Archive verification remains independent and mandatory for the existing release gate; missing originals are not certified as intact.
+- New targeted probes found **three invalid Git refs accepted by the proposed classifier**. Existing server gate targets **DTC-Nexis-Website**, not Web, and pins its historical V1 reference; therefore it is not an active Web enforcement mechanism. The new classifier has no trusted external evidence adapter, real ancestry/remote enforcement or secret scan. Review workflow path filters omit protected/operational files. See the report for exact paths and remediation requirements; none of these defects has been silently patched into the frozen candidate.
+- Current Web rulesets read returned **403**, with `Upgrade to GitHub Pro or make this repository public to enable this feature.` No plan or visibility change, and no inferred subscription. The earlier denied billing/runner reads were not repeated. Active remote protection has not been demonstrated.
+- GitHub Actions query for exact candidate SHA returned **total_count=0**. There is no Actions run link. Prior 22/22 website, 23/23 classifier and 8/8 related browser results are reused as prior local evidence, not rerun or relabeled as remote evidence. The earlier clean clone was on the same machine, not a separately provisioned cloud environment.
+- Approved Windows/Chrome 157.0.8103.52 visual comparison is unavailable. The report specifies the matching isolated Windows runner requirements and a nonactivated dual-renderer comparison procedure if an alternative becomes necessary; **no equivalence result or visual approval is claimed**.
+- GitLab reading remains unavailable; publishing branch, pipeline/webhook and live-site mapping are unverified. No repeat of the same failed credential probe. Release readiness remains separate from development preservation.
+- Operational addendum and rollback requirements are in the review report. Web `docs/development/OPERATING_MODEL.md` remains part of frozen 3b0ede4; changing it or candidate code requires a new exact-head review before activation. Do not treat its classifier descriptions as proof of server enforcement.
+
+Required interventions are collected once in the report: an actual independent technical reviewer; an authorized, supported private-repository enforcement mechanism; GitLab project read access and administrative Actions/usage/runner visibility; and the approved visual environment or independently evidenced/approved alternative. Never ask for passwords or tokens in chat. Do not continue by bypassing old hooks, accepting candidate-supplied approval JSON, buying services, or making the repository public.
+
+The system has **not** passed save → Actions → independent approval → isolated cloud resume → enforced release rejection. It is not fixed or release-ready. Existing code remains recoverable from the already verified bundle.
+
+---
+
 # Current architecture checkpoint — DTC NEXIS
 
 This section supersedes earlier unknown-platform and local-only-preservation notes.

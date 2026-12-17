@@ -1,0 +1,358 @@
+{
+  "reference": "DTC-NEXIS-INFRASTRUCTURE-MASTER-20261217",
+  "recorded_at_utc": "2026-12-17T08:44:26.536974+00:00",
+  "decision": "NOT_APPROVED_FOR_ACTIVATION",
+  "transition_status": "PROPOSED_NOT_ACTIVE",
+  "reviewer": {
+    "kind": "Codex engineering review by candidate contributor",
+    "independent": false,
+    "connected_github_login": "jamilsy",
+    "github_account_id": 74399489,
+    "observed_repository_permission": "admin",
+    "independent_reviewer": null,
+    "formal_approval_url": null
+  },
+  "scope": "Read and review exact candidate; document blockers; no policy activation, website push, deployment, account changes or new backup.",
+  "repository": "dtcnexis/DTC-Nexis-Web",
+  "branch": "experimental/cloud-library",
+  "base_and_observed_remote_head": "217939f5d0ee77f2b1036f277cbddf8cf7ecc507",
+  "candidate_head": "3b0ede4a77481d93f8f9f1f789db1befd6678175",
+  "candidate_tree": "0d253fc8def11b56c9858167a2fd0c76b3321757",
+  "retained_commits": [
+    "6c56fcc279aecbb7939ca4079f49f128d5f79061",
+    "a349602eb19dd5391e506b4b143740a5551a6ec4"
+  ],
+  "clean_worktree": true,
+  "changed_files": [
+    {
+      "path": ".github/workflows/cloud-review.yml",
+      "bytes": 1543,
+      "sha256": "2803bacb96b700032352501f02267230bf8af7196767f2ee85a675c7a5ce2eb9",
+      "git_blob": "ee70778829f4b2031317bd8abd7d9c70cb994113",
+      "changed_since_base": true
+    },
+    {
+      "path": "dist/system-card-ui.mjs",
+      "bytes": 3465,
+      "sha256": "dc9d70db3ad9733f8b9b9b2595116839f807a3873f64db2fed2cf013dc64c2cb",
+      "git_blob": "70915a3f2b601e7e1e0f9f69f53d492be43bd7c7",
+      "changed_since_base": true
+    },
+    {
+      "path": "dist/wheel-card.mjs",
+      "bytes": 8918,
+      "sha256": "40454f3220c53de45e25bbf104b740b84ba9b50878f7d80dfd454d2988928e47",
+      "git_blob": "5f42c903f72d51cb47a54d8e4defeb81b8f0ed4c",
+      "changed_since_base": true
+    },
+    {
+      "path": "docs/development/OPERATING_MODEL.md",
+      "bytes": 5251,
+      "sha256": "8d82e386ac21a42461cb67a7cfe9e850f88d5f4474c163aa07c37ebb21957878",
+      "git_blob": "20f7377e03250527e5de03fc568ed4a78e8d1eec",
+      "changed_since_base": true
+    },
+    {
+      "path": "evidence/phase1/closure.json",
+      "bytes": 37419,
+      "sha256": "e8452f083ef6b5564b87d1048a0e896cddcf069f6cbb84f55c49f7df717fb609",
+      "git_blob": "59728c25cc39eeb5be162d7358ebbc313024ceb4",
+      "changed_since_base": true
+    },
+    {
+      "path": "package.json",
+      "bytes": 1068,
+      "sha256": "4d8a0ce1e42cd2d92cc05b65a74387d5329fc5fa8306c3a5694c505d809843da",
+      "git_blob": "a9da50266931f8c286ae6e7a28f3edb306077ade",
+      "changed_since_base": true
+    },
+    {
+      "path": "playwright.cloud-review.config.mjs",
+      "bytes": 1005,
+      "sha256": "b12cab7b41fba003f517cbd62c127f6e55c1736c5db90b0ef04019a922c47226",
+      "git_blob": "d1540003652199b46da1b6dbd0d5ccde837ca2a0",
+      "changed_since_base": true
+    },
+    {
+      "path": "qa/WEBSITE_SCOPE.md",
+      "bytes": 2053,
+      "sha256": "d6031acb9eab72ccfeb5ca3937ae5c1a8ef23d6805b3582eeee94b47932fadfd",
+      "git_blob": "557875d187e73ab52d24d5bf3cc101db747750c9",
+      "changed_since_base": true
+    },
+    {
+      "path": "qa/bearing-card.spec.mjs",
+      "bytes": 6129,
+      "sha256": "a90555addda5bd84b495fb7808f0a0cd5f29989b362e598e44fdb18aa0c1b963",
+      "git_blob": "9459b3f5f16263c398132779f5cc58e970c648cc",
+      "changed_since_base": true
+    },
+    {
+      "path": "qa/check-legacy-originals.mjs",
+      "bytes": 411,
+      "sha256": "5784d3e35ae4ece8a1b57693f75bf29fa2065fa16dc7b7c6720231f644d8bb7b",
+      "git_blob": "e6ac4ef490c830f5677f1ceffeb7d84528172c14",
+      "changed_since_base": true
+    },
+    {
+      "path": "qa/closure-cards.cjs",
+      "bytes": 7704,
+      "sha256": "7000ef7d6ad460568c1212c5ce87962c7aa700c1da8f8074ef579baeba525dfe",
+      "git_blob": "ef44495dd798155629779876143cc375ff9f820e",
+      "changed_since_base": true
+    },
+    {
+      "path": "qa/transition/lifecycle.mjs",
+      "bytes": 2466,
+      "sha256": "82b9ef886eab5271a695775f0aa195753ef05103718178dcbfa5b1fd4c12cdff",
+      "git_blob": "ce2eb386b7eb4c8be3b48de7474776343b64aa67",
+      "changed_since_base": true
+    },
+    {
+      "path": "qa/transition/lifecycle.test.mjs",
+      "bytes": 2294,
+      "sha256": "62df9f75e83995b000e515d0507747c77cd4c8a3b842e10a66fcdd2d801242e9",
+      "git_blob": "8fbaaab1389c26d19472d192173e317176c35735",
+      "changed_since_base": true
+    },
+    {
+      "path": "qa/website-scope.test.mjs",
+      "bytes": 1121,
+      "sha256": "a33471b6da8972bce80e1df458b33f410b237d3575c538722c54bba4deb10de8",
+      "git_blob": "c251ccac3853010249fb551d326992ba8cdc7992",
+      "changed_since_base": true
+    },
+    {
+      "path": "qa/website-unit.test.mjs",
+      "bytes": 6089,
+      "sha256": "da2f3f648d81037a2fd9268576e2eb01adf4697837082a1d771f930461890e56",
+      "git_blob": "697606d8b44af4b68802316721223d8d7ffaa3d6",
+      "changed_since_base": true
+    }
+  ],
+  "related_files": [
+    {
+      "path": ".githooks/pre-push",
+      "bytes": 48,
+      "sha256": "bb8249245ec6dac39d9de00fb3838e727d1fac018a08a66e3ecbeef2646eff0f",
+      "git_blob": "3e44965cb37f85f8ba505f090e9d2140ebd3a920",
+      "changed_since_base": false
+    },
+    {
+      "path": ".githooks/pre-commit",
+      "bytes": 54,
+      "sha256": "8bf784127e5540da6c936c30a8e53d093c1c69ab98803253f314110db0559e21",
+      "git_blob": "a102a681e88abb474d6c873a047d06c60208ba38",
+      "changed_since_base": false
+    },
+    {
+      "path": "qa/unit.test.mjs",
+      "bytes": 6292,
+      "sha256": "0f47ea76ccaedeff53d0a9b3f51548f4f8360b246781246905dcc2435368e34a",
+      "git_blob": "b00716899b4f3c7251aa3368b456a8b775bbb316",
+      "changed_since_base": false
+    },
+    {
+      "path": "qa/ui-lock-core.mjs",
+      "bytes": 12383,
+      "sha256": "8c36fcec36c1173683ab5db56cfcd9535948af795613c41323122b833a4eb858",
+      "git_blob": "d2a2d5cda04e1c151c8ece9546c0f47c3f167ea1",
+      "changed_since_base": false
+    },
+    {
+      "path": "qa/headlight-transition-policy.json",
+      "bytes": 700,
+      "sha256": "427668727a16c3b860fd02183c0693d9d3eb3e3172b2c87ed5f885000690324a",
+      "git_blob": "302675dba1af73de07793b150e019064be440d43",
+      "changed_since_base": false
+    },
+    {
+      "path": "qa/pre-merge-check.mjs",
+      "bytes": 566,
+      "sha256": "a84c611a27325c800e26b4739a4ea6fec38e37d6d8d3c5f9f3356e529e44be9e",
+      "git_blob": "aea11f900c4f38b72f22051504bfcc83e6a5a920",
+      "changed_since_base": false
+    },
+    {
+      "path": "qa/cloud-integrity.mjs",
+      "bytes": 4333,
+      "sha256": "06653a487a1fa13a36a501dd590a204fe137b1926631c478cbd0ef59bee49b3b",
+      "git_blob": "4e570c54f5b2d2707e576180dba65b836d1a277a",
+      "changed_since_base": false
+    },
+    {
+      "path": "qa/cloud-integrity.test.mjs",
+      "bytes": 1176,
+      "sha256": "e0b4a9cf1d566872f52997e8b018a8edd7b2ae9b2c775bbc9da758671dd50ba0",
+      "git_blob": "f6062b67c760f79f2a34c3e18e21fae8daff8c83",
+      "changed_since_base": false
+    },
+    {
+      "path": "qa/CLOUD_INTEGRITY.md",
+      "bytes": 1347,
+      "sha256": "0a7af36eecdb66e36ed188e62d852ba9008d5ec3dfab3a62dd4c357025258681",
+      "git_blob": "ba3c7c94508a10f93bffeca446c6d1535b9d1a3c",
+      "changed_since_base": false
+    },
+    {
+      "path": "docs/design/locked-v1/lock.json",
+      "bytes": 20509,
+      "sha256": "6a1d48108025a3bfeae3239a63d1a02ca95dcf61377b2b046dc0f10884d4552b",
+      "git_blob": "d560d8a666700ad63f4ff985a4a449cb23241ab9",
+      "changed_since_base": false
+    },
+    {
+      "path": "docs/design/locked-v1/approval.json",
+      "bytes": 1133,
+      "sha256": "b6c7e142b136822a97da079490c65fae3a7fac54698249ecc257f7efd3950f5e",
+      "git_blob": "e6794f91008dda718d2041b6461760d736d8bd94",
+      "changed_since_base": false
+    },
+    {
+      "path": "docs/design/locked-v2/approval.json",
+      "bytes": 1428,
+      "sha256": "8809d7b8de96ca1eacc855e8b849c0e38b6d7ff5462d027ce359c8165a928233",
+      "git_blob": "8e21128ad64acb45cc60ddc56dad4b4ef9a44961",
+      "changed_since_base": false
+    },
+    {
+      "path": "docs/design/locked-v3/approval.json",
+      "bytes": 3235,
+      "sha256": "f60a169671e30d5a464c5935d6bbbceecf329d15713db988d224615c953a362b",
+      "git_blob": "ebdaf4adb06a5305b4cd75227fbac105575e3bce",
+      "changed_since_base": false
+    },
+    {
+      "path": ".github/workflows/ui-lock-server-gate.yml",
+      "bytes": 875,
+      "sha256": "8045340a98db5aba5e161f65728cbe81aaaa048b98c23970516a3444886f72a4",
+      "git_blob": "c9ffc55dcd9d61824756f3c4531e921f6b6852ea",
+      "changed_since_base": false
+    },
+    {
+      "path": ".github/workflows/ui-lock.yml",
+      "bytes": 688,
+      "sha256": "b36e30873e76b10097ee55f8d3ff5f02b073af23f52ba309e8ae792e822b5e40",
+      "git_blob": "2093d2bc0261a3b8a3221c3afd699d253e38feeb",
+      "changed_since_base": false
+    },
+    {
+      "path": "github-protection/verify-ui-run.cjs",
+      "bytes": 3627,
+      "sha256": "fb83b1749ed53067353abb8bf677ca59e8a2fc928ea3688e61f1f84c6da4a241",
+      "git_blob": "e7d2039062f6808ba8a2a264b7eef701ed273b03",
+      "changed_since_base": false
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 2235,
+      "sha256": "e3b36b0ddf1cbe603d720fd8f556037b5bcb5df0eba83b39a026cf4bfce4cc8b",
+      "git_blob": "76c2db19b0d28bfcf89d72a51ff282b07103a3a2",
+      "changed_since_base": false
+    },
+    {
+      "path": "server.mjs",
+      "bytes": 3072,
+      "sha256": "b708df617be62e71d1bdd659096683d0c91b761a065de07ba15e53054908c1f5",
+      "git_blob": "84b985a5283390bd7f5a18bac1b5fcab69dc93ff",
+      "changed_since_base": false
+    },
+    {
+      "path": "central-library.mjs",
+      "bytes": 5376,
+      "sha256": "86b5ce87016986471507508838221157c9e70088f96c359bbc5bac5efae219d5",
+      "git_blob": "53dcf26ee2acbcb6afb33e02b89995b86a5cc0fa",
+      "changed_since_base": false
+    }
+  ],
+  "protected_file_count": 112,
+  "protected_files_changed_from_base": [],
+  "tag_objects": {
+    "DTC-NEXIS-FEATURE-POLICY-V1": "1804a4fea3d3ffdc2a456226791329ada4fdf7f8",
+    "DTC-NEXIS-WEB-UI-LOCKED-V1": "c7bc817a521210a374d7341c74069a4ad69dc8d1",
+    "DTC-NEXIS-WEB-UI-LOCKED-V2": "9d60f68c1749dda0606fbc8d2b1473b945ff0092",
+    "DTC-NEXIS-WEB-UI-LOCKED-V3": "c75a058aae38e238588404a4819ef081c44d4818"
+  },
+  "bundle": {
+    "url": "https://drive.google.com/file/d/1V7_LDawH_o5wmCnRms_iHLv3FoBiGV1K/view",
+    "bytes": 15568,
+    "sha256": "be63ac2f30fcd59e3a9a56cf3c42aeb8398594b08df25445c8b1a001f1926586",
+    "git_bundle_verify": "passed",
+    "prerequisite": "217939f5d0ee77f2b1036f277cbddf8cf7ecc507",
+    "head": "3b0ede4a77481d93f8f9f1f789db1befd6678175",
+    "created_this_review": false
+  },
+  "new_checks": {
+    "check_cloud": {
+      "passed": true,
+      "git_blobs": 70,
+      "pre_import_sha256_matches": 66,
+      "historical_differences": [
+        "dist/interface.css",
+        "dist/portal.css",
+        "dist/workshop.css",
+        "README_AR.md"
+      ],
+      "full_archive_verified": false
+    },
+    "ref_probes": [
+      {
+        "ref": "refs/heads/review/foo//bar",
+        "classifier_accepted": true,
+        "git_check_ref_format_accepted": false
+      },
+      {
+        "ref": "refs/heads/review/foo/.hidden",
+        "classifier_accepted": true,
+        "git_check_ref_format_accepted": false
+      },
+      {
+        "ref": "refs/heads/review/foo.lock/bar",
+        "classifier_accepted": true,
+        "git_check_ref_format_accepted": false
+      }
+    ]
+  },
+  "github_actions": {
+    "query": "https://api.github.com/repos/dtcnexis/DTC-Nexis-Web/actions/runs?head_sha=3b0ede4a77481d93f8f9f1f789db1befd6678175&per_page=10",
+    "total_count": 0,
+    "run_url": null
+  },
+  "rulesets_read": {
+    "url": "https://api.github.com/repos/dtcnexis/DTC-Nexis-Web/rulesets",
+    "http_status": 403,
+    "message": "Upgrade to GitHub Pro or make this repository public to enable this feature.",
+    "plan_inferred": false,
+    "settings_changed": false
+  },
+  "previous_results_reused_not_rerun": {
+    "website_scope": {
+      "passed": 22,
+      "total": 22
+    },
+    "lifecycle_classifier": {
+      "passed": 23,
+      "total": 23
+    },
+    "cloud_bearing_browser": {
+      "passed": 8,
+      "total": 8
+    },
+    "prior_full_functional": {
+      "passed": 20,
+      "total": 20
+    }
+  },
+  "acceptance": {
+    "website_candidate_on_github": false,
+    "independent_review": false,
+    "trusted_enforcement_verified": false,
+    "approved_visual_result": false,
+    "fresh_independent_cloud_resume": false,
+    "gitlab_link_verified": false,
+    "release_ready": false,
+    "deployed": false
+  },
+  "status_source_at_start": "ee594432d6fb22829fcffcac85afadd0db8588e1",
+  "hash_note": "Raw-byte SHA-256 for review identification, not replacements for normalized legacy policy hashes or formal approvals."
+}
