@@ -1,0 +1,32 @@
+✔ all three exact component documents have 18 unique terminals and retain distinctions (2.60149ms)
+✔ unknown module, family-only number and absent vehicle never select a document (0.223176ms)
+✔ reject unsafe source, malformed pins and unproved fitment claims (1.001109ms)
+✔ conflicting duplicate part references are suppressed; identical duplicates do not multiply rows (0.424019ms)
+✔ technical values require exact equipment and suppress conflicting duplicate identities (2.254146ms)
+✔ manufacturer documents fail closed for absent/wrong scope, unsupported constraints and unsafe sources (1.661743ms)
+✔ DTC research keeps fuel and gearbox context while excluding private fields (0.908419ms)
+✔ a supplied engine code excludes records without a verified code (1.346669ms)
+✔ engine code matching ignores surrounding whitespace and case only (0.237548ms)
+✔ fuel aliases match case-insensitively without selecting a missing translation (0.348596ms)
+✔ equal descriptions do not discard distinct sources (0.215064ms)
+✔ invalid scopes never act as general records (0.23247ms)
+✔ switching a component clears the previous operation and side (0.606714ms)
+✔ part links omit VIN and do not infer missing vehicle identity (0.322776ms)
+✔ engine and gearbox references require their own code and identity (1.330265ms)
+✔ no competing oil values, stale references after rollback or cross-scope values (0.292851ms)
+✔ oil references need a usable HTTPS source and a non-empty source market (0.15254ms)
+✔ engine, transmission and maintenance dialogs expose only their matching sourced fluids (5.766288ms)
+✔ battery references require confirmed Start/Stop and explicit steering position, never inferred from market (0.702238ms)
+✔ exact NTC part retains sensor terminals and all manufacturer resistance points (1.837238ms)
+✔ pressure part numbers retain distinct range, sensitivity, offset and tolerance (0.520354ms)
+✔ no inferred part number or missing car context activates a component reference (0.215484ms)
+✔ malformed curves, duplicate terminals, unsafe sources and false fitment claims fail closed (1.121519ms)
+✔ identical duplicate references do not multiply output; conflicting data suppresses the part (0.606674ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 111.425131

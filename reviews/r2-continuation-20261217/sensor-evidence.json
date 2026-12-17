@@ -1,0 +1,312 @@
+{
+  "manufacturerReferences": [
+    {
+      "id": "bosch-sensor-0280130026",
+      "en": "Bosch NTC M12 · Confirm installed part 0280.130.026",
+      "ar": "Bosch NTC M12 · تحقق من رقم الحساس المركب 0280.130.026",
+      "sv": "Bosch NTC M12 · Bekräfta monterat artikelnummer 0280.130.026",
+      "source": "https://www.bosch-motorsport.com/media/catalog_content/downloads_catalog/pdf_catalog/data_sheet_70101387_temperature_sensor_ntc_m12.pdf",
+      "values": {
+        "componentReference": {
+          "manufacturer": "Bosch Motorsport",
+          "partNumber": "0280130026",
+          "partNumberPrinted": "0280.130.026",
+          "name": "Temperature Sensor NTC M12",
+          "kind": "ntc",
+          "applicability": "confirmed-installed-component-only",
+          "vehicleFitmentVerified": false,
+          "pins": [
+            {
+              "terminal": 1,
+              "function": "SIG+"
+            },
+            {
+              "terminal": 2,
+              "function": "SIG-"
+            }
+          ],
+          "specifications": [
+            {
+              "id": "nominal-resistance",
+              "label": "Nominal resistance",
+              "value": "2.5 kΩ ± 5 %",
+              "conditions": "At 20 °C; the ±5% resistance tolerance is specified only at this reference temperature.",
+              "page": 1
+            },
+            {
+              "id": "application-range",
+              "label": "Application temperature",
+              "value": "−40 to 130 °C",
+              "conditions": "Component application range, not a workshop heating instruction.",
+              "page": 1
+            },
+            {
+              "id": "accuracy-25",
+              "label": "Temperature accuracy",
+              "value": "± 1.4 °C",
+              "conditions": "At 25 °C.",
+              "page": 1
+            },
+            {
+              "id": "accuracy-100",
+              "label": "Temperature accuracy",
+              "value": "± 3.4 °C",
+              "conditions": "At 100 °C.",
+              "page": 1
+            }
+          ],
+          "resistanceCurve": [
+            {
+              "temperatureC": -40,
+              "resistanceOhm": 45313
+            },
+            {
+              "temperatureC": -30,
+              "resistanceOhm": 26114
+            },
+            {
+              "temperatureC": -20,
+              "resistanceOhm": 15462
+            },
+            {
+              "temperatureC": -10,
+              "resistanceOhm": 9397
+            },
+            {
+              "temperatureC": 0,
+              "resistanceOhm": 5896
+            },
+            {
+              "temperatureC": 10,
+              "resistanceOhm": 3792
+            },
+            {
+              "temperatureC": 20,
+              "resistanceOhm": 2500
+            },
+            {
+              "temperatureC": 30,
+              "resistanceOhm": 1707
+            },
+            {
+              "temperatureC": 40,
+              "resistanceOhm": 1175
+            },
+            {
+              "temperatureC": 50,
+              "resistanceOhm": 834
+            },
+            {
+              "temperatureC": 60,
+              "resistanceOhm": 596
+            },
+            {
+              "temperatureC": 70,
+              "resistanceOhm": 436
+            },
+            {
+              "temperatureC": 80,
+              "resistanceOhm": 323
+            },
+            {
+              "temperatureC": 90,
+              "resistanceOhm": 243
+            },
+            {
+              "temperatureC": 100,
+              "resistanceOhm": 187
+            },
+            {
+              "temperatureC": 110,
+              "resistanceOhm": 144
+            },
+            {
+              "temperatureC": 120,
+              "resistanceOhm": 113
+            },
+            {
+              "temperatureC": 130,
+              "resistanceOhm": 89
+            }
+          ],
+          "measurementContext": "Resistance-mode comparison is for the disconnected, unpowered sensor at a known stable temperature. Follow the vehicle isolation procedure. These are nominal component characteristics, not an ECU fault decision. Do not assign a supply-voltage test to this passive two-terminal element. The datasheet does not identify a vehicle harness, connector viewing direction or ECU pin."
+        }
+      }
+    },
+    {
+      "id": "bosch-sensor-0261230216",
+      "en": "Bosch PS-AA · Confirm installed part 0261.230.216",
+      "ar": "Bosch PS-AA · تحقق من رقم الحساس المركب 0261.230.216",
+      "sv": "Bosch PS-AA · Bekräfta monterat artikelnummer 0261.230.216",
+      "source": "https://www.bosch-motorsport.com/media/catalog_content/downloads_catalog/pdf_catalog/data_sheet_69416587_pressure_sensor_air_ps-aa.pdf",
+      "values": {
+        "componentReference": {
+          "manufacturer": "Bosch Motorsport",
+          "partNumber": "0261230216",
+          "partNumberPrinted": "0261.230.216",
+          "name": "Pressure Sensor Air PS-AA",
+          "kind": "pressure",
+          "applicability": "confirmed-installed-component-only",
+          "vehicleFitmentVerified": false,
+          "pins": [
+            {
+              "terminal": 1,
+              "function": "US — supply"
+            },
+            {
+              "terminal": 2,
+              "function": "Gnd — sensor ground"
+            },
+            {
+              "terminal": 3,
+              "function": "Sig — pressure output"
+            }
+          ],
+          "specifications": [
+            {
+              "id": "pressure-range",
+              "label": "Pressure range",
+              "value": "0.1–1.15 bar absolute",
+              "conditions": "Absolute pressure, not gauge pressure; match this exact part number.",
+              "page": 1
+            },
+            {
+              "id": "supply",
+              "label": "Supply US",
+              "value": "4.75–5.25 V",
+              "conditions": "Normal operating supply range. The datasheet maximum rating is not a test supply target.",
+              "page": 1
+            },
+            {
+              "id": "output",
+              "label": "Full-scale output UA",
+              "value": "0.4–4.65 V",
+              "conditions": "Specified at US = 5 V; output is ratiometric. This range spans the pressure range; it is not the expected value at every pressure.",
+              "page": 1
+            },
+            {
+              "id": "compensated-temperature",
+              "label": "Compensated temperature range",
+              "value": "10–85 °C",
+              "conditions": "Outside this range the manufacturer graph expands tolerance; no fixed pass/fail band is inferred.",
+              "page": 1
+            },
+            {
+              "id": "tolerance",
+              "label": "Full-scale pressure tolerance",
+              "value": "± 0.016 bar",
+              "conditions": "At US = 5 V, within the compensated temperature range.",
+              "page": 1
+            },
+            {
+              "id": "sensitivity",
+              "label": "Sensitivity",
+              "value": "4048 mV/bar",
+              "conditions": "Manufacturer variation table; nominal 5 V transfer characteristic.",
+              "page": 1
+            },
+            {
+              "id": "offset",
+              "label": "Offset",
+              "value": "−4.8 mV",
+              "conditions": "Manufacturer variation table; nominal 5 V transfer characteristic.",
+              "page": 1
+            }
+          ],
+          "measurementContext": "Use DC-voltage comparison only under the applicable vehicle test procedure at known stabilized absolute pressure and temperature, with the specified system supply. Use the documented sensor-ground reference, not an assumed chassis ground. A static multimeter reading cannot certify dynamic response. Do not inject a test voltage into an unidentified vehicle harness. No ECU pin or connector viewing direction is inferred."
+        }
+      }
+    },
+    {
+      "id": "bosch-sensor-0261230284",
+      "en": "Bosch PS-AA · Confirm installed part 0261.230.284",
+      "ar": "Bosch PS-AA · تحقق من رقم الحساس المركب 0261.230.284",
+      "sv": "Bosch PS-AA · Bekräfta monterat artikelnummer 0261.230.284",
+      "source": "https://www.bosch-motorsport.com/media/catalog_content/downloads_catalog/pdf_catalog/data_sheet_69416587_pressure_sensor_air_ps-aa.pdf",
+      "values": {
+        "componentReference": {
+          "manufacturer": "Bosch Motorsport",
+          "partNumber": "0261230284",
+          "partNumberPrinted": "0261.230.284",
+          "name": "Pressure Sensor Air PS-AA",
+          "kind": "pressure",
+          "applicability": "confirmed-installed-component-only",
+          "vehicleFitmentVerified": false,
+          "pins": [
+            {
+              "terminal": 1,
+              "function": "US — supply"
+            },
+            {
+              "terminal": 2,
+              "function": "Gnd — sensor ground"
+            },
+            {
+              "terminal": 3,
+              "function": "Sig — pressure output"
+            }
+          ],
+          "specifications": [
+            {
+              "id": "pressure-range",
+              "label": "Pressure range",
+              "value": "0.2–2.5 bar absolute",
+              "conditions": "Absolute pressure, not gauge pressure; match this exact part number.",
+              "page": 1
+            },
+            {
+              "id": "supply",
+              "label": "Supply US",
+              "value": "4.75–5.25 V",
+              "conditions": "Normal operating supply range. The datasheet maximum rating is not a test supply target.",
+              "page": 1
+            },
+            {
+              "id": "output",
+              "label": "Full-scale output UA",
+              "value": "0.4–4.65 V",
+              "conditions": "Specified at US = 5 V; output is ratiometric. This range spans the pressure range; it is not the expected value at every pressure.",
+              "page": 1
+            },
+            {
+              "id": "compensated-temperature",
+              "label": "Compensated temperature range",
+              "value": "10–85 °C",
+              "conditions": "Outside this range the manufacturer graph expands tolerance; no fixed pass/fail band is inferred.",
+              "page": 1
+            },
+            {
+              "id": "tolerance",
+              "label": "Full-scale pressure tolerance",
+              "value": "± 0.034 bar",
+              "conditions": "At US = 5 V, within the compensated temperature range.",
+              "page": 1
+            },
+            {
+              "id": "sensitivity",
+              "label": "Sensitivity",
+              "value": "1848 mV/bar",
+              "conditions": "Manufacturer variation table; nominal 5 V transfer characteristic.",
+              "page": 1
+            },
+            {
+              "id": "offset",
+              "label": "Offset",
+              "value": "30.4 mV",
+              "conditions": "Manufacturer variation table; nominal 5 V transfer characteristic.",
+              "page": 1
+            }
+          ],
+          "measurementContext": "Use DC-voltage comparison only under the applicable vehicle test procedure at known stabilized absolute pressure and temperature, with the specified system supply. Use the documented sensor-ground reference, not an assumed chassis ground. A static multimeter reading cannot certify dynamic response. Do not inject a test voltage into an unidentified vehicle harness. No ECU pin or connector viewing direction is inferred."
+        }
+      }
+    }
+  ],
+  "counts": {
+    "partNumbers": 3,
+    "terminalAssignments": 8,
+    "electricalCharacteristics": 18,
+    "resistanceTemperaturePoints": 18
+  },
+  "countedAsVehicleSpecifications": false
+}

@@ -1,3 +1,19 @@
+# MASTER-LIBRARY-20261217-R2 — continuation checkpoint
+
+Code **adb5487829aa6bc7351a2d3120010e284a0b1c8d**; technical data **17b736df017e6b2437e62e58555dac67f2ebedfe**. Continued from the newer saved263-fact state after verifying requested original208 points. Added **12** scoped manual/LHD support-battery facts, total **275**. All263 prior facts, original208, original model documents, trailer modules and section rows are unchanged.
+
+Added3 separate exact Bosch sensor component references:0280130026,0261230216,0261230284. These expose8 terminal assignments,18 electrical characteristics and18 nominal resistance/temperature points only after explicit installed-part confirmation and vehicle/engine/market context. They are not counted as vehicle-fitment-approved specifications. Candidate2061 records/13 nonempty sections, contentSHA256 `6845d7cf68fc3fcf592160a970ea6f0f2683b5ba775c18edefb67c48cbb745dd`.
+
+Six battery, six sensor, six language/39-ECU and six affected-library regression scenarios passed on desktop/phone AR/EN/SV. Matching24,scope5272,syntax34,data9,publisher3 and protection passed. Old unrelated20-card tests were not repeated. The original Windows release prerequisites remain unavailable; no Web push or gate bypass.
+
+Both batches have restored private incremental bundles. Full standalone archiveSHA256 `cb0e899520f75ffddea8a54a0211e57cc1b6dde5bb8ff1267ea96ed2d477b622`,264541970 bytes: CRC/member hashes, fresh-clone commit/tree/fsck, restored protection,275/263/5272 specification audit and5 sensor tests passed. Known credential-pattern scan covered1941 reachable Git blobs with no findings. Private Git history may retain author metadata and historical paths; recovery stays local.
+
+[Arabic report](reviews/r2-continuation-20261217/REVIEW_AR.md), [tests](reviews/r2-continuation-20261217/tests.json), [sources and sensor facts](reviews/r2-continuation-20261217/sensor-evidence.json), [pending review](reviews/r2-continuation-20261217/pending-review.json), [verified recovery](reviews/r2-continuation-20261217/full-recovery.json).
+
+Workshop vehicle wiring, ECU/sensor applicability, timing/fastener procedures, whole-vehicle service schedules and media/harness references remain incomplete. Official media PDF host returned403; no bypass. No main merge, live-site deployment, new update channel, hosting change or purchases. Only sanitized reports/evidence may be delivered to the authorized review branch.
+
+---
+
 # MASTER-LIBRARY-20261217-R2 — verified recovery checkpoint
 
 Code **5f624a2fc5e6506cdd7201e1f3be05b2ea0fcb4f**; technical data **dc2b00c3ca130916de1aca02246f2a597bffd09e**. Added **55** vehicle specifications, total **263**, preserving all **208** prior specifications and original model/documents. Separately added three exact installed-module references, covering54 terminal positions without asserting vehicle fitment. All13 candidate sections remain nonempty;2058 records, no channel publication.
