@@ -1,3 +1,18 @@
+# Current continuation — MASTER-LIBRARY-20261217
+
+Code/test checkpoint **c36d7d76a827f3d7e4c3533ff6f72186cba537e6**; technical-data checkpoint **030db5bde075731fc0b66e76587297aa978eec0c**. Continued from 02a5a4c/38e949c without replay. Three further tested batches added **109** manufacturer facts: V70 engines 35, XC70 engines 49, XC70 coolant/gearbox/lighting 25. Total structured specifications **140**, previous documents **11**, channel records **2055** across **13** preserved sections. Candidate content hash **88b32b038cc6277362504302c112a48150d81baaeebc35046e0b9d3ef75e9a7f**.
+
+All three batches passed six desktop/phone AR/EN/SV browser scenarios each. Earlier V70 equipment scenarios 6/6 and previous-card regressions 20/20 passed. Matching14, actual records140/negative scope2076, publisher3, syntax32/data9/lock112 and master integrity9589/53/12 passed. Earlier technical values and protected files are unchanged. Runtime renderer is unchanged; the existing renderer displays the additive data. Initial service-test issues were corrected by reselecting cleared market context and opening the lighting subsection before visibility assertions.
+
+[Current review](reviews/continuation-batches-20261217/REVIEW_AR.md), [tests](reviews/continuation-batches-20261217/tests.json), [13-section audit](reviews/continuation-batches-20261217/section-audit.json), [pending technical sources](reviews/continuation-batches-20261217/pending-review.json). Intermediate data checkpoints: 6a5fc82 and 617990a. Every new incremental stage was restored with exact Git commit/tree matching. A separate complete-history local archive was also restored in fresh clones without prerequisites; Git fsck, restored code protection, ZIP CRC and member hashes passed. The previous archive hash is unchanged. See [recovery verification](reviews/continuation-batches-20261217/recovery-verification.json).
+
+**Backup:** the owner explicitly authorized the previous archive destination, and folder metadata confirmed no sharing and one owner. Privacy preflight blocked the unchanged archive because it contains personal Git identities/paths and API-key assignments in a saved public source page. No upload was attempted in this continuation; the exact archive remains local. This supersedes older authorization-pending notes. No remote integrity or restoration claim.
+
+Only sanitized reports/evidence may be delivered to review/technical-library-20261216. Code and technical data remain local; no Web push past the existing blocked gate, main merge, channel publication, deployment or protection change. Windows release prerequisites and independent technical review remain outstanding. Workshop timing, pinouts, torque procedures, exact trailer/media wiring and service schedules remain queued. This is measured partial coverage, not library completion.
+
+
+---
+
 # Three specification batches — MASTER-LIBRARY-20261217
 
 **Recovery status:** all five incremental bundles verified and were restored in separate same-machine checkouts; final code/data heads and trees matched and git fsck passed. An initial data fsck overlapped Git pack maintenance and reported temporary index errors; the subsequent completed check passed without modifying the bundles. The current backup archive is local only. Automatic approval review rejected the attempted private-archive upload to cloud storage because this exact sensitive payload/destination lacked sufficiently explicit authorization. No remote backup success is claimed; specific owner approval is pending. Sanitized report/evidence delivery to the authorized GitHub review branch succeeded and was read back.
