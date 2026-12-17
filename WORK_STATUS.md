@@ -1,3 +1,32 @@
+# Current execution status — DTC-NEXIS-MASTER-LIBRARY-20261217
+
+This section supersedes earlier next-step instructions; historical audit follows below.
+
+## Verified source and progress
+
+- Web local head: **a349602eb19dd5391e506b4b143740a5551a6ec4** on `experimental/cloud-library`, based on retained `6c56fcc279aecbb7939ca4079f49f128d5f79061`. Worktree `/workspace/DTC-Nexis-Web`. Local commits are not on GitHub: the remote remains `217939f5d0ee77f2b1036f277cbddf8cf7ecc507`. No missing local changes were found and no December archives were reapplied.
+- Added vehicle/position-scoped spare-part search to the standalone bearing card using the existing thansen.se search helper. Keeps Google/YouTube/PDF, four positions, all three languages, original nested guides and no-VIN behavior. Missing vehicle identity produces no part search. No guessed OE number or compatibility claim.
+- Final full functional run: **20/20 passed**, desktop 1672x941 and touch phone 390x844, including AR/EN/SV, no-car, reload, edit/clear, wheel/door/cover and supplier-reference tests. Linux Chromium functional evidence only; result `/workspace/bearing-functional-results.json`. This supersedes the earlier interrupted partial test run.
+- Added `test:website-scope`: **22/22 passed**. Website runtime has no references to the original archive paths. Historical inventory consists of 70 Web_Trial files and 316 RC/archive files. The portable suite fixes Windows path parsing in the copied website asset test, retains the other website unit behavior, and verifies current/index UI protection plus immutable Git source evidence. Four historical byte differences remain reported honestly. Added `test:archive -- ORIGINALS_ROOT`: separate real-byte validation of all 386 historical originals; missing originals remain an error.
+- **The website/archive split is a tested proposal, not activated in the enforced gate.** V2 pins `qa/unit.test.mjs`; V3 pins `qa/ui-lock-core.mjs` and `qa/headlight-transition-policy.json`. An attempted narrow migration was rejected by the existing hashes. Those three files were restored byte-for-byte; no V1–V3 approvals, tags, hooks, gate commands, workflows, protected assets or V4 proposals were changed. See Web `qa/WEBSITE_SCOPE.md`. Adopting the split requires a separately reviewed/anchored protection-policy transition; do not delete checks, edit old approval hashes, or treat a green auxiliary suite as permission to push.
+- Build32, staged `check:cloud`, and the existing pre-commit guard passed. No repeat push was attempted after the known unchanged gate blocker. Website code remains local. The approved visual tests explicitly require win32/Chrome157.0.8103.52; they test the website, not the retired Windows product. No approved pixel comparison or deployment has been completed.
+
+## Data and PR #31
+
+- Read-back: PR #31 remains open/unmerged at `17c735254440c95532995b2b40275f548669c6b1`, mergeable=true, **zero submitted reviews**. Its 1969-record content is byte-identical in the review branch. Publisher `ci/authorize_website.py` requires an independent write-authorized approval at the exact head; current owner publication authorization does not supply that missing GitHub review. No self-approval or merge was performed.
+- Published data remains `97235fc6134a6bce14b978927b5c12b1f45f7771`: all 13 channel sections empty. Existing review snapshot already fills all 13 with 2055 records: DTC1969, engines44, models13, years12, makes3, can-bus2, fuel-types2, fuses-relays2, obd2=2, sensors-multimeter2, transmissions2, trailer-7-pin1, trailer-13-pin1. No need to regenerate or duplicate this content. Nonempty is not equivalent to independent technical approval.
+- 3 publisher tests passed; master integrity passed with 9589 records/53 files/12 diagnostic notes. Existing ECU39 and DTC2141 website data remain unchanged. Candidate content SHA-256 stays `4aa163d01a5ba7917320d1ce3971d96587923beaa1182eeef978a4bfd790e9f7`.
+- Remaining technical gaps: independent source/translation review, vehicle-specific torque/timing/pinouts and Opel workshop evidence. No values were invented to fill a checklist. These records must remain review-only until their source and approvals are sufficient.
+
+## Deployment and prerequisites
+
+- GitHub metadata: Web and Website both have `has_pages=false`, no homepage URL. The older Website repository description says experimental/no deployment. Web has validation workflows, not an identified website publisher. Central data publication is confirmed in Updates main -> website-data, consumed by `central-library.mjs`; this does not establish the website hosting target.
+- Requested the actual live URL and publishing repository/branch from the owner, plus access to the already approved Windows website renderer and an independent reviewer for #31. No answers received yet. No platform, hosting, permissions, GitLab, main or website-data changes were made.
+- The user now authorizes a restorable backup before a gated publication; the prior no-new-backups instruction is superseded. Development/data Git bundles are being verified under `/workspace/backups/DTC-NEXIS-MASTER-LIBRARY-20261217`; the final manifest records hashes and restore checks. They are **not a backup of an unidentified live host**. Live-site backup and live behavior verification remain blocked until the target is established.
+- Next action: resolve the concrete protection-policy transition, approved website renderer, independent data review and deployment target. Continue from the local Web head above, not from main or an old archive. Publication status: **NOT DEPLOYED; NOT RELEASE-READY**.
+
+---
+
 # DTC NEXIS — cloud continuation
 
 Reference: DTC-NEXIS-MASTER-LIBRARY-20261216. Session: 2026-12-17.
