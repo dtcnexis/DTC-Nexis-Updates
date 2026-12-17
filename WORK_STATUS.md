@@ -1,3 +1,17 @@
+# MASTER-LIBRARY-20261217-R2 — verified recovery checkpoint
+
+Code **5f624a2fc5e6506cdd7201e1f3be05b2ea0fcb4f**; technical data **dc2b00c3ca130916de1aca02246f2a597bffd09e**. Added **55** vehicle specifications, total **263**, preserving all **208** prior specifications and original model/documents. Separately added three exact installed-module references, covering54 terminal positions without asserting vehicle fitment. All13 candidate sections remain nonempty;2058 records, no channel publication.
+
+Six module, six maintenance (all13 engine variants), six final language/39-ECU scenarios and20 existing-card regressions passed on desktop/phone AR/EN/SV. Matching19, scope4696, syntax33, data9, publisher3 and protected-file checks passed. The approved Windows release prerequisites remain unavailable; no gate bypass or Web push.
+
+Both batches have private incremental recovery. Full standalone archive SHA-256 `d39f6564417148623899f24f99ae09febdc55fc966650b023f400cb7149c6fab`,264279422 bytes: CRC,46 member hashes, fresh-clone commit/tree/fsck, restored protection and263/208/4696 data audit passed. Known credential-pattern scan covered1908 reachable Git blobs with zero findings. Historical author metadata/private paths may remain in private history; archive stays local and is not approved as a sanitized cloud upload.
+
+[Arabic completion and remaining-gap report](reviews/master-library-r2-20261217/REVIEW_AR.md), [tests](reviews/master-library-r2-20261217/tests.json), [sources and new facts](reviews/master-library-r2-20261217/maintenance-evidence.json), [pending review](reviews/master-library-r2-20261217/pending-review.json), [recovery verification](reviews/master-library-r2-20261217/full-recovery.json).
+
+Only sanitized report/evidence delivery to the previously authorized review branch is permitted. No main merge, live site deployment, new update channel, hosting change, purchase or security bypass. Remaining workshop wiring, sensor test limits, timing/fastener procedures and media/harness applicability require exact accessible manufacturer documentation. This is tested partial coverage, not library completion.
+
+---
+
 # Current source-audit continuation — MASTER-LIBRARY-20261217
 
 Code checkpoint **b5861bdb868525350b0a6f5c7e749eb20a41e765**; technical-data checkpoint **426283c308ed48baf57de7a474951ab90b00325d**. Resumed from c36d7d7 / 030db5b without replaying prior work. Three tested batches added **68** manufacturer facts: V70 coolant (14), XC70 electrical protection (18), and V70/XC70 Start/Stop batteries (36). Total **208** unique scoped specifications; all original **140** are identical. The candidate retains **2055 records in 13 sections** and the 11 prior documents. Content hash: **1e5cb2358d9ffd010045795b91156c30a8b1194f9fee60150fb14deb7d63fd6f**.

@@ -1,0 +1,27 @@
+✔ all three exact component documents have 18 unique terminals and retain distinctions (2.970714ms)
+✔ unknown module, family-only number and absent vehicle never select a document (0.248904ms)
+✔ reject unsafe source, malformed pins and unproved fitment claims (1.005143ms)
+✔ conflicting duplicate part references are suppressed; identical duplicates do not multiply rows (0.423989ms)
+✔ technical values require exact equipment and suppress conflicting duplicate identities (6.197745ms)
+✔ manufacturer documents fail closed for absent/wrong scope, unsupported constraints and unsafe sources (10.402838ms)
+✔ DTC research keeps fuel and gearbox context while excluding private fields (3.656707ms)
+✔ a supplied engine code excludes records without a verified code (1.405056ms)
+✔ engine code matching ignores surrounding whitespace and case only (0.30519ms)
+✔ fuel aliases match case-insensitively without selecting a missing translation (0.393953ms)
+✔ equal descriptions do not discard distinct sources (0.531921ms)
+✔ invalid scopes never act as general records (0.257848ms)
+✔ switching a component clears the previous operation and side (0.836029ms)
+✔ part links omit VIN and do not infer missing vehicle identity (0.272601ms)
+✔ engine and gearbox references require their own code and identity (1.345287ms)
+✔ no competing oil values, stale references after rollback or cross-scope values (0.297928ms)
+✔ oil references need a usable HTTPS source and a non-empty source market (0.167662ms)
+✔ engine, transmission and maintenance dialogs expose only their matching sourced fluids (3.111866ms)
+✔ battery references require confirmed Start/Stop and explicit steering position, never inferred from market (0.372972ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 139.30209

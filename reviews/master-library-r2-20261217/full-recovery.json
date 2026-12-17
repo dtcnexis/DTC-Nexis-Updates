@@ -1,0 +1,48 @@
+{
+  "archive": "r2-full-recovery.zip",
+  "bytes": 264279422,
+  "sha256": "d39f6564417148623899f24f99ae09febdc55fc966650b023f400cb7149c6fab",
+  "crcPassed": true,
+  "memberHashesPassed": 46,
+  "repositories": {
+    "web": {
+      "commit": "5f624a2fc5e6506cdd7201e1f3be05b2ea0fcb4f",
+      "tree": "0df7fe775ab9df0127627f5f606ad53b07dbf6f8",
+      "bundle": "web.bundle",
+      "sha256": "6a3286136252cae8d9a350638c5474c8c77f62c555d9f3e473a3cceadb9f41c4",
+      "restoredFromArchiveWithoutPrerequisites": true,
+      "restoredTreeMatches": true,
+      "fsckPassed": true
+    },
+    "data": {
+      "commit": "dc2b00c3ca130916de1aca02246f2a597bffd09e",
+      "tree": "4f5071faee374f361560273c80e920a18b977ef2",
+      "bundle": "data.bundle",
+      "sha256": "8d73333f98801fce524229c51634a4c72c7b9e79e4aaca609b76e5dfa3abab0c",
+      "restoredFromArchiveWithoutPrerequisites": true,
+      "restoredTreeMatches": true,
+      "fsckPassed": true
+    }
+  },
+  "credentialPatternsScanned": [
+    "private-key",
+    "github-token",
+    "aws-access-key",
+    "google-api-key",
+    "slack-token"
+  ],
+  "reachableBlobsScanned": 1908,
+  "credentialPatternFindings": 0,
+  "privateLocalOnly": true,
+  "restoredProtectionPassed": true,
+  "restoredSpecificationAudit": {
+    "specifications": 263,
+    "preservedBaselineSpecifications": 208,
+    "uniqueIDs": 263,
+    "uniqueScopedFacts": 263,
+    "negativeScopeChecks": 4696,
+    "allRecordsReachable": true,
+    "allScopeConstraintsEnforced": true
+  },
+  "standaloneRestorePassed": true
+}
