@@ -39,6 +39,7 @@ jobs:
           "$AUTH_PYTHON" -m venv "$venv"
           "$venv/bin/python" -m pip install --only-binary=:all: --require-hashes -r ci/website-owner-tests.txt
           "$venv/bin/python" -m unittest discover -s ci -p test_authorize_website.py
+          "$venv/bin/python" -m unittest discover -s ci -p test_website_owner_control.py
       - name: Compare the proposed release with the published inventory
         shell: bash
         run: |
