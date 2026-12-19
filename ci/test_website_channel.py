@@ -43,7 +43,7 @@ class ChannelTest(unittest.TestCase):
                        merged_by=self.user, merge_commit_sha=self.revision, draft=False, auto_merge=None,
                        user=self.user, base=dict(ref="main", sha=self.base, repo=repo),
                        head=dict(ref="test", sha=self.head, repo=repo), updated_at="now", changed_files=1)
-        self.check = dict(run=1, job=2, attempt=1, completed=self.time(-60))
+        self.check = dict(association=f"P6 PR 31 {self.base} {self.head}", run=1, job=2, attempt=1, completed=self.time(-60))
         self.start(patch.dict(os.environ, dict(GITHUB_ACTIONS="true", GITHUB_RUN_ID="12",
             GITHUB_SHA=self.revision, GITHUB_REPOSITORY=owner.REPO, GITHUB_REPOSITORY_ID=str(owner.REPO_ID),
             GITHUB_ACTOR=owner.OWNER, GITHUB_ACTOR_ID=str(owner.OWNER_ID), GITHUB_TRIGGERING_ACTOR=owner.OWNER,
@@ -77,6 +77,7 @@ class ChannelTest(unittest.TestCase):
         self.git("push", "--quiet", "origin", "HEAD:refs/heads/website-data")
 
     def seed(self):
+        self.check["association"] = f"P6 PR 31 {self.base} {self.head}"
         self.current.write_bytes(envelope(self.before))
         self.git("add", "current.json")
         self.git("commit", "-qm", "test snapshot")

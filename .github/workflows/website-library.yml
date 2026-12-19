@@ -28,7 +28,8 @@ jobs:
           persist-credentials: false
       - run: node ci/verify_master_data.cjs
       - run: python -m unittest discover -s ci -p test_website_library.py
-      - name: Exercise policy decisions and isolated channel recovery
+      # Keep the association on the existing verify job even after GitHub unlinks a merged PR.
+      - name: ${{ github.event_name == 'pull_request' && format('P6 PR {0} {1} {2}', github.event.pull_request.number, github.event.pull_request.base.sha, github.event.pull_request.head.sha) || 'Exercise policy decisions and isolated channel recovery' }}
         run: |
           python -m unittest discover -s ci -p test_github_owner_preview.py -v
           python -m unittest discover -s ci -p test_website_channel.py -v

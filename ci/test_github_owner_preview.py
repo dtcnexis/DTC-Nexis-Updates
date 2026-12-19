@@ -24,7 +24,7 @@ class OwnerPreviewTests(unittest.TestCase):
         self.current = dict(format=1, revision=self.head, publishedAt="t", changedFiles=[self.file],
                             files={self.file: "e"*64}, sections={"dtc": {"P0001": {"en": "Example"}}})
         self.previous = dict(revision=self.base, files={}, sections={"dtc": {}})
-        self.check = dict(run=1, attempt=1, job=2, completed="2026-12-19T10:00:00Z")
+        self.check = dict(association=f"P6 PR 31 {self.base} {self.head}", run=1, attempt=1, job=2, completed="2026-12-19T10:00:00Z")
         self.now = policy.timestamp("2026-12-19T10:02:00Z")
 
         def git(command, *args):
@@ -143,12 +143,14 @@ class OwnerPreviewTests(unittest.TestCase):
         self.assertNotEqual(policy.content(other), policy.content(self.current))
 
     def test_skipped_publish_is_normal_only_successful_verify_counts(self):
-        run = dict(repository=dict(id=policy.REPO_ID), workflow_id=policy.WORKFLOW_ID,
+        run = dict(repository=dict(id=policy.REPO_ID), head_repository=dict(id=policy.REPO_ID),
+                   workflow_id=policy.WORKFLOW_ID,
                    id=1, run_attempt=1, status="completed", conclusion="success",
                    path=policy.WORKFLOW, event="pull_request", head_sha=self.head,
                    head_branch=self.pr["head"]["ref"], pull_requests=[self.pr],
                    updated_at=self.check["completed"])
-        job = dict(id=2, run_id=1, run_attempt=1, head_sha=self.head, name="verify",
+        step = dict(name=self.check["association"], status="completed", conclusion="success")
+        job = dict(id=2, run_id=1, run_attempt=1, head_sha=self.head, name="verify", steps=[step],
                    status="completed", conclusion="success")
         def verify(r, j):
             responses = [dict(workflow_runs=[r], total_count=1),
@@ -162,6 +164,73 @@ class OwnerPreviewTests(unittest.TestCase):
                 verify(run, altered)
         with self.assertRaises(ValueError):
             verify(dict(run, conclusion="failure"), job)
+
+    def retained(self, *, pr=None, links=None, steps=None, run_overrides=None):
+        pr = self.merged() if pr is None else pr
+        repo = {"id": policy.REPO_ID}
+        run = dict(repository=repo, head_repository=repo, workflow_id=policy.WORKFLOW_ID,
+                   id=1, run_attempt=1, status="completed", conclusion="success",
+                   path=policy.WORKFLOW, event="pull_request", head_sha=self.head,
+                   head_branch=self.pr["head"]["ref"], pull_requests=[] if links is None else links,
+                   updated_at=self.check["completed"])
+        run.update(run_overrides or {})
+        step = dict(name=self.check["association"], status="completed", conclusion="success")
+        job = dict(id=2, run_id=1, run_attempt=1, head_sha=self.head, name="verify",
+                   steps=[step] if steps is None else steps, status="completed", conclusion="success")
+        replies = [dict(total_count=1, workflow_runs=[run]), dict(total_count=1, jobs=[job])]
+        with patch.object(policy, "get", side_effect=replies):
+            return policy.verify_run(pr)
+
+    def test_p6_missing_link_after_merge_keeps_same_digest(self):
+        before = self.retained(pr=self.pr, links=[self.pr])
+        self.assertEqual(self.check, before)
+        with patch.object(policy, "git", return_value=(self.base+" "+self.head).encode()):
+            after = self.retained()
+        self.assertEqual(before, after)
+        facts = self.bind(pr=self.merged(), main="f"*40, check=after)
+        self.assertEqual(self.decide(pr=self.merged(), facts=facts)["status"], "matched-merge-preview")
+
+    def test_p6_open_needs_link_and_legacy_never_approves(self):
+        with self.assertRaises(ValueError):
+            self.retained(pr=self.pr)
+        old = self.retained(pr=self.pr, links=[self.pr], steps=[])
+        legacy = self.bind(check=old)
+        self.assertIsNone(old["association"])
+        with self.assertRaises(ValueError):
+            self.decide(facts=legacy, comments=[dict(self.comment, body="/dtc-publish "+sha(encode(legacy)))])
+        for links in ([], [self.pr]):
+            with self.assertRaises(ValueError):
+                self.retained(links=links, steps=[])
+
+    def test_p6_wrong_or_ambiguous_link_never_falls_back(self):
+        for links in ([dict(self.pr, number=30)], [self.pr, self.pr],
+                      [dict(self.pr, base={"sha": "9"*40})], [dict(self.pr, head={"sha": "3"*40})]):
+            with self.assertRaisesRegex(ValueError, "association"):
+                self.retained(links=links)
+
+    def test_p6_reject_nonmatching_evidence_even_with_link(self):
+        marker = self.check["association"]
+        step = dict(name=marker, status="completed", conclusion="success")
+        for steps in ([step, step], [dict(step, name=marker.replace("31", "39"))],
+                      [dict(step, name=marker.replace(self.head, "0"*40))],
+                      [dict(step, name=marker.replace(self.base, "1"*40))],
+                      [dict(step, conclusion="skipped")], [dict(step, status="in_progress")]):
+            with self.assertRaisesRegex(ValueError, "evidence"):
+                self.retained(links=[self.pr], steps=steps)
+
+    def test_p6_wrong_merge_parents_or_post_merge_check(self):
+        for parents in (self.base, self.head+" "+self.base, self.base+" "+"0"*40):
+            with patch.object(policy, "git", return_value=parents.encode()), self.assertRaisesRegex(ValueError, "parents"):
+                self.retained()
+        with patch.object(policy, "git", return_value=(self.base+" "+self.head).encode()), \
+                self.assertRaisesRegex(ValueError, "precede merge"):
+            self.retained(run_overrides=dict(updated_at=self.merged()["merged_at"]))
+
+    def test_p6_reject_fork_stale_job_and_other_workflow(self):
+        for change in (dict(head_repository={"id": 8}), dict(workflow_id=7), dict(event="push"),
+                       dict(run_attempt=2), dict(head_branch="other"), dict(conclusion="cancelled")):
+            with self.assertRaises(ValueError):
+                self.retained(run_overrides=change)
 
     def test_no_automatic_fallback_in_active_publisher(self):
         self.decide()
@@ -202,7 +271,8 @@ class OwnerPreviewTests(unittest.TestCase):
             if "/git/ref/heads/" in path:
                 return encode({"object": {"sha": self.base if path.endswith("/main") else self.channel}})
             if "/actions/workflows/" in path:
-                run = dict(repository=dict(id=policy.REPO_ID), workflow_id=policy.WORKFLOW_ID,
+                run = dict(repository=dict(id=policy.REPO_ID), head_repository=dict(id=policy.REPO_ID),
+                           workflow_id=policy.WORKFLOW_ID,
                            id=1, run_attempt=1, status="completed", conclusion="success",
                            path=policy.WORKFLOW, event="pull_request", head_sha=self.head,
                            head_branch=self.pr["head"]["ref"], pull_requests=[self.pr],
@@ -210,7 +280,7 @@ class OwnerPreviewTests(unittest.TestCase):
                 return encode(dict(total_count=1, workflow_runs=[run]))
             if "/actions/runs/" in path:
                 return encode(dict(total_count=1, jobs=[dict(id=2, run_id=1, run_attempt=1,
-                              head_sha=self.head, name="verify", status="completed", conclusion="success")]))
+                              head_sha=self.head, name="verify", steps=[], status="completed", conclusion="success")]))
             return encode(next(responses))
         def fake(args, **kw):
             if args[0] == "gh":

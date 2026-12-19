@@ -78,18 +78,51 @@ def content(snapshot):
     return sha(encode({k: v for k, v in snapshot.items() if k not in ("revision", "publishedAt")}))
 
 
+def association(pr, run, job):
+    """Match immutable event values from the existing Actions verify step.
+
+    Only open historical PRs may be inspected without P6 evidence. An absent
+    association cannot turn a historical job into a publication decision.
+    """
+    base, head = oid(pr["base"]["sha"]), oid(pr["head"]["sha"])
+    links = run["pull_requests"]
+    require(isinstance(links, list) and len(links) <= 1, "ambiguous PR association")
+    if links:
+        link = links[0]
+        require(link["number"] == pr["number"] and link["head"]["sha"] == head
+                and link["base"]["sha"] == base, "conflicting PR association")
+    else:
+        require(pr["merged"] and pr["merged_at"] and pr["state"] == "closed",
+                "missing association on open PR")
+    marker = f"P6 PR {pr['number']} {base} {head}"
+    steps = [step for step in job["steps"] if step["name"].startswith("P6 PR ")]
+    if not steps:
+        require(links and not pr["merged"] and not pr["merged_at"] and pr["state"] == "open",
+                "missing retained PR evidence")
+        return None
+    require(len(steps) == 1 and steps[0]["name"] == marker and steps[0]["status"] == "completed"
+            and steps[0]["conclusion"] == "success", "wrong or incomplete PR evidence")
+    if pr["merged_at"]:
+        merge = oid(pr["merge_commit_sha"])
+        require(pr["merged"] and pr["state"] == "closed" and
+                git("show", "-s", "--format=%P", merge).decode().split() == [base, head],
+                "unexpected merge parents")
+        require(timestamp(run["updated_at"]) < timestamp(pr["merged_at"]),
+                "verification did not precede merge")
+    return marker
+
+
 def verify_run(pr):
     head = oid(pr["head"]["sha"])
     result = get(f"actions/workflows/{WORKFLOW_ID}/runs?event=pull_request&head_sha={head}&per_page=100")
     require(0 < result["total_count"] == len(result["workflow_runs"]), "missing or incomplete runs")
     run = max(result["workflow_runs"], key=lambda r: r["id"])
-    require(run["repository"]["id"] == REPO_ID and run["workflow_id"] == WORKFLOW_ID
-            and run["event"] == "pull_request" and run["path"] == WORKFLOW
-            and run["head_sha"] == head and run["head_branch"] == pr["head"]["ref"]
-            and run["status"] == "completed" and run["conclusion"] == "success"
-            and any(p["number"] == pr["number"] and p["head"]["sha"] == head
-                    and p["base"]["sha"] == pr["base"]["sha"] for p in run["pull_requests"]),
-            "no successful check for this exact PR and base")
+    require(run["repository"]["id"] == REPO_ID and run["head_repository"]["id"] == REPO_ID
+            and run["workflow_id"] == WORKFLOW_ID and run["event"] == "pull_request"
+            and run["path"] == WORKFLOW and run["head_sha"] == head
+            and run["head_branch"] == pr["head"]["ref"]
+            and run["status"] == "completed" and run["conclusion"] == "success",
+            "no successful check for this release")
     jobs = get(f"actions/runs/{run['id']}/attempts/{run['run_attempt']}/jobs?per_page=100")
     checks = [j for j in jobs["jobs"] if j["name"] == "verify"]
     require(jobs["total_count"] == len(jobs["jobs"]) and len(checks) == 1, "ambiguous verify")
@@ -98,7 +131,7 @@ def verify_run(pr):
             and job["run_attempt"] == run["run_attempt"] and job["status"] == "completed"
             and job["conclusion"] == "success", "failed or stale verify")
     return dict(run=run["id"], attempt=run["run_attempt"], job=job["id"],
-                completed=run["updated_at"])
+                completed=run["updated_at"], association=association(pr, run, job))
 
 
 def binding(pr, permission, main, channel, paths, snapshot, previous, check):
@@ -125,7 +158,7 @@ def binding(pr, permission, main, channel, paths, snapshot, previous, check):
     actual = set(git("diff", "--name-only", "-z", base, head).decode().rstrip("\0").split("\0"))
     require(actual == changed and snapshot["revision"] == head and snapshot["changedFiles"]
             and set(snapshot["changedFiles"]) <= changed, "unexpected inputs")
-    return dict(policy="DTC-NEXIS-AUTH-20261219-P4", repository=REPO, repository_id=REPO_ID,
+    return dict(policy="DTC-NEXIS-AUTH-20261219-P6", repository=REPO, repository_id=REPO_ID,
                 owner_id=OWNER_ID, pr=pr["number"], head=head, base=base, tree=oid(tree),
                 destination="website-data", channel=oid(channel), previous=sha(encode(previous)),
                 content=content(snapshot), verify=check)
@@ -144,6 +177,8 @@ def decision(pr, facts, comments, now):
                  key=lambda c: c["id"], default=None)
     if not latest or latest["body"] != "/dtc-publish " + digest:
         return result
+    require(facts["verify"]["association"] == f"P6 PR {pr['number']} {facts['base']} {facts['head']}",
+            "legacy check is inspection only")
     when = timestamp(latest["created_at"])
     require(owner(latest["user"]) and latest["performed_via_github_app"] is None
             and latest["author_association"] in {"MEMBER", "OWNER", "COLLABORATOR"}
