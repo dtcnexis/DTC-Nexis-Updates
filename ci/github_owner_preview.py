@@ -1,0 +1,198 @@
+"""Read-only GitHub owner policy proposal. Never returns a publication permit.
+
+Run from a trusted Updates checkout with the PR and base Git objects present.
+The production authorization script and workflows do not import this module.
+"""
+import argparse
+import json
+import re
+import subprocess
+import tempfile
+from datetime import datetime, timezone
+from pathlib import Path
+
+from website_library import build, encode, parse, read_snapshot, require, sha
+
+REPO = "dtcnexis/DTC-Nexis-Updates"
+REPO_ID = 1423866611
+OWNER_ID = 74399489
+OWNER = "jamilsy"
+WORKFLOW_ID = 432777037
+WORKFLOW = ".github/workflows/website-library.yml"
+MAX_AGE = 600
+
+
+def get(path, *, pages=False, raw=False):
+    args = ["gh", "api", "--hostname", "github.com", "--method", "GET"]
+    if pages:
+        rows = []
+        for page in range(1, 101):
+            batch = get(f"{path}&page={page}")
+            require(isinstance(batch, list) and len(batch) <= 100, "invalid response page")
+            rows.extend(batch)
+            if len(batch) < 100:
+                return rows
+        raise ValueError("review exceeds inspection limit")
+    if raw:
+        args += ["-H", "Accept: application/vnd.github.raw+json"]
+    return parse(subprocess.check_output([*args, f"repos/{REPO}/{path}"], text=True, timeout=60))
+
+
+def owner(user):
+    return (user["id"] == OWNER_ID and user["login"] == OWNER and user["type"] == "User")
+
+
+def oid(value):
+    require(re.fullmatch("[0-9a-f]{40}", value) and int(value, 16), "invalid object ID")
+    return value
+
+
+def git(*args):
+    return subprocess.check_output(["git", "--no-replace-objects", *args])
+
+
+def tip(branch):
+    return oid(get("git/ref/heads/" + branch)["object"]["sha"])
+
+
+def rebuild(revision, previous):
+    # Read committed source bytes without checking out or executing the PR.
+    listing = git("ls-tree", "-rz", oid(revision), "--", "website-library/sections.json",
+                  "website-library/sections", "data/master", "volkswagen")
+    with tempfile.TemporaryDirectory() as temp:
+        root = Path(temp)
+        for record in listing.rstrip(b"\0").split(b"\0"):
+            meta, name = record.decode().split("\t", 1)
+            mode, kind, blob = meta.split()
+            require(kind == "blob" and mode == "100644" and not Path(name).is_absolute()
+                    and ".." not in Path(name).parts, "unsafe source")
+            dest = root / name
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(git("cat-file", "blob", oid(blob)))
+        return build(root, revision, previous)
+
+
+def content(snapshot):
+    # Rebuilding after merge necessarily changes revision and publishedAt. Bind
+    # every other field, including file hashes, the diff and all translations.
+    return sha(encode({k: v for k, v in snapshot.items() if k not in ("revision", "publishedAt")}))
+
+
+def verify_run(pr):
+    head = oid(pr["head"]["sha"])
+    result = get(f"actions/workflows/{WORKFLOW_ID}/runs?event=pull_request&head_sha={head}&per_page=100")
+    require(0 < result["total_count"] == len(result["workflow_runs"]), "missing or incomplete runs")
+    run = max(result["workflow_runs"], key=lambda r: r["id"])
+    require(run["repository"]["id"] == REPO_ID and run["workflow_id"] == WORKFLOW_ID
+            and run["event"] == "pull_request" and run["path"] == WORKFLOW
+            and run["head_sha"] == head and run["head_branch"] == pr["head"]["ref"]
+            and run["status"] == "completed" and run["conclusion"] == "success"
+            and any(p["number"] == pr["number"] and p["head"]["sha"] == head
+                    and p["base"]["sha"] == pr["base"]["sha"] for p in run["pull_requests"]),
+            "no successful check for this exact PR and base")
+    jobs = get(f"actions/runs/{run['id']}/attempts/{run['run_attempt']}/jobs?per_page=100")
+    checks = [j for j in jobs["jobs"] if j["name"] == "verify"]
+    require(jobs["total_count"] == len(jobs["jobs"]) and len(checks) == 1, "ambiguous verify")
+    job = checks[0]
+    require(job["head_sha"] == head and job["run_id"] == run["id"]
+            and job["run_attempt"] == run["run_attempt"] and job["status"] == "completed"
+            and job["conclusion"] == "success", "failed or stale verify")
+    return dict(run=run["id"], attempt=run["run_attempt"], job=job["id"],
+                completed=run["updated_at"])
+
+
+def binding(pr, permission, main, channel, paths, snapshot, previous, check):
+    head, base = oid(pr["head"]["sha"]), oid(pr["base"]["sha"])
+    require(pr["base"]["ref"] == "main" and not pr["draft"] and pr["auto_merge"] is None
+            and owner(pr["user"]) and owner(permission["user"]) and permission["permission"] == "admin",
+            "expected manual owner PR and current admin permission")
+    for ref in (pr["base"], pr["head"]):
+        require(ref["repo"]["id"] == REPO_ID and ref["repo"]["full_name"] == REPO, "foreign PR")
+    if pr["merged_at"]:
+        require(pr["state"] == "closed" and pr["merged"] and owner(pr["merged_by"])
+                and main == pr["merge_commit_sha"], "not the current owner merge")
+    else:
+        require(pr["state"] == "open" and not pr["merged"] and main == base, "stale or closed PR")
+    tree = git("rev-parse", head + "^{tree}").decode().strip()
+    if pr["merged_at"]:
+        require(git("rev-parse", main + "^{tree}").decode().strip() == tree, "merge differs")
+    changed = {f["filename"] for f in paths}
+    require(len(changed) == len(paths) == pr["changed_files"] and all(
+        f["status"] in ("added", "modified") and
+        (f["filename"] == "WORK_STATUS.md" or re.fullmatch(
+            r"website-library/sections/[a-z][a-z0-9-]*/[A-Za-z0-9_-]+\.json", f["filename"]))
+        for f in paths), "only scoped data changes can be proposed")
+    actual = set(git("diff", "--name-only", "-z", base, head).decode().rstrip("\0").split("\0"))
+    require(actual == changed and snapshot["revision"] == head and snapshot["changedFiles"]
+            and set(snapshot["changedFiles"]) <= changed, "unexpected inputs")
+    return dict(policy="DTC-NEXIS-AUTH-20261219-P3", repository=REPO, repository_id=REPO_ID,
+                owner_id=OWNER_ID, pr=pr["number"], head=head, base=base, tree=oid(tree),
+                destination="website-data", channel=oid(channel), previous=sha(encode(previous)),
+                content=content(snapshot), verify=check)
+
+
+def timestamp(value):
+    return datetime.strptime(value, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+
+
+def decision(pr, facts, comments, now):
+    """Report only. A matching comment cannot authorize publication in this branch."""
+    digest = sha(encode(facts))
+    result = dict(pr=pr["number"], head=facts["head"], digest=digest,
+                  status="no-owner-consent", publication_authorized=False)
+    latest = max((c for c in comments if c["user"]["id"] == OWNER_ID),
+                 key=lambda c: c["id"], default=None)
+    if not latest or latest["body"] != "/dtc-publish " + digest:
+        return result
+    when = timestamp(latest["created_at"])
+    require(owner(latest["user"]) and latest["performed_via_github_app"] is None
+            and latest["author_association"] in {"MEMBER", "OWNER", "COLLABORATOR"}
+            and latest["issue_url"] == f"https://api.github.com/repos/{REPO}/issues/{pr['number']}"
+            and latest["created_at"] == latest["updated_at"], "not an original owner decision")
+    require(timestamp(facts["verify"]["completed"]) < when <= now
+            and (now - when).total_seconds() < MAX_AGE, "expired or premature decision")
+    if pr["merged_at"]:
+        require(when <= timestamp(pr["merged_at"]), "decision came after merge")
+    return dict(result, status="matched-merge-preview" if pr["merged_at"] else "matched-open-preview",
+                comment_id=latest["id"])
+
+
+def preview(number, staged=None):
+    require(type(number) is int and number > 0, "invalid PR")
+    pr = get(f"pulls/{number}")
+    require(pr["number"] == number, "wrong PR")
+    main, channel = tip("main"), tip("website-data")
+    envelope = get(f"contents/current.json?ref={channel}", raw=True)
+    require(sha(envelope["payload"]) == envelope["sha256"], "channel integrity failure")
+    previous = parse(envelope["payload"])
+    snapshot = rebuild(pr["head"]["sha"], previous)
+    require(not pr["merged_at"] or staged is not None, "merged preview requires staged snapshot")
+    if staged is not None:
+        expected = main if pr["merged_at"] else pr["head"]["sha"]
+        require(staged["revision"] == expected and content(staged) == content(snapshot),
+                "staged release does not match the reviewed content")
+    paths = get(f"pulls/{number}/files?per_page=100", pages=True)
+    reviews = get(f"pulls/{number}/reviews?per_page=100", pages=True)
+    latest = {r["user"]["id"]: r["state"] for r in sorted(reviews, key=lambda x: x["id"])
+              if r["state"] != "COMMENTED"}
+    require("CHANGES_REQUESTED" not in latest.values(), "outstanding objections")
+    permission = get(f"collaborators/{OWNER}/permission")
+    facts = binding(pr, permission, main, channel, paths, snapshot, previous, verify_run(pr))
+    comments = get(f"issues/{number}/comments?per_page=100", pages=True)
+    fresh = get(f"pulls/{number}")
+    require((main, channel) == (tip("main"), tip("website-data"))
+            and fresh["head"]["sha"] == facts["head"] and fresh["base"]["sha"] == facts["base"]
+            and fresh["updated_at"] == pr["updated_at"] and fresh["state"] == pr["state"],
+            "PR or channel changed during inspection")
+    result = decision(pr, facts, comments, datetime.now(timezone.utc))
+    return dict(result, evidence=facts, records=sum(map(len, snapshot["sections"].values())))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("pr", type=int)
+    parser.add_argument("--candidate", type=Path, help="optionally compare an existing release snapshot")
+    args = parser.parse_args()
+    print(json.dumps(preview(args.pr, read_snapshot(args.candidate) if args.candidate else None), indent=2))
+    # Never substitute this inspection command for the fail-closed production CLI.
+    raise SystemExit(2)
