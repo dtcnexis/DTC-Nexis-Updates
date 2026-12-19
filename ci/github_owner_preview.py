@@ -1,7 +1,7 @@
 """Read-only GitHub owner policy proposal. Never returns a publication permit.
 
 Run from a trusted Updates checkout with the PR and base Git objects present.
-The production authorization script and workflows do not import this module.
+The channel adapter consumes evidence only after checking the trusted event.
 """
 import argparse
 import json
@@ -125,7 +125,7 @@ def binding(pr, permission, main, channel, paths, snapshot, previous, check):
     actual = set(git("diff", "--name-only", "-z", base, head).decode().rstrip("\0").split("\0"))
     require(actual == changed and snapshot["revision"] == head and snapshot["changedFiles"]
             and set(snapshot["changedFiles"]) <= changed, "unexpected inputs")
-    return dict(policy="DTC-NEXIS-AUTH-20261219-P3", repository=REPO, repository_id=REPO_ID,
+    return dict(policy="DTC-NEXIS-AUTH-20261219-P4", repository=REPO, repository_id=REPO_ID,
                 owner_id=OWNER_ID, pr=pr["number"], head=head, base=base, tree=oid(tree),
                 destination="website-data", channel=oid(channel), previous=sha(encode(previous)),
                 content=content(snapshot), verify=check)
@@ -152,7 +152,7 @@ def decision(pr, facts, comments, now):
     require(timestamp(facts["verify"]["completed"]) < when <= now
             and (now - when).total_seconds() < MAX_AGE, "expired or premature decision")
     if pr["merged_at"]:
-        require(when <= timestamp(pr["merged_at"]), "decision came after merge")
+        require(when < timestamp(pr["merged_at"]), "decision came after merge")
     return dict(result, status="matched-merge-preview" if pr["merged_at"] else "matched-open-preview",
                 comment_id=latest["id"])
 
@@ -184,6 +184,11 @@ def preview(number, staged=None):
             and fresh["head"]["sha"] == facts["head"] and fresh["base"]["sha"] == facts["base"]
             and fresh["updated_at"] == pr["updated_at"] and fresh["state"] == pr["state"],
             "PR or channel changed during inspection")
+    if pr["merged_at"]:
+        require(get(f"collaborators/{OWNER}/permission") == permission
+                and verify_run(fresh) == facts["verify"]
+                and get(f"issues/{number}/comments?per_page=100", pages=True) == comments,
+                "authorization changed during inspection")
     result = decision(pr, facts, comments, datetime.now(timezone.utc))
     return dict(result, evidence=facts, records=sum(map(len, snapshot["sections"].values())))
 
