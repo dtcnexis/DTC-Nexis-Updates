@@ -14,7 +14,21 @@ def api(path):
     return [item for page in pages for item in page]
 
 
+def covered_changes(candidate, previous, changed):
+    """Every new publisher input must be covered by this PR or an unchanged dependency."""
+    dependencies = set(candidate["changedFiles"]) - changed
+
+    def unchanged_dependency(file):
+        if previous is None or file in previous["files"] or not file.startswith(("data/master/", "volkswagen/")):
+            return False
+        check = subprocess.run(["git", "diff", "--quiet", previous["revision"], candidate["revision"], "--", file])
+        return check.returncode == 0
+
+    return all(unchanged_dependency(file) for file in dependencies)
+
+
 def authorize(candidate, previous):
+    """Only independent review can authorize changes. No owner fallback or mode switch."""
     if previous is None and not any(candidate["sections"].values()):
         return
     revision = candidate["revision"]
@@ -29,20 +43,19 @@ def authorize(candidate, previous):
         if tree(head) != tree(revision):
             continue
         changed = {f["filename"] for f in api(f"pulls/{number}/files?per_page=100")}
-        dependencies = set(candidate["changedFiles"]) - changed
-        def unchanged_dependency(file):
-            if previous is None or file in previous["files"] or not file.startswith(("data/master/", "volkswagen/")):
-                return False
-            check = subprocess.run(["git", "diff", "--quiet", previous["revision"], revision, "--", file])
-            return check.returncode == 0
-        if not all(unchanged_dependency(file) for file in dependencies):
+        if not covered_changes(candidate, previous, changed):
             continue
         reviews = {}
         for review in api(f"pulls/{number}/reviews?per_page=100"):
             if review["state"] != "COMMENTED":
-                reviews[review["user"]["login"]] = review
-        for login, r in reviews.items():
-            if (login != pr["user"]["login"] and r["state"] == "APPROVED" and r["commit_id"] == head
+                reviews[review["user"]["id"]] = review
+        for r in reviews.values():
+            login = r["user"]["login"]
+            if (login.casefold() != pr["user"]["login"].casefold()
+                    and r["user"]["id"] != pr["user"]["id"]
+                    and r["user"].get("type") == "User" and not login.lower().endswith("[bot]")
+                    and r.get("performed_via_github_app") is None
+                    and r["state"] == "APPROVED" and r["commit_id"] == head
                     and r["author_association"] in {"MEMBER", "OWNER", "COLLABORATOR"}):
                 permission = subprocess.check_output(["gh", "api",
                     f"repos/{os.environ['GITHUB_REPOSITORY']}/collaborators/{login}/permission",

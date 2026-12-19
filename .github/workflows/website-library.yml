@@ -24,6 +24,21 @@ jobs:
           persist-credentials: false
       - run: node ci/verify_master_data.cjs
       - run: python -m unittest discover -s ci -p test_website_library.py
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        id: auth-python
+        with:
+          python-version: '3.12'
+          update-environment: false
+      - name: Test publication authorization (offline fixtures, no publication)
+        shell: bash
+        env:
+          AUTH_PYTHON: ${{ steps.auth-python.outputs.python-path }}
+        run: |
+          set -euo pipefail
+          venv="$RUNNER_TEMP/authorization-tests"
+          "$AUTH_PYTHON" -m venv "$venv"
+          "$venv/bin/python" -m pip install --only-binary=:all: --require-hashes -r ci/website-owner-tests.txt
+          "$venv/bin/python" -m unittest discover -s ci -p test_authorize_website.py
       - name: Compare the proposed release with the published inventory
         shell: bash
         run: |
