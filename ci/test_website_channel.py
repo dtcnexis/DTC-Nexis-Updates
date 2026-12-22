@@ -151,6 +151,10 @@ class ChannelTest(unittest.TestCase):
     def test_owner_publish_receipt_and_exact_rollback(self):
         self.roundtrip()
 
+    def test_native_pinned_admin_contributor_roundtrip(self):
+        self.comments = [dict(self.comment, author_association="CONTRIBUTOR")]
+        self.roundtrip()
+
     def test_independent_policy_never_falls_back(self):
         with patch.object(channel, "ACTIVE_POLICY", "independent"), \
                 patch.object(channel.authorize_website, "api", return_value=[]):

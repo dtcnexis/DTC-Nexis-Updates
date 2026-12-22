@@ -181,7 +181,9 @@ def decision(pr, facts, comments, now):
             "legacy check is inspection only")
     when = timestamp(latest["created_at"])
     require(owner(latest["user"]) and latest["performed_via_github_app"] is None
-            and latest["author_association"] in {"MEMBER", "OWNER", "COLLABORATOR"}
+            # GitHub may label the pinned, current admin as CONTRIBUTOR outside the org.
+            # binding() independently verified the actual admin permission and owner identity.
+            and latest["author_association"] in {"MEMBER", "OWNER", "COLLABORATOR", "CONTRIBUTOR"}
             and latest["issue_url"] == f"https://api.github.com/repos/{REPO}/issues/{pr['number']}"
             and latest["created_at"] == latest["updated_at"], "not an original owner decision")
     require(timestamp(facts["verify"]["completed"]) < when <= now
