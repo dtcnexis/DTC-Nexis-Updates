@@ -17,8 +17,8 @@ def envelope(value):
 
 
 class DefaultsTest(unittest.TestCase):
-    def test_release_default_has_not_been_activated(self):
-        self.assertEqual(channel.ACTIVE_POLICY, "independent")
+    def test_release_default_requires_owner_consent(self):
+        self.assertEqual(channel.ACTIVE_POLICY, "github-owner")
 
 
 class ChannelTest(unittest.TestCase):
@@ -151,7 +151,7 @@ class ChannelTest(unittest.TestCase):
     def test_owner_publish_receipt_and_exact_rollback(self):
         self.roundtrip()
 
-    def test_independent_remains_default_and_never_falls_back(self):
+    def test_independent_policy_never_falls_back(self):
         with patch.object(channel, "ACTIVE_POLICY", "independent"), \
                 patch.object(channel.authorize_website, "api", return_value=[]):
             self.denied()

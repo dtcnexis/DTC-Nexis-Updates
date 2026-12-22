@@ -9,7 +9,7 @@ import github_owner_preview as owner
 from website_library import encode, parse, read_snapshot, require, sha
 
 # Reviewed source only. Never accept this choice from dispatch inputs or the PR.
-ACTIVE_POLICY = "independent"
+ACTIVE_POLICY = "github-owner"
 
 
 def git(root, *args):
