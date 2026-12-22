@@ -61,6 +61,39 @@ def rows_for(file, root, read):
     return data
 
 
+# Inserted into the isolated copy of ci/website_library.py.
+def ecu_identity(row):
+    from urllib.parse import urlsplit
+    def text(x):
+        return (isinstance(x, str) and 0 < len(x) <= 512 and x == x.strip()
+                and not re.search(r'[\x00-\x1f\x7f\u202a-\u202e\u2066-\u2069]', x))
+    def guard(test):
+        require(test, 'invalid or unapproved ECU reference')
+    guard(all(text(row.get(k)) for k in ('en','ar','sv','source')))
+    url = urlsplit(row['source'])
+    guard(re.fullmatch(r'https://[^\s\\]+', row['source']) and url.hostname and
+          url.username is None and url.password is None and url.port != -1)
+    v = row.get('values')
+    guard(isinstance(v,dict) and set(v)==set('schemaVersion cardId contentType scope content locator publish fitmentVerified'.split()))
+    guard(type(v['schemaVersion']) is int and v['schemaVersion']==1 and v['cardId']=='ecu_list' and
+          v['contentType']=='ecu-reference' and v['publish'] is True and v['fitmentVerified'] is True and text(v['locator']))
+    s,c = v['scope'],v['content']
+    systems = set('engine transmission transfer hybrid inverter hv_battery fuel_pump engine_cooling charging abs steering awd suspension parking_brake tpms damping airbag occupant radar body climate cluster driver_door passenger_door driver_seat tailgate lighting sunroof parking trailer gateway immobilizer keyless telematics infotainment radio navigation amplifier display'.split())
+    guard(isinstance(c,dict) and set(c)==set('system designation connector variant'.split()) and all(map(text,c.values())) and c['system'] in systems)
+    required=set('make model modelYear market engineCode fuelType drivetrain steeringPosition ecu'.split())
+    optional=set('generation engineName transmissionType gearboxCode audioAmplifier factoryTrailerWiring subaruConfiguration displacement productionMonth trim bodyStyle'.split())
+    guard(isinstance(s,dict) and required<=set(s)<=required|optional and s['ecu']==c['designation'] and s['steeringPosition'] in ('lhd','rhd'))
+    guard(type(s['modelYear']) is int and 1886<=s['modelYear']<=2199)
+    guard(all(text(x) and x.lower() not in ('unknown','*','any') for k,x in s.items() if k!='modelYear'))
+    if c['system'] in ('transmission','transfer'):
+        guard('transmissionType' in s and 'gearboxCode' in s)
+    if c['system']=='amplifier':
+        guard(s.get('audioAmplifier')=='yes')
+    if c['system']=='trailer':
+        guard(s.get('factoryTrailerWiring')=='yes')
+    return ('card-ecu-list',c['system'],tuple(sorted((k,str(x).lower()) for k,x in s.items() if k!='ecu')))
+
+
 def validate(section, row):
     require(isinstance(row, dict) and set(row) <= {"id", "en", "ar", "sv", "source", "values"},
             f"{section}: unexpected fields")
@@ -124,6 +157,10 @@ def build(root, revision, previous=None):
         section = rel.parts[0]
         for row in rows_for(path.relative_to(root).as_posix(), root, read):
             validate(section, row)
+            if section == "card-ecu-list":
+                unique = ecu_identity(row)
+                require(unique not in identities, "duplicate ECU reference")
+                identities.add(unique)
             fields = {"makes": (), "models": ("make", "model"), "years": ("make", "model", "market", "year"),
                       "engines": ("make", "model", "name", "yearStart", "yearEnd")}
             if section in fields:
@@ -138,6 +175,12 @@ def build(root, revision, previous=None):
             require(key not in sections[section], f"duplicate {section}/{key}")
             sections[section][key] = row
     old = previous or {"files": {}, "sections": {}}
+    if any(k.startswith("card-") for k in sections):
+        import subprocess
+        validator = Path(__file__).with_name("website_cards.mjs")
+        result = subprocess.run(["node", str(validator)], input=encode(sections), text=True,
+                                capture_output=True, timeout=30, check=False)
+        require(result.returncode == 0 and result.stdout == "VALID", "invalid card batch")
     preserve(old["sections"], sections, "sections")
     changed = sorted(k for k in files.keys() | old["files"].keys() if files.get(k) != old["files"].get(k))
     return dict(format=1, revision=revision, publishedAt=datetime.now(timezone.utc).isoformat(),
