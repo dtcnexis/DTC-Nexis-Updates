@@ -1,0 +1,122 @@
+"""Prepare the website-data commit in a detached worktree. Only the workflow pushes it."""
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+import authorize_website
+import github_owner_preview as owner
+from website_library import encode, parse, read_snapshot, require, sha
+
+# Reviewed source only. Never accept this choice from dispatch inputs or the PR.
+ACTIVE_POLICY = "github-owner"
+
+
+def git(root, *args):
+    return subprocess.check_output(["git", "--no-replace-objects", "-C", str(root), *args])
+
+
+def context(operation, revision):
+    env = os.environ
+    kind = "workflow_dispatch" if operation == "rollback" else "push"
+    require(env["GITHUB_ACTIONS"] == "true" and env["GITHUB_REPOSITORY"] == owner.REPO
+            and env["GITHUB_REPOSITORY_ID"] == str(owner.REPO_ID)
+            and env["GITHUB_WORKFLOW_REF"] == f"{owner.REPO}/{owner.WORKFLOW}@refs/heads/main"
+            and env["GITHUB_REF"] == "refs/heads/main" and env["GITHUB_EVENT_NAME"] == kind
+            and env["GITHUB_ACTOR"] == env["GITHUB_TRIGGERING_ACTOR"] == owner.OWNER
+            and env["GITHUB_ACTOR_ID"] == str(owner.OWNER_ID)
+            and env["GITHUB_SHA"] == revision and env["GITHUB_RUN_ATTEMPT"] == "1",
+            "expected original owner run on main")
+    event = parse(Path(env["GITHUB_EVENT_PATH"]).read_text())
+    require(owner.owner(event["sender"]) and event["ref"] == "refs/heads/main", "wrong sender or ref")
+    if operation == "rollback":
+        require(event["inputs"]["action"] == "rollback", "not a rollback request")
+    else:
+        require(event["after"] == revision and event["forced"] is False
+                and event["deleted"] is False, "unexpected push")
+    return event
+
+
+def consent(candidate, previous, tip, revision, event):
+    require(candidate["revision"] == revision, "incorrect candidate revision")
+    pulls = owner.get(f"commits/{revision}/pulls?per_page=100", pages=True)
+    numbers = [pr["number"] for pr in pulls if pr["merged_at"] and pr["base"]["ref"] == "main"
+               and pr["merge_commit_sha"] == revision]
+    require(len(numbers) == 1, "expected exactly one merged PR")
+    result = owner.preview(numbers[0], candidate)
+    facts = result["evidence"]
+    require(result["status"] == "matched-merge-preview" and result["pr"] == numbers[0]
+            and facts["base"] == event["before"] and facts["channel"] == tip
+            and facts["previous"] == sha(encode(previous)), "no exact owner approval")
+    parents = owner.git("show", "-s", "--format=%P", revision).decode().split()
+    require(parents == [facts["base"], facts["head"]], "expected reviewed merge parents")
+    return dict(pr=numbers[0], comment=result["comment_id"], digest=result["digest"], evidence=facts)
+
+
+def verified(raw):
+    wrapper = parse(raw.decode("utf8"))
+    require(set(wrapper) == {"payload", "sha256"} and sha(wrapper["payload"]) == wrapper["sha256"],
+            "invalid snapshot envelope")
+    return parse(wrapper["payload"])
+
+
+def stage(root, candidate_path, operation, revision):
+    """Validate before changing either snapshot. The workflow discards failed worktrees."""
+    owner.oid(revision)
+    require(operation in ("publish", "rollback"), "unknown operation")
+    require(ACTIVE_POLICY in ("independent", "github-owner"), "unknown policy")
+    current, backup = root / "current.json", root / "previous.json"
+    require(not current.is_symlink() and not backup.is_symlink(), "linked snapshot")
+    require(not git(root, "status", "--porcelain"), "unclean channel")
+    tip = owner.oid(git(root, "rev-parse", "HEAD").decode().strip())
+    old = current.read_bytes()
+    previous = verified(old)
+    receipt = dict(policy=ACTIVE_POLICY, operation=operation, revision=revision, channel=tip,
+                   run=os.environ["GITHUB_RUN_ID"], actor=os.environ["GITHUB_ACTOR"])
+    if operation == "rollback":
+        target = backup.read_bytes()
+        verified(target)
+        require(target == git(root, "show", "HEAD^:current.json"), "unexpected rollback target")
+        if ACTIVE_POLICY == "github-owner":
+            context(operation, revision)
+            permission = owner.get(f"collaborators/{owner.OWNER}/permission")
+            require(owner.owner(permission["user"]) and permission["permission"] == "admin"
+                    and owner.tip("main") == revision and owner.tip("website-data") == tip,
+                    "rollback identity or channel changed")
+    else:
+        target = candidate_path.read_bytes()
+        candidate = verified(target)
+        require(candidate["revision"] == revision, "unrelated candidate")
+        if all(candidate[key] == previous[key] for key in ("sections", "files")):
+            return None
+        if ACTIVE_POLICY == "independent":
+            authorize_website.authorize(candidate, previous)
+        else:
+            event = context(operation, revision)
+            receipt["approval"] = consent(candidate, previous, tip, revision, event)
+        require(candidate_path.read_bytes() == target, "candidate changed")
+    require(current.read_bytes() == old and not git(root, "status", "--porcelain"), "channel changed")
+    backup.write_bytes(old)
+    current.write_bytes(target)
+    read_snapshot(current)
+    read_snapshot(backup)
+    receipt.update(before=sha(old.decode()), after=sha(target.decode()))
+    return receipt
+
+
+def prepare(root, candidate_path, operation, revision):
+    receipt = stage(root, candidate_path, operation, revision)
+    if receipt is None:
+        return
+    git(root, "add", "--", "current.json", "previous.json")
+    git(root, "commit", "-m", f"Website library {operation} from {revision}", "-m", encode(receipt))
+    require(git(root, "rev-parse", "HEAD^").decode().strip() == receipt["channel"]
+            and sha(git(root, "show", "HEAD:current.json").decode()) == receipt["after"]
+            and sha(git(root, "show", "HEAD:previous.json").decode()) == receipt["before"],
+            "staged snapshots differ")
+    return receipt
+
+
+if __name__ == "__main__":
+    channel, candidate, action = sys.argv[1:]
+    prepare(Path(channel), Path(candidate), action, os.environ["GITHUB_SHA"])
