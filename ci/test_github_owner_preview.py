@@ -60,6 +60,15 @@ class OwnerPreviewTests(unittest.TestCase):
         self.assertEqual(result["status"], "matched-open-preview")
         self.assertIs(result["publication_authorized"], False)
 
+    def test_native_pinned_admin_with_contributor_label(self):
+        facts = self.bind(permission=self.admin)
+        comment = dict(self.comment, author_association="CONTRIBUTOR")
+        self.assertEqual(self.decide(facts=facts, comments=[comment])["status"], "matched-open-preview")
+        with self.assertRaises(ValueError):
+            self.decide(comments=[dict(comment, performed_via_github_app={"id": 8})])
+        with self.assertRaises(ValueError):
+            self.bind(permission=dict(self.admin, permission="write"))
+
     def test_owner_merge_same_tree_is_preview_only(self):
         pr = self.merged()
         facts = self.bind(pr=pr, main=pr["merge_commit_sha"])
