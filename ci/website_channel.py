@@ -9,7 +9,7 @@ import github_owner_preview as owner
 from website_library import encode, parse, read_snapshot, require, sha
 
 # Reviewed source only. Never accept this choice from dispatch inputs or the PR.
-ACTIVE_POLICY = "github-owner"
+ACTIVE_POLICY = "verified-data-auto"
 
 
 def git(root, *args):
@@ -37,21 +37,49 @@ def context(operation, revision):
     return event
 
 
-def consent(candidate, previous, tip, revision, event):
+def consent(candidate, previous, tip, revision, event, *, standing=False):
     require(candidate["revision"] == revision, "incorrect candidate revision")
     pulls = owner.get(f"commits/{revision}/pulls?per_page=100", pages=True)
     numbers = [pr["number"] for pr in pulls if pr["merged_at"] and pr["base"]["ref"] == "main"
                and pr["merge_commit_sha"] == revision]
     require(len(numbers) == 1, "expected exactly one merged PR")
-    result = owner.preview(numbers[0], candidate)
+    result = owner.preview(numbers[0], candidate, standing=standing)
     facts = result["evidence"]
-    require(result["status"] == "matched-merge-preview" and result["pr"] == numbers[0]
+    require(result["status"] == ("matched-standing-preview" if standing else "matched-merge-preview")
+            and result["pr"] == numbers[0]
             and facts["base"] == event["before"] and facts["channel"] == tip
             and facts["previous"] == sha(encode(previous)), "no exact owner approval")
     parents = owner.git("show", "-s", "--format=%P", revision).decode().split()
     require(parents == [facts["base"], facts["head"]], "expected reviewed merge parents")
-    return dict(pr=numbers[0], comment=result["comment_id"], digest=result["digest"], evidence=facts)
+    return dict(pr=numbers[0], comment=result.get("comment_id"), digest=result["digest"], evidence=facts,
+                **({"standing": "owner-approved-additive-data"} if standing else {}))
 
+
+
+def additive_only(candidate, previous):
+    """Standing authority: add cited records via new JSON files; no edits/deletions.
+    Existing snapshots and registry must remain byte/record-identical. All other
+    changes stay on the explicit owner approval path.
+    """
+    import re
+    old, new = previous["sections"], candidate["sections"]
+    if set(old) != set(new) or any(
+            key not in new[section] or new[section][key] != row
+            for section, rows in old.items() for key, row in rows.items()):
+        return False
+    if any(candidate["files"].get(path) != digest for path, digest in previous["files"].items()):
+        return False
+    paths = set(candidate["files"]) - set(previous["files"])
+    if not paths or paths != set(candidate["changedFiles"]) or not all(
+            re.fullmatch(r"website-library/sections/[a-z][a-z0-9-]*/[A-Za-z0-9_-]+\.json", path)
+            for path in paths):
+        return False
+    additions = [row for section, rows in new.items() for key, row in rows.items()
+                 if key not in old[section]]
+    if not additions or not all(isinstance(row.get("source"), str) and row["source"].startswith("https://")
+                                for row in additions):
+        return False
+    return True
 
 def verified(raw):
     wrapper = parse(raw.decode("utf8"))
@@ -64,7 +92,7 @@ def stage(root, candidate_path, operation, revision):
     """Validate before changing either snapshot. The workflow discards failed worktrees."""
     owner.oid(revision)
     require(operation in ("publish", "rollback"), "unknown operation")
-    require(ACTIVE_POLICY in ("independent", "github-owner"), "unknown policy")
+    require(ACTIVE_POLICY in ("independent", "github-owner", "verified-data-auto"), "unknown policy")
     current, backup = root / "current.json", root / "previous.json"
     require(not current.is_symlink() and not backup.is_symlink(), "linked snapshot")
     require(not git(root, "status", "--porcelain"), "unclean channel")
@@ -77,7 +105,7 @@ def stage(root, candidate_path, operation, revision):
         target = backup.read_bytes()
         verified(target)
         require(target == git(root, "show", "HEAD^:current.json"), "unexpected rollback target")
-        if ACTIVE_POLICY == "github-owner":
+        if ACTIVE_POLICY in ("github-owner", "verified-data-auto"):
             context(operation, revision)
             permission = owner.get(f"collaborators/{owner.OWNER}/permission")
             require(owner.owner(permission["user"]) and permission["permission"] == "admin"
@@ -93,7 +121,8 @@ def stage(root, candidate_path, operation, revision):
             authorize_website.authorize(candidate, previous)
         else:
             event = context(operation, revision)
-            receipt["approval"] = consent(candidate, previous, tip, revision, event)
+            standing = ACTIVE_POLICY == "verified-data-auto" and additive_only(candidate, previous)
+            receipt["approval"] = consent(candidate, previous, tip, revision, event, standing=standing)
         require(candidate_path.read_bytes() == target, "candidate changed")
     require(current.read_bytes() == old and not git(root, "status", "--porcelain"), "channel changed")
     backup.write_bytes(old)

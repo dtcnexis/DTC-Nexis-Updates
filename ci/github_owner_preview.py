@@ -194,7 +194,7 @@ def decision(pr, facts, comments, now):
                 comment_id=latest["id"])
 
 
-def preview(number, staged=None):
+def preview(number, staged=None, *, standing=False):
     require(type(number) is int and number > 0, "invalid PR")
     pr = get(f"pulls/{number}")
     require(pr["number"] == number, "wrong PR")
@@ -226,7 +226,19 @@ def preview(number, staged=None):
                 and verify_run(fresh) == facts["verify"]
                 and get(f"issues/{number}/comments?per_page=100", pages=True) == comments,
                 "authorization changed during inspection")
-    result = decision(pr, facts, comments, datetime.now(timezone.utc))
+    if standing:
+        # Standing authority is restricted to freshly reviewed, owner-merged
+        # additive data. A manual owner comment takes precedence; a non-matching
+        # comment cannot silently become consent.
+        require(pr["merged_at"] and number > 37 and facts["verify"]["attempt"] == 1
+                and facts["verify"]["association"] == f"P6 PR {number} {facts['base']} {facts['head']}",
+                "standing release requires a new exact verified merge")
+        require(not any(c["user"]["id"] == OWNER_ID for c in comments),
+                "owner commented; use explicit owner review")
+        result = dict(pr=number, head=facts["head"], digest=sha(encode(facts)),
+                      status="matched-standing-preview", publication_authorized=False)
+    else:
+        result = decision(pr, facts, comments, datetime.now(timezone.utc))
     return dict(result, evidence=facts, records=sum(map(len, snapshot["sections"].values())))
 
 
