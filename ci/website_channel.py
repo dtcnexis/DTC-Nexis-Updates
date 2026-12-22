@@ -37,13 +37,13 @@ def context(operation, revision):
     return event
 
 
-def consent(candidate, previous, tip, revision, event, *, standing=False):
+def consent(candidate, previous, tip, revision, event, *, standing=False, registry=False):
     require(candidate["revision"] == revision, "incorrect candidate revision")
     pulls = owner.get(f"commits/{revision}/pulls?per_page=100", pages=True)
     numbers = [pr["number"] for pr in pulls if pr["merged_at"] and pr["base"]["ref"] == "main"
                and pr["merge_commit_sha"] == revision]
     require(len(numbers) == 1, "expected exactly one merged PR")
-    result = owner.preview(numbers[0], candidate, standing=standing)
+    result = owner.preview(numbers[0], candidate, standing=standing, registry=registry)
     facts = result["evidence"]
     require(result["status"] == ("matched-standing-preview" if standing else "matched-merge-preview")
             and result["pr"] == numbers[0]
@@ -52,7 +52,7 @@ def consent(candidate, previous, tip, revision, event, *, standing=False):
     parents = owner.git("show", "-s", "--format=%P", revision).decode().split()
     require(parents == [facts["base"], facts["head"]], "expected reviewed merge parents")
     return dict(pr=numbers[0], comment=result.get("comment_id"), digest=result["digest"], evidence=facts,
-                **({"standing": "owner-approved-additive-data"} if standing else {}))
+                **({"standing": ("owner-approved-card-registry" if registry else "owner-approved-additive-data")} if standing else {}))
 
 
 
@@ -80,6 +80,27 @@ def additive_only(candidate, previous):
                                 for row in additions):
         return False
     return True
+
+
+# One-time data-channel activation identical to the already-deployed reader.
+_BASE_REGISTRY_HASH = 'a183f253306f5f6dbd80e997d2a720f4292d95df19f1ded350f8942a5b1be99e'
+_CARD_REGISTRY_HASH = '5626b6c70feecea72172b50958a79c828fef8993e047c698b4d704b688c93977'
+_CARD_ROUTES = frozenset(['card-vehicleinfo', 'card-vehicleengine', 'card-vehicletransmission', 'card-vehiclesystems', 'card-vehiclefuse', 'card-vehiclemaintenance', 'card-wiring-diagrams', 'card-remote-key-maintenance', 'card-timing-belt-chain', 'card-torque-specifications', 'card-ecu-list', 'card-vehiclestartmycar', 'card-vehiclepdf', 'card-servicereset', 'card-resetbrake', 'card-resetbattery', 'card-resetdpf', 'card-resetthrottle', 'card-resettpms', 'card-servicevideo', 'card-doorsystems', 'card-wheel-0', 'card-wheel-1', 'card-wheel-2', 'card-electrical', 'card-sensortests', 'card-networktests', 'card-vehiclelighting', 'card-trailer', 'card-multimedia'])
+_REGISTRY_FILE = "website-library/sections.json"
+
+
+def registry_only(candidate, previous):
+    old, new = previous["sections"], candidate["sections"]
+    if set(old) & _CARD_ROUTES or set(new) != set(old) | _CARD_ROUTES:
+        return False
+    if len(old) != 13 or any(new[k] != old[k] for k in old) or any(new[k] != {} for k in _CARD_ROUTES):
+        return False
+    if previous["files"].get(_REGISTRY_FILE) != _BASE_REGISTRY_HASH or candidate["files"].get(_REGISTRY_FILE) != _CARD_REGISTRY_HASH:
+        return False
+    return (set(candidate["changedFiles"]) == {_REGISTRY_FILE}
+            and {k:v for k,v in previous["files"].items() if k != _REGISTRY_FILE} ==
+                {k:v for k,v in candidate["files"].items() if k != _REGISTRY_FILE})
+
 
 def verified(raw):
     wrapper = parse(raw.decode("utf8"))
@@ -121,8 +142,9 @@ def stage(root, candidate_path, operation, revision):
             authorize_website.authorize(candidate, previous)
         else:
             event = context(operation, revision)
-            standing = ACTIVE_POLICY == "verified-data-auto" and additive_only(candidate, previous)
-            receipt["approval"] = consent(candidate, previous, tip, revision, event, standing=standing)
+            registry = ACTIVE_POLICY == "verified-data-auto" and registry_only(candidate, previous)
+            standing = ACTIVE_POLICY == "verified-data-auto" and (registry or additive_only(candidate, previous))
+            receipt["approval"] = consent(candidate, previous, tip, revision, event, standing=standing, registry=registry)
         require(candidate_path.read_bytes() == target, "candidate changed")
     require(current.read_bytes() == old and not git(root, "status", "--porcelain"), "channel changed")
     backup.write_bytes(old)

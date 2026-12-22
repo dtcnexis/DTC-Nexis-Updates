@@ -216,6 +216,44 @@ class ChannelTest(unittest.TestCase):
         self.paths = [dict(filename="ci/website_channel.py",status="modified")]
         self.denied()
 
+    def registry_setup(self):
+        self.standing_setup()
+        self.file = channel._REGISTRY_FILE
+        old_sections = {x:{} for x in ("dtc","makes","models","years","engines","fuel-types","transmissions",
+                                     "sensors-multimeter","fuses-relays","can-bus","obd2","trailer-7-pin","trailer-13-pin")}
+        self.before = dict(revision=self.base,files={self.file:channel._BASE_REGISTRY_HASH},sections=old_sections)
+        self.after = dict(revision=self.head,files={self.file:channel._CARD_REGISTRY_HASH},
+                          changedFiles=[self.file],sections={**old_sections,**{x:{} for x in channel._CARD_ROUTES}})
+        self.paths = [dict(filename=self.file,status="modified")]
+        self.current.write_bytes(envelope(self.before))
+        self.git("add","current.json");self.git("commit","-qm","registry baseline")
+        self.tip=self.git("rev-parse","HEAD").decode().strip()
+        self.push()
+        self.candidate.write_bytes(envelope(dict(self.after,revision=self.revision)))
+
+    def test_exact_card_registry_one_time_activation(self):
+        self.registry_setup()
+        receipt=self.prepare()
+        self.assertEqual(receipt["approval"]["standing"],"owner-approved-card-registry")
+        self.assertEqual(len(read_snapshot(self.current)["sections"]),43)
+        self.assertFalse(channel.registry_only(self.after,self.after))
+
+    def test_registry_rejects_nonempty_or_changed_or_extra_routes(self):
+        self.registry_setup()
+        for modification in ("extra","row","hash","extra_file"):
+            from copy import deepcopy
+            a=deepcopy(self.after)
+            if modification=="extra": a["sections"]["extra"]={}
+            elif modification=="row": a["sections"]["card-vehiclemaintenance"]["fake"]={"id":"fake"}
+            elif modification=="hash": a["files"][self.file]="c"*64
+            else: a["files"]["ci/policy.py"]="f"*64
+            self.assertFalse(channel.registry_only(a,self.before))
+
+    def test_registry_cannot_approve_code_changes(self):
+        self.registry_setup()
+        self.paths = [dict(filename="ci/website_channel.py",status="modified")]
+        self.denied()
+
     def test_owner_publish_receipt_and_exact_rollback(self):
         self.roundtrip()
 

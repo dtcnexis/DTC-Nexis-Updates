@@ -134,7 +134,7 @@ def verify_run(pr):
                 completed=run["updated_at"], association=association(pr, run, job))
 
 
-def binding(pr, permission, main, channel, paths, snapshot, previous, check):
+def binding(pr, permission, main, channel, paths, snapshot, previous, check, *, registry=False):
     head, base = oid(pr["head"]["sha"]), oid(pr["base"]["sha"])
     require(pr["base"]["ref"] == "main" and not pr["draft"] and pr["auto_merge"] is None
             and owner(pr["user"]) and owner(permission["user"]) and permission["permission"] == "admin",
@@ -150,11 +150,15 @@ def binding(pr, permission, main, channel, paths, snapshot, previous, check):
     if pr["merged_at"]:
         require(git("rev-parse", main + "^{tree}").decode().strip() == tree, "merge differs")
     changed = {f["filename"] for f in paths}
-    require(len(changed) == len(paths) == pr["changed_files"] and all(
-        f["status"] in ("added", "modified") and
-        (f["filename"] == "WORK_STATUS.md" or re.fullmatch(
-            r"website-library/sections/[a-z][a-z0-9-]*/[A-Za-z0-9_-]+\.json", f["filename"]))
-        for f in paths), "only scoped data changes can be proposed")
+    require(len(changed) == len(paths) == pr["changed_files"], "incomplete PR paths")
+    if registry:
+        require(changed == {"website-library/sections.json"} and paths[0]["status"] == "modified",
+                "registry activation must contain only the exact registry")
+    else:
+        require(all(f["status"] in ("added", "modified") and
+            (f["filename"] == "WORK_STATUS.md" or re.fullmatch(
+                r"website-library/sections/[a-z][a-z0-9-]*/[A-Za-z0-9_-]+\.json", f["filename"]))
+            for f in paths), "only scoped data changes can be proposed")
     actual = set(git("diff", "--name-only", "-z", base, head).decode().rstrip("\0").split("\0"))
     require(actual == changed and snapshot["revision"] == head and snapshot["changedFiles"]
             and set(snapshot["changedFiles"]) <= changed, "unexpected inputs")
@@ -194,7 +198,7 @@ def decision(pr, facts, comments, now):
                 comment_id=latest["id"])
 
 
-def preview(number, staged=None, *, standing=False):
+def preview(number, staged=None, *, standing=False, registry=False):
     require(type(number) is int and number > 0, "invalid PR")
     pr = get(f"pulls/{number}")
     require(pr["number"] == number, "wrong PR")
@@ -214,7 +218,7 @@ def preview(number, staged=None, *, standing=False):
               if r["state"] != "COMMENTED"}
     require("CHANGES_REQUESTED" not in latest.values(), "outstanding objections")
     permission = get(f"collaborators/{OWNER}/permission")
-    facts = binding(pr, permission, main, channel, paths, snapshot, previous, verify_run(pr))
+    facts = binding(pr, permission, main, channel, paths, snapshot, previous, verify_run(pr), registry=registry)
     comments = get(f"issues/{number}/comments?per_page=100", pages=True)
     fresh = get(f"pulls/{number}")
     require((main, channel) == (tip("main"), tip("website-data"))
@@ -226,6 +230,7 @@ def preview(number, staged=None, *, standing=False):
                 and verify_run(fresh) == facts["verify"]
                 and get(f"issues/{number}/comments?per_page=100", pages=True) == comments,
                 "authorization changed during inspection")
+    require(not registry or standing, "registry requires scoped standing activation")
     if standing:
         # Standing authority is restricted to freshly reviewed, owner-merged
         # additive data. A manual owner comment takes precedence; a non-matching
