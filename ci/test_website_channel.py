@@ -17,8 +17,8 @@ def envelope(value):
 
 
 class DefaultsTest(unittest.TestCase):
-    def test_release_default_requires_owner_consent(self):
-        self.assertEqual(channel.ACTIVE_POLICY, "github-owner")
+    def test_release_default_is_scoped_standing_authority(self):
+        self.assertEqual(channel.ACTIVE_POLICY, "verified-data-auto")
 
 
 class ChannelTest(unittest.TestCase):
@@ -147,6 +147,74 @@ class ChannelTest(unittest.TestCase):
         self.assertEqual(channel.git(self.remote, "show", "website-data:current.json"), original)
         self.assertEqual(channel.git(self.remote, "show", "website-data:previous.json"), candidate)
         self.assertEqual(read_snapshot(self.current), self.before)
+
+    def standing_setup(self):
+        self.pr["number"] = 38
+        self.check["association"] = f"P6 PR 38 {self.base} {self.head}"
+        self.after["sections"]["dtc"]["P0001"]["source"] = "https://example.test/oem"
+        self.comments = []
+        self.candidate.write_bytes(envelope(dict(self.after, revision=self.revision)))
+        self.start(patch.object(channel, "ACTIVE_POLICY", "verified-data-auto"))
+        original_api = self.api
+        def api(path, **kwargs):
+            if path == "pulls/38": return self.pr
+            return original_api(path.replace("pulls/38/", "pulls/31/").replace("issues/38/", "issues/31/"), **kwargs)
+        self.start(patch.object(owner, "get", side_effect=api))
+
+    def test_standing_additions_publish_without_comment_and_rollback(self):
+        self.standing_setup()
+        original = self.current.read_bytes()
+        receipt = self.prepare()
+        self.assertEqual(receipt["approval"]["standing"], "owner-approved-additive-data")
+        self.assertIsNone(receipt["approval"]["comment"])
+        self.assertEqual(self.backup.read_bytes(), original)
+        self.push()
+        self.rollback_event()
+        self.prepare("rollback")
+        self.assertEqual(self.current.read_bytes(), original)
+
+    def test_standing_old_pr_denied(self):
+        self.standing_setup()
+        self.pr["number"] = 31
+        self.check["association"] = f"P6 PR 31 {self.base} {self.head}"
+        self.denied()
+
+    def test_standing_owner_objection_or_comment_denied(self):
+        self.standing_setup()
+        self.comments = [dict(self.comment, body="cancel")]
+        self.denied()
+        self.comments = []
+        self.reviews = [dict(id=4,user=self.user,state="CHANGES_REQUESTED")]
+        self.denied()
+
+    def test_standing_requires_current_admin_and_first_success(self):
+        self.standing_setup()
+        self.permission = dict(self.permission, permission="write")
+        self.denied()
+        self.permission = dict(self.permission, permission="admin")
+        self.check["attempt"] = 2
+        self.denied()
+
+    def test_standing_no_non_https_or_existing_edits_or_registry_change(self):
+        self.standing_setup()
+        row = self.after["sections"]["dtc"]["P0001"]
+        row["source"] = "data/master/file.json"
+        self.candidate.write_bytes(envelope(dict(self.after, revision=self.revision)))
+        self.denied()
+        row["source"] = "https://example.test/oem"
+        self.before["sections"]["dtc"]["P0001"] = dict(row, en="Old")
+        self.assertFalse(channel.additive_only(self.after,self.before))
+        self.before["sections"]["dtc"].clear()
+        self.before["files"][self.file] = "f"*64
+        self.assertFalse(channel.additive_only(self.after,self.before))
+        self.before["files"].clear()
+        self.after["sections"]["new_registry"] = {}
+        self.assertFalse(channel.additive_only(self.after,self.before))
+
+    def test_standing_infra_change_rejected(self):
+        self.standing_setup()
+        self.paths = [dict(filename="ci/website_channel.py",status="modified")]
+        self.denied()
 
     def test_owner_publish_receipt_and_exact_rollback(self):
         self.roundtrip()
