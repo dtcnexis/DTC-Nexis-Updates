@@ -84,3 +84,46 @@ class WebsiteLibraryTest(unittest.TestCase):
         file.write_text(encode([record]), encoding="utf8")
         with self.assertRaisesRegex(ValueError, "invalid en"):
             self.build()
+
+
+class SharedTechnicalRouteTest(unittest.TestCase):
+    def test_exact_empty_registry_activation_and_reject_mutations(self):
+        import copy
+        from website_channel import registry_only
+        current = json.loads((ROOT / "website-library/sections.json").read_text())
+        extra = ["dtc-oem", "component-directory", "symptom-diagnostics"]
+        old_names = [name for name in current if name not in extra]
+        self.assertEqual(len(old_names), 43)
+        path = "website-library/sections.json"
+        old = {"sections": {name: {} for name in old_names},
+               "files": {path: "5626b6c70feecea72172b50958a79c828fef8993e047c698b4d704b688c93977"}, "changedFiles": []}
+        old["sections"]["dtc"]["P0001"] = {"id": "P0001", "en": "test"}
+        new = copy.deepcopy(old)
+        new["sections"].update({name: {} for name in extra})
+        new["files"][path] = "2f4281944573477b2039672828e11f6c6c0f2be2feb2efd23edc70c955fc9979"
+        new["changedFiles"] = [path]
+        self.assertTrue(registry_only(new, old))
+        for mode in ("nonempty", "extra", "existing-record", "bad-hash", "other-file", "missing-route"):
+            changed = copy.deepcopy(new)
+            if mode == "nonempty": changed["sections"]["dtc-oem"]["x"] = {}
+            elif mode == "extra": changed["sections"]["unrelated"] = {}
+            elif mode == "existing-record": changed["sections"]["dtc"].clear()
+            elif mode == "bad-hash": changed["files"][path] = "invalid"
+            elif mode == "other-file": changed["files"]["unrelated"] = "invalid"
+            elif mode == "missing-route": changed["sections"].pop("symptom-diagnostics")
+            self.assertFalse(registry_only(changed, old), mode)
+
+    def test_shared_contract_accepts_empty_routes_rejects_generic_override(self):
+        import subprocess
+        base = ["dtc", "makes", "models", "years", "engines", "fuel-types", "transmissions", "sensors-multimeter", "fuses-relays", "can-bus", "obd2", "trailer-7-pin", "trailer-13-pin", "dtc-oem", "component-directory", "symptom-diagnostics"]
+        sections = {name: {} for name in base}
+        def verify():
+            return subprocess.run(["node", str(ROOT / "ci/website_cards.mjs")], input=encode(sections), text=True, capture_output=True, timeout=30)
+        self.assertEqual(verify().returncode, 0)
+        record = {"id":"test","en":"Synthetic","ar":"تجريبي","sv":"Test","source":"https://example.com/ref",
+                  "values":{"schemaVersion":1,"code":"P1128","make":"Hyundai","model":"Elantra","modelYear":2001,
+                            "market":None,"engineCode":None,"engineVariant":"2.0 DOHC","engineDisplacementL":2,"ecu":"ECM"}}
+        sections["dtc-oem"]["test"] = record
+        self.assertEqual(verify().returncode, 0)
+        record["values"]["code"]="P2161"
+        self.assertNotEqual(verify().returncode, 0)
