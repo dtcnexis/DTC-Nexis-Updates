@@ -1,0 +1,523 @@
+[
+  {
+    "id": "bosch-ms-0280130026",
+    "en": "Fluid temperature sensor; resistance falls as temperature rises.",
+    "ar": "حساس حرارة السوائل؛ تنخفض المقاومة بارتفاع الحرارة.",
+    "sv": "Temperaturgivare för vätska; resistansen minskar vid stigande temperatur.",
+    "source": "https://www.bosch-motorsport.com/media/catalog_content/downloads_catalog/pdf_catalog/data_sheet_70101387_temperature_sensor_ntc_m12.pdf",
+    "values": {
+      "componentReference": {
+        "partNumber": "0280130026",
+        "partNumberPrinted": "0280.130.026",
+        "name": "NTC M12",
+        "manufacturer": "Bosch Motorsport",
+        "kind": "ntc",
+        "applicability": "confirmed-installed-component-only",
+        "vehicleFitmentVerified": false,
+        "measurementContext": "These are component-datasheet reference values for the exact marked part, not limits for a particular car or ECU. Confirm the installed label before using the data. Use the manufacturer drawing to identify terminals.",
+        "pins": [
+          {
+            "terminal": 1,
+            "function": "Positive signal terminal"
+          },
+          {
+            "terminal": 2,
+            "function": "Negative signal terminal"
+          }
+        ],
+        "specifications": [
+          {
+            "id": "nominal-r",
+            "label": "Nominal resistance",
+            "value": "2.5 kΩ ±5%",
+            "conditions": "At 20 °C only",
+            "page": 1
+          },
+          {
+            "id": "temp-range",
+            "label": "Temperature range",
+            "value": "−40 to 130 °C",
+            "conditions": "Component application range",
+            "page": 1
+          },
+          {
+            "id": "accuracy25",
+            "label": "Temperature accuracy",
+            "value": "±1.4 °C",
+            "conditions": "At 25 °C",
+            "page": 1
+          },
+          {
+            "id": "accuracy100",
+            "label": "Temperature accuracy",
+            "value": "±3.4 °C",
+            "conditions": "At 100 °C",
+            "page": 1
+          }
+        ],
+        "resistanceCurve": [
+          {
+            "temperatureC": -40,
+            "resistanceOhm": 45313
+          },
+          {
+            "temperatureC": -30,
+            "resistanceOhm": 26114
+          },
+          {
+            "temperatureC": -20,
+            "resistanceOhm": 15462
+          },
+          {
+            "temperatureC": -10,
+            "resistanceOhm": 9397
+          },
+          {
+            "temperatureC": 0,
+            "resistanceOhm": 5896
+          },
+          {
+            "temperatureC": 10,
+            "resistanceOhm": 3792
+          },
+          {
+            "temperatureC": 20,
+            "resistanceOhm": 2500
+          },
+          {
+            "temperatureC": 30,
+            "resistanceOhm": 1707
+          },
+          {
+            "temperatureC": 40,
+            "resistanceOhm": 1175
+          },
+          {
+            "temperatureC": 50,
+            "resistanceOhm": 834
+          },
+          {
+            "temperatureC": 60,
+            "resistanceOhm": 596
+          },
+          {
+            "temperatureC": 70,
+            "resistanceOhm": 436
+          },
+          {
+            "temperatureC": 80,
+            "resistanceOhm": 323
+          },
+          {
+            "temperatureC": 90,
+            "resistanceOhm": 243
+          },
+          {
+            "temperatureC": 100,
+            "resistanceOhm": 187
+          },
+          {
+            "temperatureC": 110,
+            "resistanceOhm": 144
+          },
+          {
+            "temperatureC": 120,
+            "resistanceOhm": 113
+          },
+          {
+            "temperatureC": 130,
+            "resistanceOhm": 89
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "bosch-ms-0261230216",
+    "en": "Measures absolute air pressure; analogue output is supply-ratiometric.",
+    "ar": "يقيس ضغط الهواء المطلق بإشارة تناظرية تتناسب مع جهد التغذية.",
+    "sv": "Mäter absolut lufttryck; analog signal proportionell mot matningsspänningen.",
+    "source": "https://www.bosch-motorsport.com/media/catalog_content/downloads_catalog/pdf_catalog/data_sheet_69416587_pressure_sensor_air_ps-aa.pdf",
+    "values": {
+      "componentReference": {
+        "partNumber": "0261230216",
+        "partNumberPrinted": "0261.230.216",
+        "name": "PS-AA 0.1–1.15 bar",
+        "manufacturer": "Bosch Motorsport",
+        "kind": "pressure",
+        "applicability": "confirmed-installed-component-only",
+        "vehicleFitmentVerified": false,
+        "measurementContext": "These are component-datasheet reference values for the exact marked part, not limits for a particular car or ECU. Confirm the installed label before using the data. Use the manufacturer drawing to identify terminals.",
+        "pins": [
+          {
+            "terminal": 1,
+            "function": "Supply voltage"
+          },
+          {
+            "terminal": 2,
+            "function": "Ground"
+          },
+          {
+            "terminal": 3,
+            "function": "Signal output"
+          }
+        ],
+        "specifications": [
+          {
+            "id": "range",
+            "label": "Absolute pressure range",
+            "value": "0.1–1.15 bar",
+            "conditions": "Specific variant",
+            "page": 1
+          },
+          {
+            "id": "supply",
+            "label": "Supply voltage",
+            "value": "4.75–5.25 V",
+            "conditions": "Nominal 5 V",
+            "page": 1
+          },
+          {
+            "id": "output",
+            "label": "Full-scale output",
+            "value": "0.4–4.65 V",
+            "conditions": "Supply 5 V",
+            "page": 1
+          },
+          {
+            "id": "tol",
+            "label": "Full-scale tolerance",
+            "value": "±0.016 bar",
+            "conditions": "Supply 5 V",
+            "page": 1
+          },
+          {
+            "id": "sensitivity",
+            "label": "Sensitivity",
+            "value": "4,048 mV/bar",
+            "conditions": "Specific variant",
+            "page": 1
+          },
+          {
+            "id": "offset",
+            "label": "Offset",
+            "value": "−4.8 mV",
+            "conditions": "Specific variant",
+            "page": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "bosch-ms-0261230284",
+    "en": "Measures absolute air pressure; analogue output is supply-ratiometric.",
+    "ar": "يقيس ضغط الهواء المطلق بإشارة تناظرية تتناسب مع جهد التغذية.",
+    "sv": "Mäter absolut lufttryck; analog signal proportionell mot matningsspänningen.",
+    "source": "https://www.bosch-motorsport.com/media/catalog_content/downloads_catalog/pdf_catalog/data_sheet_69416587_pressure_sensor_air_ps-aa.pdf",
+    "values": {
+      "componentReference": {
+        "partNumber": "0261230284",
+        "partNumberPrinted": "0261.230.284",
+        "name": "PS-AA 0.2–2.50 bar",
+        "manufacturer": "Bosch Motorsport",
+        "kind": "pressure",
+        "applicability": "confirmed-installed-component-only",
+        "vehicleFitmentVerified": false,
+        "measurementContext": "These are component-datasheet reference values for the exact marked part, not limits for a particular car or ECU. Confirm the installed label before using the data. Use the manufacturer drawing to identify terminals.",
+        "pins": [
+          {
+            "terminal": 1,
+            "function": "Supply voltage"
+          },
+          {
+            "terminal": 2,
+            "function": "Ground"
+          },
+          {
+            "terminal": 3,
+            "function": "Signal output"
+          }
+        ],
+        "specifications": [
+          {
+            "id": "range",
+            "label": "Absolute pressure range",
+            "value": "0.2–2.50 bar",
+            "conditions": "Specific variant",
+            "page": 1
+          },
+          {
+            "id": "supply",
+            "label": "Supply voltage",
+            "value": "4.75–5.25 V",
+            "conditions": "Nominal 5 V",
+            "page": 1
+          },
+          {
+            "id": "output",
+            "label": "Full-scale output",
+            "value": "0.4–4.65 V",
+            "conditions": "Supply 5 V",
+            "page": 1
+          },
+          {
+            "id": "tol",
+            "label": "Full-scale tolerance",
+            "value": "±0.034 bar",
+            "conditions": "Supply 5 V",
+            "page": 1
+          },
+          {
+            "id": "sensitivity",
+            "label": "Sensitivity",
+            "value": "1,848 mV/bar",
+            "conditions": "Specific variant",
+            "page": 1
+          },
+          {
+            "id": "offset",
+            "label": "Offset",
+            "value": "30.4 mV",
+            "conditions": "Specific variant",
+            "page": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "bosch-ms-026154401f",
+    "en": "Combined relative fuel pressure and temperature sensor for port injection.",
+    "ar": "حساس مشترك لضغط الوقود النسبي وحرارته في أنظمة الحقن في مجرى السحب.",
+    "sv": "Kombinerad givare för relativt bränsletryck och temperatur vid insprutning i insuget.",
+    "source": "https://www.bosch-motorsport.com/media/catalog_content/downloads_catalog/pdf_catalog/data_sheet_70496907_pressure_sensor_combined_pst-f_1.pdf",
+    "values": {
+      "componentReference": {
+        "partNumber": "026154401F",
+        "partNumberPrinted": "0261.544.01F",
+        "name": "PST-F 1",
+        "manufacturer": "Bosch Motorsport",
+        "kind": "pressure-temperature",
+        "applicability": "confirmed-installed-component-only",
+        "vehicleFitmentVerified": false,
+        "measurementContext": "These are component-datasheet reference values for the exact marked part, not limits for a particular car or ECU. Confirm the installed label before using the data. Use the manufacturer drawing to identify terminals.",
+        "pins": [
+          {
+            "terminal": 2,
+            "function": "Pressure output"
+          },
+          {
+            "terminal": 3,
+            "function": "Supply voltage"
+          },
+          {
+            "terminal": 4,
+            "function": "Ground"
+          },
+          {
+            "terminal": 5,
+            "function": "Temperature output"
+          }
+        ],
+        "specifications": [
+          {
+            "id": "pressure",
+            "label": "Relative pressure range",
+            "value": "0–10 bar",
+            "conditions": "Pressure channel",
+            "page": 1
+          },
+          {
+            "id": "temperature",
+            "label": "Temperature range",
+            "value": "−40 to 150 °C",
+            "conditions": "Temperature channel",
+            "page": 1
+          },
+          {
+            "id": "supply",
+            "label": "Supply voltage",
+            "value": "4.75–5.25 V",
+            "conditions": "Nominal 5 V",
+            "page": 1
+          },
+          {
+            "id": "output",
+            "label": "Full-scale pressure output",
+            "value": "0.5–4.5 V",
+            "conditions": "Ratiometric",
+            "page": 1
+          },
+          {
+            "id": "sensitivity",
+            "label": "Pressure sensitivity",
+            "value": "400 mV/bar",
+            "conditions": "Supply 5 V",
+            "page": 1
+          },
+          {
+            "id": "offset",
+            "label": "Pressure offset",
+            "value": "500 mV",
+            "conditions": "Supply 5 V",
+            "page": 1
+          }
+        ],
+        "resistanceCurve": [
+          {
+            "temperatureC": -40,
+            "resistanceOhm": 44864
+          },
+          {
+            "temperatureC": -30,
+            "resistanceOhm": 25524
+          },
+          {
+            "temperatureC": -20,
+            "resistanceOhm": 15067
+          },
+          {
+            "temperatureC": -10,
+            "resistanceOhm": 9195
+          },
+          {
+            "temperatureC": 0,
+            "resistanceOhm": 5784
+          },
+          {
+            "temperatureC": 10,
+            "resistanceOhm": 3740
+          },
+          {
+            "temperatureC": 20,
+            "resistanceOhm": 2480
+          },
+          {
+            "temperatureC": 30,
+            "resistanceOhm": 1683
+          },
+          {
+            "temperatureC": 40,
+            "resistanceOhm": 1167
+          },
+          {
+            "temperatureC": 50,
+            "resistanceOhm": 824
+          },
+          {
+            "temperatureC": 60,
+            "resistanceOhm": 594
+          },
+          {
+            "temperatureC": 70,
+            "resistanceOhm": 434.9
+          },
+          {
+            "temperatureC": 80,
+            "resistanceOhm": 323.4
+          },
+          {
+            "temperatureC": 90,
+            "resistanceOhm": 244
+          },
+          {
+            "temperatureC": 100,
+            "resistanceOhm": 186.6
+          },
+          {
+            "temperatureC": 110,
+            "resistanceOhm": 144.5
+          },
+          {
+            "temperatureC": 120,
+            "resistanceOhm": 113.3
+          },
+          {
+            "temperatureC": 130,
+            "resistanceOhm": 89.9
+          },
+          {
+            "temperatureC": 140,
+            "resistanceOhm": 71.9
+          },
+          {
+            "temperatureC": 150,
+            "resistanceOhm": 58.1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "bosch-ms-f02uv0u714-01",
+    "en": "Hall-effect rotational-speed sensor with a digital output.",
+    "ar": "حساس سرعة دوران بتأثير هول مع خرج رقمي.",
+    "sv": "Hallgivare för rotationshastighet med digital utsignal.",
+    "source": "https://www.bosch-motorsport.com/media/catalog_content/downloads_catalog/pdf_catalog/data_sheet_69988747_speed_sensor_hall-effect_ha-n.pdf",
+    "values": {
+      "componentReference": {
+        "partNumber": "F02UV0U714-01",
+        "partNumberPrinted": "F02U.V0U.714-01",
+        "name": "HA-N AS connector",
+        "manufacturer": "Bosch Motorsport",
+        "kind": "hall",
+        "applicability": "confirmed-installed-component-only",
+        "vehicleFitmentVerified": false,
+        "measurementContext": "These are component-datasheet reference values for the exact marked part, not limits for a particular car or ECU. Confirm the installed label before using the data. Use the manufacturer drawing to identify terminals.",
+        "pins": [
+          {
+            "terminal": 1,
+            "function": "Supply voltage"
+          },
+          {
+            "terminal": 2,
+            "function": "Ground"
+          },
+          {
+            "terminal": 3,
+            "function": "Signal output"
+          },
+          {
+            "terminal": 4,
+            "function": "Unused"
+          },
+          {
+            "terminal": 5,
+            "function": "Unused"
+          }
+        ],
+        "specifications": [
+          {
+            "id": "supply",
+            "label": "Supply voltage",
+            "value": "5–18 V",
+            "conditions": "Component electrical specification",
+            "page": 1
+          },
+          {
+            "id": "current",
+            "label": "Current consumption",
+            "value": "5.6–18 mA",
+            "conditions": "Component electrical specification",
+            "page": 1
+          },
+          {
+            "id": "frequency",
+            "label": "Maximum frequency",
+            "value": "≤4.2 kHz",
+            "conditions": "Component application limit",
+            "page": 1
+          },
+          {
+            "id": "signal",
+            "label": "Signal output",
+            "value": "0.52 V to supply voltage",
+            "conditions": "Open collector, active low; see original datasheet",
+            "page": 1
+          }
+        ]
+      }
+    }
+  }
+]
