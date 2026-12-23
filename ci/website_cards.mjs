@@ -1,3 +1,6 @@
+import {symptomSection,validateSymptoms} from './symptom-diagnostics.mjs';
+import {componentSection,validateComponentDirectory} from './component-directory.mjs';
+import {scopedSection,validateScoped} from './dtc-scope.mjs';
 const string=x=>typeof x==='string'&&x.trim()===x&&x.length>0&&x.length<=4000;
 const list=x=>Array.isArray(x)&&x.length>0&&x.length<=100&&x.every(string);
 const year=x=>Number.isInteger(x)&&x>=1886&&x<=2199;
@@ -102,11 +105,17 @@ function verify(id,key,row){
 }
 export function checkSections(sections){
  require(plain(sections)&&registry.every(k=>plain(sections[k])),'Missing base registry');
- const count=Object.keys(sections).length;
+ const hasScoped=Object.hasOwn(sections,scopedSection);
+ if(hasScoped)validateScoped(sections[scopedSection]);
+ const hasComponents=Object.hasOwn(sections,componentSection);
+ if(hasComponents)validateComponentDirectory(sections[componentSection]);
+ const hasSymptoms=Object.hasOwn(sections,symptomSection);
+ if(hasSymptoms)validateSymptoms(sections[symptomSection],sections[componentSection]??{});
+ const count=Object.keys(sections).length-Number(hasScoped)-Number(hasComponents)-Number(hasSymptoms);
  require(count===registry.length||count===registry.length+routes.size,'Incomplete card registry');
  const seen=new Map();
  for(const [section,rows] of Object.entries(sections)){
-  if(registry.includes(section))continue;
+  if(registry.includes(section)||section===scopedSection||section===componentSection||section===symptomSection)continue;
   const id=routes.get(section);
   require(id&&plain(rows),'Unregistered route');
   for(const [key,row] of Object.entries(rows)){
@@ -122,3 +131,4 @@ if(typeof process!=='undefined'&&process.argv[1]?.endsWith('/website_cards.mjs')
  checkSections(JSON.parse(readFileSync(0,'utf8')));
  process.stdout.write('VALID');
 }
+
