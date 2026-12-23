@@ -1,3 +1,4 @@
+import {validateGearboxDirectory} from './gearbox-catalog.mjs';
 import {symptomSection,validateSymptoms} from './symptom-diagnostics.mjs';
 import {componentSection,validateComponentDirectory} from './component-directory.mjs';
 import {scopedSection,validateScoped} from './dtc-scope.mjs';
@@ -105,6 +106,7 @@ function verify(id,key,row){
 }
 export function checkSections(sections){
  require(plain(sections)&&registry.every(k=>plain(sections[k])),'Missing base registry');
+ validateGearboxDirectory(sections.transmissions,sections.engines);
  const hasScoped=Object.hasOwn(sections,scopedSection);
  if(hasScoped)validateScoped(sections[scopedSection]);
  const hasComponents=Object.hasOwn(sections,componentSection);
