@@ -1,0 +1,423 @@
+[
+  {
+    "id": "guide_starting_12v",
+    "en": "Car will not start: initial checks",
+    "ar": "السيارة ما عم تشتغل: فحص أولي",
+    "sv": "Bilen startar inte: grundkontroller",
+    "source": "https://www.denso-am.eu/news/starter-troubleshooting",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "guide",
+      "symptomIds": [
+        "starting_unspecified",
+        "no_crank",
+        "crank_no_start",
+        "cold_start"
+      ],
+      "scope": "generic_conventional_12v_ice",
+      "entry": "vehicle_type",
+      "steps": {
+        "vehicle_type": {
+          "prompt": {
+            "ar": "شو نوع السيارة؟",
+            "en": "What type of vehicle is it?",
+            "sv": "Vilken typ av bil är det?"
+          },
+          "detail": {
+            "ar": "ابدأ بس بمكان آمن، فرامل الوقوف مفعّلة، ولا تقرب من الكوابل البرتقالية. هالدليل خاص بمحرك بنزين أو ديزل تقليدي وبطارية 12 فولت من نوع الرصاص.",
+            "en": "Park safely with the parking brake applied. Never touch orange high-voltage cables. This guide is for a conventional petrol or diesel engine with a 12 V lead-acid starter battery.",
+            "sv": "Stå säkert med parkeringsbromsen ilagd. Rör aldrig orange högvoltskablage. Guiden gäller en vanlig bensin- eller dieselmotor med ett 12 V blystartbatteri."
+          },
+          "options": [
+            {
+              "label": {
+                "ar": "بنزين أو ديزل تقليدي وبطارية رصاص 12 فولت (غير هجين)",
+                "en": "Conventional petrol/diesel, 12 V lead-acid battery (not hybrid)",
+                "sv": "Vanlig bensin/diesel, 12 V blybatteri (inte hybrid)"
+              },
+              "next": "dashboard"
+            },
+            {
+              "label": {
+                "ar": "كهرباء أو هجين أو نوع البطارية غير معروف",
+                "en": "Electric, hybrid, or battery type unknown",
+                "sv": "Elbil, hybrid eller okänd batterityp"
+              },
+              "next": "specialist"
+            }
+          ]
+        },
+        "specialist": {
+          "prompt": {
+            "ar": "توقّف هون",
+            "en": "Stop here",
+            "sv": "Stanna här"
+          },
+          "detail": {
+            "ar": "راجع دليل السيارة أو اطلب مساعدة مختص. بعض السيارات الهجينة والكهربائية تختلف بطريقة تشغيلها؛ لا تفحص بطارية الجهد العالي أو أسلاكها.",
+            "en": "Use the vehicle manual or seek qualified assistance. Hybrid and electric starting systems differ; do not test high-voltage batteries or their cables.",
+            "sv": "Läs bilens instruktionsbok eller anlita fackkunnig hjälp. Hybrid- och elsystem fungerar annorlunda. Mät inte högvoltsbatteri eller dess kablar."
+          },
+          "options": []
+        },
+        "dashboard": {
+          "prompt": {
+            "ar": "لما تفتح الكونتاك، التابلو بينوّر؟",
+            "en": "When you switch the ignition on, does the dashboard light up?",
+            "sv": "När du slår på tändningen, lyser instrumentpanelen?"
+          },
+          "detail": {
+            "ar": "لا تحاول تكرار التشغيل لفترة طويلة. بس راقب إذا الإنارة موجودة أو ضعيفة أو غايبة.",
+            "en": "Observe the instrument lights. Avoid repeated or long cranking attempts.",
+            "sv": "Titta på instrumentbelysningen. Undvik upprepade eller långa startförsök."
+          },
+          "options": [
+            {
+              "label": {
+                "ar": "ما في إنارة أو ضعيفة جداً",
+                "en": "No lights or very weak",
+                "sv": "Ingen eller mycket svag belysning"
+              },
+              "next": "battery_visual"
+            },
+            {
+              "label": {
+                "ar": "الإنارة طبيعية",
+                "en": "Lights look normal",
+                "sv": "Belysningen verkar normal"
+              },
+              "next": "starter_sound"
+            },
+            {
+              "label": {
+                "ar": "مو متأكد",
+                "en": "Not sure",
+                "sv": "Osäker"
+              },
+              "next": "battery_visual"
+            }
+          ]
+        },
+        "starter_sound": {
+          "prompt": {
+            "ar": "لما تحاول تشغّل السيارة، شو الصوت؟",
+            "en": "What happens when you try to start?",
+            "sv": "Vad händer vid startförsök?"
+          },
+          "detail": {
+            "ar": "خلي القير على P أو N حسب الدليل بالأوتوماتيك، أو فرامل الوقوف والقابض مضغوط باليدوي. اسمع من مكان السائق، ما تقرب من المحرك المتحرك.",
+            "en": "Follow the manual: select P or N for an automatic, or apply the parking brake and press the clutch for a manual. Listen from the driver seat, away from moving engine parts.",
+            "sv": "Följ instruktionsboken: välj P eller N på automat, eller parkeringsbroms och nedtryckt koppling på manuell. Lyssna från förarsätet, inte nära rörliga motordelar."
+          },
+          "options": [
+            {
+              "label": {
+                "ar": "طقطقة سريعة أو المارش ضعيف",
+                "en": "Repeated clicks or slow cranking",
+                "sv": "Snabba klick eller långsam startmotor"
+              },
+              "next": "lights_drop"
+            },
+            {
+              "label": {
+                "ar": "طكّة وحدة وما بيلف",
+                "en": "Single click, no crank",
+                "sv": "Ett klick, ingen runtdragning"
+              },
+              "next": "lights_drop"
+            },
+            {
+              "label": {
+                "ar": "لا صوت نهائياً",
+                "en": "Completely silent",
+                "sv": "Helt tyst"
+              },
+              "next": "lights_drop"
+            },
+            {
+              "label": {
+                "ar": "المارش بيلف المحرك طبيعي بس ما بيشتغل",
+                "en": "Engine turns normally but will not start",
+                "sv": "Motorn går runt normalt men startar inte"
+              },
+              "next": "crank_check"
+            },
+            {
+              "label": {
+                "ar": "مو متأكد",
+                "en": "Not sure",
+                "sv": "Osäker"
+              },
+              "next": "battery_visual"
+            }
+          ]
+        },
+        "lights_drop": {
+          "prompt": {
+            "ar": "بتضعف إنارة التابلو كتير وقت التشغيل؟",
+            "en": "Do the dashboard lights dim heavily during the start attempt?",
+            "sv": "Blir instrumentbelysningen mycket svagare vid startförsök?"
+          },
+          "detail": {
+            "ar": "تغيّر بسيط ممكن يكون طبيعي؛ هالملاحظة بتوجّه للفحص وما بتثبت العطل.",
+            "en": "A small change may be normal. This observation only guides the next check and does not prove a fault.",
+            "sv": "En liten förändring kan vara normal. Observationen vägleder nästa kontroll men bevisar inget fel."
+          },
+          "options": [
+            {
+              "label": {
+                "ar": "إي، بتضعف كتير أو بتنطفي",
+                "en": "Yes, dims heavily or goes out",
+                "sv": "Ja, blir mycket svag eller slocknar"
+              },
+              "next": "battery_visual"
+            },
+            {
+              "label": {
+                "ar": "لا، الإنارة بتضل قوية",
+                "en": "No, lights remain bright",
+                "sv": "Nej, belysningen förblir stark"
+              },
+              "next": "bright_check"
+            },
+            {
+              "label": {
+                "ar": "مو متأكد",
+                "en": "Not sure",
+                "sv": "Osäker"
+              },
+              "next": "battery_visual"
+            }
+          ]
+        },
+        "bright_check": {
+          "prompt": {
+            "ar": "الإنارة القوية ما بتثبت إن البطارية سليمة",
+            "en": "Bright lights do not prove the battery is good",
+            "sv": "Stark belysning bevisar inte att batteriet är friskt"
+          },
+          "detail": {
+            "ar": "إذا المارش ساكت والإنارة طبيعية، ممكن يكون في عطل بإشارة التشغيل أو التغذية. أول شي نتأكد من جهد البطارية، وإذا كان مضبوط مننتقل لفحص دائرة التشغيل.",
+            "en": "If the starter is silent and lights look normal, a starting-control or supply fault is possible. Check battery voltage first; if it is reasonable, proceed to starting-circuit checks.",
+            "sv": "Om startmotorn är tyst och belysningen normal kan styrkrets eller matning vara felaktig. Kontrollera batterispänningen först. Om den är rimlig, undersök startkretsen."
+          },
+          "options": [
+            {
+              "label": {
+                "ar": "خلينا نفحص البطارية",
+                "en": "Check battery voltage",
+                "sv": "Kontrollera batterispänningen"
+              },
+              "next": "battery_visual"
+            },
+            {
+              "label": {
+                "ar": "قستها وهي مرتاحة وكانت 12.6 فولت أو أكثر",
+                "en": "Already measured 12.6 V or more at rest",
+                "sv": "Redan mätt 12,6 V eller mer i vila"
+              },
+              "next": "good_voltage"
+            }
+          ]
+        },
+        "battery_visual": {
+          "prompt": {
+            "ar": "افحص البطارية بصرياً قبل القياس",
+            "en": "Look at the battery before measuring",
+            "sv": "Titta på batteriet före mätning"
+          },
+          "detail": {
+            "ar": "والسيارة مطفّية، شوف إذا أقطاب البطارية واضحة وسليمة وما في انتفاخ أو تسرّب أو تجمّد. لا تفتح البطارية ولا تفك الكوابل.",
+            "en": "With the vehicle off, check that the accessible battery terminals look intact and there is no swelling, leakage or freezing. Do not open the battery or disconnect cables.",
+            "sv": "Med bilen avstängd, kontrollera att åtkomliga batteripoler ser hela ut och att batteriet inte är svullet, läcker eller fruset. Öppna inte batteriet och koppla inte loss kablar."
+          },
+          "options": [
+            {
+              "label": {
+                "ar": "البطارية طبيعية وبعرف أقيسها بأمان",
+                "en": "Looks normal and I can measure safely",
+                "sv": "Ser normalt ut och jag kan mäta säkert"
+              },
+              "next": "voltage"
+            },
+            {
+              "label": {
+                "ar": "في تلف أو مو قادر أوصل بأمان",
+                "en": "Damage or cannot access safely",
+                "sv": "Skada eller kan inte komma åt säkert"
+              },
+              "next": "stop_battery"
+            }
+          ]
+        },
+        "stop_battery": {
+          "prompt": {
+            "ar": "اطلب فحص البطارية عند مختص",
+            "en": "Have the battery checked professionally",
+            "sv": "Låt en verkstad kontrollera batteriet"
+          },
+          "detail": {
+            "ar": "إذا في انتفاخ أو تسرّب أو تجمد، لا تشحنها ولا تعمل اشتراك. إذا مكان البطارية غير معروف أو الوصول صعب، استخدم نقاط القياس المحددة بدليل السيارة فقط أو اطلب مساعدة.",
+            "en": "If swollen, leaking or frozen, do not charge or jump-start it. If access is unclear, use only vehicle-manual designated points or seek assistance.",
+            "sv": "Om batteriet är svullet, läcker eller är fruset: ladda det inte och använd inte starthjälp. Om åtkomsten är oklar, använd endast tillverkarens angivna punkter eller anlita hjälp."
+          },
+          "options": []
+        },
+        "voltage": {
+          "prompt": {
+            "ar": "قديش قراءة جهد البطارية والسيارة مطفّية؟",
+            "en": "What is the battery voltage with the car off?",
+            "sv": "Vad visar batterispänningen när bilen är avstängd?"
+          },
+          "detail": {
+            "ar": "إذا بتعرف تستخدم الملتيميتر: اختار فولت مستمر DC (V، مجال 20 V إذا يدوي)، السلك الأحمر بمدخل V وعلى الموجب، والأسود بمدخل COM وعلى السالب. لا تستخدم مدخل الأمبير ولا تلمس القطبين بأداة معدنية. قيس بعد ما ترتاح البطارية، مو بعد الشحن مباشرة.",
+            "en": "If you know how to use a multimeter: select DC volts (20 V range if manual), red lead in V and on positive, black in COM and on negative. Never use the current socket or bridge terminals with metal. Measure after the battery has rested, not just after charging.",
+            "sv": "Om du kan använda multimeter: välj likspänning DC (20 V vid manuellt område), röd ledning i V och på plus, svart i COM och på minus. Använd aldrig strömuttaget och kortslut inte polerna med metall. Mät när batteriet fått vila, inte direkt efter laddning."
+          },
+          "options": [
+            {
+              "label": {
+                "ar": "تحت 12.4 فولت",
+                "en": "Below 12.4 V",
+                "sv": "Under 12,4 V"
+              },
+              "next": "low_battery"
+            },
+            {
+              "label": {
+                "ar": "من 12.4 لحد أقل من 12.6 فولت",
+                "en": "12.4 to below 12.6 V",
+                "sv": "12,4 till under 12,6 V"
+              },
+              "next": "partial_battery"
+            },
+            {
+              "label": {
+                "ar": "12.6 فولت أو أكثر",
+                "en": "12.6 V or more",
+                "sv": "12,6 V eller mer"
+              },
+              "next": "good_voltage"
+            },
+            {
+              "label": {
+                "ar": "ما عندي ملتيميتر أو ما بعرف أقيس",
+                "en": "No meter or cannot measure",
+                "sv": "Ingen multimeter eller kan inte mäta"
+              },
+              "next": "stop_battery"
+            }
+          ]
+        },
+        "low_battery": {
+          "prompt": {
+            "ar": "البطارية بحاجة لشحن وفحص",
+            "en": "Battery needs charging and testing",
+            "sv": "Batteriet behöver laddas och testas"
+          },
+          "detail": {
+            "ar": "قراءة أقل من 12.4 فولت لبطارية رصاص عادية وهي مرتاحة تعني إن الشحن ناقص. مو دليل قاطع إن البطارية خربانة؛ خلي مختص يشحنها بطريقة مناسبة ويفحص قدرتها على التشغيل ونظام الشحن.",
+            "en": "Below 12.4 V at rest indicates low charge for a conventional lead-acid starter battery. This does not prove failure: have it correctly charged and tested for starting capacity and charging-system operation.",
+            "sv": "Under 12,4 V i vila tyder på låg laddning hos ett vanligt blystartbatteri. Det bevisar inte att batteriet är trasigt: låt det laddas korrekt och testa startförmåga och laddsystem."
+          },
+          "options": []
+        },
+        "partial_battery": {
+          "prompt": {
+            "ar": "الشحن ممكن يكون غير كامل",
+            "en": "Charge may be incomplete",
+            "sv": "Laddningen kan vara ofullständig"
+          },
+          "detail": {
+            "ar": "هاي القراءة مو ضمان إن البطارية منيحة. خلي مختص يفحص الشحن وقدرة التشغيل، خصوصاً بالبرد.",
+            "en": "This reading does not establish a healthy battery. Have charge and starting capacity checked, especially in cold weather.",
+            "sv": "Värdet bevisar inte att batteriet är friskt. Kontrollera laddning och startförmåga, särskilt vid kyla."
+          },
+          "options": []
+        },
+        "good_voltage": {
+          "prompt": {
+            "ar": "الجهد منيح مبدئياً، بس هل المارش بيلف؟",
+            "en": "Resting voltage looks reasonable; does the starter turn the engine?",
+            "sv": "Vilospänningen verkar rimlig; drar startmotorn runt motorn?"
+          },
+          "detail": {
+            "ar": "قراءة حوالي 12.6 فولت أو أعلى ما بتثبت إن البطارية بتعطي التيار الكافي وقت التشغيل. ما تبدل أي قطعة اعتماداً على الرقم لحاله.",
+            "en": "Around 12.6 V or more at rest does not establish sufficient cranking current. Do not replace parts based on voltage alone.",
+            "sv": "Cirka 12,6 V eller mer i vila bevisar inte tillräcklig startström. Byt inte delar enbart efter spänningsvärdet."
+          },
+          "options": [
+            {
+              "label": {
+                "ar": "المارش ساكت أو طكّة وما بيلف",
+                "en": "Silent or clicks without turning",
+                "sv": "Tyst eller klickar utan att dra runt"
+              },
+              "next": "control_check"
+            },
+            {
+              "label": {
+                "ar": "المارش بيلف ببطء",
+                "en": "Starter turns slowly",
+                "sv": "Startmotorn går långsamt"
+              },
+              "next": "load_check"
+            },
+            {
+              "label": {
+                "ar": "المارش بيلف طبيعي بس السيارة ما بتشتغل",
+                "en": "Cranks normally but will not start",
+                "sv": "Går runt normalt men startar inte"
+              },
+              "next": "crank_check"
+            }
+          ]
+        },
+        "load_check": {
+          "prompt": {
+            "ar": "افحص قدرة البطارية تحت الحمل",
+            "en": "Check battery performance under load",
+            "sv": "Kontrollera batteriet under belastning"
+          },
+          "detail": {
+            "ar": "اطلب فحص بطارية تحت الحمل أو CCA، وفحص توصيلات الموجب والأرضي ونظام التشغيل. قراءة الجهد وهي مطفّية وحدها لا تكفي.",
+            "en": "Ask for a battery load or CCA test and checks of positive and ground connections and the starting system. Resting voltage alone is not enough.",
+            "sv": "Be om belastnings- eller CCA-test och kontroll av plus- och jordanslutningar samt startsystem. Vilospänning räcker inte."
+          },
+          "options": []
+        },
+        "control_check": {
+          "prompt": {
+            "ar": "راجع دائرة التشغيل عند المختص",
+            "en": "Have the starting-control circuit checked",
+            "sv": "Låt en verkstad kontrollera startkretsen"
+          },
+          "detail": {
+            "ar": "تأكد من وضع القير والقابض حسب دليل السيارة وشوف رسالة المفتاح أو التحذيرات. إذا بعده ما بيلف، ممكن المشكلة بالتغذية أو دائرة التحكم أو المارش؛ المختص يفحصها حسب المواصفات. لا توصل الأسلاك ببعض ولا تتجاوز الحماية.",
+            "en": "Check selector/clutch position per the manual and any key or warning message. If it still will not crank, a supply, control-circuit or starter issue is possible. Ask a technician to test it to specification; never short wires or bypass protections.",
+            "sv": "Kontrollera växelläge/koppling enligt handboken och meddelanden om nyckel eller varning. Om den ändå inte går runt kan matning, styrkrets eller startmotor vara orsaken. Låt verkstad mäta enligt specifikation; kortslut inte kablar och kringgå inget skydd."
+          },
+          "options": []
+        },
+        "crank_check": {
+          "prompt": {
+            "ar": "المحرك عم يلف بس ما عم يشتغل",
+            "en": "Engine cranks but does not start",
+            "sv": "Motorn går runt men startar inte"
+          },
+          "detail": {
+            "ar": "وقّف المحاولات الطويلة. شوف مؤشر الوقود ورسائل المفتاح أو المحرك على التابلو؛ إذا في ريحة وقود قوية أو دخان أوقف المحاولات واطلب مساعدة. إذا الوقود موجود، المختص يفحص الأكواد والتغذية والوقود والإشعال حسب نوع المحرك. ما تفك خط الوقود أو تختبر شرارة إذا ما عندك خبرة.",
+            "en": "Avoid prolonged cranking. Look at fuel level and key/engine warning messages. If you smell strong fuel or see smoke, stop trying and seek help. Otherwise ask a technician to scan faults and check fuel, supply and ignition as appropriate. Do not open fuel lines or test sparks without expertise.",
+            "sv": "Undvik långa startförsök. Kontrollera bränslemätaren och eventuella nyckel- eller motorvarningar. Vid stark bränslelukt eller rök, avbryt och sök hjälp. Låt verkstad läsa felkoder och kontrollera bränsle, matning och tändning enligt motortyp. Öppna inte bränsleledningar eller testa gnista utan kompetens."
+          },
+          "options": []
+        }
+      },
+      "references": [
+        "https://www.varta-automotive.com/en/knowledge/articles/article-details/testing-the-battery---step-by-step",
+        "https://www.denso-am.eu/products/rotating-electrics/starter",
+        "https://www.theaa.com/breakdown-cover/advice/starting-a-car"
+      ]
+    }
+  }
+]
