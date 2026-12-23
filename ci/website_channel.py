@@ -91,6 +91,19 @@ _REGISTRY_FILE = "website-library/sections.json"
 
 def registry_only(candidate, previous):
     old, new = previous["sections"], candidate["sections"]
+    # The owner's Dec23 approved shared data paths. Exact empty registry activation
+    # only, after independently deployed and verified site readers. No ordinary
+    # additions, permission modifications or existing record edits can qualify.
+    new_routes = frozenset(['dtc-oem', 'component-directory', 'symptom-diagnostics'])
+    old_registry = frozenset(['dtc', 'makes', 'models', 'years', 'engines', 'fuel-types', 'transmissions', 'sensors-multimeter', 'fuses-relays', 'can-bus', 'obd2', 'trailer-7-pin', 'trailer-13-pin', 'card-vehicleinfo', 'card-vehicleengine', 'card-vehicletransmission', 'card-vehiclesystems', 'card-vehiclefuse', 'card-vehiclemaintenance', 'card-wiring-diagrams', 'card-remote-key-maintenance', 'card-timing-belt-chain', 'card-torque-specifications', 'card-ecu-list', 'card-vehiclestartmycar', 'card-vehiclepdf', 'card-servicereset', 'card-resetbrake', 'card-resetbattery', 'card-resetdpf', 'card-resetthrottle', 'card-resettpms', 'card-servicevideo', 'card-doorsystems', 'card-wheel-0', 'card-wheel-1', 'card-wheel-2', 'card-electrical', 'card-sensortests', 'card-networktests', 'card-vehiclelighting', 'card-trailer', 'card-multimedia'])
+    if set(old) == old_registry and set(new) == old_registry | new_routes:
+        return (all(new[k] == old[k] for k in old)
+                and all(new[k] == {} for k in new_routes)
+                and previous["files"].get(_REGISTRY_FILE) == _CARD_REGISTRY_HASH
+                and candidate["files"].get(_REGISTRY_FILE) == '2f4281944573477b2039672828e11f6c6c0f2be2feb2efd23edc70c955fc9979'
+                and set(candidate["changedFiles"]) == {_REGISTRY_FILE}
+                and {k:v for k,v in previous["files"].items() if k != _REGISTRY_FILE} ==
+                    {k:v for k,v in candidate["files"].items() if k != _REGISTRY_FILE})
     if set(old) & _CARD_ROUTES or set(new) != set(old) | _CARD_ROUTES:
         return False
     if len(old) != 13 or any(new[k] != old[k] for k in old) or any(new[k] != {} for k in _CARD_ROUTES):
@@ -171,3 +184,4 @@ def prepare(root, candidate_path, operation, revision):
 if __name__ == "__main__":
     channel, candidate, action = sys.argv[1:]
     prepare(Path(channel), Path(candidate), action, os.environ["GITHUB_SHA"])
+
