@@ -1,0 +1,426 @@
+{
+  "status": "review-only",
+  "archive": "data/master/brands/legacy_generic_pbu.json",
+  "blob": "7b313ed5d1c13a77b7beaaead330669964b20b71",
+  "summary": {
+    "records": 29,
+    "svDrafts": 29,
+    "arDrafts": 29,
+    "arWithDocumentedCorrections": 4,
+    "displayEnglishCorrections": 0,
+    "deferred": 0,
+    "lookupsBySource": {
+      "autel": 29,
+      "hella": 24
+    }
+  },
+  "records": [
+    {
+      "code": "P0011",
+      "pointer": "/entries/63",
+      "proposed": {
+        "sv": "Kamaxel A, för tidig ventiltid eller avvikande systemfunktion – cylinderbank 1",
+        "ar": "توقيت عمود الكامات A متقدم أكثر من اللازم أو أداء النظام غير طبيعي – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0011"
+      },
+      "svReviewAr": "حُفظ اتجاه تقديم التوقيت والاحتمال البديل المتعلق بأداء النظام."
+    },
+    {
+      "code": "P0016",
+      "pointer": "/entries/68",
+      "proposed": {
+        "sv": "Avvikelse mellan vevaxelns och kamaxelns lägen – cylinderbank 1, givare A",
+        "ar": "عدم تطابق موضع عمود المرفق مع موضع عمود الكامات – مجموعة الأسطوانات 1، الحساس A"
+      },
+      "evidence": {
+        "autel": 21,
+        "hella": "P0016"
+      },
+      "svReviewAr": "تطابق موضعي العمودين مع تثبيت المجموعة 1 والحساس A.",
+      "publicCatalogCode": "P0016"
+    },
+    {
+      "code": "P0087",
+      "pointer": "/entries/139",
+      "proposed": {
+        "sv": "Tryck i bränsleskena eller bränslesystem – under gränsvärdet",
+        "ar": "ضغط مسطرة الوقود أو نظام الوقود – دون الحد"
+      },
+      "evidence": {
+        "autel": 24,
+        "hella": "P0087"
+      },
+      "svReviewAr": "الانخفاض يخص ضغط المسطرة أو النظام.",
+      "publicCatalogCode": "P0087"
+    },
+    {
+      "code": "P0101",
+      "pointer": "/entries/153",
+      "proposed": {
+        "sv": "Mätning av luftmassflöde eller luftvolymflöde (beteckning A) – avvikande signalområde eller funktion i kretsen",
+        "ar": "قياس التدفق الكتلي أو الحجمي للهواء (المعرّف A) – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0101"
+      },
+      "svReviewAr": "أُثبت تدفق الكتلة أو الحجم، مع النطاق والأداء وتعيين A في Autel.",
+      "publicCatalogCode": "P0101"
+    },
+    {
+      "code": "P0106",
+      "pointer": "/entries/158",
+      "proposed": {
+        "sv": "Absoluttryck i insuget eller barometertryck – avvikande signalområde eller funktion i kretsen",
+        "ar": "الضغط المطلق في مجمّع السحب أو الضغط الجوي – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 25,
+        "hella": "P0106"
+      },
+      "svReviewAr": "تشمل الصياغة الضغط المطلق للسحب والضغط الجوي.",
+      "publicCatalogCode": "P0106"
+    },
+    {
+      "code": "P0118",
+      "pointer": "/entries/170",
+      "proposed": {
+        "sv": "Motorns kylvätsketemperaturgivare 1 – hög signal i kretsen",
+        "ar": "حساس درجة حرارة سائل تبريد المحرك 1 – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0118"
+      },
+      "svReviewAr": "الإشارة الكهربائية مرتفعة. يعيّن Autel حساس سائل التبريد 1.",
+      "publicCatalogCode": "P0118"
+    },
+    {
+      "code": "P0128",
+      "pointer": "/entries/180",
+      "proposed": {
+        "sv": "Kylvätskan når inte termostatens regleringstemperatur",
+        "ar": "درجة حرارة سائل التبريد أدنى من درجة الضبط الخاصة بمنظّم الحرارة"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0128"
+      },
+      "svReviewAr": "المقارنة مع درجة تنظيم منظّم الحرارة. حُذفت فرضية سبب العطل.",
+      "publicCatalogCode": "P0128",
+      "arCorrections": [
+        "remove-unconfirmed-cause"
+      ]
+    },
+    {
+      "code": "P0133",
+      "pointer": "/entries/185",
+      "proposed": {
+        "sv": "Lambdasond (O2) – långsam signalrespons – cylinderbank 1, givare 1",
+        "ar": "حساس الأكسجين (O2) – بطء استجابة الإشارة في الدارة – مجموعة الأسطوانات 1، الحساس 1"
+      },
+      "evidence": {
+        "autel": 26,
+        "hella": "P0133"
+      },
+      "svReviewAr": "تأخّر الاستجابة يخص دارة حساس الأكسجين الأول في المجموعة 1.",
+      "publicCatalogCode": "P0133"
+    },
+    {
+      "code": "P0171",
+      "pointer": "/entries/223",
+      "proposed": {
+        "sv": "För mager luft-bränsleblandning – cylinderbank 1",
+        "ar": "خليط الهواء والوقود أفقر من اللازم – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0171"
+      },
+      "svReviewAr": "خليط فقير في المجموعة 1.",
+      "publicCatalogCode": "P0171"
+    },
+    {
+      "code": "P0172",
+      "pointer": "/entries/224",
+      "proposed": {
+        "sv": "För fet luft-bränsleblandning – cylinderbank 1",
+        "ar": "خليط الهواء والوقود أغنى من اللازم – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0172"
+      },
+      "svReviewAr": "خليط غني في المجموعة 1.",
+      "publicCatalogCode": "P0172"
+    },
+    {
+      "code": "P0174",
+      "pointer": "/entries/226",
+      "proposed": {
+        "sv": "För mager luft-bränsleblandning – cylinderbank 2",
+        "ar": "خليط الهواء والوقود أفقر من اللازم – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0174"
+      },
+      "svReviewAr": "خليط فقير في المجموعة 2."
+    },
+    {
+      "code": "P0175",
+      "pointer": "/entries/227",
+      "proposed": {
+        "sv": "För fet luft-bränsleblandning – cylinderbank 2",
+        "ar": "خليط الهواء والوقود أغنى من اللازم – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 27,
+        "hella": "P0175"
+      },
+      "svReviewAr": "خليط غني في المجموعة 2."
+    },
+    {
+      "code": "P0234",
+      "pointer": "/entries/286",
+      "proposed": {
+        "sv": "För högt laddtryck från turbo eller kompressor (beteckning A)",
+        "ar": "ضغط شحن التوربو أو الشاحن الميكانيكي أعلى من الحد (المعرّف A)"
+      },
+      "evidence": {
+        "autel": 29,
+        "hella": "P0234"
+      },
+      "svReviewAr": "ضغط الشحن أعلى من الحد. تعيين A وارد في Autel.",
+      "publicCatalogCode": "P0234"
+    },
+    {
+      "code": "P0299",
+      "pointer": "/entries/351",
+      "proposed": {
+        "sv": "För lågt laddtryck från turbo eller kompressor (beteckning A)",
+        "ar": "ضغط الشحن التوربيني أو الميكانيكي أدنى من الحد (المعرّف A)"
+      },
+      "evidence": {
+        "autel": 31,
+        "hella": "P0299"
+      },
+      "svReviewAr": "ضغط الشحن أدنى من الحد. تعيين A وارد في Autel.",
+      "publicCatalogCode": "P0299"
+    },
+    {
+      "code": "P0300",
+      "pointer": "/entries/352",
+      "proposed": {
+        "sv": "Slumpvisa misständningar eller misständningar på flera cylindrar",
+        "ar": "اكتشاف إخفاق احتراق عشوائي أو في عدة أسطوانات"
+      },
+      "evidence": {
+        "autel": 33,
+        "hella": "P0300"
+      },
+      "svReviewAr": "حُفظ احتمال الإخفاق العشوائي أو إصابة عدة أسطوانات.",
+      "publicCatalogCode": "P0300"
+    },
+    {
+      "code": "P0335",
+      "pointer": "/entries/387",
+      "proposed": {
+        "sv": "Vevaxellägesgivare A – fel i kretsen",
+        "ar": "حساس موضع عمود المرفق A – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 34,
+        "hella": "P0335"
+      },
+      "svReviewAr": "الخلل في دارة حساس موضع عمود المرفق A.",
+      "publicCatalogCode": "P0335",
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0340",
+      "pointer": "/entries/392",
+      "proposed": {
+        "sv": "Kamaxellägesgivare A – fel i kretsen – cylinderbank 1 eller ensam givare",
+        "ar": "حساس موضع عمود الكامات A – خلل في الدارة – مجموعة الأسطوانات 1 أو الحساس الوحيد"
+      },
+      "evidence": {
+        "autel": 35,
+        "hella": "P0340"
+      },
+      "svReviewAr": "أُعيد قيد المجموعة 1 أو الحساس الوحيد إلى وصف الحساس A.",
+      "publicCatalogCode": "P0340",
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0401",
+      "pointer": "/entries/447",
+      "proposed": {
+        "sv": "För litet flöde i avgasåterföringen (beteckning A)",
+        "ar": "تدفق إعادة تدوير غازات العادم أقل من المطلوب (المعرّف A)"
+      },
+      "evidence": {
+        "autel": 36,
+        "hella": "P0401"
+      },
+      "svReviewAr": "تدفق إعادة التدوير أقل من المطلوب. تعيين A وارد في Autel.",
+      "publicCatalogCode": "P0401"
+    },
+    {
+      "code": "P0430",
+      "pointer": "/entries/476",
+      "proposed": {
+        "sv": "Katalysatorsystemets verkningsgrad ligger under gränsvärdet – cylinderbank 2",
+        "ar": "كفاءة نظام المحوّل الحفّاز دون الحد – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 37,
+        "hella": "P0430"
+      },
+      "svReviewAr": "الكفاءة دون الحد في المجموعة 2."
+    },
+    {
+      "code": "P0441",
+      "pointer": "/entries/487",
+      "proposed": {
+        "sv": "Felaktigt genomspolningsflöde i bränsleångsystemet",
+        "ar": "تدفق تطهير غير صحيح في نظام أبخرة الوقود"
+      },
+      "evidence": {
+        "autel": 37,
+        "hella": "P0441"
+      },
+      "svReviewAr": "الصياغة تصف تدفق التطهير في نظام أبخرة الوقود.",
+      "publicCatalogCode": "P0441"
+    },
+    {
+      "code": "P0442",
+      "pointer": "/entries/488",
+      "proposed": {
+        "sv": "Mindre läckage registrerat i bränsleångsystemet",
+        "ar": "اكتشاف تسرّب صغير في نظام أبخرة الوقود"
+      },
+      "evidence": {
+        "autel": 37,
+        "hella": "P0442"
+      },
+      "svReviewAr": "حُفظ تصنيف التسرب الصغير.",
+      "publicCatalogCode": "P0442"
+    },
+    {
+      "code": "P0455",
+      "pointer": "/entries/501",
+      "proposed": {
+        "sv": "Större läckage registrerat i bränsleångsystemet",
+        "ar": "اكتشاف تسرّب كبير في نظام أبخرة الوقود"
+      },
+      "evidence": {
+        "autel": 38,
+        "hella": "P0455"
+      },
+      "svReviewAr": "حُفظ تصنيف التسرب الكبير.",
+      "publicCatalogCode": "P0455"
+    },
+    {
+      "code": "P0562",
+      "pointer": "/entries/608",
+      "proposed": {
+        "sv": "Systemspänning – låg nivå",
+        "ar": "جهد النظام الكهربائي – مستوى منخفض"
+      },
+      "evidence": {
+        "autel": 41,
+        "hella": "P0562"
+      },
+      "svReviewAr": "الانخفاض يخص جهد النظام.",
+      "publicCatalogCode": "P0562"
+    },
+    {
+      "code": "P0626",
+      "pointer": "/entries/672",
+      "proposed": {
+        "sv": "Generatorns fältlindning eller anslutning F – hög signal i kretsen",
+        "ar": "ملف المجال في المولّد أو الطرف F – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0626"
+      },
+      "svReviewAr": "إشارة مرتفعة في دارة مجال المولّد أو الطرف F."
+    },
+    {
+      "code": "U0100",
+      "pointer": "/entries/1937",
+      "proposed": {
+        "sv": "Kommunikationen har brutits med motor- eller drivlinestyrenhet ECM/PCM A",
+        "ar": "انقطع الاتصال مع وحدة التحكم بالمحرك أو بمجموعة نقل الحركة ECM/PCM A"
+      },
+      "evidence": {
+        "autel": 99
+      },
+      "svReviewAr": "انقطاع الاتصال مع ECM/PCM المعيّنة بالحرف A.",
+      "publicCatalogCode": "U0100",
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "U0101",
+      "pointer": "/entries/1938",
+      "proposed": {
+        "sv": "Kommunikationen har brutits med växellådans styrenhet (TCM)",
+        "ar": "انقطع الاتصال مع وحدة التحكم بناقل الحركة (TCM)"
+      },
+      "evidence": {
+        "autel": 99
+      },
+      "svReviewAr": "انقطاع الاتصال مع وحدة ناقل الحركة TCM.",
+      "publicCatalogCode": "U0101"
+    },
+    {
+      "code": "U0121",
+      "pointer": "/entries/1958",
+      "proposed": {
+        "sv": "Kommunikationen har brutits med styrenheten för låsningsfria bromsar (ABS)",
+        "ar": "انقطع الاتصال مع وحدة التحكم بنظام منع انغلاق المكابح (ABS)"
+      },
+      "evidence": {
+        "autel": 100
+      },
+      "svReviewAr": "انقطاع الاتصال مع وحدة ABS.",
+      "publicCatalogCode": "U0121"
+    },
+    {
+      "code": "U0140",
+      "pointer": "/entries/1977",
+      "proposed": {
+        "sv": "Kommunikationen har brutits med karossystemens styrenhet",
+        "ar": "انقطع الاتصال مع وحدة التحكم بأنظمة هيكل المركبة"
+      },
+      "evidence": {
+        "autel": 100
+      },
+      "svReviewAr": "انقطاع الاتصال مع وحدة أنظمة هيكل المركبة."
+    },
+    {
+      "code": "U0155",
+      "pointer": "/entries/1992",
+      "proposed": {
+        "sv": "Kommunikationen har brutits med kombiinstrumentets styrenhet (IPC)",
+        "ar": "انقطع الاتصال مع وحدة التحكم بمجموعة العدادات (IPC)"
+      },
+      "evidence": {
+        "autel": 100
+      },
+      "svReviewAr": "انقطاع الاتصال مع وحدة مجموعة العدادات IPC.",
+      "publicCatalogCode": "U0155"
+    }
+  ]
+}

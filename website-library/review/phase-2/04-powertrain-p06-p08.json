@@ -1,0 +1,3617 @@
+{
+  "status": "review-only",
+  "archive": "data/master/brands/legacy_generic_pbu.json",
+  "blob": "7b313ed5d1c13a77b7beaaead330669964b20b71",
+  "summary": {
+    "records": 287,
+    "svDrafts": 287,
+    "arDrafts": 287,
+    "arWithDocumentedCorrections": 51,
+    "displayEnglishCorrections": 0,
+    "deferred": 0,
+    "lookupsBySource": {
+      "autel": 287,
+      "hella": 287
+    }
+  },
+  "records": [
+    {
+      "code": "P0600",
+      "pointer": "/entries/646",
+      "proposed": {
+        "sv": "Seriell kommunikationslänk",
+        "ar": "وصلة الاتصال التسلسلي"
+      },
+      "evidence": {
+        "autel": 42,
+        "hella": "P0600"
+      }
+    },
+    {
+      "code": "P0601",
+      "pointer": "/entries/647",
+      "proposed": {
+        "sv": "Fel i kontrollsumman för styrenhetens interna minne",
+        "ar": "خطأ في المجموع الاختباري للذاكرة الداخلية لوحدة التحكم"
+      },
+      "evidence": {
+        "autel": 42,
+        "hella": "P0601"
+      }
+    },
+    {
+      "code": "P0602",
+      "pointer": "/entries/648",
+      "proposed": {
+        "sv": "Programmeringsfel i styrenheten",
+        "ar": "خطأ في برمجة وحدة التحكم"
+      },
+      "evidence": {
+        "autel": 42,
+        "hella": "P0602"
+      }
+    },
+    {
+      "code": "P0603",
+      "pointer": "/entries/649",
+      "proposed": {
+        "sv": "Fel i styrenhetens beständigt matade minne (KAM)",
+        "ar": "خلل في ذاكرة وحدة التحكم ذات التغذية المستمرة (KAM)"
+      },
+      "evidence": {
+        "autel": 42,
+        "hella": "P0603"
+      }
+    },
+    {
+      "code": "P0604",
+      "pointer": "/entries/650",
+      "proposed": {
+        "sv": "Fel i styrenhetens arbetsminne (RAM)",
+        "ar": "خلل في ذاكرة الوصول العشوائي (RAM) لوحدة التحكم"
+      },
+      "evidence": {
+        "autel": 42,
+        "hella": "P0604"
+      }
+    },
+    {
+      "code": "P0605",
+      "pointer": "/entries/651",
+      "proposed": {
+        "sv": "Fel i styrenhetens läsminne (ROM)",
+        "ar": "خلل في ذاكرة القراءة فقط (ROM) لوحدة التحكم"
+      },
+      "evidence": {
+        "autel": 42,
+        "hella": "P0605"
+      }
+    },
+    {
+      "code": "P0606",
+      "pointer": "/entries/652",
+      "proposed": {
+        "sv": "Processorn i ECM/PCM",
+        "ar": "معالج وحدة التحكم بالمحرك أو بمجموعة نقل الحركة ECM/PCM"
+      },
+      "evidence": {
+        "autel": 42,
+        "hella": "P0606"
+      }
+    },
+    {
+      "code": "P0607",
+      "pointer": "/entries/653",
+      "proposed": {
+        "sv": "Styrenhet – avvikande funktion",
+        "ar": "وحدة التحكم – خلل في الأداء"
+      },
+      "evidence": {
+        "autel": 42,
+        "hella": "P0607"
+      }
+    },
+    {
+      "code": "P0608",
+      "pointer": "/entries/654",
+      "proposed": {
+        "sv": "Styrenhetens VSS-utgång A för fordonshastighet",
+        "ar": "خرج إشارة سرعة المركبة VSS A في وحدة التحكم"
+      },
+      "evidence": {
+        "autel": 42,
+        "hella": "P0608"
+      },
+      "arCorrections": [
+        "restore-latin-designator",
+        "vss-output"
+      ]
+    },
+    {
+      "code": "P0609",
+      "pointer": "/entries/655",
+      "proposed": {
+        "sv": "Styrenhetens VSS-utgång B för fordonshastighet",
+        "ar": "خرج إشارة سرعة المركبة VSS B في وحدة التحكم"
+      },
+      "evidence": {
+        "autel": 42,
+        "hella": "P0609"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0610",
+      "pointer": "/entries/656",
+      "proposed": {
+        "sv": "Fel i styrenhetens konfiguration av fordonsutrustning",
+        "ar": "خطأ في إعداد خيارات تجهيز المركبة في وحدة التحكم"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0610"
+      }
+    },
+    {
+      "code": "P0611",
+      "pointer": "/entries/657",
+      "proposed": {
+        "sv": "Styrenhet för bränsleinsprutare – avvikande funktion",
+        "ar": "وحدة التحكم بحاقنات الوقود – خلل في الأداء"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0611"
+      }
+    },
+    {
+      "code": "P0612",
+      "pointer": "/entries/658",
+      "proposed": {
+        "sv": "Relästyrning för insprutarnas styrenhet",
+        "ar": "التحكم بمرحّل وحدة التحكم بحاقنات الوقود"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0612"
+      }
+    },
+    {
+      "code": "P0613",
+      "pointer": "/entries/659",
+      "proposed": {
+        "sv": "Processorn i växellådsstyrenheten (TCM)",
+        "ar": "معالج وحدة التحكم بناقل الحركة (TCM)"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0613"
+      }
+    },
+    {
+      "code": "P0614",
+      "pointer": "/entries/660",
+      "proposed": {
+        "sv": "Motor- och växellådsstyrenheterna (ECM/TCM) är inkompatibla",
+        "ar": "عدم توافق وحدتي التحكم بالمحرك وناقل الحركة (ECM/TCM)"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0614"
+      }
+    },
+    {
+      "code": "P0615",
+      "pointer": "/entries/661",
+      "proposed": {
+        "sv": "Startrelä – fel i kretsen",
+        "ar": "مرحّل بادئ الحركة – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0615"
+      }
+    },
+    {
+      "code": "P0616",
+      "pointer": "/entries/662",
+      "proposed": {
+        "sv": "Startrelä – låg signal i kretsen",
+        "ar": "مرحّل بادئ الحركة – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0616"
+      }
+    },
+    {
+      "code": "P0617",
+      "pointer": "/entries/663",
+      "proposed": {
+        "sv": "Startrelä – hög signal i kretsen",
+        "ar": "مرحّل بادئ الحركة – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0617"
+      }
+    },
+    {
+      "code": "P0618",
+      "pointer": "/entries/664",
+      "proposed": {
+        "sv": "Fel i KAM-minnet i styrenheten för alternativt bränsle",
+        "ar": "خلل في الذاكرة مستمرة التغذية KAM لوحدة التحكم بالوقود البديل"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0618"
+      }
+    },
+    {
+      "code": "P0619",
+      "pointer": "/entries/665",
+      "proposed": {
+        "sv": "Fel i RAM/ROM i styrenheten för alternativt bränsle",
+        "ar": "خلل في ذاكرة RAM/ROM لوحدة التحكم بالوقود البديل"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0619"
+      }
+    },
+    {
+      "code": "P0620",
+      "pointer": "/entries/666",
+      "proposed": {
+        "sv": "Generator – fel i styrkretsen",
+        "ar": "مولّد الشحن – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0620"
+      }
+    },
+    {
+      "code": "P0621",
+      "pointer": "/entries/667",
+      "proposed": {
+        "sv": "Generatorns kontrollampa eller anslutning L – fel i kretsen",
+        "ar": "مصباح بيان المولّد أو الطرف L – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0621"
+      }
+    },
+    {
+      "code": "P0622",
+      "pointer": "/entries/668",
+      "proposed": {
+        "sv": "Generatorns fältlindning eller anslutning F – fel i kretsen",
+        "ar": "ملف المجال في المولّد أو الطرف F – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0622"
+      }
+    },
+    {
+      "code": "P0623",
+      "pointer": "/entries/669",
+      "proposed": {
+        "sv": "Generatorns kontrollampa – fel i styrkretsen",
+        "ar": "مصباح بيان المولّد – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0623"
+      }
+    },
+    {
+      "code": "P0624",
+      "pointer": "/entries/670",
+      "proposed": {
+        "sv": "Tanklockets kontrollampa – fel i styrkretsen",
+        "ar": "مصباح بيان غطاء خزان الوقود – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0624"
+      }
+    },
+    {
+      "code": "P0625",
+      "pointer": "/entries/671",
+      "proposed": {
+        "sv": "Generatorns fältlindning eller anslutning F – låg signal i kretsen",
+        "ar": "ملف المجال في المولّد أو الطرف F – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0625"
+      }
+    },
+    {
+      "code": "P0627",
+      "pointer": "/entries/673",
+      "proposed": {
+        "sv": "Bränslepump A – fel eller avbrott i styrkretsen",
+        "ar": "مضخة الوقود A – خلل أو انقطاع في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0627"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0628",
+      "pointer": "/entries/674",
+      "proposed": {
+        "sv": "Bränslepump A – låg signal i styrkretsen",
+        "ar": "مضخة الوقود A – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0628"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0629",
+      "pointer": "/entries/675",
+      "proposed": {
+        "sv": "Bränslepump A – hög signal i styrkretsen",
+        "ar": "مضخة الوقود A – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0629"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0630",
+      "pointer": "/entries/676",
+      "proposed": {
+        "sv": "VIN saknas i ECM/PCM eller är inkompatibelt",
+        "ar": "رقم تعريف المركبة VIN غير مبرمج في ECM/PCM أو غير متوافق"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0630"
+      }
+    },
+    {
+      "code": "P0631",
+      "pointer": "/entries/677",
+      "proposed": {
+        "sv": "VIN saknas i TCM eller är inkompatibelt",
+        "ar": "رقم تعريف المركبة VIN غير مبرمج في TCM أو غير متوافق"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0631"
+      }
+    },
+    {
+      "code": "P0632",
+      "pointer": "/entries/678",
+      "proposed": {
+        "sv": "Vägmätarställningen är inte programmerad i ECM/PCM",
+        "ar": "قراءة عدّاد المسافة غير مبرمجة في ECM/PCM"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0632"
+      }
+    },
+    {
+      "code": "P0633",
+      "pointer": "/entries/679",
+      "proposed": {
+        "sv": "Startspärrnyckeln är inte programmerad i ECM/PCM",
+        "ar": "مفتاح منع التشغيل غير مبرمج في ECM/PCM"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0633"
+      }
+    },
+    {
+      "code": "P0634",
+      "pointer": "/entries/680",
+      "proposed": {
+        "sv": "Intern temperatur i PCM/ECM/TCM (beteckning A) – över gränsvärdet",
+        "ar": "درجة الحرارة الداخلية في PCM/ECM/TCM (المعرّف A) – فوق الحد"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0634"
+      }
+    },
+    {
+      "code": "P0635",
+      "pointer": "/entries/681",
+      "proposed": {
+        "sv": "Servostyrning – fel i styrkretsen",
+        "ar": "مؤازرة التوجيه – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0635"
+      }
+    },
+    {
+      "code": "P0636",
+      "pointer": "/entries/682",
+      "proposed": {
+        "sv": "Servostyrning – låg signal i styrkretsen",
+        "ar": "مؤازرة التوجيه – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0636"
+      }
+    },
+    {
+      "code": "P0637",
+      "pointer": "/entries/683",
+      "proposed": {
+        "sv": "Servostyrning – hög signal i styrkretsen",
+        "ar": "مؤازرة التوجيه – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0637"
+      }
+    },
+    {
+      "code": "P0638",
+      "pointer": "/entries/684",
+      "proposed": {
+        "sv": "Gasspjällets ställdonsreglering – avvikande arbetsområde eller funktion – cylinderbank 1",
+        "ar": "التحكم بمشغّل الخانق – خلل في النطاق أو الأداء – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 43,
+        "hella": "P0638"
+      },
+      "arCorrections": [
+        "throttle-actuator"
+      ]
+    },
+    {
+      "code": "P0639",
+      "pointer": "/entries/685",
+      "proposed": {
+        "sv": "Gasspjällets ställdonsreglering – avvikande arbetsområde eller funktion – cylinderbank 2",
+        "ar": "التحكم بمشغّل الخانق – خلل في النطاق أو الأداء – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0639"
+      }
+    },
+    {
+      "code": "P0640",
+      "pointer": "/entries/686",
+      "proposed": {
+        "sv": "Insugsluftvärmare – fel i styrkretsen",
+        "ar": "سخّان هواء السحب – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0640"
+      }
+    },
+    {
+      "code": "P0641",
+      "pointer": "/entries/687",
+      "proposed": {
+        "sv": "Givarreferensspänning A – kretsfel eller avbrott",
+        "ar": "الجهد المرجعي للحساسات A – خلل أو انقطاع في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0641"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0642",
+      "pointer": "/entries/688",
+      "proposed": {
+        "sv": "Givarreferensspänning A – låg signal i kretsen",
+        "ar": "الجهد المرجعي للحساسات A – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0642"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0643",
+      "pointer": "/entries/689",
+      "proposed": {
+        "sv": "Givarreferensspänning A – hög signal i kretsen",
+        "ar": "الجهد المرجعي للحساسات A – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0643"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0644",
+      "pointer": "/entries/690",
+      "proposed": {
+        "sv": "Seriell kommunikation med förardisplayen – fel i kretsen",
+        "ar": "الاتصال التسلسلي بشاشة السائق – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0644"
+      }
+    },
+    {
+      "code": "P0645",
+      "pointer": "/entries/691",
+      "proposed": {
+        "sv": "Relä för A/C-kompressorns koppling – fel i styrkretsen",
+        "ar": "مرحّل قابض ضاغط المكيّف A/C – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0645"
+      }
+    },
+    {
+      "code": "P0646",
+      "pointer": "/entries/692",
+      "proposed": {
+        "sv": "Relä för A/C-kompressorns koppling – låg signal i styrkretsen",
+        "ar": "مرحّل قابض ضاغط المكيّف A/C – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0646"
+      }
+    },
+    {
+      "code": "P0647",
+      "pointer": "/entries/693",
+      "proposed": {
+        "sv": "Relä för A/C-kompressorns koppling – hög signal i styrkretsen",
+        "ar": "مرحّل قابض ضاغط المكيّف A/C – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0647"
+      }
+    },
+    {
+      "code": "P0648",
+      "pointer": "/entries/694",
+      "proposed": {
+        "sv": "Startspärrens kontrollampa – fel i styrkretsen",
+        "ar": "مصباح بيان منع التشغيل – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0648"
+      }
+    },
+    {
+      "code": "P0649",
+      "pointer": "/entries/695",
+      "proposed": {
+        "sv": "Hastighetsregleringens kontrollampa – fel i styrkretsen",
+        "ar": "مصباح بيان التحكم بالسرعة – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0649"
+      }
+    },
+    {
+      "code": "P0650",
+      "pointer": "/entries/696",
+      "proposed": {
+        "sv": "Felindikatorlampa (MIL) – fel i styrkretsen",
+        "ar": "مصباح بيان الأعطال (MIL) – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0650"
+      }
+    },
+    {
+      "code": "P0651",
+      "pointer": "/entries/697",
+      "proposed": {
+        "sv": "Givarreferensspänning B – kretsfel eller avbrott",
+        "ar": "الجهد المرجعي للحساسات B – خلل أو انقطاع في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0651"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0652",
+      "pointer": "/entries/698",
+      "proposed": {
+        "sv": "Givarreferensspänning B – låg signal i kretsen",
+        "ar": "الجهد المرجعي للحساسات B – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0652"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0653",
+      "pointer": "/entries/699",
+      "proposed": {
+        "sv": "Givarreferensspänning B – hög signal i kretsen",
+        "ar": "الجهد المرجعي للحساسات B – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0653"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0654",
+      "pointer": "/entries/700",
+      "proposed": {
+        "sv": "Utgång för motorvarvtal (RPM) – fel i kretsen",
+        "ar": "خرج سرعة دوران المحرك (RPM) – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0654"
+      }
+    },
+    {
+      "code": "P0655",
+      "pointer": "/entries/701",
+      "proposed": {
+        "sv": "Utgång för motorns temperaturvarningslampa – fel i styrkretsen",
+        "ar": "خرج مصباح تحذير ارتفاع حرارة المحرك – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0655"
+      }
+    },
+    {
+      "code": "P0656",
+      "pointer": "/entries/702",
+      "proposed": {
+        "sv": "Utgång för bränslenivå – fel i kretsen",
+        "ar": "خرج إشارة مستوى الوقود – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0656"
+      }
+    },
+    {
+      "code": "P0657",
+      "pointer": "/entries/703",
+      "proposed": {
+        "sv": "Matningsspänning A för ställdon – kretsfel eller avbrott",
+        "ar": "جهد تغذية المشغّلات A – خلل أو انقطاع في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0657"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0658",
+      "pointer": "/entries/704",
+      "proposed": {
+        "sv": "Matningsspänning A för ställdon – låg signal i kretsen",
+        "ar": "جهد تغذية المشغّلات A – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0658"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0659",
+      "pointer": "/entries/705",
+      "proposed": {
+        "sv": "Matningsspänning A för ställdon – hög signal i kretsen",
+        "ar": "جهد تغذية المشغّلات A – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0659"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0660",
+      "pointer": "/entries/706",
+      "proposed": {
+        "sv": "Avstämningsventil för insugningsröret – fel eller avbrott i styrkretsen – cylinderbank 1",
+        "ar": "صمام ضبط رنين مجمّع السحب – خلل أو انقطاع في دارة التحكم – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0660"
+      }
+    },
+    {
+      "code": "P0661",
+      "pointer": "/entries/707",
+      "proposed": {
+        "sv": "Avstämningsventil för insugningsröret – låg signal i styrkretsen – cylinderbank 1",
+        "ar": "صمام ضبط رنين مجمّع السحب – إشارة منخفضة في دارة التحكم – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0661"
+      }
+    },
+    {
+      "code": "P0662",
+      "pointer": "/entries/708",
+      "proposed": {
+        "sv": "Avstämningsventil för insugningsröret – hög signal i styrkretsen – cylinderbank 1",
+        "ar": "صمام ضبط رنين مجمّع السحب – إشارة مرتفعة في دارة التحكم – مجموعة الأسطوانات 1"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0662"
+      }
+    },
+    {
+      "code": "P0663",
+      "pointer": "/entries/709",
+      "proposed": {
+        "sv": "Avstämningsventil för insugningsröret – fel eller avbrott i styrkretsen – cylinderbank 2",
+        "ar": "صمام ضبط رنين مجمّع السحب – خلل أو انقطاع في دارة التحكم – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0663"
+      }
+    },
+    {
+      "code": "P0664",
+      "pointer": "/entries/710",
+      "proposed": {
+        "sv": "Avstämningsventil för insugningsröret – låg signal i styrkretsen – cylinderbank 2",
+        "ar": "صمام ضبط رنين مجمّع السحب – إشارة منخفضة في دارة التحكم – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0664"
+      }
+    },
+    {
+      "code": "P0665",
+      "pointer": "/entries/711",
+      "proposed": {
+        "sv": "Avstämningsventil för insugningsröret – hög signal i styrkretsen – cylinderbank 2",
+        "ar": "صمام ضبط رنين مجمّع السحب – إشارة مرتفعة في دارة التحكم – مجموعة الأسطوانات 2"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0665"
+      }
+    },
+    {
+      "code": "P0666",
+      "pointer": "/entries/712",
+      "proposed": {
+        "sv": "Intern temperaturgivare i PCM/ECM/TCM (beteckning A) – fel i kretsen",
+        "ar": "حساس درجة الحرارة الداخلية في PCM/ECM/TCM (المعرّف A) – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0666"
+      }
+    },
+    {
+      "code": "P0667",
+      "pointer": "/entries/713",
+      "proposed": {
+        "sv": "Intern temperaturgivare i PCM/ECM/TCM (beteckning A) – avvikande arbetsområde eller funktion",
+        "ar": "حساس درجة الحرارة الداخلية في PCM/ECM/TCM (المعرّف A) – خلل في النطاق أو الأداء"
+      },
+      "evidence": {
+        "autel": 44,
+        "hella": "P0667"
+      }
+    },
+    {
+      "code": "P0668",
+      "pointer": "/entries/714",
+      "proposed": {
+        "sv": "Intern temperaturgivare i PCM/ECM/TCM (beteckning A) – låg signal i kretsen",
+        "ar": "حساس درجة الحرارة الداخلية في PCM/ECM/TCM (المعرّف A) – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0668"
+      }
+    },
+    {
+      "code": "P0669",
+      "pointer": "/entries/715",
+      "proposed": {
+        "sv": "Intern temperaturgivare i PCM/ECM/TCM (beteckning A) – hög signal i kretsen",
+        "ar": "حساس درجة الحرارة الداخلية في PCM/ECM/TCM (المعرّف A) – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0669"
+      }
+    },
+    {
+      "code": "P0670",
+      "pointer": "/entries/716",
+      "proposed": {
+        "sv": "Glödstiftsmodul – fel eller avbrott i styrkretsen",
+        "ar": "وحدة شمعات التوهج – خلل أو انقطاع في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0670"
+      }
+    },
+    {
+      "code": "P0683",
+      "pointer": "/entries/729",
+      "proposed": {
+        "sv": "Kommunikation mellan glödstiftsmodulen och PCM – fel i kretsen",
+        "ar": "الاتصال بين وحدة شمعات التوهج ووحدة PCM – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0683"
+      }
+    },
+    {
+      "code": "P0684",
+      "pointer": "/entries/730",
+      "proposed": {
+        "sv": "Kommunikation mellan glödstiftsmodulen och PCM – avvikande signalområde eller funktion i kretsen",
+        "ar": "الاتصال بين وحدة شمعات التوهج ووحدة PCM – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0684"
+      }
+    },
+    {
+      "code": "P0685",
+      "pointer": "/entries/731",
+      "proposed": {
+        "sv": "Matningsrelä för ECM/PCM – fel eller avbrott i styrkretsen",
+        "ar": "مرحّل تغذية ECM/PCM – خلل أو انقطاع في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0685"
+      }
+    },
+    {
+      "code": "P0686",
+      "pointer": "/entries/732",
+      "proposed": {
+        "sv": "Matningsrelä för ECM/PCM – låg signal i styrkretsen",
+        "ar": "مرحّل تغذية ECM/PCM – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0686"
+      }
+    },
+    {
+      "code": "P0687",
+      "pointer": "/entries/733",
+      "proposed": {
+        "sv": "Matningsrelä för ECM/PCM – hög signal i styrkretsen",
+        "ar": "مرحّل تغذية ECM/PCM – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0687"
+      }
+    },
+    {
+      "code": "P0688",
+      "pointer": "/entries/734",
+      "proposed": {
+        "sv": "Återkoppling från matningsreläet för ECM/PCM – kretsfel eller avbrott",
+        "ar": "مراقبة خرج مرحّل تغذية ECM/PCM – خلل أو انقطاع في الدارة"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0688"
+      }
+    },
+    {
+      "code": "P0689",
+      "pointer": "/entries/735",
+      "proposed": {
+        "sv": "Återkoppling från matningsreläet för ECM/PCM – låg signal i kretsen",
+        "ar": "مراقبة خرج مرحّل تغذية ECM/PCM – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0689"
+      }
+    },
+    {
+      "code": "P0690",
+      "pointer": "/entries/736",
+      "proposed": {
+        "sv": "Återkoppling från matningsreläet för ECM/PCM – hög signal i kretsen",
+        "ar": "مراقبة خرج مرحّل تغذية ECM/PCM – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0690"
+      }
+    },
+    {
+      "code": "P0691",
+      "pointer": "/entries/737",
+      "proposed": {
+        "sv": "Fläkt 1 – låg signal i styrkretsen",
+        "ar": "المروحة 1 – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0691"
+      }
+    },
+    {
+      "code": "P0692",
+      "pointer": "/entries/738",
+      "proposed": {
+        "sv": "Fläkt 1 – hög signal i styrkretsen",
+        "ar": "المروحة 1 – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0692"
+      }
+    },
+    {
+      "code": "P0693",
+      "pointer": "/entries/739",
+      "proposed": {
+        "sv": "Fläkt 2 – låg signal i styrkretsen",
+        "ar": "المروحة 2 – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0693"
+      }
+    },
+    {
+      "code": "P0694",
+      "pointer": "/entries/740",
+      "proposed": {
+        "sv": "Fläkt 2 – hög signal i styrkretsen",
+        "ar": "المروحة 2 – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0694"
+      }
+    },
+    {
+      "code": "P0695",
+      "pointer": "/entries/741",
+      "proposed": {
+        "sv": "Fläkt 3 – låg signal i styrkretsen",
+        "ar": "المروحة 3 – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0695"
+      }
+    },
+    {
+      "code": "P0696",
+      "pointer": "/entries/742",
+      "proposed": {
+        "sv": "Fläkt 3 – hög signal i styrkretsen",
+        "ar": "المروحة 3 – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 45,
+        "hella": "P0696"
+      }
+    },
+    {
+      "code": "P0697",
+      "pointer": "/entries/743",
+      "proposed": {
+        "sv": "Givarreferensspänning C – kretsfel eller avbrott",
+        "ar": "الجهد المرجعي للحساسات C – خلل أو انقطاع في الدارة"
+      },
+      "evidence": {
+        "autel": 46,
+        "hella": "P0697"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0698",
+      "pointer": "/entries/744",
+      "proposed": {
+        "sv": "Givarreferensspänning C – låg signal i kretsen",
+        "ar": "الجهد المرجعي للحساسات C – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 46,
+        "hella": "P0698"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0699",
+      "pointer": "/entries/745",
+      "proposed": {
+        "sv": "Givarreferensspänning C – hög signal i kretsen",
+        "ar": "الجهد المرجعي للحساسات C – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 46,
+        "hella": "P0699"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0700",
+      "pointer": "/entries/746",
+      "proposed": {
+        "sv": "Växellådsstyrningen begär att felindikatorn (MIL) tänds",
+        "ar": "طلب نظام التحكم بناقل الحركة إضاءة مصباح الأعطال MIL"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0700"
+      }
+    },
+    {
+      "code": "P0701",
+      "pointer": "/entries/747",
+      "proposed": {
+        "sv": "Växellådsstyrning – avvikande arbetsområde eller funktion",
+        "ar": "نظام التحكم بناقل الحركة – خلل في النطاق أو الأداء"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0701"
+      }
+    },
+    {
+      "code": "P0702",
+      "pointer": "/entries/748",
+      "proposed": {
+        "sv": "Växellådsstyrning – elektriskt fel",
+        "ar": "نظام التحكم بناقل الحركة – خلل كهربائي"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0702"
+      }
+    },
+    {
+      "code": "P0703",
+      "pointer": "/entries/749",
+      "proposed": {
+        "sv": "Bromsbrytare B – fel i kretsen",
+        "ar": "مفتاح الفرامل B – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0703"
+      }
+    },
+    {
+      "code": "P0704",
+      "pointer": "/entries/750",
+      "proposed": {
+        "sv": "Kopplingsbrytare – fel i ingångskretsen",
+        "ar": "مفتاح القابض – خلل في دارة الدخل"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0704"
+      }
+    },
+    {
+      "code": "P0705",
+      "pointer": "/entries/751",
+      "proposed": {
+        "sv": "Fel i växellägesgivarens krets (PRNDL-ingång) (beteckning A)",
+        "ar": "خلل في دارة حساس وضع ناقل الحركة (مدخل PRNDL) (المعرّف A)"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0705"
+      }
+    },
+    {
+      "code": "P0706",
+      "pointer": "/entries/752",
+      "proposed": {
+        "sv": "Växellägesgivare (beteckning A) – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس وضع ناقل الحركة (المعرّف A) – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0706"
+      }
+    },
+    {
+      "code": "P0707",
+      "pointer": "/entries/753",
+      "proposed": {
+        "sv": "Växellägesgivare (beteckning A) – låg signal i kretsen",
+        "ar": "حساس وضع ناقل الحركة (المعرّف A) – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0707"
+      }
+    },
+    {
+      "code": "P0708",
+      "pointer": "/entries/754",
+      "proposed": {
+        "sv": "Växellägesgivare (beteckning A) – hög signal i kretsen",
+        "ar": "حساس وضع ناقل الحركة (المعرّف A) – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0708"
+      }
+    },
+    {
+      "code": "P0709",
+      "pointer": "/entries/755",
+      "proposed": {
+        "sv": "Växellägesgivare (beteckning A) – intermittent kretsfel",
+        "ar": "حساس وضع ناقل الحركة (المعرّف A) – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0709"
+      }
+    },
+    {
+      "code": "P0710",
+      "pointer": "/entries/756",
+      "proposed": {
+        "sv": "Temperaturgivare A för växellådsoljan – fel i kretsen",
+        "ar": "حساس درجة حرارة سائل ناقل الحركة A – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0710"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0711",
+      "pointer": "/entries/757",
+      "proposed": {
+        "sv": "Temperaturgivare A för växellådsoljan – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس درجة حرارة سائل ناقل الحركة A – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0711"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0712",
+      "pointer": "/entries/758",
+      "proposed": {
+        "sv": "Temperaturgivare A för växellådsoljan – låg signal i kretsen",
+        "ar": "حساس درجة حرارة سائل ناقل الحركة A – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0712"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0713",
+      "pointer": "/entries/759",
+      "proposed": {
+        "sv": "Temperaturgivare A för växellådsoljan – hög signal i kretsen",
+        "ar": "حساس درجة حرارة سائل ناقل الحركة A – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0713"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0714",
+      "pointer": "/entries/760",
+      "proposed": {
+        "sv": "Temperaturgivare A för växellådsoljan – intermittent kretsfel",
+        "ar": "حساس درجة حرارة سائل ناقل الحركة A – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0714"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0715",
+      "pointer": "/entries/761",
+      "proposed": {
+        "sv": "Varvtalsgivare A för ingående axel eller turbin – fel i kretsen",
+        "ar": "حساس سرعة دوران عمود الإدخال أو التوربين A – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0715"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0716",
+      "pointer": "/entries/762",
+      "proposed": {
+        "sv": "Varvtalsgivare A för ingående axel eller turbin – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس سرعة دوران عمود الإدخال أو التوربين A – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0716"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0717",
+      "pointer": "/entries/763",
+      "proposed": {
+        "sv": "Varvtalsgivare A för ingående axel eller turbin – signal saknas i kretsen",
+        "ar": "حساس سرعة دوران عمود الإدخال أو التوربين A – غياب الإشارة في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0717"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0718",
+      "pointer": "/entries/764",
+      "proposed": {
+        "sv": "Varvtalsgivare A för ingående axel eller turbin – intermittent kretsfel",
+        "ar": "حساس سرعة دوران عمود الإدخال أو التوربين A – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0718"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0719",
+      "pointer": "/entries/765",
+      "proposed": {
+        "sv": "Bromsbrytare B – låg signal i kretsen",
+        "ar": "مفتاح الفرامل B – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0719"
+      }
+    },
+    {
+      "code": "P0720",
+      "pointer": "/entries/766",
+      "proposed": {
+        "sv": "Varvtalsgivare för utgående axel – fel i kretsen",
+        "ar": "حساس سرعة دوران عمود الخرج – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0720"
+      }
+    },
+    {
+      "code": "P0721",
+      "pointer": "/entries/767",
+      "proposed": {
+        "sv": "Varvtalsgivare för utgående axel – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس سرعة دوران عمود الخرج – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0721"
+      }
+    },
+    {
+      "code": "P0722",
+      "pointer": "/entries/768",
+      "proposed": {
+        "sv": "Varvtalsgivare för utgående axel – signal saknas i kretsen",
+        "ar": "حساس سرعة دوران عمود الخرج – غياب الإشارة في الدارة"
+      },
+      "evidence": {
+        "autel": 47,
+        "hella": "P0722"
+      }
+    },
+    {
+      "code": "P0723",
+      "pointer": "/entries/769",
+      "proposed": {
+        "sv": "Varvtalsgivare för utgående axel – intermittent kretsfel",
+        "ar": "حساس سرعة دوران عمود الخرج – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0723"
+      }
+    },
+    {
+      "code": "P0724",
+      "pointer": "/entries/770",
+      "proposed": {
+        "sv": "Bromsbrytare B – hög signal i kretsen",
+        "ar": "مفتاح الفرامل B – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0724"
+      }
+    },
+    {
+      "code": "P0725",
+      "pointer": "/entries/771",
+      "proposed": {
+        "sv": "Ingång för motorvarvtal – fel i kretsen",
+        "ar": "مدخل إشارة سرعة دوران المحرك – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0725"
+      }
+    },
+    {
+      "code": "P0726",
+      "pointer": "/entries/772",
+      "proposed": {
+        "sv": "Ingång för motorvarvtal – avvikande signalområde eller funktion i kretsen",
+        "ar": "مدخل إشارة سرعة دوران المحرك – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0726"
+      }
+    },
+    {
+      "code": "P0727",
+      "pointer": "/entries/773",
+      "proposed": {
+        "sv": "Ingång för motorvarvtal – signal saknas i kretsen",
+        "ar": "مدخل إشارة سرعة دوران المحرك – غياب الإشارة في الدارة"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0727"
+      }
+    },
+    {
+      "code": "P0728",
+      "pointer": "/entries/774",
+      "proposed": {
+        "sv": "Ingång för motorvarvtal – intermittent kretsfel",
+        "ar": "مدخل إشارة سرعة دوران المحرك – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0728"
+      }
+    },
+    {
+      "code": "P0729",
+      "pointer": "/entries/775",
+      "proposed": {
+        "sv": "Felaktigt utväxlingsförhållande på växel 6",
+        "ar": "نسبة نقل غير صحيحة في الترس 6"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0729"
+      }
+    },
+    {
+      "code": "P0730",
+      "pointer": "/entries/776",
+      "proposed": {
+        "sv": "Felaktigt utväxlingsförhållande",
+        "ar": "نسبة نقل غير صحيحة"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0730"
+      }
+    },
+    {
+      "code": "P0731",
+      "pointer": "/entries/777",
+      "proposed": {
+        "sv": "Felaktigt utväxlingsförhållande på växel 1",
+        "ar": "نسبة نقل غير صحيحة في الترس 1"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0731"
+      }
+    },
+    {
+      "code": "P0732",
+      "pointer": "/entries/778",
+      "proposed": {
+        "sv": "Felaktigt utväxlingsförhållande på växel 2",
+        "ar": "نسبة نقل غير صحيحة في الترس 2"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0732"
+      }
+    },
+    {
+      "code": "P0733",
+      "pointer": "/entries/779",
+      "proposed": {
+        "sv": "Felaktigt utväxlingsförhållande på växel 3",
+        "ar": "نسبة نقل غير صحيحة في الترس 3"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0733"
+      }
+    },
+    {
+      "code": "P0734",
+      "pointer": "/entries/780",
+      "proposed": {
+        "sv": "Felaktigt utväxlingsförhållande på växel 4",
+        "ar": "نسبة نقل غير صحيحة في الترس 4"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0734"
+      }
+    },
+    {
+      "code": "P0735",
+      "pointer": "/entries/781",
+      "proposed": {
+        "sv": "Felaktigt utväxlingsförhållande på växel 5",
+        "ar": "نسبة نقل غير صحيحة في الترس 5"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0735"
+      }
+    },
+    {
+      "code": "P0736",
+      "pointer": "/entries/782",
+      "proposed": {
+        "sv": "Felaktigt utväxlingsförhållande på backväxeln",
+        "ar": "نسبة نقل غير صحيحة في ترس الرجوع"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0736"
+      }
+    },
+    {
+      "code": "P0737",
+      "pointer": "/entries/783",
+      "proposed": {
+        "sv": "Motorvarvtalsutgång från TCM – fel i kretsen",
+        "ar": "خرج إشارة سرعة دوران المحرك من TCM – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0737"
+      }
+    },
+    {
+      "code": "P0738",
+      "pointer": "/entries/784",
+      "proposed": {
+        "sv": "Motorvarvtalsutgång från TCM – låg signal i kretsen",
+        "ar": "خرج إشارة سرعة دوران المحرك من TCM – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0738"
+      }
+    },
+    {
+      "code": "P0739",
+      "pointer": "/entries/785",
+      "proposed": {
+        "sv": "Motorvarvtalsutgång från TCM – hög signal i kretsen",
+        "ar": "خرج إشارة سرعة دوران المحرك من TCM – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0739"
+      }
+    },
+    {
+      "code": "P0740",
+      "pointer": "/entries/786",
+      "proposed": {
+        "sv": "Momentomvandlarens låskoppling – kretsfel eller avbrott",
+        "ar": "قابض قفل محوّل العزم – خلل أو انقطاع في الدارة"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0740"
+      }
+    },
+    {
+      "code": "P0741",
+      "pointer": "/entries/787",
+      "proposed": {
+        "sv": "Krets för momentomvandlarens låskoppling – avvikande funktion eller fast i frånslaget läge",
+        "ar": "دارة قابض قفل محوّل العزم – خلل في الأداء أو عالق في وضع الإيقاف"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0741"
+      }
+    },
+    {
+      "code": "P0742",
+      "pointer": "/entries/788",
+      "proposed": {
+        "sv": "Krets för momentomvandlarens låskoppling – fast i tillslaget läge",
+        "ar": "دارة قابض قفل محوّل العزم – عالق في وضع التشغيل"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0742"
+      }
+    },
+    {
+      "code": "P0743",
+      "pointer": "/entries/789",
+      "proposed": {
+        "sv": "Krets för momentomvandlarens låskoppling – elektriskt fel",
+        "ar": "دارة قابض قفل محوّل العزم – خلل كهربائي"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0743"
+      }
+    },
+    {
+      "code": "P0744",
+      "pointer": "/entries/790",
+      "proposed": {
+        "sv": "Momentomvandlarens låskoppling – intermittent kretsfel",
+        "ar": "قابض قفل محوّل العزم – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0744"
+      }
+    },
+    {
+      "code": "P0745",
+      "pointer": "/entries/791",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil A",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط A"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0745"
+      }
+    },
+    {
+      "code": "P0746",
+      "pointer": "/entries/792",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil A – avvikande funktion eller fast i frånslaget läge",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط A – خلل في الأداء أو عالق في وضع الإيقاف"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0746"
+      }
+    },
+    {
+      "code": "P0747",
+      "pointer": "/entries/793",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil A – fast i tillslaget läge",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط A – عالق في وضع التشغيل"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0747"
+      }
+    },
+    {
+      "code": "P0748",
+      "pointer": "/entries/794",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil A – elektriskt fel",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط A – خلل كهربائي"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0748"
+      }
+    },
+    {
+      "code": "P0749",
+      "pointer": "/entries/795",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil A – intermittent fel",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط A – خلل متقطّع"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0749"
+      }
+    },
+    {
+      "code": "P0750",
+      "pointer": "/entries/796",
+      "proposed": {
+        "sv": "Växlingsmagnetventil A",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي A"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0750"
+      }
+    },
+    {
+      "code": "P0751",
+      "pointer": "/entries/797",
+      "proposed": {
+        "sv": "Växlingsmagnetventil A – avvikande funktion eller fast i frånslaget läge",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي A – خلل في الأداء أو عالق في وضع الإيقاف"
+      },
+      "evidence": {
+        "autel": 48,
+        "hella": "P0751"
+      }
+    },
+    {
+      "code": "P0752",
+      "pointer": "/entries/798",
+      "proposed": {
+        "sv": "Växlingsmagnetventil A – fast i tillslaget läge",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي A – عالق في وضع التشغيل"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0752"
+      }
+    },
+    {
+      "code": "P0753",
+      "pointer": "/entries/799",
+      "proposed": {
+        "sv": "Växlingsmagnetventil A – elektriskt fel",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي A – خلل كهربائي"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0753"
+      }
+    },
+    {
+      "code": "P0754",
+      "pointer": "/entries/800",
+      "proposed": {
+        "sv": "Växlingsmagnetventil A – intermittent fel",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي A – خلل متقطّع"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0754"
+      }
+    },
+    {
+      "code": "P0755",
+      "pointer": "/entries/801",
+      "proposed": {
+        "sv": "Växlingsmagnetventil B",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي B"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0755"
+      }
+    },
+    {
+      "code": "P0756",
+      "pointer": "/entries/802",
+      "proposed": {
+        "sv": "Växlingsmagnetventil B – avvikande funktion eller fast i frånslaget läge",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي B – خلل في الأداء أو عالق في وضع الإيقاف"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0756"
+      }
+    },
+    {
+      "code": "P0757",
+      "pointer": "/entries/803",
+      "proposed": {
+        "sv": "Växlingsmagnetventil B – fast i tillslaget läge",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي B – عالق في وضع التشغيل"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0757"
+      }
+    },
+    {
+      "code": "P0758",
+      "pointer": "/entries/804",
+      "proposed": {
+        "sv": "Växlingsmagnetventil B – elektriskt fel",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي B – خلل كهربائي"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0758"
+      }
+    },
+    {
+      "code": "P0759",
+      "pointer": "/entries/805",
+      "proposed": {
+        "sv": "Växlingsmagnetventil B – intermittent fel",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي B – خلل متقطّع"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0759"
+      }
+    },
+    {
+      "code": "P0760",
+      "pointer": "/entries/806",
+      "proposed": {
+        "sv": "Växlingsmagnetventil C",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي C"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0760"
+      }
+    },
+    {
+      "code": "P0761",
+      "pointer": "/entries/807",
+      "proposed": {
+        "sv": "Växlingsmagnetventil C – avvikande funktion eller fast i frånslaget läge",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي C – خلل في الأداء أو عالق في وضع الإيقاف"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0761"
+      }
+    },
+    {
+      "code": "P0762",
+      "pointer": "/entries/808",
+      "proposed": {
+        "sv": "Växlingsmagnetventil C – fast i tillslaget läge",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي C – عالق في وضع التشغيل"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0762"
+      }
+    },
+    {
+      "code": "P0763",
+      "pointer": "/entries/809",
+      "proposed": {
+        "sv": "Växlingsmagnetventil C – elektriskt fel",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي C – خلل كهربائي"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0763"
+      }
+    },
+    {
+      "code": "P0764",
+      "pointer": "/entries/810",
+      "proposed": {
+        "sv": "Växlingsmagnetventil C – intermittent fel",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي C – خلل متقطّع"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0764"
+      }
+    },
+    {
+      "code": "P0765",
+      "pointer": "/entries/811",
+      "proposed": {
+        "sv": "Växlingsmagnetventil D",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي D"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0765"
+      }
+    },
+    {
+      "code": "P0766",
+      "pointer": "/entries/812",
+      "proposed": {
+        "sv": "Växlingsmagnetventil D – avvikande funktion eller fast i frånslaget läge",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي D – خلل في الأداء أو عالق في وضع الإيقاف"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0766"
+      }
+    },
+    {
+      "code": "P0767",
+      "pointer": "/entries/813",
+      "proposed": {
+        "sv": "Växlingsmagnetventil D – fast i tillslaget läge",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي D – عالق في وضع التشغيل"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0767"
+      }
+    },
+    {
+      "code": "P0768",
+      "pointer": "/entries/814",
+      "proposed": {
+        "sv": "Växlingsmagnetventil D – elektriskt fel",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي D – خلل كهربائي"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0768"
+      }
+    },
+    {
+      "code": "P0769",
+      "pointer": "/entries/815",
+      "proposed": {
+        "sv": "Växlingsmagnetventil D – intermittent fel",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي D – خلل متقطّع"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0769"
+      }
+    },
+    {
+      "code": "P0770",
+      "pointer": "/entries/816",
+      "proposed": {
+        "sv": "Växlingsmagnetventil E",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي E"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0770"
+      }
+    },
+    {
+      "code": "P0771",
+      "pointer": "/entries/817",
+      "proposed": {
+        "sv": "Växlingsmagnetventil E – avvikande funktion eller fast i frånslaget läge",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي E – خلل في الأداء أو عالق في وضع الإيقاف"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0771"
+      }
+    },
+    {
+      "code": "P0772",
+      "pointer": "/entries/818",
+      "proposed": {
+        "sv": "Växlingsmagnetventil E – fast i tillslaget läge",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي E – عالق في وضع التشغيل"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0772"
+      }
+    },
+    {
+      "code": "P0773",
+      "pointer": "/entries/819",
+      "proposed": {
+        "sv": "Växlingsmagnetventil E – elektriskt fel",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي E – خلل كهربائي"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0773"
+      }
+    },
+    {
+      "code": "P0774",
+      "pointer": "/entries/820",
+      "proposed": {
+        "sv": "Växlingsmagnetventil E – intermittent fel",
+        "ar": "صمام تبديل التروس الكهرومغناطيسي E – خلل متقطّع"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0774"
+      }
+    },
+    {
+      "code": "P0775",
+      "pointer": "/entries/821",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil B",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط B"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0775"
+      }
+    },
+    {
+      "code": "P0776",
+      "pointer": "/entries/822",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil B – avvikande funktion eller fast i frånslaget läge",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط B – خلل في الأداء أو عالق في وضع الإيقاف"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0776"
+      }
+    },
+    {
+      "code": "P0777",
+      "pointer": "/entries/823",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil B – fast i tillslaget läge",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط B – عالق في وضع التشغيل"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0777"
+      }
+    },
+    {
+      "code": "P0778",
+      "pointer": "/entries/824",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil B – elektriskt fel",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط B – خلل كهربائي"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0778"
+      }
+    },
+    {
+      "code": "P0779",
+      "pointer": "/entries/825",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil B – intermittent fel",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط B – خلل متقطّع"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0779"
+      }
+    },
+    {
+      "code": "P0780",
+      "pointer": "/entries/826",
+      "proposed": {
+        "sv": "Växlingsfel",
+        "ar": "خلل في تبديل التروس"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0780"
+      }
+    },
+    {
+      "code": "P0781",
+      "pointer": "/entries/827",
+      "proposed": {
+        "sv": "Fel vid växling från 1 till 2",
+        "ar": "خلل عند التبديل من الترس 1 إلى الترس 2"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0781"
+      }
+    },
+    {
+      "code": "P0782",
+      "pointer": "/entries/828",
+      "proposed": {
+        "sv": "Fel vid växling från 2 till 3",
+        "ar": "خلل عند التبديل من الترس 2 إلى الترس 3"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0782"
+      }
+    },
+    {
+      "code": "P0783",
+      "pointer": "/entries/829",
+      "proposed": {
+        "sv": "Fel vid växling från 3 till 4",
+        "ar": "خلل عند التبديل من الترس 3 إلى الترس 4"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0783"
+      }
+    },
+    {
+      "code": "P0784",
+      "pointer": "/entries/830",
+      "proposed": {
+        "sv": "Fel vid växling från 4 till 5",
+        "ar": "خلل عند التبديل من الترس 4 إلى الترس 5"
+      },
+      "evidence": {
+        "autel": 49,
+        "hella": "P0784"
+      }
+    },
+    {
+      "code": "P0785",
+      "pointer": "/entries/831",
+      "proposed": {
+        "sv": "Magnetventil för växlingstidpunkt (beteckning A)",
+        "ar": "الصمام الكهرومغناطيسي لضبط توقيت تبديل التروس (المعرّف A)"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0785"
+      }
+    },
+    {
+      "code": "P0786",
+      "pointer": "/entries/832",
+      "proposed": {
+        "sv": "Magnetventil för växlingstidpunkt (beteckning A) – avvikande arbetsområde eller funktion",
+        "ar": "الصمام الكهرومغناطيسي لضبط توقيت تبديل التروس (المعرّف A) – خلل في النطاق أو الأداء"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0786"
+      }
+    },
+    {
+      "code": "P0787",
+      "pointer": "/entries/833",
+      "proposed": {
+        "sv": "Magnetventil för växlingstidpunkt (beteckning A) – låg nivå",
+        "ar": "الصمام الكهرومغناطيسي لضبط توقيت تبديل التروس (المعرّف A) – مستوى منخفض"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0787"
+      }
+    },
+    {
+      "code": "P0788",
+      "pointer": "/entries/834",
+      "proposed": {
+        "sv": "Magnetventil för växlingstidpunkt (beteckning A) – hög nivå",
+        "ar": "الصمام الكهرومغناطيسي لضبط توقيت تبديل التروس (المعرّف A) – مستوى مرتفع"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0788"
+      }
+    },
+    {
+      "code": "P0789",
+      "pointer": "/entries/835",
+      "proposed": {
+        "sv": "Magnetventil för växlingstidpunkt (beteckning A) – intermittent fel",
+        "ar": "الصمام الكهرومغناطيسي لضبط توقيت تبديل التروس (المعرّف A) – خلل متقطّع"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0789"
+      }
+    },
+    {
+      "code": "P0790",
+      "pointer": "/entries/836",
+      "proposed": {
+        "sv": "Omkopplare för normal- eller prestandaläge – fel i kretsen",
+        "ar": "مفتاح الاختيار بين الوضع العادي ووضع الأداء – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0790"
+      }
+    },
+    {
+      "code": "P0791",
+      "pointer": "/entries/837",
+      "proposed": {
+        "sv": "Varvtalsgivare A för mellanaxeln – fel i kretsen",
+        "ar": "حساس سرعة دوران العمود الوسيط A – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0791"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0792",
+      "pointer": "/entries/838",
+      "proposed": {
+        "sv": "Varvtalsgivare A för mellanaxeln – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس سرعة دوران العمود الوسيط A – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0792"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0793",
+      "pointer": "/entries/839",
+      "proposed": {
+        "sv": "Varvtalsgivare A för mellanaxeln – signal saknas i kretsen",
+        "ar": "حساس سرعة دوران العمود الوسيط A – غياب الإشارة في الدارة"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0793"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0794",
+      "pointer": "/entries/840",
+      "proposed": {
+        "sv": "Varvtalsgivare A för mellanaxeln – intermittent kretsfel",
+        "ar": "حساس سرعة دوران العمود الوسيط A – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0794"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0795",
+      "pointer": "/entries/841",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil C",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط C"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0795"
+      }
+    },
+    {
+      "code": "P0796",
+      "pointer": "/entries/842",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil C – avvikande funktion eller fast i frånslaget läge",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط C – خلل في الأداء أو عالق في وضع الإيقاف"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0796"
+      }
+    },
+    {
+      "code": "P0797",
+      "pointer": "/entries/843",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil C – fast i tillslaget läge",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط C – عالق في وضع التشغيل"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0797"
+      }
+    },
+    {
+      "code": "P0798",
+      "pointer": "/entries/844",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil C – elektriskt fel",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط C – خلل كهربائي"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0798"
+      }
+    },
+    {
+      "code": "P0799",
+      "pointer": "/entries/845",
+      "proposed": {
+        "sv": "Tryckregleringsmagnetventil C – intermittent fel",
+        "ar": "الصمام الكهرومغناطيسي لتنظيم الضغط C – خلل متقطّع"
+      },
+      "evidence": {
+        "autel": 50,
+        "hella": "P0799"
+      }
+    },
+    {
+      "code": "P0800",
+      "pointer": "/entries/846",
+      "proposed": {
+        "sv": "Fördelningslådans styrsystem begär att felindikatorn (MIL) tänds",
+        "ar": "طلب نظام التحكم بعلبة التحويل إضاءة مصباح الأعطال MIL"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0800"
+      }
+    },
+    {
+      "code": "P0801",
+      "pointer": "/entries/847",
+      "proposed": {
+        "sv": "Backväxelspärr – fel i styrkretsen",
+        "ar": "مانع تعشيق ترس الرجوع – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0801"
+      }
+    },
+    {
+      "code": "P0802",
+      "pointer": "/entries/848",
+      "proposed": {
+        "sv": "Växellådsstyrningens begäran om felindikering (MIL) – kretsfel eller avbrott",
+        "ar": "طلب إضاءة مصباح الأعطال MIL من نظام التحكم بناقل الحركة – خلل أو انقطاع في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0802"
+      }
+    },
+    {
+      "code": "P0803",
+      "pointer": "/entries/849",
+      "proposed": {
+        "sv": "Magnetventil för direkt uppväxling från 1 till 4 – fel i styrkretsen",
+        "ar": "صمام كهرومغناطيسي للانتقال المباشر من الترس 1 إلى الترس 4 – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0803"
+      }
+    },
+    {
+      "code": "P0804",
+      "pointer": "/entries/850",
+      "proposed": {
+        "sv": "Kontrollampa för direkt uppväxling från 1 till 4 – fel i styrkretsen",
+        "ar": "مصباح بيان الانتقال المباشر من الترس 1 إلى الترس 4 – خلل في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0804"
+      }
+    },
+    {
+      "code": "P0805",
+      "pointer": "/entries/851",
+      "proposed": {
+        "sv": "Kopplingslägesgivare – fel i kretsen",
+        "ar": "حساس موضع القابض – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0805"
+      }
+    },
+    {
+      "code": "P0806",
+      "pointer": "/entries/852",
+      "proposed": {
+        "sv": "Kopplingslägesgivare – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس موضع القابض – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0806"
+      }
+    },
+    {
+      "code": "P0807",
+      "pointer": "/entries/853",
+      "proposed": {
+        "sv": "Kopplingslägesgivare – låg signal i kretsen",
+        "ar": "حساس موضع القابض – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0807"
+      }
+    },
+    {
+      "code": "P0808",
+      "pointer": "/entries/854",
+      "proposed": {
+        "sv": "Kopplingslägesgivare – hög signal i kretsen",
+        "ar": "حساس موضع القابض – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0808"
+      }
+    },
+    {
+      "code": "P0809",
+      "pointer": "/entries/855",
+      "proposed": {
+        "sv": "Kopplingslägesgivare – intermittent kretsfel",
+        "ar": "حساس موضع القابض – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0809"
+      }
+    },
+    {
+      "code": "P0810",
+      "pointer": "/entries/856",
+      "proposed": {
+        "sv": "Reglerfel för kopplingens läge",
+        "ar": "خلل في التحكم بموضع القابض"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0810"
+      }
+    },
+    {
+      "code": "P0811",
+      "pointer": "/entries/857",
+      "proposed": {
+        "sv": "Kopplingen slirar för mycket (beteckning A)",
+        "ar": "انزلاق مفرط للقابض (المعرّف A)"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0811"
+      }
+    },
+    {
+      "code": "P0812",
+      "pointer": "/entries/858",
+      "proposed": {
+        "sv": "Ingång för backväxel – fel i kretsen",
+        "ar": "مدخل إشارة ترس الرجوع – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0812"
+      }
+    },
+    {
+      "code": "P0813",
+      "pointer": "/entries/859",
+      "proposed": {
+        "sv": "Utgång för backväxel – fel i kretsen",
+        "ar": "خرج إشارة ترس الرجوع – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0813"
+      }
+    },
+    {
+      "code": "P0814",
+      "pointer": "/entries/860",
+      "proposed": {
+        "sv": "Växellägesvisning – fel i kretsen",
+        "ar": "مؤشر وضع ناقل الحركة – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0814"
+      }
+    },
+    {
+      "code": "P0815",
+      "pointer": "/entries/861",
+      "proposed": {
+        "sv": "Uppväxlingsbrytare – fel i kretsen",
+        "ar": "مفتاح التبديل إلى ترس أعلى – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0815"
+      }
+    },
+    {
+      "code": "P0816",
+      "pointer": "/entries/862",
+      "proposed": {
+        "sv": "Nedväxlingsbrytare – fel i kretsen",
+        "ar": "مفتاح التبديل إلى ترس أدنى – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0816"
+      }
+    },
+    {
+      "code": "P0817",
+      "pointer": "/entries/863",
+      "proposed": {
+        "sv": "Startspärrkrets för startmotorn – kretsfel eller avbrott",
+        "ar": "دارة تعطيل بادئ الحركة – خلل أو انقطاع في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0817"
+      }
+    },
+    {
+      "code": "P0818",
+      "pointer": "/entries/864",
+      "proposed": {
+        "sv": "Ingång från brytare för frånkoppling av drivlinan – fel i kretsen",
+        "ar": "مدخل مفتاح فصل مجموعة نقل الحركة – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0818"
+      }
+    },
+    {
+      "code": "P0819",
+      "pointer": "/entries/865",
+      "proposed": {
+        "sv": "Upp- eller nedväxlingsbrytarens signal stämmer inte med växelläget",
+        "ar": "عدم تطابق إشارة مفتاح التبديل الصاعد أو الهابط مع وضع ناقل الحركة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0819"
+      }
+    },
+    {
+      "code": "P0820",
+      "pointer": "/entries/866",
+      "proposed": {
+        "sv": "Lägesgivare för växelspakens X- och Y-led – fel i kretsen",
+        "ar": "حساس موضع ذراع ناقل الحركة على المحورين X وY – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0820"
+      }
+    },
+    {
+      "code": "P0821",
+      "pointer": "/entries/867",
+      "proposed": {
+        "sv": "Växelspakens X-läge – fel i kretsen",
+        "ar": "موضع ذراع ناقل الحركة على المحور X – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0821"
+      }
+    },
+    {
+      "code": "P0822",
+      "pointer": "/entries/868",
+      "proposed": {
+        "sv": "Växelspakens Y-läge – fel i kretsen",
+        "ar": "موضع ذراع ناقل الحركة على المحور Y – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0822"
+      }
+    },
+    {
+      "code": "P0823",
+      "pointer": "/entries/869",
+      "proposed": {
+        "sv": "Växelspakens X-läge – intermittent kretsfel",
+        "ar": "موضع ذراع ناقل الحركة على المحور X – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0823"
+      }
+    },
+    {
+      "code": "P0824",
+      "pointer": "/entries/870",
+      "proposed": {
+        "sv": "Växelspakens Y-läge – intermittent kretsfel",
+        "ar": "موضع ذراع ناقل الحركة على المحور Y – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0824"
+      }
+    },
+    {
+      "code": "P0825",
+      "pointer": "/entries/871",
+      "proposed": {
+        "sv": "Växelspakens tryck-/dragbrytare för växlingsbegäran",
+        "ar": "مفتاح دفع أو سحب ذراع ناقل الحركة لاستباق التبديل"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0825"
+      }
+    },
+    {
+      "code": "P0826",
+      "pointer": "/entries/872",
+      "proposed": {
+        "sv": "Upp- och nedväxlingsbrytare – fel i kretsen",
+        "ar": "مفتاح التبديل الصاعد والهابط – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0826"
+      }
+    },
+    {
+      "code": "P0827",
+      "pointer": "/entries/873",
+      "proposed": {
+        "sv": "Upp- och nedväxlingsbrytare – låg signal i kretsen",
+        "ar": "مفتاح التبديل الصاعد والهابط – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 51,
+        "hella": "P0827"
+      }
+    },
+    {
+      "code": "P0828",
+      "pointer": "/entries/874",
+      "proposed": {
+        "sv": "Upp- och nedväxlingsbrytare – hög signal i kretsen",
+        "ar": "مفتاح التبديل الصاعد والهابط – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0828"
+      }
+    },
+    {
+      "code": "P0829",
+      "pointer": "/entries/875",
+      "proposed": {
+        "sv": "Fel vid växling från 5 till 6",
+        "ar": "خلل عند التبديل من الترس 5 إلى الترس 6"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0829"
+      }
+    },
+    {
+      "code": "P0830",
+      "pointer": "/entries/876",
+      "proposed": {
+        "sv": "Kopplingspedalbrytare A – fel i kretsen",
+        "ar": "مفتاح دواسة القابض A – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0830"
+      }
+    },
+    {
+      "code": "P0831",
+      "pointer": "/entries/877",
+      "proposed": {
+        "sv": "Kopplingspedalbrytare A – låg signal i kretsen",
+        "ar": "مفتاح دواسة القابض A – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0831"
+      }
+    },
+    {
+      "code": "P0832",
+      "pointer": "/entries/878",
+      "proposed": {
+        "sv": "Kopplingspedalbrytare A – hög signal i kretsen",
+        "ar": "مفتاح دواسة القابض A – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0832"
+      }
+    },
+    {
+      "code": "P0833",
+      "pointer": "/entries/879",
+      "proposed": {
+        "sv": "Kopplingspedalbrytare B – fel i kretsen",
+        "ar": "مفتاح دواسة القابض B – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0833"
+      }
+    },
+    {
+      "code": "P0834",
+      "pointer": "/entries/880",
+      "proposed": {
+        "sv": "Kopplingspedalbrytare B – låg signal i kretsen",
+        "ar": "مفتاح دواسة القابض B – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0834"
+      }
+    },
+    {
+      "code": "P0835",
+      "pointer": "/entries/881",
+      "proposed": {
+        "sv": "Kopplingspedalbrytare B – hög signal i kretsen",
+        "ar": "مفتاح دواسة القابض B – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0835"
+      }
+    },
+    {
+      "code": "P0836",
+      "pointer": "/entries/882",
+      "proposed": {
+        "sv": "Omkopplare för fyrhjulsdrift (4WD) – fel i kretsen",
+        "ar": "مفتاح الدفع الرباعي (4WD) – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0836"
+      }
+    },
+    {
+      "code": "P0837",
+      "pointer": "/entries/883",
+      "proposed": {
+        "sv": "Omkopplare för fyrhjulsdrift (4WD) – avvikande signalområde eller funktion i kretsen",
+        "ar": "مفتاح الدفع الرباعي (4WD) – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0837"
+      }
+    },
+    {
+      "code": "P0838",
+      "pointer": "/entries/884",
+      "proposed": {
+        "sv": "Omkopplare för fyrhjulsdrift (4WD) – låg signal i kretsen",
+        "ar": "مفتاح الدفع الرباعي (4WD) – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0838"
+      }
+    },
+    {
+      "code": "P0839",
+      "pointer": "/entries/885",
+      "proposed": {
+        "sv": "Omkopplare för fyrhjulsdrift (4WD) – hög signal i kretsen",
+        "ar": "مفتاح الدفع الرباعي (4WD) – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0839"
+      }
+    },
+    {
+      "code": "P0840",
+      "pointer": "/entries/886",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt A för växellådsolja – fel i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة A – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0840"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0841",
+      "pointer": "/entries/887",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt A för växellådsolja – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة A – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0841"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0842",
+      "pointer": "/entries/888",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt A för växellådsolja – låg signal i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة A – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0842"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0843",
+      "pointer": "/entries/889",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt A för växellådsolja – hög signal i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة A – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0843"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0844",
+      "pointer": "/entries/890",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt A för växellådsolja – intermittent kretsfel",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة A – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0844"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0845",
+      "pointer": "/entries/891",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt B för växellådsolja – fel i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة B – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0845"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0846",
+      "pointer": "/entries/892",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt B för växellådsolja – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة B – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0846"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0847",
+      "pointer": "/entries/893",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt B för växellådsolja – låg signal i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة B – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0847"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0848",
+      "pointer": "/entries/894",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt B för växellådsolja – hög signal i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة B – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0848"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0849",
+      "pointer": "/entries/895",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt B för växellådsolja – intermittent kretsfel",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة B – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0849"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0850",
+      "pointer": "/entries/896",
+      "proposed": {
+        "sv": "Ingång från parkerings-/neutrallägesbrytare – fel i kretsen",
+        "ar": "مدخل مفتاح وضعي الوقوف والحياد – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0850"
+      }
+    },
+    {
+      "code": "P0851",
+      "pointer": "/entries/897",
+      "proposed": {
+        "sv": "Ingång från parkerings-/neutrallägesbrytare – låg signal i kretsen",
+        "ar": "مدخل مفتاح وضعي الوقوف والحياد – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0851"
+      }
+    },
+    {
+      "code": "P0852",
+      "pointer": "/entries/898",
+      "proposed": {
+        "sv": "Ingång från parkerings-/neutrallägesbrytare – hög signal i kretsen",
+        "ar": "مدخل مفتاح وضعي الوقوف والحياد – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0852"
+      }
+    },
+    {
+      "code": "P0853",
+      "pointer": "/entries/899",
+      "proposed": {
+        "sv": "Ingång från körlägesbrytare – fel i kretsen",
+        "ar": "مدخل مفتاح وضع السير – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0853"
+      }
+    },
+    {
+      "code": "P0854",
+      "pointer": "/entries/900",
+      "proposed": {
+        "sv": "Ingång från körlägesbrytare – låg signal i kretsen",
+        "ar": "مدخل مفتاح وضع السير – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0854"
+      }
+    },
+    {
+      "code": "P0855",
+      "pointer": "/entries/901",
+      "proposed": {
+        "sv": "Ingång från körlägesbrytare – hög signal i kretsen",
+        "ar": "مدخل مفتاح وضع السير – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0855"
+      }
+    },
+    {
+      "code": "P0856",
+      "pointer": "/entries/902",
+      "proposed": {
+        "sv": "Insignal för antispinnreglering",
+        "ar": "إشارة دخل نظام التحكم بالجر"
+      },
+      "evidence": {
+        "autel": 52,
+        "hella": "P0856"
+      }
+    },
+    {
+      "code": "P0857",
+      "pointer": "/entries/903",
+      "proposed": {
+        "sv": "Insignal för antispinnreglering – avvikande arbetsområde eller funktion",
+        "ar": "إشارة دخل نظام التحكم بالجر – خلل في النطاق أو الأداء"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0857"
+      }
+    },
+    {
+      "code": "P0858",
+      "pointer": "/entries/904",
+      "proposed": {
+        "sv": "Insignal för antispinnreglering – låg nivå",
+        "ar": "إشارة دخل نظام التحكم بالجر – مستوى منخفض"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0858"
+      }
+    },
+    {
+      "code": "P0859",
+      "pointer": "/entries/905",
+      "proposed": {
+        "sv": "Insignal för antispinnreglering – hög nivå",
+        "ar": "إشارة دخل نظام التحكم بالجر – مستوى مرتفع"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0859"
+      }
+    },
+    {
+      "code": "P0860",
+      "pointer": "/entries/906",
+      "proposed": {
+        "sv": "Kommunikation med växlingsmodulen (beteckning A) – fel i kretsen",
+        "ar": "اتصال وحدة تبديل التروس (المعرّف A) – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0860"
+      }
+    },
+    {
+      "code": "P0861",
+      "pointer": "/entries/907",
+      "proposed": {
+        "sv": "Kommunikation med växlingsmodulen (beteckning A) – låg signal i kretsen",
+        "ar": "اتصال وحدة تبديل التروس (المعرّف A) – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0861"
+      }
+    },
+    {
+      "code": "P0862",
+      "pointer": "/entries/908",
+      "proposed": {
+        "sv": "Kommunikation med växlingsmodulen (beteckning A) – hög signal i kretsen",
+        "ar": "اتصال وحدة تبديل التروس (المعرّف A) – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0862"
+      }
+    },
+    {
+      "code": "P0863",
+      "pointer": "/entries/909",
+      "proposed": {
+        "sv": "Kommunikation med TCM – fel i kretsen",
+        "ar": "اتصال وحدة التحكم بناقل الحركة TCM – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0863"
+      }
+    },
+    {
+      "code": "P0864",
+      "pointer": "/entries/910",
+      "proposed": {
+        "sv": "Kommunikation med TCM – avvikande signalområde eller funktion i kretsen",
+        "ar": "اتصال وحدة التحكم بناقل الحركة TCM – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0864"
+      }
+    },
+    {
+      "code": "P0865",
+      "pointer": "/entries/911",
+      "proposed": {
+        "sv": "Kommunikation med TCM – låg signal i kretsen",
+        "ar": "اتصال وحدة التحكم بناقل الحركة TCM – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0865"
+      }
+    },
+    {
+      "code": "P0866",
+      "pointer": "/entries/912",
+      "proposed": {
+        "sv": "Kommunikation med TCM – hög signal i kretsen",
+        "ar": "اتصال وحدة التحكم بناقل الحركة TCM – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0866"
+      }
+    },
+    {
+      "code": "P0867",
+      "pointer": "/entries/913",
+      "proposed": {
+        "sv": "Växellådsoljetryck",
+        "ar": "ضغط سائل ناقل الحركة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0867"
+      }
+    },
+    {
+      "code": "P0868",
+      "pointer": "/entries/914",
+      "proposed": {
+        "sv": "Växellådsoljetryck – låg nivå",
+        "ar": "ضغط سائل ناقل الحركة – مستوى منخفض"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0868"
+      }
+    },
+    {
+      "code": "P0869",
+      "pointer": "/entries/915",
+      "proposed": {
+        "sv": "Växellådsoljetryck – hög nivå",
+        "ar": "ضغط سائل ناقل الحركة – مستوى مرتفع"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0869"
+      }
+    },
+    {
+      "code": "P0870",
+      "pointer": "/entries/916",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt C för växellådsolja – fel i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة C – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0870"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0871",
+      "pointer": "/entries/917",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt C för växellådsolja – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة C – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0871"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0872",
+      "pointer": "/entries/918",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt C för växellådsolja – låg signal i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة C – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0872"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0873",
+      "pointer": "/entries/919",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt C för växellådsolja – hög signal i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة C – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0873"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0874",
+      "pointer": "/entries/920",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt C för växellådsolja – intermittent kretsfel",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة C – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0874"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0875",
+      "pointer": "/entries/921",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt D för växellådsolja – fel i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة D – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0875"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0876",
+      "pointer": "/entries/922",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt D för växellådsolja – avvikande signalområde eller funktion i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة D – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0876"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0877",
+      "pointer": "/entries/923",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt D för växellådsolja – låg signal i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة D – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0877"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0878",
+      "pointer": "/entries/924",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt D för växellådsolja – hög signal i kretsen",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة D – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0878"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0879",
+      "pointer": "/entries/925",
+      "proposed": {
+        "sv": "Tryckgivare eller tryckvakt D för växellådsolja – intermittent kretsfel",
+        "ar": "حساس أو مفتاح ضغط سائل ناقل الحركة D – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0879"
+      },
+      "arCorrections": [
+        "restore-latin-designator"
+      ]
+    },
+    {
+      "code": "P0880",
+      "pointer": "/entries/926",
+      "proposed": {
+        "sv": "Matningssignal till TCM",
+        "ar": "إشارة دخل التغذية إلى TCM"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0880"
+      }
+    },
+    {
+      "code": "P0881",
+      "pointer": "/entries/927",
+      "proposed": {
+        "sv": "Matningssignal till TCM – avvikande arbetsområde eller funktion",
+        "ar": "إشارة دخل التغذية إلى TCM – خلل في النطاق أو الأداء"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0881"
+      }
+    },
+    {
+      "code": "P0882",
+      "pointer": "/entries/928",
+      "proposed": {
+        "sv": "Matningssignal till TCM – låg nivå",
+        "ar": "إشارة دخل التغذية إلى TCM – مستوى منخفض"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0882"
+      }
+    },
+    {
+      "code": "P0883",
+      "pointer": "/entries/929",
+      "proposed": {
+        "sv": "Matningssignal till TCM – hög nivå",
+        "ar": "إشارة دخل التغذية إلى TCM – مستوى مرتفع"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0883"
+      }
+    },
+    {
+      "code": "P0884",
+      "pointer": "/entries/930",
+      "proposed": {
+        "sv": "Matningssignal till TCM – intermittent fel",
+        "ar": "إشارة دخل التغذية إلى TCM – خلل متقطّع"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0884"
+      }
+    },
+    {
+      "code": "P0885",
+      "pointer": "/entries/931",
+      "proposed": {
+        "sv": "Matningsrelä för TCM – fel eller avbrott i styrkretsen",
+        "ar": "مرحّل تغذية TCM – خلل أو انقطاع في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0885"
+      }
+    },
+    {
+      "code": "P0886",
+      "pointer": "/entries/932",
+      "proposed": {
+        "sv": "Matningsrelä för TCM – låg signal i styrkretsen",
+        "ar": "مرحّل تغذية TCM – إشارة منخفضة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0886"
+      }
+    },
+    {
+      "code": "P0887",
+      "pointer": "/entries/933",
+      "proposed": {
+        "sv": "Matningsrelä för TCM – hög signal i styrkretsen",
+        "ar": "مرحّل تغذية TCM – إشارة مرتفعة في دارة التحكم"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0887"
+      }
+    },
+    {
+      "code": "P0888",
+      "pointer": "/entries/934",
+      "proposed": {
+        "sv": "Återkoppling från matningsreläet för TCM – fel i kretsen",
+        "ar": "مراقبة خرج مرحّل تغذية TCM – خلل في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0888"
+      }
+    },
+    {
+      "code": "P0889",
+      "pointer": "/entries/935",
+      "proposed": {
+        "sv": "Återkoppling från matningsreläet för TCM – avvikande signalområde eller funktion i kretsen",
+        "ar": "مراقبة خرج مرحّل تغذية TCM – خلل في نطاق إشارة الدارة أو أدائها"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0889"
+      }
+    },
+    {
+      "code": "P0890",
+      "pointer": "/entries/936",
+      "proposed": {
+        "sv": "Återkoppling från matningsreläet för TCM – låg signal i kretsen",
+        "ar": "مراقبة خرج مرحّل تغذية TCM – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0890"
+      }
+    },
+    {
+      "code": "P0891",
+      "pointer": "/entries/937",
+      "proposed": {
+        "sv": "Återkoppling från matningsreläet för TCM – hög signal i kretsen",
+        "ar": "مراقبة خرج مرحّل تغذية TCM – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0891"
+      }
+    },
+    {
+      "code": "P0892",
+      "pointer": "/entries/938",
+      "proposed": {
+        "sv": "Återkoppling från matningsreläet för TCM – intermittent kretsfel",
+        "ar": "مراقبة خرج مرحّل تغذية TCM – خلل متقطّع في الدارة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0892"
+      }
+    },
+    {
+      "code": "P0893",
+      "pointer": "/entries/939",
+      "proposed": {
+        "sv": "Flera växlar ilagda samtidigt",
+        "ar": "تعشيق عدة تروس في الوقت نفسه"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0893"
+      }
+    },
+    {
+      "code": "P0894",
+      "pointer": "/entries/940",
+      "proposed": {
+        "sv": "En komponent i växellådan slirar",
+        "ar": "انزلاق أحد مكوّنات ناقل الحركة"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0894"
+      }
+    },
+    {
+      "code": "P0895",
+      "pointer": "/entries/941",
+      "proposed": {
+        "sv": "För kort växlingstid",
+        "ar": "زمن التبديل أقصر من المطلوب"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0895"
+      }
+    },
+    {
+      "code": "P0896",
+      "pointer": "/entries/942",
+      "proposed": {
+        "sv": "För lång växlingstid",
+        "ar": "زمن التبديل أطول من المطلوب"
+      },
+      "evidence": {
+        "autel": 53,
+        "hella": "P0896"
+      }
+    },
+    {
+      "code": "P0897",
+      "pointer": "/entries/943",
+      "proposed": {
+        "sv": "Växellådsoljans egenskaper har försämrats",
+        "ar": "تدهور خواص سائل ناقل الحركة"
+      },
+      "evidence": {
+        "autel": 54,
+        "hella": "P0897"
+      }
+    },
+    {
+      "code": "P0898",
+      "pointer": "/entries/944",
+      "proposed": {
+        "sv": "Växellådsstyrningens begäran om felindikering (MIL) – låg signal i kretsen",
+        "ar": "طلب إضاءة مصباح الأعطال MIL من نظام التحكم بناقل الحركة – إشارة منخفضة في الدارة"
+      },
+      "evidence": {
+        "autel": 54,
+        "hella": "P0898"
+      }
+    },
+    {
+      "code": "P0899",
+      "pointer": "/entries/945",
+      "proposed": {
+        "sv": "Växellådsstyrningens begäran om felindikering (MIL) – hög signal i kretsen",
+        "ar": "طلب إضاءة مصباح الأعطال MIL من نظام التحكم بناقل الحركة – إشارة مرتفعة في الدارة"
+      },
+      "evidence": {
+        "autel": 54,
+        "hella": "P0899"
+      }
+    }
+  ]
+}
