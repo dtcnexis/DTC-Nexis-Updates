@@ -1,0 +1,2406 @@
+[
+  {
+    "id": "map_sensor",
+    "en": "Measures intake manifold air pressure for engine load and fuel control.",
+    "ar": "يقيس ضغط الهواء في مجمع السحب لتحديد حمل المحرك والتحكم بالوقود.",
+    "sv": "Mäter lufttrycket i insuget för lastberäkning och bränslestyrning.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/boost-pressure-and-temperature-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "map_sensor",
+      "names": {
+        "en": "Manifold absolute pressure sensor",
+        "ar": "حساس ضغط مجمع السحب",
+        "sv": "Insugstryckgivare"
+      },
+      "aliases": {
+        "en": [
+          "MAP sensor",
+          "MAP",
+          "manifold absolute pressure"
+        ],
+        "ar": [
+          "حساس ضغط المانيفولد",
+          "حساس الماب",
+          "حساس MAP"
+        ],
+        "sv": [
+          "MAP-givare",
+          "insugningsrörets tryckgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "egr_valve",
+    "en": "Regulates the portion of exhaust gas returned to the intake.",
+    "ar": "ينظّم كمية غازات العادم المعادة إلى مسار السحب.",
+    "sv": "Reglerar mängden avgaser som återförs till insuget.",
+    "source": "https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/exhaust-gas-recirculation/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "egr_valve",
+      "names": {
+        "en": "EGR valve",
+        "ar": "صمام إعادة تدوير غازات العادم",
+        "sv": "EGR-ventil"
+      },
+      "aliases": {
+        "en": [
+          "exhaust gas recirculation valve"
+        ],
+        "ar": [
+          "صمام EGR"
+        ],
+        "sv": [
+          "avgasåterföringsventil"
+        ]
+      }
+    }
+  },
+  {
+    "id": "oxygen_sensor",
+    "en": "Measures oxygen in exhaust gas to support mixture and emissions control.",
+    "ar": "يقيس الأكسجين في غازات العادم لدعم ضبط الخليط والانبعاثات.",
+    "sv": "Mäter syrehalten i avgaserna för blandnings- och utsläppsreglering.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/wideband-lambda-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "oxygen_sensor",
+      "names": {
+        "en": "Oxygen sensor",
+        "ar": "حساس الأكسجين",
+        "sv": "Lambdasond"
+      },
+      "aliases": {
+        "en": [
+          "lambda sensor",
+          "O2 sensor",
+          "HO2S",
+          "heated oxygen sensor"
+        ],
+        "ar": [
+          "حساس الاكسجين",
+          "حساس اللامبدا",
+          "حساس الأوكسجين",
+          "مجس الأكسجين",
+          "حساسي الأكسجين",
+          "حساسات الأكسجين"
+        ],
+        "sv": [
+          "syresensor",
+          "syregivare",
+          "O2-givare",
+          "O2-sond",
+          "O2-sonderna",
+          "syresonden"
+        ]
+      }
+    }
+  },
+  {
+    "id": "engine_control_module",
+    "en": "Processes sensor information and regulates engine functions such as injection and ignition.",
+    "ar": "تعالج إشارات الحساسات وتتحكم بوظائف المحرك مثل الحقن والإشعال.",
+    "sv": "Bearbetar givarsignaler och reglerar motorfunktioner som insprutning och tändning.",
+    "source": "https://www.bosch-mobility.com/en/solutions/control-units/engine-control-unit/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "engine_control_module",
+      "names": {
+        "en": "Engine control module",
+        "ar": "وحدة التحكم بالمحرك",
+        "sv": "Motorstyrenhet"
+      },
+      "aliases": {
+        "en": [
+          "engine control unit",
+          "ECM",
+          "PCM",
+          "powertrain control module"
+        ],
+        "ar": [
+          "كمبيوتر المحرك",
+          "وحدة تحكم المحرك",
+          "وحدة التحكم بالمحرك"
+        ],
+        "sv": [
+          "motorstyrdon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "control_unit",
+    "en": "Processes system inputs and controls the assigned functions; the exact system must be identified from vehicle and diagnostic context.",
+    "ar": "تعالج مدخلات النظام وتتحكم بوظائفه؛ يجب تحديد الوحدة المعنية من سياق السيارة والتشخيص.",
+    "sv": "Bearbetar systemets insignaler och styr dess funktioner; aktuell styrenhet måste bestämmas utifrån fordonet och diagnosen.",
+    "source": "https://www.bosch-mobility.com/en/solutions/control-units/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "control_unit",
+      "names": {
+        "en": "Electronic control unit",
+        "ar": "وحدة تحكم إلكترونية",
+        "sv": "Elektronisk styrenhet"
+      },
+      "aliases": {
+        "en": [
+          "ECU"
+        ],
+        "ar": [
+          "وحدة تحكم إلكترونيّة"
+        ],
+        "sv": [
+          "elektroniskt styrdon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "maf_sensor",
+    "en": "Measures the quantity of intake air for fuel calculation.",
+    "ar": "يقيس كتلة هواء السحب المستخدمة في حساب كمية الوقود.",
+    "sv": "Mäter insugningsluftens massa för bränsleberäkningen.",
+    "source": "https://www.hella.com/techworld/en/technical/sensors-and-actuators/check-air-mass-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "maf_sensor",
+      "names": {
+        "en": "Mass air flow sensor",
+        "ar": "حساس كتلة الهواء",
+        "sv": "Luftmassemätare"
+      },
+      "aliases": {
+        "en": [
+          "MAF sensor",
+          "mass or volume air flow sensor",
+          "air mass sensor",
+          "mass airflow sensor",
+          "MAF"
+        ],
+        "ar": [
+          "حساس تدفق الهواء",
+          "حساس كمية الهواء",
+          "حساس كتلة هواء السحب"
+        ],
+        "sv": [
+          "luftmassgivare",
+          "MAF-givare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "crankshaft_sensor",
+    "en": "Measures crankshaft speed and angular position for timing control.",
+    "ar": "يقيس سرعة عمود المرفق وموضعه الزاوي لتوقيت التحكم بالمحرك.",
+    "sv": "Mäter vevaxelns varvtal och vinkelposition för motorstyrningens tidsinställning.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/crankshaft-speed-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "crankshaft_sensor",
+      "names": {
+        "en": "Crankshaft position sensor",
+        "ar": "حساس موضع عمود المرفق",
+        "sv": "Vevaxelgivare"
+      },
+      "aliases": {
+        "en": [
+          "crankshaft speed sensor",
+          "CKP sensor",
+          "CKP"
+        ],
+        "ar": [
+          "حساس الكرنك",
+          "حساس عمود المرفق",
+          "حساس موضع عمود الكرنك"
+        ],
+        "sv": [
+          "vevaxelpositionsgivare",
+          "CKP-givare",
+          "vevaxellägesgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "camshaft_sensor",
+    "en": "Reports camshaft position for cylinder identification and timing control.",
+    "ar": "يرسل موضع عمود الكامات لتحديد الأسطوانة والتحكم بالتوقيت.",
+    "sv": "Rapporterar kamaxelns läge för cylinderidentifiering och tidsstyrning.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/camshaft-position-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "camshaft_sensor",
+      "names": {
+        "en": "Camshaft position sensor",
+        "ar": "حساس موضع عمود الكامات",
+        "sv": "Kamaxelgivare"
+      },
+      "aliases": {
+        "en": [
+          "camshaft speed sensor",
+          "CMP sensor",
+          "CMP"
+        ],
+        "ar": [
+          "حساس الكامة",
+          "حساس عمود الكامات"
+        ],
+        "sv": [
+          "kamaxelpositionsgivare",
+          "CMP-givare",
+          "kamaxellägesgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "coolant_temp_sensor",
+    "en": "Reports coolant temperature to engine management.",
+    "ar": "يرسل درجة حرارة سائل التبريد إلى نظام إدارة المحرك.",
+    "sv": "Rapporterar kylvätskans temperatur till motorstyrningen.",
+    "source": "https://www.hella.com/techworld/en/technical/sensors-and-actuators/test-coolant-temperature-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "coolant_temp_sensor",
+      "names": {
+        "en": "Engine coolant temperature sensor",
+        "ar": "حساس حرارة سائل تبريد المحرك",
+        "sv": "Motorkylvätsketemperaturgivare"
+      },
+      "aliases": {
+        "en": [
+          "coolant temperature sensor",
+          "ECT sensor",
+          "ECT"
+        ],
+        "ar": [
+          "حساس حرارة المحرك",
+          "حساس حرارة سائل التبريد",
+          "حساس درجة حرارة سائل تبريد المحرك"
+        ],
+        "sv": [
+          "kylvätsketemperaturgivare",
+          "ECT-givare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "intake_air_temp_sensor",
+    "en": "Reports intake air temperature, an input used in engine management.",
+    "ar": "يرسل درجة حرارة هواء السحب ضمن مدخلات إدارة المحرك.",
+    "sv": "Rapporterar insugsluftens temperatur till motorstyrningen.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/boost-pressure-and-temperature-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "intake_air_temp_sensor",
+      "names": {
+        "en": "Intake air temperature sensor",
+        "ar": "حساس حرارة هواء السحب",
+        "sv": "Insugslufttemperaturgivare"
+      },
+      "aliases": {
+        "en": [
+          "IAT sensor",
+          "IAT"
+        ],
+        "ar": [
+          "حساس درجة حرارة هواء السحب"
+        ],
+        "sv": [
+          "insugsluftens temperaturgivare",
+          "IAT-givare",
+          "temperaturgivare för insugsluft",
+          "temperaturgivare 2 för insugsluft"
+        ]
+      }
+    }
+  },
+  {
+    "id": "knock_sensor",
+    "en": "Detects vibration associated with abnormal combustion so the engine control can adjust timing.",
+    "ar": "يكشف الاهتزاز المرتبط بالاحتراق غير الطبيعي لكي تضبط وحدة المحرك التوقيت.",
+    "sv": "Registrerar vibrationer vid onormal förbränning så att motorstyrningen kan justera tändningen.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/knock-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "knock_sensor",
+      "names": {
+        "en": "Knock sensor",
+        "ar": "حساس الطرق",
+        "sv": "Knackgivare"
+      },
+      "aliases": {
+        "en": [
+          "detonation sensor"
+        ],
+        "ar": [
+          "حساس الصفع",
+          "حساس الدق",
+          "حساس الخبط"
+        ],
+        "sv": [
+          "knackningsgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "throttle_position_sensor",
+    "en": "Reports the throttle flap position to the control unit.",
+    "ar": "يرسل موضع صفيحة الخانق إلى وحدة التحكم.",
+    "sv": "Rapporterar gasspjällets läge till styrenheten.",
+    "source": "https://www.hella.com/microsite-electronics/en/Products/Throttle-Position-Sensor-4969/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "throttle_position_sensor",
+      "names": {
+        "en": "Throttle position sensor",
+        "ar": "حساس موضع الخانق",
+        "sv": "Gasspjällsgivare"
+      },
+      "aliases": {
+        "en": [
+          "TPS",
+          "throttle valve position sensor",
+          "TPS sensor"
+        ],
+        "ar": [
+          "حساس وضع الخانق",
+          "حساس موضع بوابة الهواء"
+        ],
+        "sv": [
+          "spjällpositionsgivare",
+          "TPS-givare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "accelerator_pedal_sensor",
+    "en": "Reports driver accelerator pedal demand to electronic drive control.",
+    "ar": "يرسل طلب السائق من دواسة الوقود إلى التحكم الإلكتروني بالدفع.",
+    "sv": "Rapporterar förarens gaspedalbegäran till den elektroniska drivstyrningen.",
+    "source": "https://www.hella.com/electronics/en/product-portfolio/accelerator-pedal-sensor.html",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "accelerator_pedal_sensor",
+      "names": {
+        "en": "Accelerator pedal position sensor",
+        "ar": "حساس موضع دواسة الوقود",
+        "sv": "Gaspedalslägesgivare"
+      },
+      "aliases": {
+        "en": [
+          "accelerator pedal sensor",
+          "APP sensor"
+        ],
+        "ar": [
+          "حساس دعسة البنزين",
+          "حساس وضع دواسة الوقود",
+          "حساس دواسة التسارع"
+        ],
+        "sv": [
+          "gaspedalgivare",
+          "APP-givare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "throttle_pedal_position",
+    "en": "Throttle and pedal sensors report distinct positions. This combined code wording does not identify which one is involved.",
+    "ar": "حساس الخانق وحساس الدواسة يقيسان موضعين مختلفين؛ صياغة الكود المشتركة لا تحدد أيهما المقصود.",
+    "sv": "Spjäll- och pedalgivare mäter olika lägen; den gemensamma kodtexten anger inte vilken givare som avses.",
+    "source": "https://www.hella.com/techworld/en/car-parts/auto-electronics/additional-automotive-sensors/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "throttle_pedal_position",
+      "names": {
+        "en": "Throttle/pedal position sensor",
+        "ar": "حساس موضع الخانق أو دواسة الوقود",
+        "sv": "Gasspjälls-/gaspedallägesgivare"
+      },
+      "aliases": {
+        "en": [
+          "throttle/pedal position switch",
+          "throttle/pedal position sensor/switch",
+          "throttle pedal position sensor"
+        ],
+        "ar": [
+          "حساس موضع الخانق/دواسة الوقود",
+          "حساس موضع الخانق أو الدواسة",
+          "حساس أو مفتاح موضع الخانق أو دواسة الوقود"
+        ],
+        "sv": [
+          "gasspjäll/gaspedalpositionsgivare",
+          "lägesgivare eller lägesbrytare för gasspjäll eller gaspedal",
+          "lägesgivare eller lägesbrytare A för gasspjäll eller gaspedal",
+          "lägesgivare eller lägesbrytare B för gasspjäll eller gaspedal"
+        ]
+      }
+    }
+  },
+  {
+    "id": "boost_pressure_sensor",
+    "en": "Measures intake charge pressure for air and boost management.",
+    "ar": "يقيس ضغط هواء الشحن للتحكم بالهواء والشحن التوربيني.",
+    "sv": "Mäter laddluftens tryck för luft- och laddtrycksreglering.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/boost-pressure-and-temperature-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "boost_pressure_sensor",
+      "names": {
+        "en": "Boost pressure sensor",
+        "ar": "حساس ضغط الشحن",
+        "sv": "Laddtrycksgivare"
+      },
+      "aliases": {
+        "en": [
+          "turbocharger boost pressure sensor",
+          "turbo/super charger boost sensor",
+          "turbo boost sensor"
+        ],
+        "ar": [
+          "حساس ضغط التيربو",
+          "حساس ضغط التوربو"
+        ],
+        "sv": [
+          "turboladdtrycksgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fuel_rail_pressure_sensor",
+    "en": "Measures fuel pressure in the rail so the control system can regulate fuel delivery.",
+    "ar": "يقيس ضغط الوقود في المسطرة لدعم تنظيم إمداد الوقود.",
+    "sv": "Mäter bränsletrycket i rälssystemet för reglering av bränslematning.",
+    "source": "https://www.bosch-mobility.com/en/solutions/fuel-supply/high-pressure-rail-for-common-rail-systems/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "fuel_rail_pressure_sensor",
+      "names": {
+        "en": "Fuel rail pressure sensor",
+        "ar": "حساس ضغط مسطرة الوقود",
+        "sv": "Bränslerälstryckgivare"
+      },
+      "aliases": {
+        "en": [
+          "rail pressure sensor",
+          "fuel rail pressure"
+        ],
+        "ar": [
+          "حساس ضغط سكة الوقود",
+          "حساس ضغط مسطرة الحقن"
+        ],
+        "sv": [
+          "bränsletryckgivare i rail",
+          "tryckgivare för bränsleskenan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fuel_temperature_sensor",
+    "en": "Measures fuel temperature as an input to powertrain control.",
+    "ar": "يقيس درجة حرارة الوقود كمدخل لوحدة إدارة مجموعة الدفع.",
+    "sv": "Mäter bränslets temperatur som insignal till drivlinestyrningen.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/temperature-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "fuel_temperature_sensor",
+      "names": {
+        "en": "Fuel temperature sensor",
+        "ar": "حساس حرارة الوقود",
+        "sv": "Bränsletemperaturgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [
+          "حساس درجة حرارة الوقود"
+        ],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "oil_temperature_sensor",
+    "en": "Measures engine oil temperature to support engine operating management.",
+    "ar": "يقيس حرارة زيت المحرك لدعم إدارة ظروف تشغيله.",
+    "sv": "Mäter motoroljans temperatur som underlag för motorstyrningen.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/temperature-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "oil_temperature_sensor",
+      "names": {
+        "en": "Engine oil temperature sensor",
+        "ar": "حساس حرارة زيت المحرك",
+        "sv": "Motoroljetemperaturgivare"
+      },
+      "aliases": {
+        "en": [
+          "oil temperature sensor"
+        ],
+        "ar": [
+          "حساس درجة حرارة زيت المحرك"
+        ],
+        "sv": [
+          "oljetemperaturgivare",
+          "temperaturgivare för motorolja",
+          "temperaturgivare A för motorolja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "engine_oil_pressure_sensor",
+    "en": "Measures engine oil pressure for control or monitoring, depending on system.",
+    "ar": "يقيس ضغط زيت المحرك للتحكم أو المراقبة حسب النظام.",
+    "sv": "Mäter motoroljans tryck för styrning eller övervakning beroende på system.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/medium-pressure-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "engine_oil_pressure_sensor",
+      "names": {
+        "en": "Engine oil pressure sensor",
+        "ar": "حساس ضغط زيت المحرك",
+        "sv": "Motoroljetryckgivare"
+      },
+      "aliases": {
+        "en": [
+          "oil pressure sensor"
+        ],
+        "ar": [
+          "حساس ضغط الزيت"
+        ],
+        "sv": [
+          "oljetrycksgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "exhaust_gas_temp_sensor",
+    "en": "Reports exhaust gas temperature for aftertreatment monitoring and regulation.",
+    "ar": "يرسل حرارة غازات العادم لمراقبة أنظمة معالجة الانبعاثات وتنظيمها.",
+    "sv": "Rapporterar avgasernas temperatur för övervakning och reglering av avgasefterbehandling.",
+    "source": "https://www.hella.com/techworld/en/technical/exhaust-technology/exhaust-gas-aftertreatment-design-diagnostics/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "exhaust_gas_temp_sensor",
+      "names": {
+        "en": "Exhaust gas temperature sensor",
+        "ar": "حساس حرارة غازات العادم",
+        "sv": "Avgastemperaturgivare"
+      },
+      "aliases": {
+        "en": [
+          "EGT sensor",
+          "EGT"
+        ],
+        "ar": [
+          "حساس درجة حرارة العادم",
+          "حساس حرارة العادم",
+          "حساس درجة حرارة غازات العادم"
+        ],
+        "sv": [
+          "EGT-givare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "differential_pressure_sensor",
+    "en": "Measures the pressure difference between two points; exhaust applications include particulate-filter monitoring.",
+    "ar": "يقيس فرق الضغط بين نقطتين، ومن تطبيقاته في العادم مراقبة فلتر الجسيمات.",
+    "sv": "Mäter tryckskillnaden mellan två punkter; i avgassystem används den bland annat för partikelfilterövervakning.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/differential-pressure-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "differential_pressure_sensor",
+      "names": {
+        "en": "Differential pressure sensor",
+        "ar": "حساس فرق الضغط",
+        "sv": "Differenstryckgivare"
+      },
+      "aliases": {
+        "en": [
+          "DPF pressure sensor",
+          "DPF differential pressure sensor"
+        ],
+        "ar": [
+          "حساس الضغط التفاضلي",
+          "حساس فرق ضغط فلتر الجسيمات"
+        ],
+        "sv": [
+          "partikelfiltrets differenstryckgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "nox_sensor",
+    "en": "Measures nitrogen oxides in exhaust gas to support emission-system control and monitoring.",
+    "ar": "يقيس أكاسيد النيتروجين في العادم لدعم التحكم بمنظومة الانبعاثات ومراقبتها.",
+    "sv": "Mäter kväveoxider i avgaser för reglering och övervakning av utsläppssystemet.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/nox-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "nox_sensor",
+      "names": {
+        "en": "NOx sensor",
+        "ar": "حساس أكاسيد النيتروجين",
+        "sv": "NOx-givare"
+      },
+      "aliases": {
+        "en": [
+          "nitrogen oxide sensor",
+          "NOx"
+        ],
+        "ar": [
+          "حساس NOx",
+          "حساس أكسيد النيتروجين"
+        ],
+        "sv": [
+          "kväveoxidsensor"
+        ]
+      }
+    }
+  },
+  {
+    "id": "particulate_sensor",
+    "en": "Monitors particulate matter to support the assessment of particulate filter operation.",
+    "ar": "يراقب الجسيمات في العادم لدعم تقييم عمل فلتر الجسيمات.",
+    "sv": "Övervakar partiklar i avgaser som underlag för bedömning av partikelfiltrets funktion.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/particulate-matter-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "particulate_sensor",
+      "names": {
+        "en": "Particulate matter sensor",
+        "ar": "حساس الجسيمات",
+        "sv": "Partikelsensor"
+      },
+      "aliases": {
+        "en": [
+          "PM sensor",
+          "soot sensor"
+        ],
+        "ar": [
+          "حساس السخام"
+        ],
+        "sv": [
+          "sotgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "wheel_speed_sensor",
+    "en": "Measures the rotational speed of a wheel for braking and vehicle-dynamics systems.",
+    "ar": "يقيس سرعة دوران العجلة لأنظمة الفرامل وثبات السيارة.",
+    "sv": "Mäter hjulets rotationshastighet för broms- och fordonsdynamiksystem.",
+    "source": "https://www.hella.com/techworld/en/technical/sensors-and-actuators/check-and-change-abs-and-wheel-speed-sensors/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "wheel_speed_sensor",
+      "names": {
+        "en": "Wheel speed sensor",
+        "ar": "حساس سرعة العجلة",
+        "sv": "Hjulhastighetsgivare"
+      },
+      "aliases": {
+        "en": [
+          "ABS sensor",
+          "wheel-speed sensor"
+        ],
+        "ar": [
+          "حساس ABS",
+          "حساس سرعة العجلات"
+        ],
+        "sv": [
+          "ABS-givare",
+          "hjulvarvtalsgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "steering_angle_sensor",
+    "en": "Reports steering wheel angular position and its rate of change.",
+    "ar": "يرسل زاوية المقود وسرعة تغيرها.",
+    "sv": "Rapporterar rattens vinkelposition och förändringshastighet.",
+    "source": "https://www.hella.com/microsite-electronics/en/Products/Steering-Torque-and-Angle-Sensor-4917/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "steering_angle_sensor",
+      "names": {
+        "en": "Steering angle sensor",
+        "ar": "حساس زاوية التوجيه",
+        "sv": "Rattvinkelgivare"
+      },
+      "aliases": {
+        "en": [
+          "steering wheel angle sensor"
+        ],
+        "ar": [
+          "حساس زاوية المقود"
+        ],
+        "sv": [
+          "styrvinkelgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "steering_torque_sensor",
+    "en": "Measures the steering torque applied by the driver to help determine assistance.",
+    "ar": "يقيس عزم التوجيه الذي يطبقه السائق لدعم تحديد مقدار المساعدة.",
+    "sv": "Mäter förarens styrmoment som underlag för servohjälp.",
+    "source": "https://www.hella.com/microsite-electronics/en/Products/Steering-Torque-and-Angle-Sensor-4917/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "steering_torque_sensor",
+      "names": {
+        "en": "Steering torque sensor",
+        "ar": "حساس عزم التوجيه",
+        "sv": "Styrmomentsgivare"
+      },
+      "aliases": {
+        "en": [
+          "steering wheel torque sensor"
+        ],
+        "ar": [
+          "حساس عزم المقود"
+        ],
+        "sv": [
+          "rattmomentsgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ride_height_sensor",
+    "en": "Reports the body position relative to chassis or axle for supported levelling and suspension systems.",
+    "ar": "يرسل موضع هيكل السيارة بالنسبة للمحور أو الشاسيه لأنظمة التسوية والتعليق المدعومة.",
+    "sv": "Rapporterar karossens läge i förhållande till chassi eller axel för nivå- och fjädringssystem.",
+    "source": "https://www.hella.com/techworld/en/car-parts/auto-electronics/vehicle-level-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "ride_height_sensor",
+      "names": {
+        "en": "Ride height sensor",
+        "ar": "حساس ارتفاع السيارة",
+        "sv": "Nivågivare för fordon"
+      },
+      "aliases": {
+        "en": [
+          "vehicle level sensor",
+          "suspension height sensor"
+        ],
+        "ar": [
+          "حساس مستوى السيارة",
+          "حساس ارتفاع التعليق"
+        ],
+        "sv": [
+          "höjdsensor",
+          "nivåsensor för fjädring"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tyre_pressure_sensor",
+    "en": "In direct TPMS, measures pressure at the wheel so the system can alert the driver to pressure loss.",
+    "ar": "في نظام TPMS المباشر يقيس الضغط عند العجلة لتنبيه السائق عند انخفاضه.",
+    "sv": "I direkt TPMS mäts trycket vid hjulet för att varna föraren vid tryckförlust.",
+    "source": "https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/tyre-pressure-monitoring-system/tyre-pressure-monitoring-system/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "tyre_pressure_sensor",
+      "names": {
+        "en": "Tyre pressure sensor",
+        "ar": "حساس ضغط الإطارات",
+        "sv": "Däcktrycksgivare"
+      },
+      "aliases": {
+        "en": [
+          "tire pressure sensor",
+          "TPMS sensor"
+        ],
+        "ar": [
+          "حساس ضغط العجلة",
+          "حساس ضغط الاطارات"
+        ],
+        "sv": [
+          "TPMS-givare",
+          "däcktryckssensor"
+        ]
+      }
+    }
+  },
+  {
+    "id": "transmission_input_speed_sensor",
+    "en": "Reports the rotational speed entering the transmission to its control unit.",
+    "ar": "يرسل سرعة دوران دخل ناقل الحركة إلى وحدة التحكم به.",
+    "sv": "Rapporterar ingående rotationshastighet till växellådans styrenhet.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/transmission-sensors/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "transmission_input_speed_sensor",
+      "names": {
+        "en": "Transmission input speed sensor",
+        "ar": "حساس سرعة دخل ناقل الحركة",
+        "sv": "Ingående varvtalsgivare för växellåda"
+      },
+      "aliases": {
+        "en": [
+          "input/turbine speed sensor",
+          "turbine speed sensor",
+          "input speed sensor"
+        ],
+        "ar": [
+          "حساس سرعة عمود الدخل",
+          "حساس سرعة توربين القير",
+          "حساس سرعة دوران عمود الإدخال أو التوربين"
+        ],
+        "sv": [
+          "ingående varvtalsgivare",
+          "turbinvarvtalsgivare",
+          "varvtalsgivare A för ingående axel eller turbin",
+          "varvtalsgivare B för ingående axel eller turbin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "transmission_output_speed_sensor",
+    "en": "Reports transmission output shaft speed to the control system.",
+    "ar": "يرسل سرعة دوران عمود خرج ناقل الحركة إلى نظام التحكم.",
+    "sv": "Rapporterar utgående axelns varvtal till växellådsstyrningen.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/transmission-sensors/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "transmission_output_speed_sensor",
+      "names": {
+        "en": "Transmission output speed sensor",
+        "ar": "حساس سرعة خرج ناقل الحركة",
+        "sv": "Utgående varvtalsgivare för växellåda"
+      },
+      "aliases": {
+        "en": [
+          "output speed sensor"
+        ],
+        "ar": [
+          "حساس سرعة عمود الخرج"
+        ],
+        "sv": [
+          "utgående varvtalsgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "transmission_intermediate_speed_sensor",
+    "en": "Measures intermediate shaft rotational speed inside a transmission application.",
+    "ar": "يقيس سرعة دوران العمود الوسيط في ناقل الحركة.",
+    "sv": "Mäter mellanaxelns rotationshastighet i växellådan.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/transmission-sensors/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "transmission_intermediate_speed_sensor",
+      "names": {
+        "en": "Intermediate shaft speed sensor",
+        "ar": "حساس سرعة العمود الوسيط لناقل الحركة",
+        "sv": "Mellanaxelns varvtalsgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [
+          "حساس سرعة العمود الوسطي",
+          "حساس سرعة دوران العمود الوسيط"
+        ],
+        "sv": [
+          "mellanaxelgivare",
+          "varvtalsgivare A för mellanaxeln",
+          "varvtalsgivare B för mellanaxeln"
+        ]
+      }
+    }
+  },
+  {
+    "id": "transmission_pressure_sensor",
+    "en": "Measures hydraulic fluid pressure used in transmission control.",
+    "ar": "يقيس ضغط السائل الهيدروليكي المستخدم في التحكم بناقل الحركة.",
+    "sv": "Mäter hydrauloljetryck som används av växellådsstyrningen.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/transmission-sensors/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "transmission_pressure_sensor",
+      "names": {
+        "en": "Transmission fluid pressure sensor",
+        "ar": "حساس ضغط سائل ناقل الحركة",
+        "sv": "Växellådsoljetryckgivare"
+      },
+      "aliases": {
+        "en": [
+          "transmission pressure sensor",
+          "transmission hydraulic pressure sensor"
+        ],
+        "ar": [
+          "حساس ضغط زيت القير",
+          "حساس ضغط زيت ناقل الحركة",
+          "حساس أو مفتاح ضغط سائل ناقل الحركة"
+        ],
+        "sv": [
+          "växellådans tryckgivare",
+          "tryckgivare eller tryckvakt A för växellådsolja",
+          "tryckgivare eller tryckvakt B för växellådsolja"
+        ]
+      }
+    }
+  },
+  {
+    "id": "transmission_temperature_sensor",
+    "en": "Reports fluid temperature to transmission management.",
+    "ar": "يرسل درجة حرارة سائل ناقل الحركة إلى نظام إدارته.",
+    "sv": "Rapporterar växellådsvätskans temperatur till styrsystemet.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/temperature-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "transmission_temperature_sensor",
+      "names": {
+        "en": "Transmission fluid temperature sensor",
+        "ar": "حساس حرارة سائل ناقل الحركة",
+        "sv": "Växellådsoljetemperaturgivare"
+      },
+      "aliases": {
+        "en": [
+          "transmission oil temperature sensor",
+          "transmission fluid temp sensor"
+        ],
+        "ar": [
+          "حساس حرارة زيت القير",
+          "حساس حرارة زيت ناقل الحركة"
+        ],
+        "sv": [
+          "växellådsoljans temperaturgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "transmission_control_module",
+    "en": "Evaluates transmission sensor signals and controls actuators used for gear changes.",
+    "ar": "تقيّم إشارات حساسات ناقل الحركة وتتحكم بالمشغلات المستخدمة لتبديل السرعات.",
+    "sv": "Bearbetar växellådans givarsignaler och styr ställdonen som används vid växling.",
+    "source": "https://www.bosch-mobility.com/en/solutions/control-units/transmission-control-unit/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "transmission_control_module",
+      "names": {
+        "en": "Transmission control module",
+        "ar": "وحدة التحكم بناقل الحركة",
+        "sv": "Växellådsstyrenhet"
+      },
+      "aliases": {
+        "en": [
+          "transmission control unit",
+          "TCM",
+          "TCU"
+        ],
+        "ar": [
+          "كمبيوتر القير",
+          "وحدة تحكم علبة السرعة"
+        ],
+        "sv": [
+          "växellådsstyrdon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fuel_level_sensor",
+    "en": "Measures the level of fuel in the tank for the gauge and range estimation.",
+    "ar": "يقيس مستوى الوقود في الخزان لدعم عداد الوقود وتقدير المسافة المتبقية.",
+    "sv": "Mäter bränslenivån i tanken för bränslemätaren och uppskattning av räckvidd.",
+    "source": "https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/mixture-formation/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "fuel_level_sensor",
+      "names": {
+        "en": "Fuel level sensor",
+        "ar": "حساس مستوى الوقود",
+        "sv": "Bränslenivågivare"
+      },
+      "aliases": {
+        "en": [
+          "fuel tank level sensor"
+        ],
+        "ar": [
+          "حساس مستوى خزان الوقود",
+          "عوامة الوقود"
+        ],
+        "sv": [
+          "tankgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "egr_position_sensor",
+    "en": "Reports the EGR valve position; the control system uses the feedback to monitor valve movement.",
+    "ar": "يرسل موضع صمام تدوير العادم لمراقبة حركته.",
+    "sv": "Rapporterar EGR-ventilens läge för övervakning av ventilens rörelse.",
+    "source": "https://www.hella.com/microsite-electronics/en/Exhaust-gas-recirculation-152.html",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "egr_position_sensor",
+      "names": {
+        "en": "Exhaust gas recirculation position sensor",
+        "ar": "حساس موضع صمام تدوير العادم",
+        "sv": "EGR-lägesgivare"
+      },
+      "aliases": {
+        "en": [
+          "EGR position sensor",
+          "exhaust gas recirculation sensor",
+          "EGR sensor"
+        ],
+        "ar": [
+          "حساس إعادة تدوير غازات العادم",
+          "حساس موضع EGR"
+        ],
+        "sv": [
+          "givare för avgasåterföring"
+        ]
+      }
+    }
+  },
+  {
+    "id": "runner_position_sensor",
+    "en": "Indicates the position of intake manifold flaps where this system is equipped.",
+    "ar": "يشير إلى موضع بوابات مجاري السحب في المحركات المجهزة بهذا النظام.",
+    "sv": "Anger insugets spjälläge på motorer som har detta system.",
+    "source": "https://www.hella.com/techworld/en/bi/opel-astra-g-h-engine-does-not-run-smoothly/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "runner_position_sensor",
+      "names": {
+        "en": "Intake manifold runner position sensor",
+        "ar": "حساس موضع بوابات مجاري مجمع السحب",
+        "sv": "Lägesgivare för insugningsrörets kanalspjäll"
+      },
+      "aliases": {
+        "en": [
+          "intake manifold runner position sensor/switch",
+          "intake manifold runner position switch"
+        ],
+        "ar": [
+          "حساس أو مفتاح موضع بوابات مجاري مجمّع السحب"
+        ],
+        "sv": [
+          "kanalspjällslägesgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "transmission_range_sensor",
+    "en": "Reports transmission selection position to the control system.",
+    "ar": "يرسل وضع اختيار ناقل الحركة إلى نظام التحكم.",
+    "sv": "Rapporterar vald växellådsposition till styrsystemet.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/transmission-sensors/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "transmission_range_sensor",
+      "names": {
+        "en": "Transmission range sensor",
+        "ar": "حساس وضع ناقل الحركة",
+        "sv": "Växellägesgivare"
+      },
+      "aliases": {
+        "en": [
+          "PRNDL sensor",
+          "transmission position sensor",
+          "transmission range switch"
+        ],
+        "ar": [
+          "حساس وضع علبة السرعة"
+        ],
+        "sv": [
+          "växellägesgivarens"
+        ]
+      }
+    }
+  },
+  {
+    "id": "hydraulic_pressure_sensor",
+    "en": "Measures hydraulic fluid pressure in the system where it is fitted.",
+    "ar": "يقيس ضغط السائل الهيدروليكي في المنظومة المركب فيها.",
+    "sv": "Mäter hydraulvätskans tryck i systemet där den är monterad.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/medium-pressure-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "hydraulic_pressure_sensor",
+      "names": {
+        "en": "Hydraulic pressure sensor",
+        "ar": "حساس الضغط الهيدروليكي",
+        "sv": "Hydraultryckgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "hydraulic_temperature_sensor",
+    "en": "Measures hydraulic oil temperature for the relevant control and monitoring system.",
+    "ar": "يقيس حرارة الزيت الهيدروليكي لدعم التحكم والمراقبة في النظام المعني.",
+    "sv": "Mäter hydrauloljans temperatur för relevant styr- och övervakningssystem.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/temperature-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "hydraulic_temperature_sensor",
+      "names": {
+        "en": "Hydraulic oil temperature sensor",
+        "ar": "حساس درجة حرارة الزيت الهيدروليكي",
+        "sv": "Temperaturgivare för hydraulolja"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "rotor_position_sensor",
+    "en": "Measures the position of the electric motor rotor for precise motor control.",
+    "ar": "يقيس موضع دوار المحرك الكهربائي لدعم التحكم الدقيق بالمحرك.",
+    "sv": "Mäter elmotorns rotorposition för noggrann motorreglering.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "rotor_position_sensor",
+      "names": {
+        "en": "Rotor position sensor",
+        "ar": "حساس موضع دوار المحرك الكهربائي",
+        "sv": "Rotorlägesgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "fuel_pump",
+    "en": "Supplies fuel from the storage or feed system to the engine fuel system; configuration varies.",
+    "ar": "تنقل الوقود من منظومة التخزين أو التغذية إلى نظام وقود المحرك؛ يختلف التركيب حسب السيارة.",
+    "sv": "Tillför bränsle från tank- eller matningssystem till motorns bränslesystem; konstruktionen varierar.",
+    "source": "https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/mixture-formation/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "fuel_pump",
+      "names": {
+        "en": "Fuel pump",
+        "ar": "مضخة الوقود",
+        "sv": "Bränslepump"
+      },
+      "aliases": {
+        "en": [
+          "electric fuel pump"
+        ],
+        "ar": [
+          "طرمبة البنزين",
+          "طرمبة الوقود"
+        ],
+        "sv": [
+          "bränslepumpen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fuel_pressure_sensor",
+    "en": "Measures fuel pressure for the fuel delivery control system. The pressure region and part design depend on the vehicle.",
+    "ar": "يقيس ضغط الوقود لنظام التحكم بالتغذية؛ يختلف نطاق الضغط والقطعة حسب السيارة.",
+    "sv": "Mäter bränsletrycket för reglering av bränslematningen; tryckområde och konstruktion beror på fordonet.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/medium-pressure-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "fuel_pressure_sensor",
+      "names": {
+        "en": "Fuel pressure sensor",
+        "ar": "حساس ضغط الوقود",
+        "sv": "Bränsletryckgivare"
+      },
+      "aliases": {
+        "en": [
+          "low pressure fuel system sensor",
+          "low-pressure fuel sensor"
+        ],
+        "ar": [
+          "حساس ضغط الوقود المنخفض"
+        ],
+        "sv": [
+          "lågtrycksgivare för bränsle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "airbag_control_module",
+    "en": "Monitors and coordinates the vehicle restraint system; the ECU and vehicle variant must be identified from manufacturer documentation.",
+    "ar": "تراقب وتنسق نظام الحماية؛ يجب تحديد الوحدة ونسخة السيارة من وثائق المصنع.",
+    "sv": "Övervakar och samordnar fasthållningssystemet; styrenhet och fordonsvariant måste identifieras med tillverkarens dokumentation.",
+    "source": "https://www.bosch-mobility.com/en/solutions/control-units/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "airbag_control_module",
+      "names": {
+        "en": "Airbag control module",
+        "ar": "وحدة التحكم بالوسائد الهوائية",
+        "sv": "Krockkuddsstyrenhet"
+      },
+      "aliases": {
+        "en": [
+          "SRS control module",
+          "SRSCM",
+          "airbag control unit"
+        ],
+        "ar": [
+          "وحدة الايرباغ",
+          "وحدة التحكم بنظام الوسائد الهوائية"
+        ],
+        "sv": [
+          "SRS-styrenhet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "vehicle_speed_sensor",
+    "en": "Reports vehicle speed to the relevant control or monitoring system.",
+    "ar": "يرصد سرعة المركبة ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar fordonets hastighet till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "vehicle_speed_sensor",
+      "names": {
+        "en": "Vehicle speed sensor",
+        "ar": "حساس سرعة المركبة",
+        "sv": "Fordonshastighetsgivare"
+      },
+      "aliases": {
+        "en": [
+          "VSS sensor",
+          "VSS"
+        ],
+        "ar": [
+          "حساس سرعة السيارة"
+        ],
+        "sv": [
+          "fordonets hastighetsgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "catalyst_temperature_sensor",
+    "en": "Reports temperature at the catalytic converter to the relevant control or monitoring system.",
+    "ar": "يرصد درجة الحرارة عند المحوّل الحفاز ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar temperaturen vid katalysatorn till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "catalyst_temperature_sensor",
+      "names": {
+        "en": "Catalyst temperature sensor",
+        "ar": "حساس حرارة المحوّل الحفاز",
+        "sv": "Katalysatortemperaturgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [
+          "حساس درجة حرارة المحوّل الحفاز"
+        ],
+        "sv": [
+          "katalysatorns temperaturgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ac_refrigerant_pressure_sensor",
+    "en": "Reports refrigerant pressure in the air-conditioning system to the relevant control or monitoring system.",
+    "ar": "يرصد ضغط وسيط التبريد في نظام التكييف ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar köldmedietrycket i klimatanläggningen till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "ac_refrigerant_pressure_sensor",
+      "names": {
+        "en": "A/C refrigerant pressure sensor",
+        "ar": "حساس ضغط وسيط التبريد للمكيّف",
+        "sv": "AC-köldmedietryckgivare"
+      },
+      "aliases": {
+        "en": [
+          "air conditioning refrigerant pressure sensor",
+          "refrigerant pressure sensor"
+        ],
+        "ar": [
+          "حساس ضغط مكيف الهواء",
+          "حساس ضغط غاز المكيف"
+        ],
+        "sv": [
+          "tryckgivare för köldmedium",
+          "AC-tryckgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ambient_air_temperature_sensor",
+    "en": "Reports ambient air temperature to the relevant control or monitoring system.",
+    "ar": "يرصد درجة حرارة الهواء المحيط ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar omgivningsluftens temperatur till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "ambient_air_temperature_sensor",
+      "names": {
+        "en": "Ambient air temperature sensor",
+        "ar": "حساس درجة حرارة الهواء المحيط",
+        "sv": "Utetemperaturgivare"
+      },
+      "aliases": {
+        "en": [
+          "outside air temperature sensor"
+        ],
+        "ar": [
+          "حساس حرارة الجو الخارجي"
+        ],
+        "sv": [
+          "givare för omgivningsluftens temperatur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "evap_pressure_sensor",
+    "en": "Reports pressure in the fuel-vapour system to the relevant control or monitoring system.",
+    "ar": "يرصد ضغط منظومة أبخرة الوقود ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar trycket i bränsleångsystemet till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "evap_pressure_sensor",
+      "names": {
+        "en": "Evaporative emission system pressure sensor",
+        "ar": "حساس ضغط نظام أبخرة الوقود",
+        "sv": "EVAP-tryckgivare"
+      },
+      "aliases": {
+        "en": [
+          "EVAP pressure sensor",
+          "evaporative emission control system pressure sensor",
+          "evaporative emission system pressure sensor/switch"
+        ],
+        "ar": [
+          "حساس أو مفتاح ضغط نظام أبخرة الوقود"
+        ],
+        "sv": [
+          "tryckgivare för bränsleångsystemet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "evap_purge_flow_sensor",
+    "en": "Reports purge flow from the fuel vapour system to the relevant control or monitoring system.",
+    "ar": "يرصد تدفق تطهير منظومة أبخرة الوقود ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar genomspolningsflödet i bränsleångsystemet till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "evap_purge_flow_sensor",
+      "names": {
+        "en": "EVAP purge flow sensor",
+        "ar": "حساس تدفق تطهير أبخرة الوقود",
+        "sv": "EVAP-genomspolningsflödesgivare"
+      },
+      "aliases": {
+        "en": [
+          "purge flow sensor"
+        ],
+        "ar": [
+          "حساس تدفق التطهير في نظام أبخرة الوقود"
+        ],
+        "sv": [
+          "givare för genomspolningsflöde i EVAP-systemet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "exhaust_pressure_sensor",
+    "en": "Reports pressure in the exhaust system to the relevant control or monitoring system.",
+    "ar": "يرصد الضغط ضمن منظومة العادم ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar trycket i avgassystemet till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "exhaust_pressure_sensor",
+      "names": {
+        "en": "Exhaust pressure sensor",
+        "ar": "حساس ضغط العادم",
+        "sv": "Avgastryckgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "ac_evaporator_temperature_sensor",
+    "en": "Reports temperature at the air-conditioning evaporator to the relevant control or monitoring system.",
+    "ar": "يرصد درجة الحرارة عند مبخر التكييف ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar temperaturen vid klimatanläggningens förångare till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "ac_evaporator_temperature_sensor",
+      "names": {
+        "en": "A/C evaporator temperature sensor",
+        "ar": "حساس حرارة مبخّر المكيّف",
+        "sv": "AC-förångartemperaturgivare"
+      },
+      "aliases": {
+        "en": [
+          "evaporator temperature sensor"
+        ],
+        "ar": [
+          "حساس درجة حرارة مبخر المكيف"
+        ],
+        "sv": [
+          "förångarens temperaturgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "power_steering_pressure_sensor",
+    "en": "Reports pressure in the power-assisted steering hydraulic system to the relevant control or monitoring system.",
+    "ar": "يرصد الضغط في منظومة مؤازرة التوجيه الهيدروليكية ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar trycket i den hydrauliska servostyrningen till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "power_steering_pressure_sensor",
+      "names": {
+        "en": "Power steering pressure sensor",
+        "ar": "حساس ضغط مؤازرة التوجيه",
+        "sv": "Servostyrningens tryckgivare"
+      },
+      "aliases": {
+        "en": [
+          "power steering pressure sensor/switch",
+          "power steering pressure switch"
+        ],
+        "ar": [
+          "حساس أو مفتاح ضغط مؤازرة التوجيه"
+        ],
+        "sv": [
+          "servostyrningens tryckvakt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "brake_booster_pressure_sensor",
+    "en": "Reports pressure in the brake-assistance system to the relevant control or monitoring system.",
+    "ar": "يرصد الضغط في نظام مؤازرة الفرامل ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar trycket i bromsservosystemet till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "brake_booster_pressure_sensor",
+      "names": {
+        "en": "Brake booster pressure sensor",
+        "ar": "حساس ضغط مؤازر الفرامل",
+        "sv": "Bromsservots tryckgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "evap_vapour_temperature_sensor",
+    "en": "Reports fuel vapour temperature in the EVAP system to the relevant control or monitoring system.",
+    "ar": "يرصد حرارة أبخرة الوقود في منظومة EVAP ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar bränsleångans temperatur i EVAP-systemet till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "evap_vapour_temperature_sensor",
+      "names": {
+        "en": "Evaporative emissions fuel vapor temperature sensor",
+        "ar": "حساس حرارة أبخرة الوقود",
+        "sv": "Temperaturgivare för bränsleånga"
+      },
+      "aliases": {
+        "en": [
+          "fuel vapor temperature sensor",
+          "fuel vapour temperature sensor"
+        ],
+        "ar": [
+          "حساس درجة حرارة أبخرة الوقود"
+        ],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "reductant_air_pressure_sensor",
+    "en": "Reports air pressure used in the reductant injection system if so equipped to the relevant control or monitoring system.",
+    "ar": "يرصد ضغط هواء منظومة حقن عامل الاختزال إن كانت مجهزة بها ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar lufttrycket vid reduktionsmedelsinsprutningen om sådan finns till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "reductant_air_pressure_sensor",
+      "names": {
+        "en": "Reductant injection air pressure sensor",
+        "ar": "حساس ضغط هواء حقن عامل الاختزال",
+        "sv": "Lufttrycksgivare för reduktionsmedelsinsprutning"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "reductant_temperature_sensor",
+    "en": "Reports temperature of reductant used by the emissions system to the relevant control or monitoring system.",
+    "ar": "يرصد درجة حرارة عامل الاختزال المستخدم في منظومة الانبعاثات ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar temperaturen på reduktionsmedlet i avgassystemet till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "reductant_temperature_sensor",
+      "names": {
+        "en": "Reductant temperature sensor",
+        "ar": "حساس حرارة عامل الاختزال",
+        "sv": "Temperaturgivare för reduktionsmedel"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [
+          "حساس درجة حرارة عامل الاختزال"
+        ],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "barometric_pressure_sensor",
+    "en": "Reports ambient atmospheric pressure to the relevant control or monitoring system.",
+    "ar": "يرصد الضغط الجوي المحيط ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar omgivande lufttryck till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "barometric_pressure_sensor",
+      "names": {
+        "en": "Barometric pressure sensor",
+        "ar": "حساس الضغط الجوي",
+        "sv": "Barometertryckgivare"
+      },
+      "aliases": {
+        "en": [
+          "BARO sensor",
+          "barometric pressure"
+        ],
+        "ar": [],
+        "sv": [
+          "barometrisk tryckgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "water_in_fuel_sensor",
+    "en": "Reports presence of water in the fuel system to the relevant control or monitoring system.",
+    "ar": "يرصد وجود الماء في منظومة الوقود ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar förekomst av vatten i bränslesystemet till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "water_in_fuel_sensor",
+      "names": {
+        "en": "Water in fuel sensor",
+        "ar": "حساس وجود الماء في الوقود",
+        "sv": "Vatten-i-bränslegivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [
+          "حساس الماء في الوقود"
+        ],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "injector_control_pressure_sensor",
+    "en": "Reports pressure used to control injector operation in systems that use this measurement to the relevant control or monitoring system.",
+    "ar": "يرصد الضغط المستخدم للتحكم بالحقن في الأنظمة التي تعتمد على هذا القياس ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar trycket som används för insprutarstyrning i system med sådan mätning till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "injector_control_pressure_sensor",
+      "names": {
+        "en": "Injector control pressure sensor",
+        "ar": "حساس ضغط التحكم بالحقن",
+        "sv": "Tryckgivare för insprutningsstyrning"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "vacuum_reservoir_pressure_sensor",
+    "en": "Reports pressure in the vacuum reservoir to the relevant control or monitoring system.",
+    "ar": "يرصد الضغط في خزان التفريغ ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar trycket i vakuumbehållaren till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "vacuum_reservoir_pressure_sensor",
+      "names": {
+        "en": "Vacuum reservoir pressure sensor",
+        "ar": "حساس ضغط خزان التفريغ",
+        "sv": "Vakuumbehållarens tryckgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "fan_speed_sensor",
+    "en": "Reports fan rotational speed to the relevant control or monitoring system.",
+    "ar": "يرصد سرعة دوران المروحة ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar fläktens varvtal till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "fan_speed_sensor",
+      "names": {
+        "en": "Fan speed sensor",
+        "ar": "حساس سرعة المروحة",
+        "sv": "Fläktvarvtalsgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "coolant_level_sensor",
+    "en": "Reports coolant level to the relevant control or monitoring system.",
+    "ar": "يرصد مستوى سائل التبريد ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar kylvätskenivån till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "coolant_level_sensor",
+      "names": {
+        "en": "Engine coolant level sensor",
+        "ar": "حساس مستوى سائل تبريد المحرك",
+        "sv": "Kylvätskenivågivare"
+      },
+      "aliases": {
+        "en": [
+          "coolant level sensor"
+        ],
+        "ar": [
+          "حساس مستوى سائل التبريد"
+        ],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "battery_temperature_sensor",
+    "en": "Reports battery temperature to the relevant control or monitoring system.",
+    "ar": "يرصد درجة حرارة البطارية ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar batteriets temperatur till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "battery_temperature_sensor",
+      "names": {
+        "en": "Battery temperature sensor",
+        "ar": "حساس حرارة البطارية",
+        "sv": "Batteritemperaturgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [
+          "حساس درجة حرارة البطارية"
+        ],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "clutch_position_sensor",
+    "en": "Reports clutch position to the relevant control or monitoring system.",
+    "ar": "يرصد موضع القابض ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar kopplingens läge till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "clutch_position_sensor",
+      "names": {
+        "en": "Clutch position sensor",
+        "ar": "حساس موضع القابض",
+        "sv": "Kopplingslägesgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "fuel_composition_sensor",
+    "en": "Reports fuel composition to the relevant control or monitoring system.",
+    "ar": "يرصد تركيبة الوقود ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar bränslets sammansättning till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "fuel_composition_sensor",
+      "names": {
+        "en": "Fuel composition sensor",
+        "ar": "حساس تركيبة الوقود",
+        "sv": "Bränslesammansättningsgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "gear_lever_position_sensor",
+    "en": "Reports gear lever position to the relevant control or monitoring system.",
+    "ar": "يرصد موضع عصا ناقل الحركة ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar växelspakens läge till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "gear_lever_position_sensor",
+      "names": {
+        "en": "Gear lever position sensor",
+        "ar": "حساس موضع عصا ناقل الحركة",
+        "sv": "Växelspakslägesgivare"
+      },
+      "aliases": {
+        "en": [
+          "gear lever X position sensor",
+          "gear lever Y position sensor",
+          "gear lever X-Y position sensor"
+        ],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "motor_electronics_coolant_temperature_sensor",
+    "en": "Reports coolant temperature in the electric-drive electronics circuit to the relevant control or monitoring system.",
+    "ar": "يرصد حرارة سائل تبريد منظومة إلكترونيات الدفع الكهربائي ويرسل القياس إلى نظام التحكم أو المراقبة المعني.",
+    "sv": "Rapporterar kylvätsketemperaturen för eldriftens elektronik till relevant styr- eller övervakningssystem.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "motor_electronics_coolant_temperature_sensor",
+      "names": {
+        "en": "Motor electronics coolant temperature sensor",
+        "ar": "حساس حرارة سائل تبريد إلكترونيات المحرك الكهربائي",
+        "sv": "Temperaturgivare för elmotorelektronikens kylvätska"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [
+          "حساس درجة حرارة سائل تبريد إلكترونيات المحرك الكهربائي"
+        ],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "yaw_rate_sensor",
+    "en": "Measures rotation around the vehicle vertical axis for stability control.",
+    "ar": "يقيس دوران المركبة حول محورها العمودي لدعم التحكم بالثبات.",
+    "sv": "Mäter fordonets rotation runt vertikalaxeln som underlag för stabilitetsreglering.",
+    "source": "https://www.bosch-mobility.com/en/solutions/braking-systems/electronic-stability-program/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "yaw_rate_sensor",
+      "names": {
+        "en": "Yaw rate sensor",
+        "ar": "حساس معدل الانحراف",
+        "sv": "Girhastighetsgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [
+          "حساس دوران المركبة حول المحور العمودي"
+        ],
+        "sv": [
+          "girmomentgivare"
+        ]
+      }
+    }
+  },
+  {
+    "id": "lateral_acceleration_sensor",
+    "en": "Measures sideways acceleration used by vehicle dynamics systems.",
+    "ar": "يقيس تسارع المركبة الجانبي لأنظمة ديناميكية السيارة.",
+    "sv": "Mäter fordonets sidoacceleration för fordonsdynamiksystem.",
+    "source": "https://www.bosch-mobility.com/en/solutions/braking-systems/electronic-stability-program/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "lateral_acceleration_sensor",
+      "names": {
+        "en": "Lateral acceleration sensor",
+        "ar": "حساس التسارع الجانبي",
+        "sv": "Sidoaccelerationsgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "secondary_air_flow_pressure_sensor",
+    "en": "Reports airflow or pressure in the secondary-air injection system.",
+    "ar": "يرصد تدفق الهواء أو ضغطه ضمن منظومة الحقن الثانوي للهواء.",
+    "sv": "Rapporterar luftflöde eller tryck i sekundärluftsystemet.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "secondary_air_flow_pressure_sensor",
+      "names": {
+        "en": "Secondary air injection system air flow/pressure sensor",
+        "ar": "حساس تدفق الهواء أو ضغطه في نظام حقن الهواء الثانوي",
+        "sv": "Luftflödes-/tryckgivare för sekundärluftsystemet"
+      },
+      "aliases": {
+        "en": [
+          "air injection system air flow/pressure sensor",
+          "sec air injection system air flow/pressure sensor"
+        ],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "motor_torque_sensor",
+    "en": "Reports torque in the motor system when equipped with such a sensor.",
+    "ar": "يرصد العزم في منظومة المحرك الكهربائي المجهزة بهذا الحساس.",
+    "sv": "Rapporterar vridmomentet i elmotorsystem med sådan givare.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "motor_torque_sensor",
+      "names": {
+        "en": "Motor torque sensor",
+        "ar": "حساس عزم المحرك الكهربائي",
+        "sv": "Elmotorns vridmomentgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "generator_torque_sensor",
+    "en": "Reports generator torque in systems that measure it.",
+    "ar": "يرصد عزم المولّد في الأنظمة التي تقيسه.",
+    "sv": "Rapporterar generatorns vridmoment i system som mäter det.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "generator_torque_sensor",
+      "names": {
+        "en": "Generator torque sensor",
+        "ar": "حساس عزم المولّد",
+        "sv": "Generatorns vridmomentgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "imt_valve_position_sensor",
+    "en": "Reports the position of the intake manifold tuning valve.",
+    "ar": "يرصد موضع صمام ضبط مجمع السحب.",
+    "sv": "Rapporterar läget på insugets IMT-ventil.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "imt_valve_position_sensor",
+      "names": {
+        "en": "Intake manifold tuning (IMT) valve position sensor",
+        "ar": "حساس موضع صمام ضبط مجمع السحب",
+        "sv": "Lägesgivare för insugets IMT-ventil"
+      },
+      "aliases": {
+        "en": [
+          "intake manifold tuning valve position sensor",
+          "IMT valve position sensor"
+        ],
+        "ar": [
+          "حساس أو مفتاح موضع صمام ضبط رنين مجمّع السحب"
+        ],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "fuel_cap_sensor",
+    "en": "Reports fuel cap or switch state on systems so equipped.",
+    "ar": "يرصد حالة غطاء الوقود أو مفتاحه عند وجود هذه المنظومة.",
+    "sv": "Rapporterar tanklockets eller brytarens status i system med sådan funktion.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "fuel_cap_sensor",
+      "names": {
+        "en": "Fuel cap sensor",
+        "ar": "حساس غطاء خزان الوقود",
+        "sv": "Tanklocksgivare"
+      },
+      "aliases": {
+        "en": [
+          "fuel cap sensor/switch"
+        ],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "turbo_boost_control_position_sensor",
+    "en": "Reports position of the turbocharger boost-control mechanism.",
+    "ar": "يرصد موضع آلية التحكم بضغط شحن التوربو.",
+    "sv": "Rapporterar läget för turboladdtryckets styrmekanism.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "turbo_boost_control_position_sensor",
+      "names": {
+        "en": "Turbocharger boost control position sensor",
+        "ar": "حساس موضع التحكم بضغط التوربو",
+        "sv": "Lägesgivare för turboladdtrycksstyrning"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "control_module_temperature_sensor",
+    "en": "Reports internal control-module temperature.",
+    "ar": "يرصد درجة الحرارة الداخلية لوحدة التحكم.",
+    "sv": "Rapporterar styrenhetens interna temperatur.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "control_module_temperature_sensor",
+      "names": {
+        "en": "Control module internal temperature sensor",
+        "ar": "حساس الحرارة الداخلية لوحدة التحكم",
+        "sv": "Styrenhetens interna temperaturgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "rough_road_sensor",
+    "en": "Reports signals associated with rough-road motion where the implementation has such a sensor.",
+    "ar": "يرصد إشارات متعلقة بحركة السيارة فوق طريق وعر في الأنظمة المجهزة بالحساس.",
+    "sv": "Rapporterar signaler kopplade till rörelse på ojämn väg i system med sådan givare.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "rough_road_sensor",
+      "names": {
+        "en": "Rough road sensor",
+        "ar": "حساس الطريق الوعر",
+        "sv": "Givare för ojämn väg"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [
+          "حساس الطرق الوعرة"
+        ],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "particulate_filter_pressure_sensor",
+    "en": "Reports pressure related to the particulate filter; absolute or differential measurement depends on the system.",
+    "ar": "يرصد الضغط المرتبط بفلتر الجسيمات؛ يختلف القياس المطلق أو التفاضلي بحسب النظام.",
+    "sv": "Rapporterar tryck kopplat till partikelfiltret; absolut eller differentiell mätning beror på systemet.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "particulate_filter_pressure_sensor",
+      "names": {
+        "en": "Particulate filter pressure sensor",
+        "ar": "حساس ضغط فلتر الجسيمات",
+        "sv": "Partikelfiltrets tryckgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "multi_axis_acceleration_sensor",
+    "en": "Measures acceleration along more than one axis to describe vehicle motion.",
+    "ar": "يقيس التسارع على أكثر من محور لوصف حركة المركبة.",
+    "sv": "Mäter acceleration längs flera axlar som underlag för beskrivning av fordonsrörelse.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "multi_axis_acceleration_sensor",
+      "names": {
+        "en": "Multi-axis acceleration sensor",
+        "ar": "حساس التسارع متعدد المحاور",
+        "sv": "Fleraxlig accelerationsgivare"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "front_distance_sensor",
+    "en": "Measures distance to objects ahead for supported driver-assistance functions.",
+    "ar": "يقيس المسافة إلى الأجسام أمام السيارة لوظائف المساعدة المدعومة.",
+    "sv": "Mäter avståndet till föremål framför bilen för tillgängliga förarassistansfunktioner.",
+    "source": "https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/overview-of-driver-assistance-systems/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "front_distance_sensor",
+      "names": {
+        "en": "Cruise control front distance range sensor",
+        "ar": "حساس المسافة الأمامية للتحكم بالسرعة",
+        "sv": "Främre avståndsgivare för farthållare"
+      },
+      "aliases": {
+        "en": [
+          "front distance range sensor"
+        ],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "restraint_sensor_unspecified",
+    "en": "The code identifies a sensor in the restraint system but not its exact type or location. Consult the manufacturer-specific ECU definition.",
+    "ar": "يحدد الكود حساساً في نظام حماية الركاب دون تحديد نوعه أو موقعه بدقة؛ يجب الرجوع لتعريف وحدة التحكم الخاص بالشركة.",
+    "sv": "Koden anger en givare i passagerarskyddssystemet men inte exakt typ eller placering; kontrollera tillverkarspecifik styrenhetsdefinition.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_u-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "restraint_sensor_unspecified",
+      "names": {
+        "en": "Restraints system sensor",
+        "ar": "حساس في نظام حماية الركاب",
+        "sv": "Givare i passagerarskyddssystemet"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [
+          "حساس في نظام تقييد الركاب"
+        ],
+        "sv": [
+          "givare i passagerarskyddssystemet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ozone_catalyst_monitor",
+    "en": "The standardized code wording refers to monitoring of the catalyst degradation. It does not confirm that a particular sensor type or system is fitted to the selected car.",
+    "ar": "يشير التعريف القياسي للكود إلى مراقبة تدهور محفّز خفض الأوزون، ولا يؤكد نوع الحساس أو وجود هذا النظام في السيارة المختارة.",
+    "sv": "Den standardiserade kodtexten avser övervakning av katalysatorns försämring. Den bekräftar inte givartyp eller att systemet finns i valt fordon.",
+    "source": "https://autel.us/wp-content/uploads/AutoLink-AL301-User-Manual-V1.01_EN.pdf#page=65",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "ozone_catalyst_monitor",
+      "names": {
+        "en": "Direct ozone reduction catalyst deterioration sensor",
+        "ar": "حساس تدهور محفّز خفض الأوزون المباشر",
+        "sv": "Givare för försämring av direkt ozonreduktionskatalysator"
+      },
+      "aliases": {
+        "en": [],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "cam_crank_correlation",
+    "en": "Compares timing relationships between crankshaft and camshaft position information. A correlation code does not identify a failed sensor by itself.",
+    "ar": "يقارن العلاقة الزمنية بين معلومات موضع عمود المرفق وعمود الكامات؛ كود عدم التوافق لا يحدد حساساً تالفاً بحد ذاته.",
+    "sv": "Jämför tidsrelationen mellan vevaxelns och kamaxelns positionsinformation; korrelationskoden pekar inte ensam ut en defekt givare.",
+    "source": "https://www.bosch-mobility.com/en/solutions/sensors/camshaft-position-sensor/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "cam_crank_correlation",
+      "names": {
+        "en": "Crankshaft and camshaft position correlation",
+        "ar": "توافق موضع عمود المرفق وعمود الكامات",
+        "sv": "Vevaxel- och kamaxellägeskorrelation"
+      },
+      "aliases": {
+        "en": [
+          "crankshaft position . camshaft position correlation",
+          "crankshaft position/camshaft position correlation",
+          "crankshaft position - camshaft position correlation"
+        ],
+        "ar": [],
+        "sv": []
+      }
+    }
+  },
+  {
+    "id": "sensor_reference_voltage_circuit",
+    "en": "A sensor reference-voltage circuit provides a reference supply; the generic code does not identify which connected sensor is faulty.",
+    "ar": "دارة الجهد المرجعي توفر تغذية مرجعية للحساسات؛ الكود العام لا يحدد أي حساس متصل تالف.",
+    "sv": "En givarreferensspänningskrets tillhandahåller referensmatning; den generiska koden visar inte vilken ansluten givare som är defekt.",
+    "source": "https://www.hella.com/hotsecdocs/OBDII/dtc_db/codelists/en_p-codes.htm",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "sensor_reference_voltage_circuit",
+      "names": {
+        "en": "Sensor reference voltage",
+        "ar": "الجهد المرجعي للحساسات",
+        "sv": "Givarreferensspänning"
+      },
+      "aliases": {
+        "en": [
+          "sensor reference voltage circuit"
+        ],
+        "ar": [],
+        "sv": [
+          "givarnas referensspänning"
+        ]
+      }
+    }
+  },
+  {
+    "id": "egr_system",
+    "en": "Returns a controlled part of exhaust gas to the intake. The code may refer to a valve, sensor, flow or another system element.",
+    "ar": "يعيد جزءاً مضبوطاً من غازات العادم إلى السحب؛ قد يتعلق الكود بصمام أو حساس أو تدفق أو عنصر آخر في المنظومة.",
+    "sv": "Återför en reglerad del av avgaserna till insuget; koden kan avse ventil, givare, flöde eller annan systemdel.",
+    "source": "https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/exhaust-gas-recirculation/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "egr_system",
+      "names": {
+        "en": "Exhaust gas recirculation system",
+        "ar": "نظام إعادة تدوير غازات العادم",
+        "sv": "Avgasåterföringssystem"
+      },
+      "aliases": {
+        "en": [
+          "EGR",
+          "exhaust gas recirculation"
+        ],
+        "ar": [
+          "إعادة تدوير غازات العادم"
+        ],
+        "sv": [
+          "avgasåterföring"
+        ]
+      }
+    }
+  },
+  {
+    "id": "electronic_parking_brake_switch",
+    "en": "Provides the driver request to apply or release the electronic parking brake.",
+    "ar": "يرسل طلب السائق لتفعيل أو تحرير فرامل التوقف الإلكترونية.",
+    "sv": "Förmedlar förarens begäran att aktivera eller frigöra den elektriska parkeringsbromsen.",
+    "source": "https://www.volkswagen.co.uk/en/technology/driver-assist/braking.html",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "electronic_parking_brake_switch",
+      "names": {
+        "en": "Electronic parking brake switch",
+        "ar": "كبسة فرامل اليد الإلكترونية",
+        "sv": "Elektrisk parkeringsbromskontakt"
+      },
+      "aliases": {
+        "en": [
+          "EPB switch",
+          "parking brake switch",
+          "electronic parking brake button"
+        ],
+        "ar": [
+          "زر فرامل اليد الإلكتروني",
+          "كبسة فرامل اليد"
+        ],
+        "sv": [
+          "parkeringsbromsknapp",
+          "EPB-brytare"
+        ]
+      }
+    }
+  }
+]
