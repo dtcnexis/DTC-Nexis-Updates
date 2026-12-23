@@ -175,7 +175,7 @@ def build(root, revision, previous=None):
             require(key not in sections[section], f"duplicate {section}/{key}")
             sections[section][key] = row
     old = previous or {"files": {}, "sections": {}}
-    if any(k.startswith("card-") for k in sections):
+    if "dtc-oem" in sections or any(k.startswith("card-") for k in sections):
         import subprocess
         validator = Path(__file__).with_name("website_cards.mjs")
         result = subprocess.run(["node", str(validator)], input=encode(sections), text=True,
@@ -198,3 +198,4 @@ if __name__ == "__main__":
     args.output.write_text(encode(dict(sha256=sha(payload), payload=payload)), encoding="utf8")
     print(f"{sum(map(len, snap['sections'].values()))} records; {len(snap['sections'])} sections; "
           f"content {sha(encode(snap['sections']))}; changed files {snap['changedFiles']}")
+
