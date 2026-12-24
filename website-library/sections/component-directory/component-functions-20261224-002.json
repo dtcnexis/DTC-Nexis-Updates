@@ -1,0 +1,293 @@
+[
+  {
+    "id": "camshaft_position_actuator",
+    "en": "Changes camshaft timing relative to the crankshaft in variable valve timing systems. The actuation design can differ between engines.",
+    "ar": "يغيّر توقيت عمود الكامات بالنسبة إلى عمود المرفق في أنظمة توقيت الصمامات المتغيّر. وتختلف آلية التشغيل بين المحركات.",
+    "sv": "Ändrar kamaxelns fas i förhållande till vevaxeln i system med variabla ventiltider. Ställdonets konstruktion kan variera mellan motorer.",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM608.pdf#page=111",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "camshaft_position_actuator",
+      "names": {
+        "en": "Camshaft position actuator",
+        "ar": "مشغّل ضبط موضع عمود الكامات",
+        "sv": "Kamaxelställdon"
+      },
+      "aliases": {
+        "en": [
+          "Camshaft position actuator control",
+          "Variable cam timing actuator"
+        ],
+        "ar": [
+          "مشغل موضع عمود الكامات",
+          "مشغّل توقيت عمود الكامات"
+        ],
+        "sv": [
+          "Kamfasställdon",
+          "Kamaxellägesställdon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "intake_manifold_runner_actuator",
+    "en": "Moves the intake runner flaps to alter airflow and charge motion inside the engine. Actuation may be electric or pneumatic depending on the design.",
+    "ar": "يحرّك بوابات مجاري السحب لتغيير اتجاه حركة الهواء داخل المحرك. وقد يكون المشغّل كهربائياً أو هوائياً بحسب التصميم.",
+    "sv": "Flyttar spjällen i insugskanalerna för att påverka luftflöde och laddningsrörelse i motorn. Ställdonet kan vara elektriskt eller pneumatiskt beroende på konstruktion.",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1105.pdf#page=196",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "intake_manifold_runner_actuator",
+      "names": {
+        "en": "Intake manifold runner control actuator",
+        "ar": "مشغّل بوابات مجرى السحب",
+        "sv": "Insugsportarnas spjällställdon"
+      },
+      "aliases": {
+        "en": [
+          "Intake manifold runner control"
+        ],
+        "ar": [
+          "مشغل بوابات مجمع السحب",
+          "التحكم ببوابات مجرى السحب"
+        ],
+        "sv": [
+          "Insugskanalernas spjällstyrning"
+        ]
+      }
+    }
+  },
+  {
+    "id": "intake_manifold_tuning_valve",
+    "en": "Changes intake manifold airflow characteristics by moving the tuning valve. Its role is different from the sensor that reports the valve position.",
+    "ar": "يغيّر خصائص تدفق الهواء داخل مجمع السحب بتحريك صمام الضبط. ويختلف عمله عن الحساس الذي يبلغ عن موضع الصمام.",
+    "sv": "Ändrar luftflödets egenskaper i insuget genom att flytta avstämningsventilen. Funktionen skiljer sig från lägesgivaren som rapporterar ventilens läge.",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1105.pdf#page=196",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "intake_manifold_tuning_valve",
+      "names": {
+        "en": "Intake manifold tuning valve actuator",
+        "ar": "مشغّل صمام ضبط مجمع السحب",
+        "sv": "Ställdon för variabelt insug"
+      },
+      "aliases": {
+        "en": [
+          "Intake manifold tuning valve control"
+        ],
+        "ar": [
+          "مشغل صمام ضبط مجمع السحب"
+        ],
+        "sv": [
+          "Insugets avstämningsventilställdon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "evap_leak_detection_pump",
+    "en": "Creates a pressure difference in the evaporative emissions system so monitored pressure behaviour can be used to assess leakage. Not all EVAP systems use a pump.",
+    "ar": "تولّد فرق ضغط في نظام أبخرة الوقود حتى يتمكن النظام من مراقبة تغير الضغط وتقييم التسرب. وليست موجودة في كل أنظمة أبخرة الوقود.",
+    "sv": "Skapar en tryckskillnad i avdunstningssystemet så att övervakade tryckförändringar kan användas för att bedöma läckage. Alla EVAP-system har inte en pump.",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1901_HEV.pdf#page=26",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "evap_leak_detection_pump",
+      "names": {
+        "en": "EVAP leak detection pump",
+        "ar": "مضخة كشف تسرب أبخرة الوقود",
+        "sv": "EVAP-läcktestpump"
+      },
+      "aliases": {
+        "en": [
+          "Evaporative emission system leak detection pump"
+        ],
+        "ar": [
+          "مضخة كشف تسرب نظام أبخرة الوقود"
+        ],
+        "sv": [
+          "Läckdiagnospump för EVAP"
+        ]
+      }
+    }
+  },
+  {
+    "id": "reductant_injection_valve",
+    "en": "Meters diesel exhaust fluid into the exhaust before the SCR catalyst, helping the SCR system reduce nitrogen oxide emissions.",
+    "ar": "يضبط كمية سائل أدبلو المحقون في العادم قبل المحوّل الحفّاز لنظام SCR، لمساعدة النظام على تقليل أكاسيد النيتروجين.",
+    "sv": "Doserar AdBlue i avgasflödet före SCR-katalysatorn och hjälper SCR-systemet att minska utsläppen av kväveoxider.",
+    "source": "https://www.bosch-mobility.com/en/solutions/exhaust-gas-treatment/metering-unit/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "reductant_injection_valve",
+      "names": {
+        "en": "Reductant injection valve",
+        "ar": "صمام حقن سائل أدبلو",
+        "sv": "AdBlue-doseringsventil"
+      },
+      "aliases": {
+        "en": [
+          "Reductant dosing valve",
+          "AdBlue dosing valve"
+        ],
+        "ar": [
+          "صمام حقن اليوريا",
+          "صمام حقن أدبلو"
+        ],
+        "sv": [
+          "Reduktionsmedlets doseringsventil"
+        ]
+      }
+    }
+  },
+  {
+    "id": "turbocharger_wastegate_actuator",
+    "en": "Moves the exhaust bypass valve, changing how much exhaust flows past the turbine rather than through it. This regulates the turbocharger boost.",
+    "ar": "يحرّك صمام تجاوز غازات العادم لتغيير مقدار الغاز الذي يتجاوز التوربين بدلاً من المرور خلاله، مما ينظّم ضغط الشحن.",
+    "sv": "Flyttar avgassidans bypassventil och ändrar hur mycket avgas som leds förbi turbinen i stället för genom den. Detta reglerar laddtrycket.",
+    "source": "https://www.garrettmotion.com/wp-content/uploads/2019/10/GAM_Turbo-Tech-101_BASIC.pdf#page=4",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "turbocharger_wastegate_actuator",
+      "names": {
+        "en": "Turbocharger wastegate actuator",
+        "ar": "مشغّل صمام وستغيت للتيربو",
+        "sv": "Turboaggregatets wastegate-ställdon"
+      },
+      "aliases": {
+        "en": [
+          "Wastegate actuator",
+          "Turbocharger/Supercharger Wastegate Actuator"
+        ],
+        "ar": [
+          "مشغل وستغيت التيربو",
+          "مشغل صمام تجاوز التوربين"
+        ],
+        "sv": [
+          "Wastegate-ställdon"
+        ]
+      }
+    }
+  },
+  {
+    "id": "secondary_air_injection_pump",
+    "en": "Supplies extra air to the exhaust in applicable systems, supporting exhaust after-oxidation and reducing emissions during warm-up.",
+    "ar": "تمد العادم بهواء إضافي في الأنظمة التي تستخدمها، للمساعدة على أكسدة بعض مكونات العادم وتقليل الانبعاثات أثناء الإحماء.",
+    "sv": "Tillför extra luft i avgassystemet där systemet finns. Det stödjer efteroxidation och bidrar till lägre utsläpp under uppvärmning.",
+    "source": "https://www.hella.com/techworld/us/ti/the-secondary-air-system/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "secondary_air_injection_pump",
+      "names": {
+        "en": "Secondary air injection pump",
+        "ar": "مضخة حقن الهواء الثانوي",
+        "sv": "Sekundärluftpump"
+      },
+      "aliases": {
+        "en": [
+          "Secondary air injection system pump",
+          "Secondary air pump"
+        ],
+        "ar": [
+          "مضخة الهواء الثانوي"
+        ],
+        "sv": [
+          "Sekundärluftinsprutningspump"
+        ]
+      }
+    }
+  },
+  {
+    "id": "secondary_air_switching_valve",
+    "en": "Controls the passage of additional air toward the exhaust system when secondary air injection is requested. Valve architecture differs among applications.",
+    "ar": "يتحكم بمرور الهواء الإضافي إلى العادم عند طلب تشغيل نظام حقن الهواء الثانوي. ويختلف تركيب الصمام بين التطبيقات.",
+    "sv": "Styr passagen för extra luft mot avgassystemet när sekundärluftinsprutning begärs. Ventilens konstruktion varierar mellan tillämpningar.",
+    "source": "https://www.hella.com/techworld/us/ti/the-secondary-air-system/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "secondary_air_switching_valve",
+      "names": {
+        "en": "Secondary air injection switching valve",
+        "ar": "صمام تبديل الهواء الثانوي",
+        "sv": "Omkopplingsventil för sekundärluft"
+      },
+      "aliases": {
+        "en": [
+          "Secondary air injection system switching valve"
+        ],
+        "ar": [
+          "صمام تبديل نظام حقن الهواء الثانوي"
+        ],
+        "sv": [
+          "Sekundärluftens omkopplingsventil"
+        ]
+      }
+    }
+  },
+  {
+    "id": "high_pressure_fuel_pump",
+    "en": "Raises fuel pressure and supplies the high-pressure fuel circuit in direct injection systems. It is distinct from the tank supply pump.",
+    "ar": "ترفع ضغط الوقود وتغذي دائرة الوقود عالية الضغط في أنظمة الحقن المباشر. وهي تختلف عن مضخة التغذية الموجودة عادةً في الخزان.",
+    "sv": "Höjer bränsletrycket och matar högtryckskretsen i direktinsprutningssystem. Den skiljer sig från bränslets matarpump.",
+    "source": "https://www.bosch-mobility.com/en/solutions/pumps/high-pressure-pump/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "high_pressure_fuel_pump",
+      "names": {
+        "en": "High-pressure fuel pump",
+        "ar": "مضخة الوقود عالية الضغط",
+        "sv": "Högtrycksbränslepump"
+      },
+      "aliases": {
+        "en": [
+          "Fuel high-pressure pump",
+          "High pressure injection pump"
+        ],
+        "ar": [
+          "مضخة الوقود ذات الضغط العالي"
+        ],
+        "sv": [
+          "Bränslets högtryckspump"
+        ]
+      }
+    }
+  },
+  {
+    "id": "transmission_pressure_control_solenoid",
+    "en": "Regulates hydraulic control pressure in automatic transmissions. Its exact tasks, such as shift or clutch pressure regulation, depend on the transmission design.",
+    "ar": "ينظّم ضغط التحكم الهيدروليكي في نواقل الحركة الأوتوماتيكية. وتختلف مهامه الدقيقة مثل ضغط تبديل السرعة أو القابض حسب تصميم الناقل.",
+    "sv": "Reglerar hydrauliskt styrtryck i automatväxellådor. Exakta uppgifter som växlings- eller kopplingstrycksreglering beror på växellådans konstruktion.",
+    "source": "https://www.bosch-mobility.com/en/solutions/transmission-technology/variable-force-transmission-solenoid/",
+    "values": {
+      "schemaVersion": 1,
+      "kind": "type",
+      "componentId": "transmission_pressure_control_solenoid",
+      "names": {
+        "en": "Transmission pressure control solenoid",
+        "ar": "صمام كهربائي لتنظيم ضغط ناقل الحركة",
+        "sv": "Tryckreglersolenoid för växellåda"
+      },
+      "aliases": {
+        "en": [
+          "Variable-force transmission solenoid",
+          "Transmission pressure regulating solenoid"
+        ],
+        "ar": [
+          "صمام تنظيم ضغط القير الكهربائي"
+        ],
+        "sv": [
+          "Växellådans tryckreglersolenoid"
+        ]
+      }
+    }
+  }
+]

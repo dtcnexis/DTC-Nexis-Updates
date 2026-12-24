@@ -1,0 +1,60 @@
+[
+  {
+    "id": "C0061",
+    "en": "Lateral Acceleration Sensor",
+    "ar": "حساس التسارع الجانبي",
+    "sv": "Sidoaccelerationsgivare",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=2",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "C0061",
+        "code": "C0061",
+        "original": "Lateral Acceleration Sensor",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "BMW Group SAE diagnostic code list, C0061",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=2"
+          },
+          {
+            "label": "GM OBD monitoring summary 2023, C0061 implementation",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2023/23OBDG03B.pdf#page=156"
+          }
+        ],
+        "copy": {
+          "en": {
+            "definition": "Lateral Acceleration Sensor",
+            "meaning": "The fault refers to the sensor that measures the vehicle’s sideways acceleration, a signal used by the stability-control system.",
+            "detected": "The exact monitor depends on the vehicle and fault subtype. In GM’s documented implementation, the control unit can detect a signal that stays fixed or falls outside the expected range, or an unacceptable sensor offset.",
+            "causes": [
+              "A fault in the sensor electronics (documented example).",
+              "An open sensor or controller input circuit (documented example)."
+            ],
+            "note": "The base code identifies the sensor function, not one specific electrical failure or a confirmed faulty part. The detailed subtype and vehicle-specific definition determine what was actually detected."
+          },
+          "ar": {
+            "definition": "حساس التسارع الجانبي",
+            "meaning": "يشير الكود إلى حساس يقيس تسارع السيارة باتجاه جانبي، وهي معلومة يستخدمها نظام الثبات الإلكتروني.",
+            "detected": "تختلف طريقة الكشف حسب السيارة واللاحقة التفصيلية للكود. في مثال موثّق من جنرال موتورز، تكتشف الوحدة إشارة ثابتة لا تتغير، أو قراءة خارج النطاق المتوقع، أو انحرافاً غير مقبول في قراءة الحساس.",
+            "causes": [
+              "خلل إلكتروني داخل الحساس (مثال موثّق).",
+              "انقطاع في دارة الحساس أو مدخل وحدة التحكم (مثال موثّق)."
+            ],
+            "note": "الكود الأساسي يحدد وظيفة الحساس، لكنه لا يحدد نوع الخلل الكهربائي بدقة ولا يثبت تلف القطعة. يتوقف معنى الكشف الدقيق على لاحقة الكود وتعريفه الخاص بالسيارة."
+          },
+          "sv": {
+            "definition": "Sidoaccelerationsgivare",
+            "meaning": "Koden avser givaren som mäter bilens acceleration i sidled, en signal som stabilitetssystemet använder.",
+            "detected": "Den exakta övervakningen beror på bilen och felkodens undertyp. I GM:s dokumenterade exempel kan styrenheten upptäcka en signal som ligger stilla eller utanför förväntat område, eller en otillåten avvikelse i givarens nollvärde.",
+            "causes": [
+              "Elektroniskt fel i givaren (dokumenterat exempel).",
+              "Avbrott i givarens krets eller styrenhetens ingångskrets (dokumenterat exempel)."
+            ],
+            "note": "Grundkoden identifierar givarens funktion men inte en bestämd typ av elektriskt fel eller en bekräftat defekt del. Undertypen och den fordonsspecifika definitionen avgör vad som upptäckts."
+          }
+        }
+      }
+    }
+  }
+]

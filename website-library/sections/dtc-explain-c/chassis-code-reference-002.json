@@ -1,0 +1,304 @@
+[
+  {
+    "id": "C0051",
+    "en": "Steering Wheel Position Sensor",
+    "ar": "حساس موضع عجلة القيادة",
+    "sv": "Rattlägesgivare",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "C0051",
+        "code": "C0051",
+        "original": "Steering Wheel Position Sensor",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0051",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1"
+          },
+          {
+            "label": "GM OBD monitoring summary 2024, EBCM C0051",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2024/24OBDG04A.pdf#page=144"
+          }
+        ],
+        "copy": {
+          "en": {
+            "definition": "Steering Wheel Position Sensor",
+            "meaning": "The stability-control system uses this sensor to know how far the steering wheel has turned.",
+            "detected": "In one GM implementation the controller flags implausible angle values, a fixed reading despite turning motion, or a sudden excessive change.",
+            "causes": [
+              "Fault in the sensor electronics or mechanism (GM example).",
+              "Sensor mounting or incorrect wheel geometry (GM example)."
+            ],
+            "note": "The base code identifies the sensor; the exact vehicle and fault subtype establish which condition was detected. It does not prove a specific component failure."
+          },
+          "ar": {
+            "definition": "حساس موضع عجلة القيادة",
+            "meaning": "يستخدم نظام الثبات هذا الحساس لمعرفة مقدار دوران عجلة القيادة.",
+            "detected": "في مثال موثّق من جنرال موتورز، تسجل الوحدة الكود عندما تكون زاوية المقود غير منطقية، أو تبقى القراءة ثابتة رغم حركة السيارة في المنعطف، أو تتغير القراءة بشكل مفاجئ وغير طبيعي.",
+            "causes": [
+              "خلل إلكتروني أو ميكانيكي داخل الحساس (مثال موثّق).",
+              "خلل في تثبيت الحساس أو في هندسة العجلات (مثال موثّق)."
+            ],
+            "note": "الكود الأساسي يحدد الحساس، لكن نوع الخلل الدقيق يعتمد على السيارة واللاحقة التفصيلية. ولا يثبت تلف قطعة بعينها."
+          },
+          "sv": {
+            "definition": "Rattlägesgivare",
+            "meaning": "Stabilitetssystemet använder givaren för att veta hur mycket ratten har vridits.",
+            "detected": "I ett dokumenterat GM-system registreras fel vid orimlig rattvinkel, när signalen ligger still trots svängrörelse, eller vid en plötslig onormalt stor förändring.",
+            "causes": [
+              "Elektronikfel eller mekaniskt fel i givaren (GM-exempel).",
+              "Givarens infästning eller felaktig hjulgeometri (GM-exempel)."
+            ],
+            "note": "Grundkoden identifierar givaren; bilens specifika definition och felkodens undertyp avgör exakt vilket tillstånd som upptäckts. Den bevisar inte vilken del som är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "C0063",
+    "en": "Yaw Rate Sensor",
+    "ar": "حساس معدل دوران السيارة حول محورها العمودي",
+    "sv": "Girhastighetsgivare",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=2",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "C0063",
+        "code": "C0063",
+        "original": "Yaw Rate Sensor",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0063",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=2"
+          },
+          {
+            "label": "GM OBD monitor summary 2024, EBCM C0063",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2024/24OBDG03C.pdf#page=104"
+          },
+          {
+            "label": "GM EBCM C0063 offset and gain monitoring",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2024/24OBDG03C.pdf#page=105"
+          }
+        ],
+        "copy": {
+          "en": {
+            "definition": "Yaw Rate Sensor",
+            "meaning": "The yaw-rate sensor measures how quickly the body rotates left or right around the vehicle’s vertical axis. This helps the stability controller understand actual turning motion.",
+            "detected": "A GM example flags a fixed or implausible reading, a sudden excessive change, or a difference between the measured rotation and the controller’s estimated rotation.",
+            "causes": [
+              "Sensor electronics fault (GM example).",
+              "Problem with the sensor mounting (GM example)."
+            ],
+            "note": "The base code cannot establish which of these conditions applies or confirm a faulty sensor; vehicle-specific data and the suffix determine the detected condition."
+          },
+          "ar": {
+            "definition": "حساس معدل دوران السيارة حول محورها العمودي",
+            "meaning": "يقيس الحساس سرعة دوران جسم السيارة يميناً أو يساراً حول محورها العمودي. ويستخدم نظام الثبات هذه المعلومة لفهم حركة السيارة الفعلية أثناء الانعطاف.",
+            "detected": "في مثال موثّق من جنرال موتورز، تسجل الوحدة الكود إذا بقيت القراءة ثابتة أو غير منطقية، أو تغيرت فجأة بشكل غير طبيعي، أو اختلف معدل الدوران المقاس عن المعدل الذي تتوقعه الوحدة.",
+            "causes": [
+              "خلل إلكتروني في الحساس (مثال موثّق).",
+              "خلل في تثبيت الحساس (مثال موثّق)."
+            ],
+            "note": "الكود الأساسي لا يحدد أيّ حالة من هذه الحالات وقعت ولا يثبت تلف الحساس. يعتمد ذلك على تعريف السيارة ولاحقة الكود."
+          },
+          "sv": {
+            "definition": "Girhastighetsgivare",
+            "meaning": "Girhastighetsgivaren mäter hur snabbt karossen vrider sig åt höger eller vänster kring bilens lodräta axel. Stabilitetssystemet använder signalen för att bedöma bilens faktiska svängrörelse.",
+            "detected": "I ett dokumenterat GM-system kan styrenheten registrera en stillastående eller orimlig signal, ett plötsligt onormalt stort hopp, eller en avvikelse mellan uppmätt och beräknad girhastighet.",
+            "causes": [
+              "Elektronikfel i givaren (GM-exempel).",
+              "Problem med givarens infästning (GM-exempel)."
+            ],
+            "note": "Grundkoden avgör inte vilket av tillstånden som uppstod eller om givaren är defekt; den fordonsspecifika definitionen och felkodens undertyp avgör det."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "C0077",
+    "en": "Low Tire Pressure",
+    "ar": "انخفاض ضغط الإطارات",
+    "sv": "Lågt däcktryck",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=2",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "C0077",
+        "code": "C0077",
+        "original": "Low Tire Pressure",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0077",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=2"
+          },
+          {
+            "label": "American Honda Service Bulletin 17-005, TPMS C0077-78 example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10108024-9340.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "en": {
+            "definition": "Low Tire Pressure",
+            "meaning": "The tire-pressure monitoring function has indicated that tire pressure is below its expected limit.",
+            "detected": "The system identifies a low-pressure condition. One Honda implementation detects a low-pressure threshold issue even with correctly inflated tires when its software cannot properly adapt to driving on sustained slopes.",
+            "causes": [
+              "Tire pressure below the expected level.",
+              "In the documented Honda example, software adaptation on long slopes may give a false indication."
+            ],
+            "note": "This does not identify a particular tire or guarantee that actual pressure is low. Direct and indirect monitoring implementations differ, and the subtype matters."
+          },
+          "ar": {
+            "definition": "انخفاض ضغط الإطارات",
+            "meaning": "يشير الكود إلى أن نظام مراقبة ضغط الإطارات رصد انخفاض الضغط عن الحد المتوقع.",
+            "detected": "يسجل النظام حالة ضغط منخفض. وفي مثال موثّق من هوندا، قد يسجل النظام هذه الحالة حتى عندما يكون الضغط صحيحاً، إذا لم يتكيف البرنامج بالشكل المطلوب مع القيادة على منحدرات طويلة.",
+            "causes": [
+              "ضغط الإطار أقل من المستوى المتوقع.",
+              "في مثال هوندا الموثّق، قد ينتج التنبيه من عدم تكيف البرنامج مع المنحدرات الطويلة."
+            ],
+            "note": "الكود لا يحدد إطاراً بعينه ولا يؤكد فعلياً انخفاض الضغط. وتختلف طريقة الكشف حسب نوع النظام ولاحقة الكود."
+          },
+          "sv": {
+            "definition": "Lågt däcktryck",
+            "meaning": "Däcktrycksövervakningen har indikerat ett tryck under förväntad gräns.",
+            "detected": "Systemet känner av ett lågt tryck. I ett dokumenterat Honda-exempel kan ett sådant fel registreras trots korrekt däcktryck om programvaran inte anpassar sig till körning i långa lutningar.",
+            "causes": [
+              "Däcktryck under förväntad nivå.",
+              "I Honda-exemplet kan en brist i programvarans anpassning vid långa lutningar ge en felaktig indikering."
+            ],
+            "note": "Koden anger inte ett visst däck och bekräftar inte att det faktiska trycket är lågt. Direkt och indirekt övervakning skiljer sig åt, och undertypen har betydelse."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "C0501",
+    "en": "Left Front Wheel Speed Sensor Range/Performance",
+    "ar": "حساس سرعة العجلة الأمامية اليسرى – خلل في نطاق الإشارة أو أدائها",
+    "sv": "Hjulhastighetsgivare vänster fram – avvikande signalområde eller funktion",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=2",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "C0501",
+        "code": "C0501",
+        "original": "Left Front Wheel Speed Sensor Range/Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0501",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=2"
+          },
+          {
+            "label": "FCA technical service bulletin 08-010-16 Rev. D, wheel speed rationality",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10121715-9999.pdf#page=3"
+          },
+          {
+            "label": "GM bulletin PIT5937A, wheel-speed signal concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251698-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "en": {
+            "definition": "Left Front Wheel Speed Sensor Range/Performance",
+            "meaning": "The code concerns the left front wheel-speed sensor signal. The braking and stability systems use that signal to follow the wheel’s speed.",
+            "detected": "The controller judges that the left front wheel-speed signal is outside the expected operating characteristics or is not plausible for the current vehicle motion.",
+            "causes": [
+              "In a documented GM example, debris at the sensor or a damaged encoder ring.",
+              "In that same example, incorrect sensor gap or a loose wheel bearing."
+            ],
+            "note": "The exact monitor and cause vary by vehicle. A range/performance code does not establish a particular electrical failure or prove that the sensor itself is faulty."
+          },
+          "ar": {
+            "definition": "حساس سرعة العجلة الأمامية اليسرى – خلل في نطاق الإشارة أو أدائها",
+            "meaning": "يتعلق الكود بإشارة حساس سرعة العجلة الأمامية اليسرى، ويستخدمها نظام الفرامل والثبات لمتابعة سرعة دوران العجلة.",
+            "detected": "رصدت وحدة التحكم أن إشارة سرعة العجلة الأمامية اليسرى ليست ضمن خصائص التشغيل المتوقعة أو لا تتوافق مع حركة السيارة.",
+            "causes": [
+              "في مثال جنرال موتورز الموثّق: أوساخ عند الحساس أو تلف حلقة الإشارة.",
+              "في المثال ذاته: مسافة غير صحيحة للحساس أو ارتخاء محمل العجلة."
+            ],
+            "note": "تختلف طريقة الكشف والسبب حسب السيارة. الكود لا يحدد خللاً كهربائياً معيناً ولا يثبت تلف الحساس نفسه."
+          },
+          "sv": {
+            "definition": "Hjulhastighetsgivare vänster fram – avvikande signalområde eller funktion",
+            "meaning": "Koden gäller signalen från hjulhastighetsgivaren vänster fram. Broms- och stabilitetssystemen använder signalen för att följa hjulets hastighet.",
+            "detected": "Styrenheten bedömer att signalen från hjulet vänster fram avviker från förväntade funktionsegenskaper eller inte är rimlig för bilens rörelse.",
+            "causes": [
+              "I ett dokumenterat GM-exempel: smuts vid givaren eller skadad pulskrans.",
+              "I samma exempel: fel luftgap eller glapp i hjullagret."
+            ],
+            "note": "Den exakta övervakningen och orsaken varierar med bilen. Koden fastställer inte ett visst elektriskt fel och bevisar inte att själva givaren är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "C0507",
+    "en": "Right Front Wheel Speed Sensor Range/Performance",
+    "ar": "حساس سرعة العجلة الأمامية اليمنى – خلل في نطاق الإشارة أو أدائها",
+    "sv": "Hjulhastighetsgivare höger fram – avvikande signalområde eller funktion",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=2",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "C0507",
+        "code": "C0507",
+        "original": "Right Front Wheel Speed Sensor Range/Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0507",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=2"
+          },
+          {
+            "label": "FCA technical service bulletin 08-010-16 Rev. D, wheel speed rationality",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10121715-9999.pdf#page=3"
+          },
+          {
+            "label": "GM bulletin PIT5937A, wheel-speed signal concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251698-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "en": {
+            "definition": "Right Front Wheel Speed Sensor Range/Performance",
+            "meaning": "The code concerns the right front wheel-speed sensor signal. The braking and stability systems use that signal to follow the wheel’s speed.",
+            "detected": "The controller judges that the right front wheel-speed signal is outside the expected operating characteristics or is not plausible for the current vehicle motion.",
+            "causes": [
+              "In a documented GM example, debris at the sensor or a damaged encoder ring.",
+              "In that same example, incorrect sensor gap or a loose wheel bearing."
+            ],
+            "note": "The exact monitor and cause vary by vehicle. A range/performance code does not establish a particular electrical failure or prove that the sensor itself is faulty."
+          },
+          "ar": {
+            "definition": "حساس سرعة العجلة الأمامية اليمنى – خلل في نطاق الإشارة أو أدائها",
+            "meaning": "يتعلق الكود بإشارة حساس سرعة العجلة الأمامية اليمنى، ويستخدمها نظام الفرامل والثبات لمتابعة سرعة دوران العجلة.",
+            "detected": "رصدت وحدة التحكم أن إشارة سرعة العجلة الأمامية اليمنى ليست ضمن خصائص التشغيل المتوقعة أو لا تتوافق مع حركة السيارة.",
+            "causes": [
+              "في مثال جنرال موتورز الموثّق: أوساخ عند الحساس أو تلف حلقة الإشارة.",
+              "في المثال ذاته: مسافة غير صحيحة للحساس أو ارتخاء محمل العجلة."
+            ],
+            "note": "تختلف طريقة الكشف والسبب حسب السيارة. الكود لا يحدد خللاً كهربائياً معيناً ولا يثبت تلف الحساس نفسه."
+          },
+          "sv": {
+            "definition": "Hjulhastighetsgivare höger fram – avvikande signalområde eller funktion",
+            "meaning": "Koden gäller signalen från hjulhastighetsgivaren höger fram. Broms- och stabilitetssystemen använder signalen för att följa hjulets hastighet.",
+            "detected": "Styrenheten bedömer att signalen från hjulet höger fram avviker från förväntade funktionsegenskaper eller inte är rimlig för bilens rörelse.",
+            "causes": [
+              "I ett dokumenterat GM-exempel: smuts vid givaren eller skadad pulskrans.",
+              "I samma exempel: fel luftgap eller glapp i hjullagret."
+            ],
+            "note": "Den exakta övervakningen och orsaken varierar med bilen. Koden fastställer inte ett visst elektriskt fel och bevisar inte att själva givaren är defekt."
+          }
+        }
+      }
+    }
+  }
+]
