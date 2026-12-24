@@ -1,0 +1,2414 @@
+[
+  {
+    "id": "P0729",
+    "en": "Gear 6 Incorrect Ratio",
+    "ar": "نسبة نقل السرعة 6 غير صحيحة",
+    "sv": "Felaktig utväxling för växel 6",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0729",
+        "code": "P0729",
+        "original": "Gear 6 Incorrect Ratio",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – gear ratio monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169"
+          },
+          {
+            "label": "Nissan NTB16-045B – transmission ratio codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190204-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "نسبة نقل السرعة 6 غير صحيحة",
+            "meaning": "نسبة دوران دخل علبة السرعة إلى خرجها لا تتطابق مع النسبة المتوقعة عند اختيار السرعة 6. لا يحدد هذا الكود الجزء المتسبب.",
+            "detected": "يقارن الكمبيوتر نسبة السرعتين المقاسة بنسبة النقل المطلوبة في ظروف المراقبة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Gear 6 Incorrect Ratio",
+            "meaning": "The observed transmission ratio for gear 6 does not match the intended ratio. The code does not identify a failed part.",
+            "detected": "The documented monitor compares the speed-derived ratio with the commanded ratio.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Felaktig utväxling för växel 6",
+            "meaning": "Förhållandet mellan växellådans ingående och utgående varvtal stämmer inte med förväntad utväxling för växel 6. Defekt del fastställs inte.",
+            "detected": "Övervakningen jämför beräknad utväxling från varvtalen med begärd utväxling.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0730",
+    "en": "Incorrect Gear Ratio",
+    "ar": "نسبة نقل علبة السرعة غير صحيحة",
+    "sv": "Felaktig utväxling",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10139799-9999.pdf#page=2",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0730",
+        "code": "P0730",
+        "original": "Incorrect Gear Ratio",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Chrysler TSB 21-033-14 – incorrect ratio can be recorded erroneously",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10139799-9999.pdf#page=2"
+          },
+          {
+            "label": "Nissan NTB16-045B – ratio code",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190204-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – ratio monitoring principles",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "نسبة نقل علبة السرعة غير صحيحة",
+            "meaning": "العلاقة المقاسة بين سرعتي دخل علبة السرعة وخرجها لا توافق المتوقع. الكود العام لا يحدد سرعة معينة.",
+            "detected": "تُستنتج النسبة من إشارات السرعة وتقارن بالمطلوب؛ قد تختلف طريقة المراقبة حسب نوع الناقل.",
+            "causes": [
+              "تسجيل خاطئ للكود بسبب معايرة وحدة الناقل في تطبيقات كرايسلر المحددة"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Incorrect Gear Ratio",
+            "meaning": "The observed transmission ratio differs from the intended relationship; the general code does not specify a particular gear.",
+            "detected": "A monitoring method compares the ratio calculated from speed feedback with the requested ratio; the transmission type affects implementation.",
+            "causes": [
+              "Erroneous code registration related to transmission control calibration in specified Chrysler applications"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Felaktig utväxling",
+            "meaning": "Växellådans registrerade utväxling avviker från den förväntade; grundkoden anger inte en viss växel.",
+            "detected": "En övervakningsmetod jämför varvtalsbaserad utväxling med begärd utväxling; utförandet beror på växellådstyp.",
+            "causes": [
+              "Felaktig kodregistrering relaterad till styrkalibrering i specificerade Chrysler-tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0731",
+    "en": "Gear 1 Incorrect Ratio",
+    "ar": "نسبة نقل السرعة 1 غير صحيحة",
+    "sv": "Felaktig utväxling för växel 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0731",
+        "code": "P0731",
+        "original": "Gear 1 Incorrect Ratio",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – gear ratio monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169"
+          },
+          {
+            "label": "Nissan NTB16-045B – transmission ratio codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190204-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "نسبة نقل السرعة 1 غير صحيحة",
+            "meaning": "نسبة دوران دخل علبة السرعة إلى خرجها لا تتطابق مع النسبة المتوقعة عند اختيار السرعة 1. لا يحدد هذا الكود الجزء المتسبب.",
+            "detected": "يقارن الكمبيوتر نسبة السرعتين المقاسة بنسبة النقل المطلوبة في ظروف المراقبة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Gear 1 Incorrect Ratio",
+            "meaning": "The observed transmission ratio for gear 1 does not match the intended ratio. The code does not identify a failed part.",
+            "detected": "The documented monitor compares the speed-derived ratio with the commanded ratio.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Felaktig utväxling för växel 1",
+            "meaning": "Förhållandet mellan växellådans ingående och utgående varvtal stämmer inte med förväntad utväxling för växel 1. Defekt del fastställs inte.",
+            "detected": "Övervakningen jämför beräknad utväxling från varvtalen med begärd utväxling.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0732",
+    "en": "Gear 2 Incorrect Ratio",
+    "ar": "نسبة نقل السرعة 2 غير صحيحة",
+    "sv": "Felaktig utväxling för växel 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0732",
+        "code": "P0732",
+        "original": "Gear 2 Incorrect Ratio",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – gear ratio monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169"
+          },
+          {
+            "label": "Nissan NTB16-045B – transmission ratio codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190204-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "نسبة نقل السرعة 2 غير صحيحة",
+            "meaning": "نسبة دوران دخل علبة السرعة إلى خرجها لا تتطابق مع النسبة المتوقعة عند اختيار السرعة 2. لا يحدد هذا الكود الجزء المتسبب.",
+            "detected": "يقارن الكمبيوتر نسبة السرعتين المقاسة بنسبة النقل المطلوبة في ظروف المراقبة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Gear 2 Incorrect Ratio",
+            "meaning": "The observed transmission ratio for gear 2 does not match the intended ratio. The code does not identify a failed part.",
+            "detected": "The documented monitor compares the speed-derived ratio with the commanded ratio.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Felaktig utväxling för växel 2",
+            "meaning": "Förhållandet mellan växellådans ingående och utgående varvtal stämmer inte med förväntad utväxling för växel 2. Defekt del fastställs inte.",
+            "detected": "Övervakningen jämför beräknad utväxling från varvtalen med begärd utväxling.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0733",
+    "en": "Gear 3 Incorrect Ratio",
+    "ar": "نسبة نقل السرعة 3 غير صحيحة",
+    "sv": "Felaktig utväxling för växel 3",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0733",
+        "code": "P0733",
+        "original": "Gear 3 Incorrect Ratio",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – gear ratio monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169"
+          },
+          {
+            "label": "Nissan NTB16-045B – transmission ratio codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190204-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "نسبة نقل السرعة 3 غير صحيحة",
+            "meaning": "نسبة دوران دخل علبة السرعة إلى خرجها لا تتطابق مع النسبة المتوقعة عند اختيار السرعة 3. لا يحدد هذا الكود الجزء المتسبب.",
+            "detected": "يقارن الكمبيوتر نسبة السرعتين المقاسة بنسبة النقل المطلوبة في ظروف المراقبة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Gear 3 Incorrect Ratio",
+            "meaning": "The observed transmission ratio for gear 3 does not match the intended ratio. The code does not identify a failed part.",
+            "detected": "The documented monitor compares the speed-derived ratio with the commanded ratio.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Felaktig utväxling för växel 3",
+            "meaning": "Förhållandet mellan växellådans ingående och utgående varvtal stämmer inte med förväntad utväxling för växel 3. Defekt del fastställs inte.",
+            "detected": "Övervakningen jämför beräknad utväxling från varvtalen med begärd utväxling.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0734",
+    "en": "Gear 4 Incorrect Ratio",
+    "ar": "نسبة نقل السرعة 4 غير صحيحة",
+    "sv": "Felaktig utväxling för växel 4",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0734",
+        "code": "P0734",
+        "original": "Gear 4 Incorrect Ratio",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – gear ratio monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169"
+          },
+          {
+            "label": "Nissan NTB16-045B – transmission ratio codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190204-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "نسبة نقل السرعة 4 غير صحيحة",
+            "meaning": "نسبة دوران دخل علبة السرعة إلى خرجها لا تتطابق مع النسبة المتوقعة عند اختيار السرعة 4. لا يحدد هذا الكود الجزء المتسبب.",
+            "detected": "يقارن الكمبيوتر نسبة السرعتين المقاسة بنسبة النقل المطلوبة في ظروف المراقبة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Gear 4 Incorrect Ratio",
+            "meaning": "The observed transmission ratio for gear 4 does not match the intended ratio. The code does not identify a failed part.",
+            "detected": "The documented monitor compares the speed-derived ratio with the commanded ratio.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Felaktig utväxling för växel 4",
+            "meaning": "Förhållandet mellan växellådans ingående och utgående varvtal stämmer inte med förväntad utväxling för växel 4. Defekt del fastställs inte.",
+            "detected": "Övervakningen jämför beräknad utväxling från varvtalen med begärd utväxling.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0735",
+    "en": "Gear 5 Incorrect Ratio",
+    "ar": "نسبة نقل السرعة 5 غير صحيحة",
+    "sv": "Felaktig utväxling för växel 5",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0735",
+        "code": "P0735",
+        "original": "Gear 5 Incorrect Ratio",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – gear ratio monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169"
+          },
+          {
+            "label": "Nissan NTB16-045B – transmission ratio codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190204-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "نسبة نقل السرعة 5 غير صحيحة",
+            "meaning": "نسبة دوران دخل علبة السرعة إلى خرجها لا تتطابق مع النسبة المتوقعة عند اختيار السرعة 5. لا يحدد هذا الكود الجزء المتسبب.",
+            "detected": "يقارن الكمبيوتر نسبة السرعتين المقاسة بنسبة النقل المطلوبة في ظروف المراقبة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Gear 5 Incorrect Ratio",
+            "meaning": "The observed transmission ratio for gear 5 does not match the intended ratio. The code does not identify a failed part.",
+            "detected": "The documented monitor compares the speed-derived ratio with the commanded ratio.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Felaktig utväxling för växel 5",
+            "meaning": "Förhållandet mellan växellådans ingående och utgående varvtal stämmer inte med förväntad utväxling för växel 5. Defekt del fastställs inte.",
+            "detected": "Övervakningen jämför beräknad utväxling från varvtalen med begärd utväxling.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0736",
+    "en": "Reverse Incorrect Ratio",
+    "ar": "نسبة نقل الرجوع للخلف غير صحيحة",
+    "sv": "Felaktig utväxling för backväxeln",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0736",
+        "code": "P0736",
+        "original": "Reverse Incorrect Ratio",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – gear ratio monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=169"
+          },
+          {
+            "label": "Nissan NTB16-045B – transmission ratio codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190204-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "نسبة نقل الرجوع للخلف غير صحيحة",
+            "meaning": "نسبة دوران دخل علبة السرعة إلى خرجها لا تتطابق مع النسبة المتوقعة عند اختيار الرجوع للخلف. لا يحدد هذا الكود الجزء المتسبب.",
+            "detected": "يقارن الكمبيوتر نسبة السرعتين المقاسة بنسبة النقل المطلوبة في ظروف المراقبة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Reverse Incorrect Ratio",
+            "meaning": "The observed transmission ratio for reverse does not match the intended ratio. The code does not identify a failed part.",
+            "detected": "The documented monitor compares the speed-derived ratio with the commanded ratio.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Felaktig utväxling för backväxeln",
+            "meaning": "Förhållandet mellan växellådans ingående och utgående varvtal stämmer inte med förväntad utväxling för backväxeln. Defekt del fastställs inte.",
+            "detected": "Övervakningen jämför beräknad utväxling från varvtalen med begärd utväxling.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0740",
+    "en": "Torque Converter Clutch Circuit/Open",
+    "ar": "خلل أو انقطاع في دائرة قابض محول عزم الدوران",
+    "sv": "Fel eller avbrott i momentomvandlarens lockup-kopplingskrets",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=170",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0740",
+        "code": "P0740",
+        "original": "Torque Converter Clutch Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – torque converter electrical and functional monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=170"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دائرة قابض محول عزم الدوران",
+            "meaning": "رصد الكمبيوتر خللاً في مسار التحكم بقابض قفل محول العزم؛ هذا لا يثبت أن القابض عالق أو لا يقفل ميكانيكيًا.",
+            "detected": "في مثال فورد، تُقارن حالة خرج التحكم الكهربائية بالحالة المطلوبة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Torque Converter Clutch Circuit/Open",
+            "meaning": "The torque-converter lock-up clutch control circuit has a detected electrical fault or open condition, not proof of mechanical failure to lock.",
+            "detected": "Ford documents comparing electrical output feedback against the commanded state.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i momentomvandlarens lockup-kopplingskrets",
+            "meaning": "Styrkretsen för momentomvandlarens lockup-koppling har ett registrerat elektriskt fel eller avbrott, inte bevis på mekaniskt låsningsfel.",
+            "detected": "Ford dokumenterar jämförelse mellan elektrisk återkoppling och begärt styrtillstånd.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0741",
+    "en": "Torque Converter Clutch Circuit Performance or Stuck Off",
+    "ar": "خلل بأداء قابض قفل محول العزم أو بقاؤه غير معشق",
+    "sv": "Prestandafel i lockup-kopplingen eller utebliven inkoppling",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=170",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0741",
+        "code": "P0741",
+        "original": "Torque Converter Clutch Circuit Performance or Stuck Off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – torque converter electrical and functional monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=170"
+          },
+          {
+            "label": "Audi Q7 DTC chart – transmission solenoid monitor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10203513-9999.pdf#page=197"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بأداء قابض قفل محول العزم أو بقاؤه غير معشق",
+            "meaning": "عند طلب قفل محول العزم، رصد النظام نتيجة لا تطابق التعشيق المطلوب؛ القابض يظل منزلقًا أكثر من المتوقع.",
+            "detected": "تقارن بعض الأنظمة الانزلاق بين جانبي محول العزم بالحالة المطلوبة للقابض.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Torque Converter Clutch Circuit Performance or Stuck Off",
+            "meaning": "The torque-converter clutch did not achieve expected lock-up behavior; slip remains excessive relative to requested engagement.",
+            "detected": "Some systems monitor speed difference across the converter against the requested clutch state.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel i lockup-kopplingen eller utebliven inkoppling",
+            "meaning": "Momentomvandlarens koppling uppnådde inte begärd låsning; slirningen avvek från förväntan.",
+            "detected": "Vissa system övervakar varvtalsskillnaden över momentomvandlaren mot begärt kopplingstillstånd.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0743",
+    "en": "Torque Converter Clutch Circuit Electrical",
+    "ar": "خلل كهربائي في دائرة قابض قفل محول العزم",
+    "sv": "Elektriskt fel i lockup-kopplingens krets",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0743",
+        "code": "P0743",
+        "original": "Torque Converter Clutch Circuit Electrical",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Genesis 23-AT-001G – transmission solenoid electrical codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – torque converter electrical and functional monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=170"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل كهربائي في دائرة قابض قفل محول العزم",
+            "meaning": "رصد النظام خللاً كهربائيًا في دائرة التحكم بالقابض، لا بالضرورة خللاً ميكانيكيًا في التعشيق.",
+            "detected": "تراقب بعض التصاميم تيار أو حالة خرج التحكم؛ يوثق جينيسيس هذا الكود المحدد ضمن الأعطال الكهربائية.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Torque Converter Clutch Circuit Electrical",
+            "meaning": "A detected electrical fault in the torque-converter lock-up clutch circuit does not establish a mechanical engagement failure.",
+            "detected": "Some designs monitor driver current or output status; Genesis documents this exact electrical code.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Elektriskt fel i lockup-kopplingens krets",
+            "meaning": "Ett elektriskt fel i momentomvandlarens kopplingskrets registrerades utan att fastställa mekaniskt inkopplingsfel.",
+            "detected": "Vissa konstruktioner övervakar utgångsström eller utgångsstatus; Genesis dokumenterar just denna elektriska kod.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0746",
+    "en": "Pressure Control Solenoid “A” Performance or Stuck Off",
+    "ar": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تنظيم ضغط ناقل الحركة A",
+    "sv": "Prestandafel eller utebliven aktivering för tryckregleringsventil A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0746",
+        "code": "P0746",
+        "original": "Pressure Control Solenoid “A” Performance or Stuck Off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Maserati diagnostic sheet – pressure solenoid functional state and hydraulic valve concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – pressure control solenoid monitoring principles",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=171"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تنظيم ضغط ناقل الحركة A",
+            "meaning": "لم تتوافق نتيجة التحكم بضغط الناقل مع المتوقّع لصمام A: أثر التفعيل غير كافٍ أو غائب.",
+            "detected": "تُقيّم بعض الأنظمة نتيجة تنظيم الضغط ونمط النقل لتحقيق حالة التحكم المطلوبة. تختلف طريقة القياس حسب الناقل.",
+            "causes": [
+              "التصاق صمامات هيدروليكية في التطبيقات المحددة بنشرة مازيراتي"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Pressure Control Solenoid “A” Performance or Stuck Off",
+            "meaning": "The pressure-control function associated with solenoid A does not achieve expected activation or performance.",
+            "detected": "Some designs assess the shift outcome and pressure-control behavior; the measurement approach depends on the transmission.",
+            "causes": [
+              "Hydraulic valve sticking in the specific Maserati applications"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel eller utebliven aktivering för tryckregleringsventil A",
+            "meaning": "Tryckstyrningens beteende för ventil A motsvarar otillräcklig eller utebliven aktivering.",
+            "detected": "Vissa system bedömer växlingsutfallet och tryckregleringens beteende; mätmetoden varierar mellan växellådor.",
+            "causes": [
+              "Hydraulventiler som kärvar i specificerade Maserati-tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0747",
+    "en": "Pressure Control Solenoid “A” Stuck On",
+    "ar": "بقاء الصمام مفعّلاً لصمام تنظيم ضغط ناقل الحركة A",
+    "sv": "Kvarstående aktivering för tryckregleringsventil A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0747",
+        "code": "P0747",
+        "original": "Pressure Control Solenoid “A” Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Maserati diagnostic sheet – pressure solenoid functional state and hydraulic valve concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – pressure control solenoid monitoring principles",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=171"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "بقاء الصمام مفعّلاً لصمام تنظيم ضغط ناقل الحركة A",
+            "meaning": "لم تتوافق نتيجة التحكم بضغط الناقل مع المتوقّع لصمام A: أثر التفعيل مستمر رغم طلب تغييره.",
+            "detected": "تُقيّم بعض الأنظمة نتيجة تنظيم الضغط ونمط النقل لتحقيق حالة التحكم المطلوبة. تختلف طريقة القياس حسب الناقل.",
+            "causes": [
+              "التصاق صمامات هيدروليكية في التطبيقات المحددة بنشرة مازيراتي"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Pressure Control Solenoid “A” Stuck On",
+            "meaning": "The pressure-control function associated with solenoid A behaves as though activation persists when it should change.",
+            "detected": "Some designs assess the shift outcome and pressure-control behavior; the measurement approach depends on the transmission.",
+            "causes": [
+              "Hydraulic valve sticking in the specific Maserati applications"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Kvarstående aktivering för tryckregleringsventil A",
+            "meaning": "Tryckstyrningens beteende för ventil A motsvarar kvarstående aktivering.",
+            "detected": "Vissa system bedömer växlingsutfallet och tryckregleringens beteende; mätmetoden varierar mellan växellådor.",
+            "causes": [
+              "Hydraulventiler som kärvar i specificerade Maserati-tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0748",
+    "en": "Pressure Control Solenoid “A” Electrical",
+    "ar": "خلل كهربائي بصمام تنظيم ضغط ناقل الحركة A",
+    "sv": "Elektriskt fel i tryckregleringsventil A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10203513-9999.pdf#page=197",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0748",
+        "code": "P0748",
+        "original": "Pressure Control Solenoid “A” Electrical",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi Q7 DTC chart – transmission solenoid monitor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10203513-9999.pdf#page=197"
+          },
+          {
+            "label": "Genesis 23-AT-001G – transmission solenoid electrical codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل كهربائي بصمام تنظيم ضغط ناقل الحركة A",
+            "meaning": "رُصد خلل كهربائي مرتبط بصمام التحكم بضغط الناقل، وليس بالضرورة أن ضغط الزيت الفعلي مرتفع أو منخفض.",
+            "detected": "يراقب مثال أودي التيار والجهد الكهربائي في مسار التحكم.",
+            "causes": [
+              "انقطاع أو قصر إلى الأرضي في التطبيق الموثق"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Pressure Control Solenoid “A” Electrical",
+            "meaning": "A pressure-control solenoid A electrical fault was registered, not necessarily incorrect actual transmission fluid pressure.",
+            "detected": "Audi documents monitoring control-path current and voltage.",
+            "causes": [
+              "Open circuit or short to ground in the documented application"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Elektriskt fel i tryckregleringsventil A",
+            "meaning": "Ett elektriskt fel i tryckregleringen registrerades, utan att fastställa avvikande växellådsoljetryck.",
+            "detected": "Audi dokumenterar övervakning av styrkretsens ström och spänning.",
+            "causes": [
+              "Avbrott eller kortslutning mot jord i dokumenterad tillämpning"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0750",
+    "en": "Shift Solenoid “A”",
+    "ar": "خلل في صمام تبديل السرعات A",
+    "sv": "Fel i växlingsmagnetventil A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0750",
+        "code": "P0750",
+        "original": "Shift Solenoid “A”",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في صمام تبديل السرعات A",
+            "meaning": "رُصد خلل بدائرة التحكم بصمام تبديل السرعات A، لا يحدد الكود حالة الترس الميكانيكية.",
+            "detected": "تراقب بعض الأنظمة حالة خرج التحكم والتيار وتقارنها بالمطلوب؛ تسمية الحرف لا تعطي موقعًا ثابتًا لكل ناقل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “A”",
+            "meaning": "The shift solenoid A control path registered a fault; the code does not establish a mechanical gear failure.",
+            "detected": "One monitoring approach evaluates electrical output status and current against the command. The letter does not determine a universal physical location.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i växlingsmagnetventil A",
+            "meaning": "Fel registrerades i styrningen av växlingsmagnetventil A, utan att fastställa mekaniskt växelfel.",
+            "detected": "En övervakningsmetod bedömer elektrisk utgångsstatus och ström mot begärt läge. Bokstaven anger inte en universell fysisk plats.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0751",
+    "en": "Shift Solenoid “A” Performance or Stuck Off",
+    "ar": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تبديل السرعات A",
+    "sv": "Prestandafel eller utebliven aktivering för växlingsmagnetventil A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0751",
+        "code": "P0751",
+        "original": "Shift Solenoid “A” Performance or Stuck Off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تبديل السرعات A",
+            "meaning": "نتيجة التبديل لا توافق الحالة المطلوبة لصمام A: لا يظهر أثر التفعيل المتوقع.",
+            "detected": "تُستنتج الحالة في بعض الأنظمة من نمط التبديل أو نسبة النقل التي تحققت فعليًا. لا يثبت ذلك التصاق الصمام نفسه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “A” Performance or Stuck Off",
+            "meaning": "The monitored shift behavior indicates solenoid A does not activate as expected, or performance is deficient.",
+            "detected": "Some systems infer this from the resulting gear pattern. The code does not by itself prove a mechanically stuck solenoid.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel eller utebliven aktivering för växlingsmagnetventil A",
+            "meaning": "Växlingsbeteendet motsvarar utebliven aktivering för ventil A.",
+            "detected": "Vissa system bedömer utfallet genom faktisk utväxling eller växlingsmönster. Koden bevisar inte att själva ventilen kärvar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0752",
+    "en": "Shift Solenoid “A” Stuck On",
+    "ar": "بقاء الصمام مفعّلاً لصمام تبديل السرعات A",
+    "sv": "Kvarstående aktivering för växlingsmagnetventil A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0752",
+        "code": "P0752",
+        "original": "Shift Solenoid “A” Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "بقاء الصمام مفعّلاً لصمام تبديل السرعات A",
+            "meaning": "نتيجة التبديل لا توافق الحالة المطلوبة لصمام A: يستمر أثر التفعيل رغم طلب إيقافه.",
+            "detected": "تُستنتج الحالة في بعض الأنظمة من نمط التبديل أو نسبة النقل التي تحققت فعليًا. لا يثبت ذلك التصاق الصمام نفسه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “A” Stuck On",
+            "meaning": "The monitored shift behavior indicates solenoid A appears to stay active when it should deactivate.",
+            "detected": "Some systems infer this from the resulting gear pattern. The code does not by itself prove a mechanically stuck solenoid.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Kvarstående aktivering för växlingsmagnetventil A",
+            "meaning": "Växlingsbeteendet motsvarar kvarstående aktivering för ventil A.",
+            "detected": "Vissa system bedömer utfallet genom faktisk utväxling eller växlingsmönster. Koden bevisar inte att själva ventilen kärvar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0753",
+    "en": "Shift Solenoid “A” Electrical",
+    "ar": "خلل كهربائي في صمام تبديل السرعات A",
+    "sv": "Elektriskt fel i växlingsmagnetventil A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0753",
+        "code": "P0753",
+        "original": "Shift Solenoid “A” Electrical",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Genesis 23-AT-001G – transmission solenoid electrical codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل كهربائي في صمام تبديل السرعات A",
+            "meaning": "رُصد خلل بدائرة التحكم بصمام تبديل السرعات A، لا يحدد الكود حالة الترس الميكانيكية.",
+            "detected": "تراقب بعض الأنظمة حالة خرج التحكم والتيار وتقارنها بالمطلوب؛ تسمية الحرف لا تعطي موقعًا ثابتًا لكل ناقل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “A” Electrical",
+            "meaning": "The shift solenoid A control path registered a electrical fault; the code does not establish a mechanical gear failure.",
+            "detected": "One monitoring approach evaluates electrical output status and current against the command. The letter does not determine a universal physical location.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Elektriskt fel i växlingsmagnetventil A",
+            "meaning": "Fel registrerades i styrningen av växlingsmagnetventil A, utan att fastställa mekaniskt växelfel.",
+            "detected": "En övervakningsmetod bedömer elektrisk utgångsstatus och ström mot begärt läge. Bokstaven anger inte en universell fysisk plats.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0754",
+    "en": "Shift Solenoid “A” Intermittent",
+    "ar": "خلل متقطع في صمام تبديل السرعات A",
+    "sv": "Intermittent fel i växlingsmagnetventil A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10203513-9999.pdf#page=197",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0754",
+        "code": "P0754",
+        "original": "Shift Solenoid “A” Intermittent",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi Q7 DTC chart – transmission solenoid monitor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10203513-9999.pdf#page=197"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل متقطع في صمام تبديل السرعات A",
+            "meaning": "إشارة التحكم بصمام تبديل السرعات A تتعرض لخلل متقطع لا يحدد وضع الترس الفعلي.",
+            "detected": "يراقب مثال أودي الإشارة الكهربائية العائدة مقارنة بحالة التحكم.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “A” Intermittent",
+            "meaning": "The shift solenoid A control response is intermittently abnormal; the actual gear position is not established.",
+            "detected": "Audi documents monitoring electrical return feedback in relation to control state.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Intermittent fel i växlingsmagnetventil A",
+            "meaning": "Styrningen av magnetventil A uppvisar intermittent avvikelse; faktiskt växelläge fastställs inte.",
+            "detected": "Audi dokumenterar övervakning av elektrisk återkoppling i förhållande till styrtillstånd.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0755",
+    "en": "Shift Solenoid “B”",
+    "ar": "خلل في صمام تبديل السرعات B",
+    "sv": "Fel i växlingsmagnetventil B",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0755",
+        "code": "P0755",
+        "original": "Shift Solenoid “B”",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في صمام تبديل السرعات B",
+            "meaning": "رُصد خلل بدائرة التحكم بصمام تبديل السرعات B، لا يحدد الكود حالة الترس الميكانيكية.",
+            "detected": "تراقب بعض الأنظمة حالة خرج التحكم والتيار وتقارنها بالمطلوب؛ تسمية الحرف لا تعطي موقعًا ثابتًا لكل ناقل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “B”",
+            "meaning": "The shift solenoid B control path registered a fault; the code does not establish a mechanical gear failure.",
+            "detected": "One monitoring approach evaluates electrical output status and current against the command. The letter does not determine a universal physical location.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i växlingsmagnetventil B",
+            "meaning": "Fel registrerades i styrningen av växlingsmagnetventil B, utan att fastställa mekaniskt växelfel.",
+            "detected": "En övervakningsmetod bedömer elektrisk utgångsstatus och ström mot begärt läge. Bokstaven anger inte en universell fysisk plats.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0756",
+    "en": "Shift Solenoid “B” Performance or Stuck Off",
+    "ar": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تبديل السرعات B",
+    "sv": "Prestandafel eller utebliven aktivering för växlingsmagnetventil B",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0756",
+        "code": "P0756",
+        "original": "Shift Solenoid “B” Performance or Stuck Off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تبديل السرعات B",
+            "meaning": "نتيجة التبديل لا توافق الحالة المطلوبة لصمام B: لا يظهر أثر التفعيل المتوقع.",
+            "detected": "تُستنتج الحالة في بعض الأنظمة من نمط التبديل أو نسبة النقل التي تحققت فعليًا. لا يثبت ذلك التصاق الصمام نفسه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “B” Performance or Stuck Off",
+            "meaning": "The monitored shift behavior indicates solenoid B does not activate as expected, or performance is deficient.",
+            "detected": "Some systems infer this from the resulting gear pattern. The code does not by itself prove a mechanically stuck solenoid.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel eller utebliven aktivering för växlingsmagnetventil B",
+            "meaning": "Växlingsbeteendet motsvarar utebliven aktivering för ventil B.",
+            "detected": "Vissa system bedömer utfallet genom faktisk utväxling eller växlingsmönster. Koden bevisar inte att själva ventilen kärvar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0757",
+    "en": "Shift Solenoid “B” Stuck On",
+    "ar": "بقاء الصمام مفعّلاً لصمام تبديل السرعات B",
+    "sv": "Kvarstående aktivering för växlingsmagnetventil B",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0757",
+        "code": "P0757",
+        "original": "Shift Solenoid “B” Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "بقاء الصمام مفعّلاً لصمام تبديل السرعات B",
+            "meaning": "نتيجة التبديل لا توافق الحالة المطلوبة لصمام B: يستمر أثر التفعيل رغم طلب إيقافه.",
+            "detected": "تُستنتج الحالة في بعض الأنظمة من نمط التبديل أو نسبة النقل التي تحققت فعليًا. لا يثبت ذلك التصاق الصمام نفسه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “B” Stuck On",
+            "meaning": "The monitored shift behavior indicates solenoid B appears to stay active when it should deactivate.",
+            "detected": "Some systems infer this from the resulting gear pattern. The code does not by itself prove a mechanically stuck solenoid.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Kvarstående aktivering för växlingsmagnetventil B",
+            "meaning": "Växlingsbeteendet motsvarar kvarstående aktivering för ventil B.",
+            "detected": "Vissa system bedömer utfallet genom faktisk utväxling eller växlingsmönster. Koden bevisar inte att själva ventilen kärvar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0758",
+    "en": "Shift Solenoid “B” Electrical",
+    "ar": "خلل كهربائي في صمام تبديل السرعات B",
+    "sv": "Elektriskt fel i växlingsmagnetventil B",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0758",
+        "code": "P0758",
+        "original": "Shift Solenoid “B” Electrical",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Genesis 23-AT-001G – transmission solenoid electrical codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل كهربائي في صمام تبديل السرعات B",
+            "meaning": "رُصد خلل بدائرة التحكم بصمام تبديل السرعات B، لا يحدد الكود حالة الترس الميكانيكية.",
+            "detected": "تراقب بعض الأنظمة حالة خرج التحكم والتيار وتقارنها بالمطلوب؛ تسمية الحرف لا تعطي موقعًا ثابتًا لكل ناقل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “B” Electrical",
+            "meaning": "The shift solenoid B control path registered a electrical fault; the code does not establish a mechanical gear failure.",
+            "detected": "One monitoring approach evaluates electrical output status and current against the command. The letter does not determine a universal physical location.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Elektriskt fel i växlingsmagnetventil B",
+            "meaning": "Fel registrerades i styrningen av växlingsmagnetventil B, utan att fastställa mekaniskt växelfel.",
+            "detected": "En övervakningsmetod bedömer elektrisk utgångsstatus och ström mot begärt läge. Bokstaven anger inte en universell fysisk plats.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0760",
+    "en": "Shift Solenoid “C”",
+    "ar": "خلل في صمام تبديل السرعات C",
+    "sv": "Fel i växlingsmagnetventil C",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0760",
+        "code": "P0760",
+        "original": "Shift Solenoid “C”",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في صمام تبديل السرعات C",
+            "meaning": "رُصد خلل بدائرة التحكم بصمام تبديل السرعات C، لا يحدد الكود حالة الترس الميكانيكية.",
+            "detected": "تراقب بعض الأنظمة حالة خرج التحكم والتيار وتقارنها بالمطلوب؛ تسمية الحرف لا تعطي موقعًا ثابتًا لكل ناقل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “C”",
+            "meaning": "The shift solenoid C control path registered a fault; the code does not establish a mechanical gear failure.",
+            "detected": "One monitoring approach evaluates electrical output status and current against the command. The letter does not determine a universal physical location.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i växlingsmagnetventil C",
+            "meaning": "Fel registrerades i styrningen av växlingsmagnetventil C, utan att fastställa mekaniskt växelfel.",
+            "detected": "En övervakningsmetod bedömer elektrisk utgångsstatus och ström mot begärt läge. Bokstaven anger inte en universell fysisk plats.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0761",
+    "en": "Shift Solenoid “C” Performance or Stuck Off",
+    "ar": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تبديل السرعات C",
+    "sv": "Prestandafel eller utebliven aktivering för växlingsmagnetventil C",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0761",
+        "code": "P0761",
+        "original": "Shift Solenoid “C” Performance or Stuck Off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تبديل السرعات C",
+            "meaning": "نتيجة التبديل لا توافق الحالة المطلوبة لصمام C: لا يظهر أثر التفعيل المتوقع.",
+            "detected": "تُستنتج الحالة في بعض الأنظمة من نمط التبديل أو نسبة النقل التي تحققت فعليًا. لا يثبت ذلك التصاق الصمام نفسه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “C” Performance or Stuck Off",
+            "meaning": "The monitored shift behavior indicates solenoid C does not activate as expected, or performance is deficient.",
+            "detected": "Some systems infer this from the resulting gear pattern. The code does not by itself prove a mechanically stuck solenoid.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel eller utebliven aktivering för växlingsmagnetventil C",
+            "meaning": "Växlingsbeteendet motsvarar utebliven aktivering för ventil C.",
+            "detected": "Vissa system bedömer utfallet genom faktisk utväxling eller växlingsmönster. Koden bevisar inte att själva ventilen kärvar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0762",
+    "en": "Shift Solenoid “C” Stuck On",
+    "ar": "بقاء الصمام مفعّلاً لصمام تبديل السرعات C",
+    "sv": "Kvarstående aktivering för växlingsmagnetventil C",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0762",
+        "code": "P0762",
+        "original": "Shift Solenoid “C” Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "بقاء الصمام مفعّلاً لصمام تبديل السرعات C",
+            "meaning": "نتيجة التبديل لا توافق الحالة المطلوبة لصمام C: يستمر أثر التفعيل رغم طلب إيقافه.",
+            "detected": "تُستنتج الحالة في بعض الأنظمة من نمط التبديل أو نسبة النقل التي تحققت فعليًا. لا يثبت ذلك التصاق الصمام نفسه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “C” Stuck On",
+            "meaning": "The monitored shift behavior indicates solenoid C appears to stay active when it should deactivate.",
+            "detected": "Some systems infer this from the resulting gear pattern. The code does not by itself prove a mechanically stuck solenoid.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Kvarstående aktivering för växlingsmagnetventil C",
+            "meaning": "Växlingsbeteendet motsvarar kvarstående aktivering för ventil C.",
+            "detected": "Vissa system bedömer utfallet genom faktisk utväxling eller växlingsmönster. Koden bevisar inte att själva ventilen kärvar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0763",
+    "en": "Shift Solenoid “C” Electrical",
+    "ar": "خلل كهربائي في صمام تبديل السرعات C",
+    "sv": "Elektriskt fel i växlingsmagnetventil C",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0763",
+        "code": "P0763",
+        "original": "Shift Solenoid “C” Electrical",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Genesis 23-AT-001G – transmission solenoid electrical codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل كهربائي في صمام تبديل السرعات C",
+            "meaning": "رُصد خلل بدائرة التحكم بصمام تبديل السرعات C، لا يحدد الكود حالة الترس الميكانيكية.",
+            "detected": "تراقب بعض الأنظمة حالة خرج التحكم والتيار وتقارنها بالمطلوب؛ تسمية الحرف لا تعطي موقعًا ثابتًا لكل ناقل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “C” Electrical",
+            "meaning": "The shift solenoid C control path registered a electrical fault; the code does not establish a mechanical gear failure.",
+            "detected": "One monitoring approach evaluates electrical output status and current against the command. The letter does not determine a universal physical location.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Elektriskt fel i växlingsmagnetventil C",
+            "meaning": "Fel registrerades i styrningen av växlingsmagnetventil C, utan att fastställa mekaniskt växelfel.",
+            "detected": "En övervakningsmetod bedömer elektrisk utgångsstatus och ström mot begärt läge. Bokstaven anger inte en universell fysisk plats.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0765",
+    "en": "Shift Solenoid “D”",
+    "ar": "خلل في صمام تبديل السرعات D",
+    "sv": "Fel i växlingsmagnetventil D",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0765",
+        "code": "P0765",
+        "original": "Shift Solenoid “D”",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في صمام تبديل السرعات D",
+            "meaning": "رُصد خلل بدائرة التحكم بصمام تبديل السرعات D، لا يحدد الكود حالة الترس الميكانيكية.",
+            "detected": "تراقب بعض الأنظمة حالة خرج التحكم والتيار وتقارنها بالمطلوب؛ تسمية الحرف لا تعطي موقعًا ثابتًا لكل ناقل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “D”",
+            "meaning": "The shift solenoid D control path registered a fault; the code does not establish a mechanical gear failure.",
+            "detected": "One monitoring approach evaluates electrical output status and current against the command. The letter does not determine a universal physical location.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i växlingsmagnetventil D",
+            "meaning": "Fel registrerades i styrningen av växlingsmagnetventil D, utan att fastställa mekaniskt växelfel.",
+            "detected": "En övervakningsmetod bedömer elektrisk utgångsstatus och ström mot begärt läge. Bokstaven anger inte en universell fysisk plats.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0766",
+    "en": "Shift Solenoid “D” Performance or Stuck Off",
+    "ar": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تبديل السرعات D",
+    "sv": "Prestandafel eller utebliven aktivering för växlingsmagnetventil D",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0766",
+        "code": "P0766",
+        "original": "Shift Solenoid “D” Performance or Stuck Off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تبديل السرعات D",
+            "meaning": "نتيجة التبديل لا توافق الحالة المطلوبة لصمام D: لا يظهر أثر التفعيل المتوقع.",
+            "detected": "تُستنتج الحالة في بعض الأنظمة من نمط التبديل أو نسبة النقل التي تحققت فعليًا. لا يثبت ذلك التصاق الصمام نفسه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “D” Performance or Stuck Off",
+            "meaning": "The monitored shift behavior indicates solenoid D does not activate as expected, or performance is deficient.",
+            "detected": "Some systems infer this from the resulting gear pattern. The code does not by itself prove a mechanically stuck solenoid.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel eller utebliven aktivering för växlingsmagnetventil D",
+            "meaning": "Växlingsbeteendet motsvarar utebliven aktivering för ventil D.",
+            "detected": "Vissa system bedömer utfallet genom faktisk utväxling eller växlingsmönster. Koden bevisar inte att själva ventilen kärvar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0767",
+    "en": "Shift Solenoid “D” Stuck On",
+    "ar": "بقاء الصمام مفعّلاً لصمام تبديل السرعات D",
+    "sv": "Kvarstående aktivering för växlingsmagnetventil D",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0767",
+        "code": "P0767",
+        "original": "Shift Solenoid “D” Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "بقاء الصمام مفعّلاً لصمام تبديل السرعات D",
+            "meaning": "نتيجة التبديل لا توافق الحالة المطلوبة لصمام D: يستمر أثر التفعيل رغم طلب إيقافه.",
+            "detected": "تُستنتج الحالة في بعض الأنظمة من نمط التبديل أو نسبة النقل التي تحققت فعليًا. لا يثبت ذلك التصاق الصمام نفسه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “D” Stuck On",
+            "meaning": "The monitored shift behavior indicates solenoid D appears to stay active when it should deactivate.",
+            "detected": "Some systems infer this from the resulting gear pattern. The code does not by itself prove a mechanically stuck solenoid.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Kvarstående aktivering för växlingsmagnetventil D",
+            "meaning": "Växlingsbeteendet motsvarar kvarstående aktivering för ventil D.",
+            "detected": "Vissa system bedömer utfallet genom faktisk utväxling eller växlingsmönster. Koden bevisar inte att själva ventilen kärvar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0768",
+    "en": "Shift Solenoid “D” Electrical",
+    "ar": "خلل كهربائي في صمام تبديل السرعات D",
+    "sv": "Elektriskt fel i växlingsmagnetventil D",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0768",
+        "code": "P0768",
+        "original": "Shift Solenoid “D” Electrical",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Genesis 23-AT-001G – transmission solenoid electrical codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل كهربائي في صمام تبديل السرعات D",
+            "meaning": "رُصد خلل بدائرة التحكم بصمام تبديل السرعات D، لا يحدد الكود حالة الترس الميكانيكية.",
+            "detected": "تراقب بعض الأنظمة حالة خرج التحكم والتيار وتقارنها بالمطلوب؛ تسمية الحرف لا تعطي موقعًا ثابتًا لكل ناقل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “D” Electrical",
+            "meaning": "The shift solenoid D control path registered a electrical fault; the code does not establish a mechanical gear failure.",
+            "detected": "One monitoring approach evaluates electrical output status and current against the command. The letter does not determine a universal physical location.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Elektriskt fel i växlingsmagnetventil D",
+            "meaning": "Fel registrerades i styrningen av växlingsmagnetventil D, utan att fastställa mekaniskt växelfel.",
+            "detected": "En övervakningsmetod bedömer elektrisk utgångsstatus och ström mot begärt läge. Bokstaven anger inte en universell fysisk plats.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0770",
+    "en": "Shift Solenoid “E”",
+    "ar": "خلل في صمام تبديل السرعات E",
+    "sv": "Fel i växlingsmagnetventil E",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0770",
+        "code": "P0770",
+        "original": "Shift Solenoid “E”",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في صمام تبديل السرعات E",
+            "meaning": "رُصد خلل بدائرة التحكم بصمام تبديل السرعات E، لا يحدد الكود حالة الترس الميكانيكية.",
+            "detected": "تراقب بعض الأنظمة حالة خرج التحكم والتيار وتقارنها بالمطلوب؛ تسمية الحرف لا تعطي موقعًا ثابتًا لكل ناقل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “E”",
+            "meaning": "The shift solenoid E control path registered a fault; the code does not establish a mechanical gear failure.",
+            "detected": "One monitoring approach evaluates electrical output status and current against the command. The letter does not determine a universal physical location.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i växlingsmagnetventil E",
+            "meaning": "Fel registrerades i styrningen av växlingsmagnetventil E, utan att fastställa mekaniskt växelfel.",
+            "detected": "En övervakningsmetod bedömer elektrisk utgångsstatus och ström mot begärt läge. Bokstaven anger inte en universell fysisk plats.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0771",
+    "en": "Shift Solenoid “E” Performance or Stuck Off",
+    "ar": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تبديل السرعات E",
+    "sv": "Prestandafel eller utebliven aktivering för växlingsmagnetventil E",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0771",
+        "code": "P0771",
+        "original": "Shift Solenoid “E” Performance or Stuck Off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تبديل السرعات E",
+            "meaning": "نتيجة التبديل لا توافق الحالة المطلوبة لصمام E: لا يظهر أثر التفعيل المتوقع.",
+            "detected": "تُستنتج الحالة في بعض الأنظمة من نمط التبديل أو نسبة النقل التي تحققت فعليًا. لا يثبت ذلك التصاق الصمام نفسه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “E” Performance or Stuck Off",
+            "meaning": "The monitored shift behavior indicates solenoid E does not activate as expected, or performance is deficient.",
+            "detected": "Some systems infer this from the resulting gear pattern. The code does not by itself prove a mechanically stuck solenoid.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel eller utebliven aktivering för växlingsmagnetventil E",
+            "meaning": "Växlingsbeteendet motsvarar utebliven aktivering för ventil E.",
+            "detected": "Vissa system bedömer utfallet genom faktisk utväxling eller växlingsmönster. Koden bevisar inte att själva ventilen kärvar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0772",
+    "en": "Shift Solenoid “E” Stuck On",
+    "ar": "بقاء الصمام مفعّلاً لصمام تبديل السرعات E",
+    "sv": "Kvarstående aktivering för växlingsmagnetventil E",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0772",
+        "code": "P0772",
+        "original": "Shift Solenoid “E” Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid codes",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=167"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "بقاء الصمام مفعّلاً لصمام تبديل السرعات E",
+            "meaning": "نتيجة التبديل لا توافق الحالة المطلوبة لصمام E: يستمر أثر التفعيل رغم طلب إيقافه.",
+            "detected": "تُستنتج الحالة في بعض الأنظمة من نمط التبديل أو نسبة النقل التي تحققت فعليًا. لا يثبت ذلك التصاق الصمام نفسه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “E” Stuck On",
+            "meaning": "The monitored shift behavior indicates solenoid E appears to stay active when it should deactivate.",
+            "detected": "Some systems infer this from the resulting gear pattern. The code does not by itself prove a mechanically stuck solenoid.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Kvarstående aktivering för växlingsmagnetventil E",
+            "meaning": "Växlingsbeteendet motsvarar kvarstående aktivering för ventil E.",
+            "detected": "Vissa system bedömer utfallet genom faktisk utväxling eller växlingsmönster. Koden bevisar inte att själva ventilen kärvar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0773",
+    "en": "Shift Solenoid “E” Electrical",
+    "ar": "خلل كهربائي في صمام تبديل السرعات E",
+    "sv": "Elektriskt fel i växlingsmagnetventil E",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0773",
+        "code": "P0773",
+        "original": "Shift Solenoid “E” Electrical",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Genesis 23-AT-001G – transmission solenoid electrical codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10233543-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – shift solenoid electrical and functional monitoring",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=168"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل كهربائي في صمام تبديل السرعات E",
+            "meaning": "رُصد خلل بدائرة التحكم بصمام تبديل السرعات E، لا يحدد الكود حالة الترس الميكانيكية.",
+            "detected": "تراقب بعض الأنظمة حالة خرج التحكم والتيار وتقارنها بالمطلوب؛ تسمية الحرف لا تعطي موقعًا ثابتًا لكل ناقل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “E” Electrical",
+            "meaning": "The shift solenoid E control path registered a electrical fault; the code does not establish a mechanical gear failure.",
+            "detected": "One monitoring approach evaluates electrical output status and current against the command. The letter does not determine a universal physical location.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Elektriskt fel i växlingsmagnetventil E",
+            "meaning": "Fel registrerades i styrningen av växlingsmagnetventil E, utan att fastställa mekaniskt växelfel.",
+            "detected": "En övervakningsmetod bedömer elektrisk utgångsstatus och ström mot begärt läge. Bokstaven anger inte en universell fysisk plats.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0776",
+    "en": "Pressure Control Solenoid “B” Performance or Stuck off",
+    "ar": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تنظيم ضغط ناقل الحركة B",
+    "sv": "Prestandafel eller utebliven aktivering för tryckregleringsventil B",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0776",
+        "code": "P0776",
+        "original": "Pressure Control Solenoid “B” Performance or Stuck off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Maserati diagnostic sheet – pressure solenoid functional state and hydraulic valve concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – pressure control solenoid monitoring principles",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=171"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تنظيم ضغط ناقل الحركة B",
+            "meaning": "لم تتوافق نتيجة التحكم بضغط الناقل مع المتوقّع لصمام B: أثر التفعيل غير كافٍ أو غائب.",
+            "detected": "تُقيّم بعض الأنظمة نتيجة تنظيم الضغط ونمط النقل لتحقيق حالة التحكم المطلوبة. تختلف طريقة القياس حسب الناقل.",
+            "causes": [
+              "التصاق صمامات هيدروليكية في التطبيقات المحددة بنشرة مازيراتي"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Pressure Control Solenoid “B” Performance or Stuck off",
+            "meaning": "The pressure-control function associated with solenoid B does not achieve expected activation or performance.",
+            "detected": "Some designs assess the shift outcome and pressure-control behavior; the measurement approach depends on the transmission.",
+            "causes": [
+              "Hydraulic valve sticking in the specific Maserati applications"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel eller utebliven aktivering för tryckregleringsventil B",
+            "meaning": "Tryckstyrningens beteende för ventil B motsvarar otillräcklig eller utebliven aktivering.",
+            "detected": "Vissa system bedömer växlingsutfallet och tryckregleringens beteende; mätmetoden varierar mellan växellådor.",
+            "causes": [
+              "Hydraulventiler som kärvar i specificerade Maserati-tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0777",
+    "en": "Pressure Control Solenoid “B” Stuck On",
+    "ar": "بقاء الصمام مفعّلاً لصمام تنظيم ضغط ناقل الحركة B",
+    "sv": "Kvarstående aktivering för tryckregleringsventil B",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0777",
+        "code": "P0777",
+        "original": "Pressure Control Solenoid “B” Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Maserati diagnostic sheet – pressure solenoid functional state and hydraulic valve concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – pressure control solenoid monitoring principles",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=171"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "بقاء الصمام مفعّلاً لصمام تنظيم ضغط ناقل الحركة B",
+            "meaning": "لم تتوافق نتيجة التحكم بضغط الناقل مع المتوقّع لصمام B: أثر التفعيل مستمر رغم طلب تغييره.",
+            "detected": "تُقيّم بعض الأنظمة نتيجة تنظيم الضغط ونمط النقل لتحقيق حالة التحكم المطلوبة. تختلف طريقة القياس حسب الناقل.",
+            "causes": [
+              "التصاق صمامات هيدروليكية في التطبيقات المحددة بنشرة مازيراتي"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Pressure Control Solenoid “B” Stuck On",
+            "meaning": "The pressure-control function associated with solenoid B behaves as though activation persists when it should change.",
+            "detected": "Some designs assess the shift outcome and pressure-control behavior; the measurement approach depends on the transmission.",
+            "causes": [
+              "Hydraulic valve sticking in the specific Maserati applications"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Kvarstående aktivering för tryckregleringsventil B",
+            "meaning": "Tryckstyrningens beteende för ventil B motsvarar kvarstående aktivering.",
+            "detected": "Vissa system bedömer växlingsutfallet och tryckregleringens beteende; mätmetoden varierar mellan växellådor.",
+            "causes": [
+              "Hydraulventiler som kärvar i specificerade Maserati-tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0796",
+    "en": "Pressure Control Solenoid “C” Performance or Stuck off",
+    "ar": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تنظيم ضغط ناقل الحركة C",
+    "sv": "Prestandafel eller utebliven aktivering för tryckregleringsventil C",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0796",
+        "code": "P0796",
+        "original": "Pressure Control Solenoid “C” Performance or Stuck off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Maserati diagnostic sheet – pressure solenoid functional state and hydraulic valve concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – pressure control solenoid monitoring principles",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=171"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تنظيم ضغط ناقل الحركة C",
+            "meaning": "لم تتوافق نتيجة التحكم بضغط الناقل مع المتوقّع لصمام C: أثر التفعيل غير كافٍ أو غائب.",
+            "detected": "تُقيّم بعض الأنظمة نتيجة تنظيم الضغط ونمط النقل لتحقيق حالة التحكم المطلوبة. تختلف طريقة القياس حسب الناقل.",
+            "causes": [
+              "التصاق صمامات هيدروليكية في التطبيقات المحددة بنشرة مازيراتي"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Pressure Control Solenoid “C” Performance or Stuck off",
+            "meaning": "The pressure-control function associated with solenoid C does not achieve expected activation or performance.",
+            "detected": "Some designs assess the shift outcome and pressure-control behavior; the measurement approach depends on the transmission.",
+            "causes": [
+              "Hydraulic valve sticking in the specific Maserati applications"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel eller utebliven aktivering för tryckregleringsventil C",
+            "meaning": "Tryckstyrningens beteende för ventil C motsvarar otillräcklig eller utebliven aktivering.",
+            "detected": "Vissa system bedömer växlingsutfallet och tryckregleringens beteende; mätmetoden varierar mellan växellådor.",
+            "causes": [
+              "Hydraulventiler som kärvar i specificerade Maserati-tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0797",
+    "en": "Pressure Control Solenoid “C” Stuck On",
+    "ar": "بقاء الصمام مفعّلاً لصمام تنظيم ضغط ناقل الحركة C",
+    "sv": "Kvarstående aktivering för tryckregleringsventil C",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0797",
+        "code": "P0797",
+        "original": "Pressure Control Solenoid “C” Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Maserati diagnostic sheet – pressure solenoid functional state and hydraulic valve concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – pressure control solenoid monitoring principles",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=171"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "بقاء الصمام مفعّلاً لصمام تنظيم ضغط ناقل الحركة C",
+            "meaning": "لم تتوافق نتيجة التحكم بضغط الناقل مع المتوقّع لصمام C: أثر التفعيل مستمر رغم طلب تغييره.",
+            "detected": "تُقيّم بعض الأنظمة نتيجة تنظيم الضغط ونمط النقل لتحقيق حالة التحكم المطلوبة. تختلف طريقة القياس حسب الناقل.",
+            "causes": [
+              "التصاق صمامات هيدروليكية في التطبيقات المحددة بنشرة مازيراتي"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Pressure Control Solenoid “C” Stuck On",
+            "meaning": "The pressure-control function associated with solenoid C behaves as though activation persists when it should change.",
+            "detected": "Some designs assess the shift outcome and pressure-control behavior; the measurement approach depends on the transmission.",
+            "causes": [
+              "Hydraulic valve sticking in the specific Maserati applications"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Kvarstående aktivering för tryckregleringsventil C",
+            "meaning": "Tryckstyrningens beteende för ventil C motsvarar kvarstående aktivering.",
+            "detected": "Vissa system bedömer växlingsutfallet och tryckregleringens beteende; mätmetoden varierar mellan växellådor.",
+            "causes": [
+              "Hydraulventiler som kärvar i specificerade Maserati-tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2714",
+    "en": "Pressure Control Solenoid “D” Performance or Stuck Off",
+    "ar": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تنظيم ضغط ناقل الحركة D",
+    "sv": "Prestandafel eller utebliven aktivering för tryckregleringsventil D",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2714",
+        "code": "P2714",
+        "original": "Pressure Control Solenoid “D” Performance or Stuck Off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Maserati diagnostic sheet – pressure solenoid functional state and hydraulic valve concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – pressure control solenoid monitoring principles",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=171"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تنظيم ضغط ناقل الحركة D",
+            "meaning": "لم تتوافق نتيجة التحكم بضغط الناقل مع المتوقّع لصمام D: أثر التفعيل غير كافٍ أو غائب.",
+            "detected": "تُقيّم بعض الأنظمة نتيجة تنظيم الضغط ونمط النقل لتحقيق حالة التحكم المطلوبة. تختلف طريقة القياس حسب الناقل.",
+            "causes": [
+              "التصاق صمامات هيدروليكية في التطبيقات المحددة بنشرة مازيراتي"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Pressure Control Solenoid “D” Performance or Stuck Off",
+            "meaning": "The pressure-control function associated with solenoid D does not achieve expected activation or performance.",
+            "detected": "Some designs assess the shift outcome and pressure-control behavior; the measurement approach depends on the transmission.",
+            "causes": [
+              "Hydraulic valve sticking in the specific Maserati applications"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel eller utebliven aktivering för tryckregleringsventil D",
+            "meaning": "Tryckstyrningens beteende för ventil D motsvarar otillräcklig eller utebliven aktivering.",
+            "detected": "Vissa system bedömer växlingsutfallet och tryckregleringens beteende; mätmetoden varierar mellan växellådor.",
+            "causes": [
+              "Hydraulventiler som kärvar i specificerade Maserati-tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2715",
+    "en": "Pressure Control Solenoid “D” Stuck On",
+    "ar": "بقاء الصمام مفعّلاً لصمام تنظيم ضغط ناقل الحركة D",
+    "sv": "Kvarstående aktivering för tryckregleringsventil D",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2715",
+        "code": "P2715",
+        "original": "Pressure Control Solenoid “D” Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Maserati diagnostic sheet – pressure solenoid functional state and hydraulic valve concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – pressure control solenoid monitoring principles",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=171"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "بقاء الصمام مفعّلاً لصمام تنظيم ضغط ناقل الحركة D",
+            "meaning": "لم تتوافق نتيجة التحكم بضغط الناقل مع المتوقّع لصمام D: أثر التفعيل مستمر رغم طلب تغييره.",
+            "detected": "تُقيّم بعض الأنظمة نتيجة تنظيم الضغط ونمط النقل لتحقيق حالة التحكم المطلوبة. تختلف طريقة القياس حسب الناقل.",
+            "causes": [
+              "التصاق صمامات هيدروليكية في التطبيقات المحددة بنشرة مازيراتي"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Pressure Control Solenoid “D” Stuck On",
+            "meaning": "The pressure-control function associated with solenoid D behaves as though activation persists when it should change.",
+            "detected": "Some designs assess the shift outcome and pressure-control behavior; the measurement approach depends on the transmission.",
+            "causes": [
+              "Hydraulic valve sticking in the specific Maserati applications"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Kvarstående aktivering för tryckregleringsventil D",
+            "meaning": "Tryckstyrningens beteende för ventil D motsvarar kvarstående aktivering.",
+            "detected": "Vissa system bedömer växlingsutfallet och tryckregleringens beteende; mätmetoden varierar mellan växellådor.",
+            "causes": [
+              "Hydraulventiler som kärvar i specificerade Maserati-tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2723",
+    "en": "Pressure Control Solenoid “E” Performance or Stuck Off",
+    "ar": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تنظيم ضغط ناقل الحركة E",
+    "sv": "Prestandafel eller utebliven aktivering för tryckregleringsventil E",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2723",
+        "code": "P2723",
+        "original": "Pressure Control Solenoid “E” Performance or Stuck Off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Maserati diagnostic sheet – pressure solenoid functional state and hydraulic valve concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – pressure control solenoid monitoring principles",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=171"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بالأداء أو بقاء الصمام غير مفعّل لصمام تنظيم ضغط ناقل الحركة E",
+            "meaning": "لم تتوافق نتيجة التحكم بضغط الناقل مع المتوقّع لصمام E: أثر التفعيل غير كافٍ أو غائب.",
+            "detected": "تُقيّم بعض الأنظمة نتيجة تنظيم الضغط ونمط النقل لتحقيق حالة التحكم المطلوبة. تختلف طريقة القياس حسب الناقل.",
+            "causes": [
+              "التصاق صمامات هيدروليكية في التطبيقات المحددة بنشرة مازيراتي"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Pressure Control Solenoid “E” Performance or Stuck Off",
+            "meaning": "The pressure-control function associated with solenoid E does not achieve expected activation or performance.",
+            "detected": "Some designs assess the shift outcome and pressure-control behavior; the measurement approach depends on the transmission.",
+            "causes": [
+              "Hydraulic valve sticking in the specific Maserati applications"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel eller utebliven aktivering för tryckregleringsventil E",
+            "meaning": "Tryckstyrningens beteende för ventil E motsvarar otillräcklig eller utebliven aktivering.",
+            "detected": "Vissa system bedömer växlingsutfallet och tryckregleringens beteende; mätmetoden varierar mellan växellådor.",
+            "causes": [
+              "Hydraulventiler som kärvar i specificerade Maserati-tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2724",
+    "en": "Pressure Control Solenoid “E” Stuck On",
+    "ar": "بقاء الصمام مفعّلاً لصمام تنظيم ضغط ناقل الحركة E",
+    "sv": "Kvarstående aktivering för tryckregleringsventil E",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2724",
+        "code": "P2724",
+        "original": "Pressure Control Solenoid “E” Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Maserati diagnostic sheet – pressure solenoid functional state and hydraulic valve concerns",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11031362-0001.pdf#page=1"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD operation – pressure control solenoid monitoring principles",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=171"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "بقاء الصمام مفعّلاً لصمام تنظيم ضغط ناقل الحركة E",
+            "meaning": "لم تتوافق نتيجة التحكم بضغط الناقل مع المتوقّع لصمام E: أثر التفعيل مستمر رغم طلب تغييره.",
+            "detected": "تُقيّم بعض الأنظمة نتيجة تنظيم الضغط ونمط النقل لتحقيق حالة التحكم المطلوبة. تختلف طريقة القياس حسب الناقل.",
+            "causes": [
+              "التصاق صمامات هيدروليكية في التطبيقات المحددة بنشرة مازيراتي"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Pressure Control Solenoid “E” Stuck On",
+            "meaning": "The pressure-control function associated with solenoid E behaves as though activation persists when it should change.",
+            "detected": "Some designs assess the shift outcome and pressure-control behavior; the measurement approach depends on the transmission.",
+            "causes": [
+              "Hydraulic valve sticking in the specific Maserati applications"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Kvarstående aktivering för tryckregleringsventil E",
+            "meaning": "Tryckstyrningens beteende för ventil E motsvarar kvarstående aktivering.",
+            "detected": "Vissa system bedömer växlingsutfallet och tryckregleringens beteende; mätmetoden varierar mellan växellådor.",
+            "causes": [
+              "Hydraulventiler som kärvar i specificerade Maserati-tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2758",
+    "en": "Torque Converter Clutch Pressure Control Solenoid Control Circuit Stuck On",
+    "ar": "قابض محول العزم: بقاء دائرة التحكم بصمام ضغط القابض في حالة تفعيل",
+    "sv": "Momentomvandlarens tryckreglering för lockup-koppling kvar i aktiverat läge",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=170",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2758",
+        "code": "P2758",
+        "original": "Torque Converter Clutch Pressure Control Solenoid Control Circuit Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD operation – torque converter electrical and functional monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=170"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "قابض محول العزم: بقاء دائرة التحكم بصمام ضغط القابض في حالة تفعيل",
+            "meaning": "رصد الكمبيوتر نتيجة توافق استمرار تعشيق قابض قفل المحول رغم طلب فصله. لا يثبت الكود أن الصمام تالف.",
+            "detected": "في مثال فورد يُراقب الانزلاق بين جانبي المحول عندما يُطلب فصل القابض.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Torque Converter Clutch Pressure Control Solenoid Control Circuit Stuck On",
+            "meaning": "The monitored torque-converter clutch pressure-control function behaves as if lock-up remains engaged when release is commanded.",
+            "detected": "In the Ford implementation, converter slip is monitored when lock-up is commanded off.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Momentomvandlarens tryckreglering för lockup-koppling kvar i aktiverat läge",
+            "meaning": "Övervakningen visar ett beteende som motsvarar kvarstående låsning när urkoppling begärs; ventilfel är inte fastställt.",
+            "detected": "I Fords tillämpning övervakas slirningen över momentomvandlaren när urkoppling begärs.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  }
+]
