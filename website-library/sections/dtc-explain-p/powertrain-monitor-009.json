@@ -1,0 +1,2143 @@
+[
+  {
+    "id": "P0010",
+    "en": "“A” Camshaft Position Actuator Control Circuit/Open Bank 1",
+    "ar": "دائرة مشغل موضع عمود الكامات A (البنك 1) مفتوحة أو بها خلل",
+    "sv": "Fel eller avbrott i styrkretsen för kamaxelställdon A – bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0010",
+        "code": "P0010",
+        "original": "“A” Camshaft Position Actuator Control Circuit/Open Bank 1",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – cam timing monitor (p. 76)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – actuator electrical and target monitoring (p. 77)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=77"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "دائرة مشغل موضع عمود الكامات A (البنك 1) مفتوحة أو بها خلل",
+            "meaning": "رصد الكمبيوتر خللًا كهربائيًا في دائرة المشغل الذي يتحكم بتوقيت عمود الكامات A. هذا لا يعني بالضرورة أن التوقيت الفعلي خاطئ.",
+            "detected": "يراقب مشغل الخرج الكهربائي لدائرة التحكم وجود انقطاع أو قصر عند تشغيل الصمام.",
+            "causes": [
+              "انقطاع أو قصر في دائرة المشغل في الأنظمة الموثقة"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "“A” Camshaft Position Actuator Control Circuit/Open Bank 1",
+            "meaning": "The control unit detected an electrical fault in the bank 1 camshaft A actuator circuit, rather than proving the actual timing is incorrect.",
+            "detected": "The actuator output driver monitors circuit integrity; the manufacturer documents open- and short-circuit detection.",
+            "causes": [
+              "Open or short circuit in the actuator path, as documented"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i styrkretsen för kamaxelställdon A – bank 1",
+            "meaning": "Styrenheten registrerade ett elektriskt fel i ställdonets styrkrets, inte nödvändigtvis fel faktisk kamaxeltid.",
+            "detected": "Utgångssteget övervakar kretsens integritet; i dokumenterade system upptäcks avbrott och kortslutning.",
+            "causes": [
+              "Avbrott eller kortslutning i ställdonets krets i dokumenterade system"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0011",
+    "en": "“A” Camshaft Position – Timing Over-Advanced or System Performance Bank 1",
+    "ar": "توقيت عمود الكامات A متقدم أكثر من اللازم أو أداء النظام غير صحيح — البنك 1",
+    "sv": "Kamaxeltid A för tidig eller systemprestanda avviker – bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0011",
+        "code": "P0011",
+        "original": "“A” Camshaft Position – Timing Over-Advanced or System Performance Bank 1",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – cam timing monitor (p. 76)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – actuator electrical and target monitoring (p. 77)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=77"
+          },
+          {
+            "label": "Ford manufacturer communication, VCT solenoid sticking in specified applications",
+            "url": "https://static.nhtsa.gov/odi/inv/2025/INRD-PE25020-40262P1.pdf#page=3"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "توقيت عمود الكامات A متقدم أكثر من اللازم أو أداء النظام غير صحيح — البنك 1",
+            "meaning": "في البنك 1، لم تحقق زاوية عمود الكامات A متطلبات التحكم: رُصد انحراف باتجاه التقديم. ويشمل التعريف أيضًا عدم تحقق أداء النظام المطلوب.",
+            "detected": "تُقارن زاوية عمود الكامات المقاسة بالزاوية المطلوبة أثناء ضبط التوقيت المتغير؛ يسجل الكمبيوتر انحرافًا غير مقبول.",
+            "causes": [
+              "التصاق صمام ضبط توقيت الكامات بسبب شوائب صغيرة في تطبيقات فورد المحددة في المرجع"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "“A” Camshaft Position – Timing Over-Advanced or System Performance Bank 1",
+            "meaning": "The measured position of camshaft A on bank 1 deviated from the timing control expectation in the advanced direction. The definition also covers failure to meet system performance expectations.",
+            "detected": "Variable timing monitoring compares measured cam angle with its target and detects excessive tracking error.",
+            "causes": [
+              "Sticking variable-timing solenoid due to contamination in the specific Ford applications documented"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Kamaxeltid A för tidig eller systemprestanda avviker – bank 1",
+            "meaning": "Vinkeln för kamaxel A i bank 1 avvek från tidsstyrningens mål åt tidigare håll. Definitionen omfattar även otillräcklig systemprestanda.",
+            "detected": "Variabel kamaxelstyrning jämför uppmätt vinkel med börvärdet och registrerar för stor avvikelse.",
+            "causes": [
+              "Magnetventil som kärvar på grund av föroreningar i de specifika Ford-tillämpningarna i referensen"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0012",
+    "en": "a) “A” Camshaft Position – Timing Over-Retarded Bank 1",
+    "ar": "توقيت عمود الكامات A متأخر أكثر من اللازم — البنك 1",
+    "sv": "Kamaxeltid A för sen – bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0012",
+        "code": "P0012",
+        "original": "a) “A” Camshaft Position – Timing Over-Retarded Bank 1",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – cam timing monitor (p. 76)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – actuator electrical and target monitoring (p. 77)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=77"
+          },
+          {
+            "label": "Ford manufacturer communication, VCT solenoid sticking in specified applications",
+            "url": "https://static.nhtsa.gov/odi/inv/2025/INRD-PE25020-40262P1.pdf#page=3"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "توقيت عمود الكامات A متأخر أكثر من اللازم — البنك 1",
+            "meaning": "في البنك 1، لم تحقق زاوية عمود الكامات A متطلبات التحكم: رُصد انحراف باتجاه التأخير.",
+            "detected": "تُقارن زاوية عمود الكامات المقاسة بالزاوية المطلوبة أثناء ضبط التوقيت المتغير؛ يسجل الكمبيوتر انحرافًا غير مقبول.",
+            "causes": [
+              "التصاق صمام ضبط توقيت الكامات بسبب شوائب صغيرة في تطبيقات فورد المحددة في المرجع"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "a) “A” Camshaft Position – Timing Over-Retarded Bank 1",
+            "meaning": "The measured position of camshaft A on bank 1 deviated from the timing control expectation in the retarded direction.",
+            "detected": "Variable timing monitoring compares measured cam angle with its target and detects excessive tracking error.",
+            "causes": [
+              "Sticking variable-timing solenoid due to contamination in the specific Ford applications documented"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Kamaxeltid A för sen – bank 1",
+            "meaning": "Vinkeln för kamaxel A i bank 1 avvek från tidsstyrningens mål åt senare håll.",
+            "detected": "Variabel kamaxelstyrning jämför uppmätt vinkel med börvärdet och registrerar för stor avvikelse.",
+            "causes": [
+              "Magnetventil som kärvar på grund av föroreningar i de specifika Ford-tillämpningarna i referensen"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0014",
+    "en": "b) “B” Camshaft Position – Timing Over-Advanced or System Performance Bank 1",
+    "ar": "توقيت عمود الكامات B متقدم أكثر من اللازم أو أداء النظام غير صحيح — البنك 1",
+    "sv": "Kamaxeltid B för tidig eller systemprestanda avviker – bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0014",
+        "code": "P0014",
+        "original": "b) “B” Camshaft Position – Timing Over-Advanced or System Performance Bank 1",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – cam timing monitor (p. 76)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – actuator electrical and target monitoring (p. 77)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=77"
+          },
+          {
+            "label": "Ford manufacturer communication, VCT solenoid sticking in specified applications",
+            "url": "https://static.nhtsa.gov/odi/inv/2025/INRD-PE25020-40262P1.pdf#page=3"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "توقيت عمود الكامات B متقدم أكثر من اللازم أو أداء النظام غير صحيح — البنك 1",
+            "meaning": "في البنك 1، لم تحقق زاوية عمود الكامات B متطلبات التحكم: رُصد انحراف باتجاه التقديم. ويشمل التعريف أيضًا عدم تحقق أداء النظام المطلوب.",
+            "detected": "تُقارن زاوية عمود الكامات المقاسة بالزاوية المطلوبة أثناء ضبط التوقيت المتغير؛ يسجل الكمبيوتر انحرافًا غير مقبول.",
+            "causes": [
+              "التصاق صمام ضبط توقيت الكامات بسبب شوائب صغيرة في تطبيقات فورد المحددة في المرجع"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "b) “B” Camshaft Position – Timing Over-Advanced or System Performance Bank 1",
+            "meaning": "The measured position of camshaft B on bank 1 deviated from the timing control expectation in the advanced direction. The definition also covers failure to meet system performance expectations.",
+            "detected": "Variable timing monitoring compares measured cam angle with its target and detects excessive tracking error.",
+            "causes": [
+              "Sticking variable-timing solenoid due to contamination in the specific Ford applications documented"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Kamaxeltid B för tidig eller systemprestanda avviker – bank 1",
+            "meaning": "Vinkeln för kamaxel B i bank 1 avvek från tidsstyrningens mål åt tidigare håll. Definitionen omfattar även otillräcklig systemprestanda.",
+            "detected": "Variabel kamaxelstyrning jämför uppmätt vinkel med börvärdet och registrerar för stor avvikelse.",
+            "causes": [
+              "Magnetventil som kärvar på grund av föroreningar i de specifika Ford-tillämpningarna i referensen"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0015",
+    "en": "b) “B” Camshaft Position – Timing Over-Retarded Bank 1",
+    "ar": "توقيت عمود الكامات B متأخر أكثر من اللازم — البنك 1",
+    "sv": "Kamaxeltid B för sen – bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0015",
+        "code": "P0015",
+        "original": "b) “B” Camshaft Position – Timing Over-Retarded Bank 1",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – cam timing monitor (p. 76)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – actuator electrical and target monitoring (p. 77)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=77"
+          },
+          {
+            "label": "Ford manufacturer communication, VCT solenoid sticking in specified applications",
+            "url": "https://static.nhtsa.gov/odi/inv/2025/INRD-PE25020-40262P1.pdf#page=3"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "توقيت عمود الكامات B متأخر أكثر من اللازم — البنك 1",
+            "meaning": "في البنك 1، لم تحقق زاوية عمود الكامات B متطلبات التحكم: رُصد انحراف باتجاه التأخير.",
+            "detected": "تُقارن زاوية عمود الكامات المقاسة بالزاوية المطلوبة أثناء ضبط التوقيت المتغير؛ يسجل الكمبيوتر انحرافًا غير مقبول.",
+            "causes": [
+              "التصاق صمام ضبط توقيت الكامات بسبب شوائب صغيرة في تطبيقات فورد المحددة في المرجع"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "b) “B” Camshaft Position – Timing Over-Retarded Bank 1",
+            "meaning": "The measured position of camshaft B on bank 1 deviated from the timing control expectation in the retarded direction.",
+            "detected": "Variable timing monitoring compares measured cam angle with its target and detects excessive tracking error.",
+            "causes": [
+              "Sticking variable-timing solenoid due to contamination in the specific Ford applications documented"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Kamaxeltid B för sen – bank 1",
+            "meaning": "Vinkeln för kamaxel B i bank 1 avvek från tidsstyrningens mål åt senare håll.",
+            "detected": "Variabel kamaxelstyrning jämför uppmätt vinkel med börvärdet och registrerar för stor avvikelse.",
+            "causes": [
+              "Magnetventil som kärvar på grund av föroreningar i de specifika Ford-tillämpningarna i referensen"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0020",
+    "en": "“A” Camshaft Position Actuator Control Circuit/Open Bank 2",
+    "ar": "دائرة مشغل موضع عمود الكامات A (البنك 2) مفتوحة أو بها خلل",
+    "sv": "Fel eller avbrott i styrkretsen för kamaxelställdon A – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0020",
+        "code": "P0020",
+        "original": "“A” Camshaft Position Actuator Control Circuit/Open Bank 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – cam timing monitor (p. 76)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – actuator electrical and target monitoring (p. 77)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=77"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "دائرة مشغل موضع عمود الكامات A (البنك 2) مفتوحة أو بها خلل",
+            "meaning": "رصد الكمبيوتر خللًا كهربائيًا في دائرة المشغل الذي يتحكم بتوقيت عمود الكامات A. هذا لا يعني بالضرورة أن التوقيت الفعلي خاطئ.",
+            "detected": "يراقب مشغل الخرج الكهربائي لدائرة التحكم وجود انقطاع أو قصر عند تشغيل الصمام.",
+            "causes": [
+              "انقطاع أو قصر في دائرة المشغل في الأنظمة الموثقة"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "“A” Camshaft Position Actuator Control Circuit/Open Bank 2",
+            "meaning": "The control unit detected an electrical fault in the bank 2 camshaft A actuator circuit, rather than proving the actual timing is incorrect.",
+            "detected": "The actuator output driver monitors circuit integrity; the manufacturer documents open- and short-circuit detection.",
+            "causes": [
+              "Open or short circuit in the actuator path, as documented"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i styrkretsen för kamaxelställdon A – bank 2",
+            "meaning": "Styrenheten registrerade ett elektriskt fel i ställdonets styrkrets, inte nödvändigtvis fel faktisk kamaxeltid.",
+            "detected": "Utgångssteget övervakar kretsens integritet; i dokumenterade system upptäcks avbrott och kortslutning.",
+            "causes": [
+              "Avbrott eller kortslutning i ställdonets krets i dokumenterade system"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0021",
+    "en": "a) “A” Camshaft Position – Timing Over-Advanced or System Performance Bank 2",
+    "ar": "توقيت عمود الكامات A متقدم أكثر من اللازم أو أداء النظام غير صحيح — البنك 2",
+    "sv": "Kamaxeltid A för tidig eller systemprestanda avviker – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0021",
+        "code": "P0021",
+        "original": "a) “A” Camshaft Position – Timing Over-Advanced or System Performance Bank 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – cam timing monitor (p. 76)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – actuator electrical and target monitoring (p. 77)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=77"
+          },
+          {
+            "label": "Ford manufacturer communication, VCT solenoid sticking in specified applications",
+            "url": "https://static.nhtsa.gov/odi/inv/2025/INRD-PE25020-40262P1.pdf#page=3"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "توقيت عمود الكامات A متقدم أكثر من اللازم أو أداء النظام غير صحيح — البنك 2",
+            "meaning": "في البنك 2، لم تحقق زاوية عمود الكامات A متطلبات التحكم: رُصد انحراف باتجاه التقديم. ويشمل التعريف أيضًا عدم تحقق أداء النظام المطلوب.",
+            "detected": "تُقارن زاوية عمود الكامات المقاسة بالزاوية المطلوبة أثناء ضبط التوقيت المتغير؛ يسجل الكمبيوتر انحرافًا غير مقبول.",
+            "causes": [
+              "التصاق صمام ضبط توقيت الكامات بسبب شوائب صغيرة في تطبيقات فورد المحددة في المرجع"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "a) “A” Camshaft Position – Timing Over-Advanced or System Performance Bank 2",
+            "meaning": "The measured position of camshaft A on bank 2 deviated from the timing control expectation in the advanced direction. The definition also covers failure to meet system performance expectations.",
+            "detected": "Variable timing monitoring compares measured cam angle with its target and detects excessive tracking error.",
+            "causes": [
+              "Sticking variable-timing solenoid due to contamination in the specific Ford applications documented"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Kamaxeltid A för tidig eller systemprestanda avviker – bank 2",
+            "meaning": "Vinkeln för kamaxel A i bank 2 avvek från tidsstyrningens mål åt tidigare håll. Definitionen omfattar även otillräcklig systemprestanda.",
+            "detected": "Variabel kamaxelstyrning jämför uppmätt vinkel med börvärdet och registrerar för stor avvikelse.",
+            "causes": [
+              "Magnetventil som kärvar på grund av föroreningar i de specifika Ford-tillämpningarna i referensen"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0022",
+    "en": "a) “A” Camshaft Position – Timing Over-Retarded Bank 2",
+    "ar": "توقيت عمود الكامات A متأخر أكثر من اللازم — البنك 2",
+    "sv": "Kamaxeltid A för sen – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0022",
+        "code": "P0022",
+        "original": "a) “A” Camshaft Position – Timing Over-Retarded Bank 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – cam timing monitor (p. 76)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – actuator electrical and target monitoring (p. 77)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=77"
+          },
+          {
+            "label": "Ford manufacturer communication, VCT solenoid sticking in specified applications",
+            "url": "https://static.nhtsa.gov/odi/inv/2025/INRD-PE25020-40262P1.pdf#page=3"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "توقيت عمود الكامات A متأخر أكثر من اللازم — البنك 2",
+            "meaning": "في البنك 2، لم تحقق زاوية عمود الكامات A متطلبات التحكم: رُصد انحراف باتجاه التأخير.",
+            "detected": "تُقارن زاوية عمود الكامات المقاسة بالزاوية المطلوبة أثناء ضبط التوقيت المتغير؛ يسجل الكمبيوتر انحرافًا غير مقبول.",
+            "causes": [
+              "التصاق صمام ضبط توقيت الكامات بسبب شوائب صغيرة في تطبيقات فورد المحددة في المرجع"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "a) “A” Camshaft Position – Timing Over-Retarded Bank 2",
+            "meaning": "The measured position of camshaft A on bank 2 deviated from the timing control expectation in the retarded direction.",
+            "detected": "Variable timing monitoring compares measured cam angle with its target and detects excessive tracking error.",
+            "causes": [
+              "Sticking variable-timing solenoid due to contamination in the specific Ford applications documented"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Kamaxeltid A för sen – bank 2",
+            "meaning": "Vinkeln för kamaxel A i bank 2 avvek från tidsstyrningens mål åt senare håll.",
+            "detected": "Variabel kamaxelstyrning jämför uppmätt vinkel med börvärdet och registrerar för stor avvikelse.",
+            "causes": [
+              "Magnetventil som kärvar på grund av föroreningar i de specifika Ford-tillämpningarna i referensen"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0024",
+    "en": "b) “B” Camshaft Position – Timing Over-Advanced or System Performance Bank 2",
+    "ar": "توقيت عمود الكامات B متقدم أكثر من اللازم أو أداء النظام غير صحيح — البنك 2",
+    "sv": "Kamaxeltid B för tidig eller systemprestanda avviker – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0024",
+        "code": "P0024",
+        "original": "b) “B” Camshaft Position – Timing Over-Advanced or System Performance Bank 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – cam timing monitor (p. 76)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – actuator electrical and target monitoring (p. 77)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=77"
+          },
+          {
+            "label": "Ford manufacturer communication, VCT solenoid sticking in specified applications",
+            "url": "https://static.nhtsa.gov/odi/inv/2025/INRD-PE25020-40262P1.pdf#page=3"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "توقيت عمود الكامات B متقدم أكثر من اللازم أو أداء النظام غير صحيح — البنك 2",
+            "meaning": "في البنك 2، لم تحقق زاوية عمود الكامات B متطلبات التحكم: رُصد انحراف باتجاه التقديم. ويشمل التعريف أيضًا عدم تحقق أداء النظام المطلوب.",
+            "detected": "تُقارن زاوية عمود الكامات المقاسة بالزاوية المطلوبة أثناء ضبط التوقيت المتغير؛ يسجل الكمبيوتر انحرافًا غير مقبول.",
+            "causes": [
+              "التصاق صمام ضبط توقيت الكامات بسبب شوائب صغيرة في تطبيقات فورد المحددة في المرجع"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "b) “B” Camshaft Position – Timing Over-Advanced or System Performance Bank 2",
+            "meaning": "The measured position of camshaft B on bank 2 deviated from the timing control expectation in the advanced direction. The definition also covers failure to meet system performance expectations.",
+            "detected": "Variable timing monitoring compares measured cam angle with its target and detects excessive tracking error.",
+            "causes": [
+              "Sticking variable-timing solenoid due to contamination in the specific Ford applications documented"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Kamaxeltid B för tidig eller systemprestanda avviker – bank 2",
+            "meaning": "Vinkeln för kamaxel B i bank 2 avvek från tidsstyrningens mål åt tidigare håll. Definitionen omfattar även otillräcklig systemprestanda.",
+            "detected": "Variabel kamaxelstyrning jämför uppmätt vinkel med börvärdet och registrerar för stor avvikelse.",
+            "causes": [
+              "Magnetventil som kärvar på grund av föroreningar i de specifika Ford-tillämpningarna i referensen"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0025",
+    "en": "b) “B” Camshaft Position – Timing Over-Retarded Bank 2",
+    "ar": "توقيت عمود الكامات B متأخر أكثر من اللازم — البنك 2",
+    "sv": "Kamaxeltid B för sen – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0025",
+        "code": "P0025",
+        "original": "b) “B” Camshaft Position – Timing Over-Retarded Bank 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – cam timing monitor (p. 76)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=76"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – actuator electrical and target monitoring (p. 77)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=77"
+          },
+          {
+            "label": "Ford manufacturer communication, VCT solenoid sticking in specified applications",
+            "url": "https://static.nhtsa.gov/odi/inv/2025/INRD-PE25020-40262P1.pdf#page=3"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "توقيت عمود الكامات B متأخر أكثر من اللازم — البنك 2",
+            "meaning": "في البنك 2، لم تحقق زاوية عمود الكامات B متطلبات التحكم: رُصد انحراف باتجاه التأخير.",
+            "detected": "تُقارن زاوية عمود الكامات المقاسة بالزاوية المطلوبة أثناء ضبط التوقيت المتغير؛ يسجل الكمبيوتر انحرافًا غير مقبول.",
+            "causes": [
+              "التصاق صمام ضبط توقيت الكامات بسبب شوائب صغيرة في تطبيقات فورد المحددة في المرجع"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "b) “B” Camshaft Position – Timing Over-Retarded Bank 2",
+            "meaning": "The measured position of camshaft B on bank 2 deviated from the timing control expectation in the retarded direction.",
+            "detected": "Variable timing monitoring compares measured cam angle with its target and detects excessive tracking error.",
+            "causes": [
+              "Sticking variable-timing solenoid due to contamination in the specific Ford applications documented"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Kamaxeltid B för sen – bank 2",
+            "meaning": "Vinkeln för kamaxel B i bank 2 avvek från tidsstyrningens mål åt senare håll.",
+            "detected": "Variabel kamaxelstyrning jämför uppmätt vinkel med börvärdet och registrerar för stor avvikelse.",
+            "causes": [
+              "Magnetventil som kärvar på grund av föroreningar i de specifika Ford-tillämpningarna i referensen"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0030",
+    "en": "HO2S Heater Control Circuit Bank 1 Sensor 1",
+    "ar": "خلل بدائرة التحكم بسخان حساس الأكسجين 1 — البنك 1",
+    "sv": "Fel i styrkretsen för värmaren till syresond 1 – bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=27",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0030",
+        "code": "P0030",
+        "original": "HO2S Heater Control Circuit Bank 1 Sensor 1",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – oxygen sensor heater monitor (p. 27)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=27"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – heater electrical criteria (p. 28)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=28"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بدائرة التحكم بسخان حساس الأكسجين 1 — البنك 1",
+            "meaning": "رصد الكمبيوتر خللًا في دائرة التحكم بتدفئة حساس الأكسجين، وليس بالضرورة في إشارة قياسه.",
+            "detected": "تراقب بعض الأنظمة حالة مشغل الخرج الكهربائي للسخان بالإضافة إلى تياره وسلوك التحكم بدرجته الحرارية.",
+            "causes": [
+              "خلل بإشارة حالة مشغل السخان أو استجابته الكهربائية"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "HO2S Heater Control Circuit Bank 1 Sensor 1",
+            "meaning": "The control unit detected a heater-control circuit fault for oxygen sensor 1, bank 1; the oxygen sensing signal is not necessarily defective.",
+            "detected": "Some designs monitor heater-driver feedback along with current and temperature-control response.",
+            "causes": [
+              "Heater driver feedback or electrical response indicating a fault"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i styrkretsen för värmaren till syresond 1 – bank 1",
+            "meaning": "Styrenheten registrerade fel i sondens elektriska värmarstyrning, inte nödvändigtvis i dess mätsignal.",
+            "detected": "Vissa system övervakar värmarens utgångsstatus tillsammans med ström och temperaturreglering.",
+            "causes": [
+              "Felindikation från värmarens utgångssteg eller elektriska respons"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0036",
+    "en": "HO2S Heater Control Circuit Bank 1 Sensor 2",
+    "ar": "خلل بدائرة التحكم بسخان حساس الأكسجين 2 — البنك 1",
+    "sv": "Fel i styrkretsen för värmaren till syresond 2 – bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0036",
+        "code": "P0036",
+        "original": "HO2S Heater Control Circuit Bank 1 Sensor 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – oxygen sensor heater monitor (p. 50)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – heater electrical criteria (p. 52)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=52"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بدائرة التحكم بسخان حساس الأكسجين 2 — البنك 1",
+            "meaning": "رصد الكمبيوتر خللًا في دائرة التحكم بتدفئة حساس الأكسجين، وليس بالضرورة في إشارة قياسه.",
+            "detected": "تراقب بعض الأنظمة حالة مشغل الخرج الكهربائي للسخان بالإضافة إلى تياره وسلوك التحكم بدرجته الحرارية.",
+            "causes": [
+              "خلل بإشارة حالة مشغل السخان أو استجابته الكهربائية"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "HO2S Heater Control Circuit Bank 1 Sensor 2",
+            "meaning": "The control unit detected a heater-control circuit fault for oxygen sensor 2, bank 1; the oxygen sensing signal is not necessarily defective.",
+            "detected": "Some designs monitor heater-driver feedback along with current and temperature-control response.",
+            "causes": [
+              "Heater driver feedback or electrical response indicating a fault"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i styrkretsen för värmaren till syresond 2 – bank 1",
+            "meaning": "Styrenheten registrerade fel i sondens elektriska värmarstyrning, inte nödvändigtvis i dess mätsignal.",
+            "detected": "Vissa system övervakar värmarens utgångsstatus tillsammans med ström och temperaturreglering.",
+            "causes": [
+              "Felindikation från värmarens utgångssteg eller elektriska respons"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0050",
+    "en": "HO2S Heater Control Circuit Bank 2 Sensor 1",
+    "ar": "خلل بدائرة التحكم بسخان حساس الأكسجين 1 — البنك 2",
+    "sv": "Fel i styrkretsen för värmaren till syresond 1 – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=27",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0050",
+        "code": "P0050",
+        "original": "HO2S Heater Control Circuit Bank 2 Sensor 1",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – oxygen sensor heater monitor (p. 27)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=27"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – heater electrical criteria (p. 28)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=28"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بدائرة التحكم بسخان حساس الأكسجين 1 — البنك 2",
+            "meaning": "رصد الكمبيوتر خللًا في دائرة التحكم بتدفئة حساس الأكسجين، وليس بالضرورة في إشارة قياسه.",
+            "detected": "تراقب بعض الأنظمة حالة مشغل الخرج الكهربائي للسخان بالإضافة إلى تياره وسلوك التحكم بدرجته الحرارية.",
+            "causes": [
+              "خلل بإشارة حالة مشغل السخان أو استجابته الكهربائية"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "HO2S Heater Control Circuit Bank 2 Sensor 1",
+            "meaning": "The control unit detected a heater-control circuit fault for oxygen sensor 1, bank 2; the oxygen sensing signal is not necessarily defective.",
+            "detected": "Some designs monitor heater-driver feedback along with current and temperature-control response.",
+            "causes": [
+              "Heater driver feedback or electrical response indicating a fault"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i styrkretsen för värmaren till syresond 1 – bank 2",
+            "meaning": "Styrenheten registrerade fel i sondens elektriska värmarstyrning, inte nödvändigtvis i dess mätsignal.",
+            "detected": "Vissa system övervakar värmarens utgångsstatus tillsammans med ström och temperaturreglering.",
+            "causes": [
+              "Felindikation från värmarens utgångssteg eller elektriska respons"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0053",
+    "en": "HO2S Heater Resistance Bank 1 Sensor 1",
+    "ar": "خلل بمقاومة سخان حساس الأكسجين 1 — البنك 1",
+    "sv": "Fel i värmarresistansen för syresond 1 – bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=27",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0053",
+        "code": "P0053",
+        "original": "HO2S Heater Resistance Bank 1 Sensor 1",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – oxygen sensor heater monitor (p. 27)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=27"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – heater electrical criteria (p. 28)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=28"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بمقاومة سخان حساس الأكسجين 1 — البنك 1",
+            "meaning": "لم يتطابق السلوك الكهربائي لسخان الحساس مع المقاومة المتوقعة؛ لا يثبت هذا تلف عنصر قياس الأكسجين.",
+            "detected": "في الأنظمة الموثقة يراقب الكمبيوتر تيار السخان أثناء تشغيله ويستدل على سلوك المقاومة خارج المجال.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "HO2S Heater Resistance Bank 1 Sensor 1",
+            "meaning": "The heater electrical behavior for oxygen sensor 1, bank 1, is inconsistent with expected resistance; oxygen measurement itself is not necessarily faulty.",
+            "detected": "In documented designs the controller uses heater current during operation to identify out-of-range resistance behavior.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i värmarresistansen för syresond 1 – bank 1",
+            "meaning": "Värmarens elektriska beteende avviker från förväntad resistans; det fastställer inte fel på syremätningen.",
+            "detected": "I dokumenterade system används värmarströmmen vid drift för att identifiera avvikande resistans.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0054",
+    "en": "HO2S Heater Resistance Bank 1 Sensor 2",
+    "ar": "خلل بمقاومة سخان حساس الأكسجين 2 — البنك 1",
+    "sv": "Fel i värmarresistansen för syresond 2 – bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0054",
+        "code": "P0054",
+        "original": "HO2S Heater Resistance Bank 1 Sensor 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – oxygen sensor heater monitor (p. 50)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – heater electrical criteria (p. 52)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=52"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بمقاومة سخان حساس الأكسجين 2 — البنك 1",
+            "meaning": "لم يتطابق السلوك الكهربائي لسخان الحساس مع المقاومة المتوقعة؛ لا يثبت هذا تلف عنصر قياس الأكسجين.",
+            "detected": "في الأنظمة الموثقة يراقب الكمبيوتر تيار السخان أثناء تشغيله ويستدل على سلوك المقاومة خارج المجال.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "HO2S Heater Resistance Bank 1 Sensor 2",
+            "meaning": "The heater electrical behavior for oxygen sensor 2, bank 1, is inconsistent with expected resistance; oxygen measurement itself is not necessarily faulty.",
+            "detected": "In documented designs the controller uses heater current during operation to identify out-of-range resistance behavior.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i värmarresistansen för syresond 2 – bank 1",
+            "meaning": "Värmarens elektriska beteende avviker från förväntad resistans; det fastställer inte fel på syremätningen.",
+            "detected": "I dokumenterade system används värmarströmmen vid drift för att identifiera avvikande resistans.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0055",
+    "en": "HO2S Heater Resistance Bank 1 Sensor 3",
+    "ar": "خلل بمقاومة سخان حساس الأكسجين 3 — البنك 1",
+    "sv": "Fel i värmarresistansen för syresond 3 – bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0055",
+        "code": "P0055",
+        "original": "HO2S Heater Resistance Bank 1 Sensor 3",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – oxygen sensor heater monitor (p. 50)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – heater electrical criteria (p. 52)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=52"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بمقاومة سخان حساس الأكسجين 3 — البنك 1",
+            "meaning": "لم يتطابق السلوك الكهربائي لسخان الحساس مع المقاومة المتوقعة؛ لا يثبت هذا تلف عنصر قياس الأكسجين.",
+            "detected": "في الأنظمة الموثقة يراقب الكمبيوتر تيار السخان أثناء تشغيله ويستدل على سلوك المقاومة خارج المجال.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "HO2S Heater Resistance Bank 1 Sensor 3",
+            "meaning": "The heater electrical behavior for oxygen sensor 3, bank 1, is inconsistent with expected resistance; oxygen measurement itself is not necessarily faulty.",
+            "detected": "In documented designs the controller uses heater current during operation to identify out-of-range resistance behavior.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i värmarresistansen för syresond 3 – bank 1",
+            "meaning": "Värmarens elektriska beteende avviker från förväntad resistans; det fastställer inte fel på syremätningen.",
+            "detected": "I dokumenterade system används värmarströmmen vid drift för att identifiera avvikande resistans.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0056",
+    "en": "HO2S Heater Control Circuit Bank 2 Sensor 2",
+    "ar": "خلل بدائرة التحكم بسخان حساس الأكسجين 2 — البنك 2",
+    "sv": "Fel i styrkretsen för värmaren till syresond 2 – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0056",
+        "code": "P0056",
+        "original": "HO2S Heater Control Circuit Bank 2 Sensor 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – oxygen sensor heater monitor (p. 50)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – heater electrical criteria (p. 52)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=52"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بدائرة التحكم بسخان حساس الأكسجين 2 — البنك 2",
+            "meaning": "رصد الكمبيوتر خللًا في دائرة التحكم بتدفئة حساس الأكسجين، وليس بالضرورة في إشارة قياسه.",
+            "detected": "تراقب بعض الأنظمة حالة مشغل الخرج الكهربائي للسخان بالإضافة إلى تياره وسلوك التحكم بدرجته الحرارية.",
+            "causes": [
+              "خلل بإشارة حالة مشغل السخان أو استجابته الكهربائية"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "HO2S Heater Control Circuit Bank 2 Sensor 2",
+            "meaning": "The control unit detected a heater-control circuit fault for oxygen sensor 2, bank 2; the oxygen sensing signal is not necessarily defective.",
+            "detected": "Some designs monitor heater-driver feedback along with current and temperature-control response.",
+            "causes": [
+              "Heater driver feedback or electrical response indicating a fault"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i styrkretsen för värmaren till syresond 2 – bank 2",
+            "meaning": "Styrenheten registrerade fel i sondens elektriska värmarstyrning, inte nödvändigtvis i dess mätsignal.",
+            "detected": "Vissa system övervakar värmarens utgångsstatus tillsammans med ström och temperaturreglering.",
+            "causes": [
+              "Felindikation från värmarens utgångssteg eller elektriska respons"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0059",
+    "en": "HO2S Heater Resistance Bank 2 Sensor 1",
+    "ar": "خلل بمقاومة سخان حساس الأكسجين 1 — البنك 2",
+    "sv": "Fel i värmarresistansen för syresond 1 – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=27",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0059",
+        "code": "P0059",
+        "original": "HO2S Heater Resistance Bank 2 Sensor 1",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – oxygen sensor heater monitor (p. 27)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=27"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – heater electrical criteria (p. 28)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=28"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بمقاومة سخان حساس الأكسجين 1 — البنك 2",
+            "meaning": "لم يتطابق السلوك الكهربائي لسخان الحساس مع المقاومة المتوقعة؛ لا يثبت هذا تلف عنصر قياس الأكسجين.",
+            "detected": "في الأنظمة الموثقة يراقب الكمبيوتر تيار السخان أثناء تشغيله ويستدل على سلوك المقاومة خارج المجال.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "HO2S Heater Resistance Bank 2 Sensor 1",
+            "meaning": "The heater electrical behavior for oxygen sensor 1, bank 2, is inconsistent with expected resistance; oxygen measurement itself is not necessarily faulty.",
+            "detected": "In documented designs the controller uses heater current during operation to identify out-of-range resistance behavior.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i värmarresistansen för syresond 1 – bank 2",
+            "meaning": "Värmarens elektriska beteende avviker från förväntad resistans; det fastställer inte fel på syremätningen.",
+            "detected": "I dokumenterade system används värmarströmmen vid drift för att identifiera avvikande resistans.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0060",
+    "en": "HO2S Heater Resistance Bank 2 Sensor 2",
+    "ar": "خلل بمقاومة سخان حساس الأكسجين 2 — البنك 2",
+    "sv": "Fel i värmarresistansen för syresond 2 – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0060",
+        "code": "P0060",
+        "original": "HO2S Heater Resistance Bank 2 Sensor 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – oxygen sensor heater monitor (p. 50)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – heater electrical criteria (p. 52)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=52"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بمقاومة سخان حساس الأكسجين 2 — البنك 2",
+            "meaning": "لم يتطابق السلوك الكهربائي لسخان الحساس مع المقاومة المتوقعة؛ لا يثبت هذا تلف عنصر قياس الأكسجين.",
+            "detected": "في الأنظمة الموثقة يراقب الكمبيوتر تيار السخان أثناء تشغيله ويستدل على سلوك المقاومة خارج المجال.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "HO2S Heater Resistance Bank 2 Sensor 2",
+            "meaning": "The heater electrical behavior for oxygen sensor 2, bank 2, is inconsistent with expected resistance; oxygen measurement itself is not necessarily faulty.",
+            "detected": "In documented designs the controller uses heater current during operation to identify out-of-range resistance behavior.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i värmarresistansen för syresond 2 – bank 2",
+            "meaning": "Värmarens elektriska beteende avviker från förväntad resistans; det fastställer inte fel på syremätningen.",
+            "detected": "I dokumenterade system används värmarströmmen vid drift för att identifiera avvikande resistans.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0061",
+    "en": "HO2S Heater Resistance Bank 2 Sensor 3",
+    "ar": "خلل بمقاومة سخان حساس الأكسجين 3 — البنك 2",
+    "sv": "Fel i värmarresistansen för syresond 3 – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0061",
+        "code": "P0061",
+        "original": "HO2S Heater Resistance Bank 2 Sensor 3",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – oxygen sensor heater monitor (p. 50)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=50"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – heater electrical criteria (p. 52)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=52"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بمقاومة سخان حساس الأكسجين 3 — البنك 2",
+            "meaning": "لم يتطابق السلوك الكهربائي لسخان الحساس مع المقاومة المتوقعة؛ لا يثبت هذا تلف عنصر قياس الأكسجين.",
+            "detected": "في الأنظمة الموثقة يراقب الكمبيوتر تيار السخان أثناء تشغيله ويستدل على سلوك المقاومة خارج المجال.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "HO2S Heater Resistance Bank 2 Sensor 3",
+            "meaning": "The heater electrical behavior for oxygen sensor 3, bank 2, is inconsistent with expected resistance; oxygen measurement itself is not necessarily faulty.",
+            "detected": "In documented designs the controller uses heater current during operation to identify out-of-range resistance behavior.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i värmarresistansen för syresond 3 – bank 2",
+            "meaning": "Värmarens elektriska beteende avviker från förväntad resistans; det fastställer inte fel på syremätningen.",
+            "detected": "I dokumenterade system används värmarströmmen vid drift för att identifiera avvikande resistans.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0071",
+    "en": "Ambient Air Temperature Sensor Range/Performance",
+    "ar": "إشارة حساس حرارة الهواء الخارجي خارج مجال الأداء المتوقع",
+    "sv": "Orimlig signal från utetemperaturgivaren",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=127",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0071",
+        "code": "P0071",
+        "original": "Ambient Air Temperature Sensor Range/Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – ambient air temperature plausibility (p. 127)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=127"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة حساس حرارة الهواء الخارجي خارج مجال الأداء المتوقع",
+            "meaning": "رصد الكمبيوتر قراءة لحرارة الهواء الخارجي لا تتفق مع المتوقع في ظروف المراقبة.",
+            "detected": "بعد التوقف لفترة، تقارن بعض الأنظمة قراءة الحرارة الخارجية بقراءات حرارة المحرك وهواء السحب.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Ambient Air Temperature Sensor Range/Performance",
+            "meaning": "The observed outside-air temperature reading is inconsistent with the monitor expectation.",
+            "detected": "After an engine-off period, some systems compare ambient temperature with engine and intake-air readings.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Orimlig signal från utetemperaturgivaren",
+            "meaning": "Utetemperaturvärdet stämde inte med övervakningens förväntan.",
+            "detected": "Efter en längre avstängningsperiod jämför vissa system utetemperaturen med motor- och insugslufttemperatur.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0072",
+    "en": "Ambient Air Temperature Sensor Circuit Low",
+    "ar": "إشارة منخفضة في دائرة حساس حرارة الهواء الخارجي",
+    "sv": "Låg signal från utetemperatur",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=119",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0072",
+        "code": "P0072",
+        "original": "Ambient Air Temperature Sensor Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – temperature input electrical checks (p. 119)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=119"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة منخفضة في دائرة حساس حرارة الهواء الخارجي",
+            "meaning": "قيمة الدخل الكهربائي منخفضة مقارنة بمجاله المتوقع. لا يعني ذلك بالضرورة أن درجة الحرارة الفعلية منخفضة.",
+            "detected": "تراقب الأنظمة الموثقة جهد الدخل الكهربائي وتقارنه بمجاله المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Ambient Air Temperature Sensor Circuit Low",
+            "meaning": "The ambient air temperature sensor input is electrically low; the actual temperature is not necessarily low.",
+            "detected": "The documented systems compare measured input voltage with permissible bounds.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Låg signal från utetemperatur",
+            "meaning": "Den elektriska insignalen är låg mot sitt förväntade område; det betyder inte att den faktiska temperaturen är låg.",
+            "detected": "Dokumenterade system jämför insignalen med tillåtna spänningsgränser.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0073",
+    "en": "Ambient Air Temperature Sensor Circuit High",
+    "ar": "إشارة مرتفعة في دائرة حساس حرارة الهواء الخارجي",
+    "sv": "Hög signal från utetemperatur",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=119",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0073",
+        "code": "P0073",
+        "original": "Ambient Air Temperature Sensor Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – temperature input electrical checks (p. 119)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=119"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة مرتفعة في دائرة حساس حرارة الهواء الخارجي",
+            "meaning": "قيمة الدخل الكهربائي مرتفعة مقارنة بمجاله المتوقع. لا يعني ذلك بالضرورة أن درجة الحرارة الفعلية مرتفعة.",
+            "detected": "تراقب الأنظمة الموثقة جهد الدخل الكهربائي وتقارنه بمجاله المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Ambient Air Temperature Sensor Circuit High",
+            "meaning": "The ambient air temperature sensor input is electrically high; the actual temperature is not necessarily high.",
+            "detected": "The documented systems compare measured input voltage with permissible bounds.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Hög signal från utetemperatur",
+            "meaning": "Den elektriska insignalen är hög mot sitt förväntade område; det betyder inte att den faktiska temperaturen är hög.",
+            "detected": "Dokumenterade system jämför insignalen med tillåtna spänningsgränser.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0120",
+    "en": "Throttle/Pedal Position Sensor/Switch “A” Circuit",
+    "ar": "خلل بدائرة حساس موضع الخانق/دواسة الوقود A",
+    "sv": "Kretsfel för gasspjälls-/pedallägesgivare A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=110",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0120",
+        "code": "P0120",
+        "original": "Throttle/Pedal Position Sensor/Switch “A” Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – throttle position signal monitoring (p. 110)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=110"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بدائرة حساس موضع الخانق/دواسة الوقود A",
+            "meaning": "تم رصد خلل في مسار إشارة الموضع، ولا يثبت الكود أن صمام الخانق عالق ميكانيكيًا.",
+            "detected": "بعض أنظمة فورد ترصد حالة الخلل الصادرة من جهاز إرسال الإشارة الرقمية وتتبع استمرارها.",
+            "causes": [
+              "خلل بجهاز إرسال الإشارة الرقمية في الأنظمة الموثقة"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Throttle/Pedal Position Sensor/Switch “A” Circuit",
+            "meaning": "A fault in the position-sensor signal path A was registered, not proof of a mechanically stuck throttle.",
+            "detected": "Some Ford implementations monitor a diagnostic status from the digital signal device and its persistence.",
+            "causes": [
+              "Fault in the digital signal device, in documented implementations"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Kretsfel för gasspjälls-/pedallägesgivare A",
+            "meaning": "Ett fel i lägesgivarens signalväg registrerades, utan att detta visar att gasspjället kärvar.",
+            "detected": "Vissa Ford-system övervakar den digitala signalenhetens felstatus och dess varaktighet.",
+            "causes": [
+              "Fel i den digitala signalenheten i dokumenterade tillämpningar"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0124",
+    "en": "Throttle/Pedal Position Sensor/Switch “A” Circuit Intermittent",
+    "ar": "إشارة متقطعة في دائرة حساس موضع الخانق/دواسة الوقود A",
+    "sv": "Intermittent signal för gasspjälls-/pedallägesgivare A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=110",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0124",
+        "code": "P0124",
+        "original": "Throttle/Pedal Position Sensor/Switch “A” Circuit Intermittent",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – throttle position signal monitoring (p. 110)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=110"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة متقطعة في دائرة حساس موضع الخانق/دواسة الوقود A",
+            "meaning": "تم رصد خلل متقطع في مسار إشارة الموضع، ولا يثبت الكود أن صمام الخانق عالق ميكانيكيًا.",
+            "detected": "بعض أنظمة فورد ترصد حالة الخلل الصادرة من جهاز إرسال الإشارة الرقمية وتتبع استمرارها.",
+            "causes": [
+              "خلل بجهاز إرسال الإشارة الرقمية في الأنظمة الموثقة"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Throttle/Pedal Position Sensor/Switch “A” Circuit Intermittent",
+            "meaning": "A temporary/intermittent fault in the position-sensor signal path A was registered, not proof of a mechanically stuck throttle.",
+            "detected": "Some Ford implementations monitor a diagnostic status from the digital signal device and its persistence.",
+            "causes": [
+              "Fault in the digital signal device, in documented implementations"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Intermittent signal för gasspjälls-/pedallägesgivare A",
+            "meaning": "Ett intermittent fel i lägesgivarens signalväg registrerades, utan att detta visar att gasspjället kärvar.",
+            "detected": "Vissa Ford-system övervakar den digitala signalenhetens felstatus och dess varaktighet.",
+            "causes": [
+              "Fel i den digitala signalenheten i dokumenterade tillämpningar"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0182",
+    "en": "Fuel Temperature Sensor A Circuit Low",
+    "ar": "إشارة منخفضة في دائرة حساس حرارة الوقود A",
+    "sv": "Låg signal från bränsletemperaturgivare A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=118",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0182",
+        "code": "P0182",
+        "original": "Fuel Temperature Sensor A Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – temperature input electrical checks (p. 118)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=118"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة منخفضة في دائرة حساس حرارة الوقود A",
+            "meaning": "قيمة الدخل الكهربائي منخفضة مقارنة بمجاله المتوقع. لا يعني ذلك بالضرورة أن درجة الحرارة الفعلية منخفضة.",
+            "detected": "تراقب الأنظمة الموثقة جهد الدخل الكهربائي وتقارنه بمجاله المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Fuel Temperature Sensor A Circuit Low",
+            "meaning": "The fuel temperature A sensor input is electrically low; the actual temperature is not necessarily low.",
+            "detected": "The documented systems compare measured input voltage with permissible bounds.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Låg signal från bränsletemperaturgivare A",
+            "meaning": "Den elektriska insignalen är låg mot sitt förväntade område; det betyder inte att den faktiska temperaturen är låg.",
+            "detected": "Dokumenterade system jämför insignalen med tillåtna spänningsgränser.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0183",
+    "en": "Fuel Temperature Sensor A Circuit High",
+    "ar": "إشارة مرتفعة في دائرة حساس حرارة الوقود A",
+    "sv": "Hög signal från bränsletemperaturgivare A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=118",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0183",
+        "code": "P0183",
+        "original": "Fuel Temperature Sensor A Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – temperature input electrical checks (p. 118)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=118"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة مرتفعة في دائرة حساس حرارة الوقود A",
+            "meaning": "قيمة الدخل الكهربائي مرتفعة مقارنة بمجاله المتوقع. لا يعني ذلك بالضرورة أن درجة الحرارة الفعلية مرتفعة.",
+            "detected": "تراقب الأنظمة الموثقة جهد الدخل الكهربائي وتقارنه بمجاله المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Fuel Temperature Sensor A Circuit High",
+            "meaning": "The fuel temperature A sensor input is electrically high; the actual temperature is not necessarily high.",
+            "detected": "The documented systems compare measured input voltage with permissible bounds.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Hög signal från bränsletemperaturgivare A",
+            "meaning": "Den elektriska insignalen är hög mot sitt förväntade område; det betyder inte att den faktiska temperaturen är hög.",
+            "detected": "Dokumenterade system jämför insignalen med tillåtna spänningsgränser.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0197",
+    "en": "Engine Oil Temperature Sensor A Circuit Low",
+    "ar": "إشارة منخفضة في دائرة حساس حرارة زيت المحرك A",
+    "sv": "Låg signal från motoroljans temperaturgivare A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=148",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0197",
+        "code": "P0197",
+        "original": "Engine Oil Temperature Sensor A Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – temperature input electrical checks (p. 148)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=148"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة منخفضة في دائرة حساس حرارة زيت المحرك A",
+            "meaning": "قيمة الدخل الكهربائي منخفضة مقارنة بمجاله المتوقع. لا يعني ذلك بالضرورة أن درجة الحرارة الفعلية منخفضة.",
+            "detected": "تراقب الأنظمة الموثقة جهد الدخل الكهربائي وتقارنه بمجاله المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Engine Oil Temperature Sensor A Circuit Low",
+            "meaning": "The engine oil temperature A sensor input is electrically low; the actual temperature is not necessarily low.",
+            "detected": "The documented systems compare measured input voltage with permissible bounds.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Låg signal från motoroljans temperaturgivare A",
+            "meaning": "Den elektriska insignalen är låg mot sitt förväntade område; det betyder inte att den faktiska temperaturen är låg.",
+            "detected": "Dokumenterade system jämför insignalen med tillåtna spänningsgränser.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0198",
+    "en": "Engine Oil Temperature Sensor A Circuit High",
+    "ar": "إشارة مرتفعة في دائرة حساس حرارة زيت المحرك A",
+    "sv": "Hög signal från motoroljans temperaturgivare A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=148",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0198",
+        "code": "P0198",
+        "original": "Engine Oil Temperature Sensor A Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – temperature input electrical checks (p. 148)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=148"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة مرتفعة في دائرة حساس حرارة زيت المحرك A",
+            "meaning": "قيمة الدخل الكهربائي مرتفعة مقارنة بمجاله المتوقع. لا يعني ذلك بالضرورة أن درجة الحرارة الفعلية مرتفعة.",
+            "detected": "تراقب الأنظمة الموثقة جهد الدخل الكهربائي وتقارنه بمجاله المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Engine Oil Temperature Sensor A Circuit High",
+            "meaning": "The engine oil temperature A sensor input is electrically high; the actual temperature is not necessarily high.",
+            "detected": "The documented systems compare measured input voltage with permissible bounds.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Hög signal från motoroljans temperaturgivare A",
+            "meaning": "Den elektriska insignalen är hög mot sitt förväntade område; det betyder inte att den faktiska temperaturen är hög.",
+            "detected": "Dokumenterade system jämför insignalen med tillåtna spänningsgränser.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0222",
+    "en": "Throttle/Pedal Position Sensor/Switch “B” Circuit Low",
+    "ar": "إشارة منخفضة في دائرة حساس موضع الخانق/دواسة الوقود B",
+    "sv": "Låg signal för gasspjälls-/pedallägesgivare B",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=110",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0222",
+        "code": "P0222",
+        "original": "Throttle/Pedal Position Sensor/Switch “B” Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – throttle position signal monitoring (p. 110)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=110"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة منخفضة في دائرة حساس موضع الخانق/دواسة الوقود B",
+            "meaning": "رصد الكمبيوتر إشارة موضع منخفضة خارج المجال الكهربائي المتوقع؛ لا يثبت الكود الموضع الفعلي.",
+            "detected": "تراقب بعض الأنظمة جهد إشارة الموضع ومجاله المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Throttle/Pedal Position Sensor/Switch “B” Circuit Low",
+            "meaning": "The sensor B input was electrically low; this does not establish actual pedal or throttle position.",
+            "detected": "Some designs monitor position signal voltage against permissible bounds.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Låg signal för gasspjälls-/pedallägesgivare B",
+            "meaning": "Styrenheten registrerade en låg elektrisk lägessignal; det fastställer inte den verkliga positionen.",
+            "detected": "Vissa system övervakar lägessignalens spänning mot tillåtna gränser.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0223",
+    "en": "Throttle/Pedal Position Sensor/Switch “B” Circuit High",
+    "ar": "إشارة مرتفعة في دائرة حساس موضع الخانق/دواسة الوقود B",
+    "sv": "Hög signal för gasspjälls-/pedallägesgivare B",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=110",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0223",
+        "code": "P0223",
+        "original": "Throttle/Pedal Position Sensor/Switch “B” Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – throttle position signal monitoring (p. 110)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=110"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة مرتفعة في دائرة حساس موضع الخانق/دواسة الوقود B",
+            "meaning": "رصد الكمبيوتر إشارة موضع مرتفعة خارج المجال الكهربائي المتوقع؛ لا يثبت الكود الموضع الفعلي.",
+            "detected": "تراقب بعض الأنظمة جهد إشارة الموضع ومجاله المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Throttle/Pedal Position Sensor/Switch “B” Circuit High",
+            "meaning": "The sensor B input was electrically high; this does not establish actual pedal or throttle position.",
+            "detected": "Some designs monitor position signal voltage against permissible bounds.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Hög signal för gasspjälls-/pedallägesgivare B",
+            "meaning": "Styrenheten registrerade en hög elektrisk lägessignal; det fastställer inte den verkliga positionen.",
+            "detected": "Vissa system övervakar lägessignalens spänning mot tillåtna gränser.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0225",
+    "en": "Throttle/Pedal Position Sensor/Switch “C” Circuit",
+    "ar": "خلل بدائرة حساس موضع الخانق/دواسة الوقود C",
+    "sv": "Kretsfel för gasspjälls-/pedallägesgivare C",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=111",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0225",
+        "code": "P0225",
+        "original": "Throttle/Pedal Position Sensor/Switch “C” Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – throttle position signal monitoring (p. 111)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=111"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بدائرة حساس موضع الخانق/دواسة الوقود C",
+            "meaning": "تم رصد خلل في مسار إشارة الموضع، ولا يثبت الكود أن صمام الخانق عالق ميكانيكيًا.",
+            "detected": "بعض أنظمة فورد ترصد حالة الخلل الصادرة من جهاز إرسال الإشارة الرقمية وتتبع استمرارها.",
+            "causes": [
+              "خلل بجهاز إرسال الإشارة الرقمية في الأنظمة الموثقة"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Throttle/Pedal Position Sensor/Switch “C” Circuit",
+            "meaning": "A fault in the position-sensor signal path C was registered, not proof of a mechanically stuck throttle.",
+            "detected": "Some Ford implementations monitor a diagnostic status from the digital signal device and its persistence.",
+            "causes": [
+              "Fault in the digital signal device, in documented implementations"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Kretsfel för gasspjälls-/pedallägesgivare C",
+            "meaning": "Ett fel i lägesgivarens signalväg registrerades, utan att detta visar att gasspjället kärvar.",
+            "detected": "Vissa Ford-system övervakar den digitala signalenhetens felstatus och dess varaktighet.",
+            "causes": [
+              "Fel i den digitala signalenheten i dokumenterade tillämpningar"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0229",
+    "en": "Throttle/Pedal Position Sensor/Switch “C” Circuit Intermittent",
+    "ar": "إشارة متقطعة في دائرة حساس موضع الخانق/دواسة الوقود C",
+    "sv": "Intermittent signal för gasspjälls-/pedallägesgivare C",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=111",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0229",
+        "code": "P0229",
+        "original": "Throttle/Pedal Position Sensor/Switch “C” Circuit Intermittent",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – throttle position signal monitoring (p. 111)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=111"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة متقطعة في دائرة حساس موضع الخانق/دواسة الوقود C",
+            "meaning": "تم رصد خلل متقطع في مسار إشارة الموضع، ولا يثبت الكود أن صمام الخانق عالق ميكانيكيًا.",
+            "detected": "بعض أنظمة فورد ترصد حالة الخلل الصادرة من جهاز إرسال الإشارة الرقمية وتتبع استمرارها.",
+            "causes": [
+              "خلل بجهاز إرسال الإشارة الرقمية في الأنظمة الموثقة"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Throttle/Pedal Position Sensor/Switch “C” Circuit Intermittent",
+            "meaning": "A temporary/intermittent fault in the position-sensor signal path C was registered, not proof of a mechanically stuck throttle.",
+            "detected": "Some Ford implementations monitor a diagnostic status from the digital signal device and its persistence.",
+            "causes": [
+              "Fault in the digital signal device, in documented implementations"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Intermittent signal för gasspjälls-/pedallägesgivare C",
+            "meaning": "Ett intermittent fel i lägesgivarens signalväg registrerades, utan att detta visar att gasspjället kärvar.",
+            "detected": "Vissa Ford-system övervakar den digitala signalenhetens felstatus och dess varaktighet.",
+            "causes": [
+              "Fel i den digitala signalenheten i dokumenterade tillämpningar"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0325",
+    "en": "Knock Sensor 1 Circuit Bank 1 or Single Sensor",
+    "ar": "خلل بدائرة حساس الطرق 1 — البنك 1 أو الحساس الوحيد",
+    "sv": "Fel i kretsen för knackgivare 1 – bank 1 eller enda givaren",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0325",
+        "code": "P0325",
+        "original": "Knock Sensor 1 Circuit Bank 1 or Single Sensor",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock sensor monitor (p. 142)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock circuit functional checks (p. 143)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=143"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بدائرة حساس الطرق 1 — البنك 1 أو الحساس الوحيد",
+            "meaning": "رصد الكمبيوتر إشارة غير كافية أو غير صالحة في دائرة حساس الاهتزاز المرتبط بالطرق؛ لا يثبت ذلك حصول طرق احتراق فعلي.",
+            "detected": "تراقب بعض الأنظمة مستوى إشارة حساس الاهتزاز وفق سرعة المحرك.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Knock Sensor 1 Circuit Bank 1 or Single Sensor",
+            "meaning": "The controller detected insufficient or invalid knock-sensor circuit feedback, not proof of actual combustion knock.",
+            "detected": "Some systems monitor knock sensor signal level with reference to engine speed.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i kretsen för knackgivare 1 – bank 1 eller enda givaren",
+            "meaning": "Styrenheten registrerade otillräcklig eller ogiltig signal från knackgivaren, inte bevis på verklig knackning.",
+            "detected": "Vissa system övervakar knackgivarens signalnivå med hänsyn till motorvarvtalet.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0327",
+    "en": "Knock Sensor 1 Circuit Low Bank 1 or Single Sensor",
+    "ar": "إشارة منخفضة بدائرة حساس الطرق 1 — البنك 1 أو الحساس الوحيد",
+    "sv": "Låg signal i kretsen för knackgivare 1 – bank 1 eller enda givaren",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0327",
+        "code": "P0327",
+        "original": "Knock Sensor 1 Circuit Low Bank 1 or Single Sensor",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock sensor monitor (p. 142)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock circuit functional checks (p. 143)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=143"
+          },
+          {
+            "label": "Audi TT manufacturer quick reference, knock sensor circuit examples",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10203515-9999.pdf#page=161"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة منخفضة بدائرة حساس الطرق 1 — البنك 1 أو الحساس الوحيد",
+            "meaning": "رصد الكمبيوتر حالة كهربائية منخفضة في دائرة الحساس خلال مراقبتها، وليس مقدار الطرق الفعلي داخل المحرك.",
+            "detected": "تختبر بعض وحدات التحكم دائرة الحساس بإشارة كهربائية وتراقب استجابتها.",
+            "causes": [
+              "قصر إلى الأرضي في بعض التطبيقات الموثقة"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Knock Sensor 1 Circuit Low Bank 1 or Single Sensor",
+            "meaning": "The monitored knock sensor circuit registered an electrically low state, not the amount of actual engine knock.",
+            "detected": "Some controllers apply an electrical stimulus to the sensing path and monitor its response.",
+            "causes": [
+              "Short to ground in a documented application"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Låg signal i kretsen för knackgivare 1 – bank 1 eller enda givaren",
+            "meaning": "Kretsen registrerades i ett lågt elektriskt tillstånd, inte ett mått på faktisk knackning.",
+            "detected": "Vissa styrenheter testar givarkretsen elektriskt och övervakar responsen.",
+            "causes": [
+              "Kortslutning mot jord i en dokumenterad tillämpning"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0328",
+    "en": "Knock Sensor 1 Circuit High Bank 1 or Single Sensor",
+    "ar": "إشارة مرتفعة بدائرة حساس الطرق 1 — البنك 1 أو الحساس الوحيد",
+    "sv": "Hög signal i kretsen för knackgivare 1 – bank 1 eller enda givaren",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0328",
+        "code": "P0328",
+        "original": "Knock Sensor 1 Circuit High Bank 1 or Single Sensor",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock sensor monitor (p. 142)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock circuit functional checks (p. 143)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=143"
+          },
+          {
+            "label": "Audi TT manufacturer quick reference, knock sensor circuit examples",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10203515-9999.pdf#page=161"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة مرتفعة بدائرة حساس الطرق 1 — البنك 1 أو الحساس الوحيد",
+            "meaning": "رصد الكمبيوتر حالة كهربائية مرتفعة في دائرة الحساس خلال مراقبتها، وليس مقدار الطرق الفعلي داخل المحرك.",
+            "detected": "تختبر بعض وحدات التحكم دائرة الحساس بإشارة كهربائية وتراقب استجابتها.",
+            "causes": [
+              "قصر إلى التغذية في بعض التطبيقات الموثقة"
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Knock Sensor 1 Circuit High Bank 1 or Single Sensor",
+            "meaning": "The monitored knock sensor circuit registered an electrically high state, not the amount of actual engine knock.",
+            "detected": "Some controllers apply an electrical stimulus to the sensing path and monitor its response.",
+            "causes": [
+              "Short to supply in a documented application"
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Hög signal i kretsen för knackgivare 1 – bank 1 eller enda givaren",
+            "meaning": "Kretsen registrerades i ett högt elektriskt tillstånd, inte ett mått på faktisk knackning.",
+            "detected": "Vissa styrenheter testar givarkretsen elektriskt och övervakar responsen.",
+            "causes": [
+              "Kortslutning mot matning i en dokumenterad tillämpning"
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0330",
+    "en": "Knock Sensor 2 Circuit Bank 2",
+    "ar": "خلل بدائرة حساس الطرق 2 — البنك 2",
+    "sv": "Fel i kretsen för knackgivare 2 – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0330",
+        "code": "P0330",
+        "original": "Knock Sensor 2 Circuit Bank 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock sensor monitor (p. 142)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock circuit functional checks (p. 143)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=143"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بدائرة حساس الطرق 2 — البنك 2",
+            "meaning": "رصد الكمبيوتر إشارة غير كافية أو غير صالحة في دائرة حساس الاهتزاز المرتبط بالطرق؛ لا يثبت ذلك حصول طرق احتراق فعلي.",
+            "detected": "تراقب بعض الأنظمة مستوى إشارة حساس الاهتزاز وفق سرعة المحرك.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Knock Sensor 2 Circuit Bank 2",
+            "meaning": "The controller detected insufficient or invalid knock-sensor circuit feedback, not proof of actual combustion knock.",
+            "detected": "Some systems monitor knock sensor signal level with reference to engine speed.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Fel i kretsen för knackgivare 2 – bank 2",
+            "meaning": "Styrenheten registrerade otillräcklig eller ogiltig signal från knackgivaren, inte bevis på verklig knackning.",
+            "detected": "Vissa system övervakar knackgivarens signalnivå med hänsyn till motorvarvtalet.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0332",
+    "en": "Knock Sensor 2 Circuit Low Bank 2",
+    "ar": "إشارة منخفضة بدائرة حساس الطرق 2 — البنك 2",
+    "sv": "Låg signal i kretsen för knackgivare 2 – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0332",
+        "code": "P0332",
+        "original": "Knock Sensor 2 Circuit Low Bank 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock sensor monitor (p. 142)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock circuit functional checks (p. 143)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=143"
+          },
+          {
+            "label": "Audi TT manufacturer quick reference, knock sensor circuit examples",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10203515-9999.pdf#page=161"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة منخفضة بدائرة حساس الطرق 2 — البنك 2",
+            "meaning": "رصد الكمبيوتر حالة كهربائية منخفضة في دائرة الحساس خلال مراقبتها، وليس مقدار الطرق الفعلي داخل المحرك.",
+            "detected": "تختبر بعض وحدات التحكم دائرة الحساس بإشارة كهربائية وتراقب استجابتها.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Knock Sensor 2 Circuit Low Bank 2",
+            "meaning": "The monitored knock sensor circuit registered an electrically low state, not the amount of actual engine knock.",
+            "detected": "Some controllers apply an electrical stimulus to the sensing path and monitor its response.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Låg signal i kretsen för knackgivare 2 – bank 2",
+            "meaning": "Kretsen registrerades i ett lågt elektriskt tillstånd, inte ett mått på faktisk knackning.",
+            "detected": "Vissa styrenheter testar givarkretsen elektriskt och övervakar responsen.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0333",
+    "en": "Knock Sensor 2 Circuit High Bank 2",
+    "ar": "إشارة مرتفعة بدائرة حساس الطرق 2 — البنك 2",
+    "sv": "Hög signal i kretsen för knackgivare 2 – bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0333",
+        "code": "P0333",
+        "original": "Knock Sensor 2 Circuit High Bank 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock sensor monitor (p. 142)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=142"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD summary – knock circuit functional checks (p. 143)",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=143"
+          },
+          {
+            "label": "Audi TT manufacturer quick reference, knock sensor circuit examples",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10203515-9999.pdf#page=161"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة مرتفعة بدائرة حساس الطرق 2 — البنك 2",
+            "meaning": "رصد الكمبيوتر حالة كهربائية مرتفعة في دائرة الحساس خلال مراقبتها، وليس مقدار الطرق الفعلي داخل المحرك.",
+            "detected": "تختبر بعض وحدات التحكم دائرة الحساس بإشارة كهربائية وتراقب استجابتها.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "المراقبة والأسباب المحتملة المذكورة أمثلة من مراجع الشركات، وقد تختلف باختلاف السيارة. الكود لا يحدد القطعة التالفة وحده."
+          },
+          "en": {
+            "definition": "Knock Sensor 2 Circuit High Bank 2",
+            "meaning": "The monitored knock sensor circuit registered an electrically high state, not the amount of actual engine knock.",
+            "detected": "Some controllers apply an electrical stimulus to the sensing path and monitor its response.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "The monitoring and possible causes are manufacturer-documented examples; they may vary with the vehicle. The code alone does not establish a failed component."
+          },
+          "sv": {
+            "definition": "Hög signal i kretsen för knackgivare 2 – bank 2",
+            "meaning": "Kretsen registrerades i ett högt elektriskt tillstånd, inte ett mått på faktisk knackning.",
+            "detected": "Vissa styrenheter testar givarkretsen elektriskt och övervakar responsen.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen och möjliga orsaker är dokumenterade tillverkarexempel och kan variera mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  }
+]
