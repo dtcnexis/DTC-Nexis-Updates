@@ -1,0 +1,528 @@
+[
+  {
+    "id": "U0105",
+    "en": "Lost Communication With Fuel Injector Control Module",
+    "ar": "فقدان الاتصال بـوحدة التحكم بحقن الوقود FICM",
+    "sv": "Förlorad kommunikation med bränsleinsprutningens styrenhet FICM",
+    "source": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=43",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0105",
+        "code": "U0105",
+        "original": "Lost Communication With Fuel Injector Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford manufacturer OBD II five-digit code index",
+            "url": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=43"
+          },
+          {
+            "label": "Hyundai Genesis manufacturer scan example – stored injector controller communication code",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10074324-0699.pdf#page=17"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة التحكم بحقن الوقود FICM",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة التحكم بحقن الوقود FICM المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "تراقب الوحدة المستقبلة وصول البيانات المتوقعة من وحدة الحقن. يؤكد مرجع فورد هوية الكود، ولا يحدد مهلة اتصال موحدة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Fuel Injector Control Module",
+            "meaning": "A receiving controller did not obtain the expected communication from fuel injector control module FICM. This is not a confirmed module failure.",
+            "detected": "The receiving controller monitors for expected injector-controller communications. Ford confirms the code identity without specifying a universal timeout.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med bränsleinsprutningens styrenhet FICM",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från bränsleinsprutningens styrenhet FICM. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Mottagaren övervakar förväntad kommunikation från insprutningsstyrningen. Fords register bekräftar kodens innebörd utan en universell tidsgräns.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0114",
+    "en": "Lost Communication With Four-Wheel Drive Clutch Control Module",
+    "ar": "فقدان الاتصال بـوحدة التحكم بقابض الدفع الرباعي",
+    "sv": "Förlorad kommunikation med fyrhjulsdriftens kopplingsstyrenhet",
+    "source": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=43",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0114",
+        "code": "U0114",
+        "original": "Lost Communication With Four-Wheel Drive Clutch Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford manufacturer OBD II five-digit code index",
+            "url": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=43"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة التحكم بقابض الدفع الرباعي",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة التحكم بقابض الدفع الرباعي المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "رصد النظام غياب الاتصال المتوقع بوحدة التحكم بقابض الدفع الرباعي؛ مرجع فورد يحدد هوية الكود فقط. لا يثبت الكود حالة القابض الميكانيكية.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Four-Wheel Drive Clutch Control Module",
+            "meaning": "A receiving controller did not obtain the expected communication from four-wheel-drive clutch control module. This is not a confirmed module failure.",
+            "detected": "The receiving controller detects missing communication from the clutch controller. Ford’s index establishes the code identity, not a particular detection threshold or mechanical condition.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med fyrhjulsdriftens kopplingsstyrenhet",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från fyrhjulsdriftens kopplingsstyrenhet. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Mottagaren registrerar utebliven kommunikation från fyrhjulsdriftens kopplingsstyrning. Fords register anger kodens innebörd, inte någon specifik tidsgräns eller mekanisk status.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0120",
+    "en": "Lost Communication With Starter / Generator Control Module",
+    "ar": "فقدان الاتصال بـوحدة التحكم ببادئ التشغيل/المولد",
+    "sv": "Förlorad kommunikation med startgeneratorns styrenhet",
+    "source": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=43",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0120",
+        "code": "U0120",
+        "original": "Lost Communication With Starter / Generator Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford manufacturer OBD II five-digit code index",
+            "url": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=43"
+          },
+          {
+            "label": "Karma manufacturer bulletin – starter-generator communication unavailable",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10185495-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة التحكم ببادئ التشغيل/المولد",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة التحكم ببادئ التشغيل/المولد المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "توثق Karma حالة فقد الاتصال بوحدة بادئ التشغيل/المولد مع رسالة عدم توفر المولد. لا يثبت الكود خللًا ميكانيكيًا أو قيمة شحن بعينها.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Starter / Generator Control Module",
+            "meaning": "A receiving controller did not obtain the expected communication from starter/generator control module. This is not a confirmed module failure.",
+            "detected": "Karma documents this loss of communication accompanied by generator unavailability. Mechanical failure or a particular charging value is not established.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med startgeneratorns styrenhet",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från startgeneratorns styrenhet. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Karma dokumenterar kommunikationsbortfall tillsammans med otillgänglig generator. Mekaniskt fel eller ett visst laddningsvärde fastställs inte.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0123",
+    "en": "Lost Communication With Yaw Rate Sensor Module",
+    "ar": "فقدان الاتصال بـوحدة حساس معدل دوران السيارة حول المحور الرأسي Yaw Rate",
+    "sv": "Förlorad kommunikation med girhastighetsgivarens styrenhet",
+    "source": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=43",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0123",
+        "code": "U0123",
+        "original": "Lost Communication With Yaw Rate Sensor Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford manufacturer OBD II five-digit code index",
+            "url": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=43"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة حساس معدل دوران السيارة حول المحور الرأسي Yaw Rate",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة حساس معدل دوران السيارة حول المحور الرأسي Yaw Rate المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "يرصد النظام غياب معلومات معدل الدوران التي يتوقعها من وحدة الحساس؛ لا يثبت الكود قيمة دوران فعلية أو تلف الحساس. مرجع فورد يؤكد تعريف الكود.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Yaw Rate Sensor Module",
+            "meaning": "A receiving controller did not obtain the expected communication from yaw rate sensor module. This is not a confirmed module failure.",
+            "detected": "A receiver detects missing communication from the yaw-rate sensor module; actual vehicle yaw or sensor failure is not established. Ford confirms the code identity.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med girhastighetsgivarens styrenhet",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från girhastighetsgivarens styrenhet. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "En mottagare registrerar utebliven kommunikation från girhastighetsgivaren; faktisk girhastighet eller givarfel fastställs inte. Fords register bekräftar kodens innebörd.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0124",
+    "en": "Lost Communication With Lateral Acceleration Sensor Module",
+    "ar": "فقدان الاتصال بـوحدة حساس التسارع الجانبي",
+    "sv": "Förlorad kommunikation med sidaccelerationsgivarens styrenhet",
+    "source": "https://static.nhtsa.gov/odi/inv/2019/INOT-DP19004-77362.pdf#page=23",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0124",
+        "code": "U0124",
+        "original": "Lost Communication With Lateral Acceleration Sensor Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Toyota manufacturer brake control DTC table filed in regulatory investigation",
+            "url": "https://static.nhtsa.gov/odi/inv/2019/INOT-DP19004-77362.pdf#page=23"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة حساس التسارع الجانبي",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة حساس التسارع الجانبي المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "يوثق دليل تويوتا الكود ضمن مراقبة الاتصال بين وحدة المكابح ووحدة حساس التسارع. لا يثبت الكود قيمة التسارع الفعلية.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Lateral Acceleration Sensor Module",
+            "meaning": "A receiving controller did not obtain the expected communication from lateral acceleration sensor module. This is not a confirmed module failure.",
+            "detected": "Toyota documents this communication condition in the brake control system with the acceleration sensor; actual lateral acceleration is not established.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med sidaccelerationsgivarens styrenhet",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från sidaccelerationsgivarens styrenhet. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Toyota dokumenterar kommunikationstillståndet i bromsstyrsystemet med accelerationsgivaren; verklig sidacceleration fastställs inte.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0125",
+    "en": "Lost Communication With Multi-axis Acceleration Sensor Module",
+    "ar": "فقدان الاتصال بـوحدة حساس التسارع متعدد المحاور",
+    "sv": "Förlorad kommunikation med fleraxliga accelerationsgivarens styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10168234-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0125",
+        "code": "U0125",
+        "original": "Lost Communication With Multi-axis Acceleration Sensor Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM bulletin – multi-axis acceleration sensor communication and ESC warnings",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10168234-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة حساس التسارع متعدد المحاور",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة حساس التسارع متعدد المحاور المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "يوثق مرجع GM واقعة تسجيل الكود مع تحذير الثبات الإلكتروني أو فرامل التوقف. هذا كود اتصال وليس قياسًا مباشرًا لقيمة التسارع.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Multi-axis Acceleration Sensor Module",
+            "meaning": "A receiving controller did not obtain the expected communication from multi-axis acceleration sensor module. This is not a confirmed module failure.",
+            "detected": "GM documents the code occurring with stability or parking-brake warnings. It concerns data availability, not a direct acceleration value.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med fleraxliga accelerationsgivarens styrenhet",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från fleraxliga accelerationsgivarens styrenhet. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "GM dokumenterar koden tillsammans med varningar för stabilitetskontroll eller parkeringsbroms. Koden gäller datatillgänglighet, inte ett direkt accelerationsvärde.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0158",
+    "en": "Lost Communication With Head Up Display",
+    "ar": "فقدان الاتصال بـوحدة العرض على الزجاج الأمامي HUD",
+    "sv": "Förlorad kommunikation med head-up-displayens styrenhet HUD",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10231407-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0158",
+        "code": "U0158",
+        "original": "Lost Communication With Head Up Display",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM 22-NA-113 – HUD LIN message timing and standby behavior",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10231407-0001.pdf#page=1"
+          },
+          {
+            "label": "FCA STAR – HUD communication code after shipping mode",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11012037-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة العرض على الزجاج الأمامي HUD",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة العرض على الزجاج الأمامي HUD المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "توثق GM مثالًا لا يستجيب فيه العرض لأن توقيت بعض رسائل LIN أثناء الانتقال إلى وضع الاستعداد غير مناسب. لا يعني الكود أن الشاشة تالفة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Head Up Display",
+            "meaning": "A receiving controller did not obtain the expected communication from head-up display module. This is not a confirmed module failure.",
+            "detected": "GM documents a case involving LIN message timing as the HUD enters standby, potentially leaving it unavailable. A failed display is not established.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med head-up-displayens styrenhet HUD",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från head-up-displayens styrenhet HUD. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "GM dokumenterar ett fall där tidsförloppet för LIN-meddelanden vid övergång till viloläge kan göra visningen otillgänglig. Koden fastställer inte en defekt display.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0168",
+    "en": "Lost Communication With Vehicle Security Control Module",
+    "ar": "فقدان الاتصال بـوحدة التحكم بأمان المركبة",
+    "sv": "Förlorad kommunikation med fordonets säkerhetsstyrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10226011-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0168",
+        "code": "U0168",
+        "original": "Lost Communication With Vehicle Security Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Stellantis STAR – interior communication loss with security module",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10226011-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة التحكم بأمان المركبة",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة التحكم بأمان المركبة المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "يوثق مرجع Stellantis غياب الاتصال بوحدة الأمان ضمن أعطال اتصال شبكة داخلية. لا يثبت الكود حدوث محاولة سرقة أو عطل بوظيفة القفل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Vehicle Security Control Module",
+            "meaning": "A receiving controller did not obtain the expected communication from vehicle security control module. This is not a confirmed module failure.",
+            "detected": "Stellantis documents missing communication with the security module among interior network faults. The code does not establish a theft attempt or failed lock operation.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med fordonets säkerhetsstyrenhet",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från fordonets säkerhetsstyrenhet. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Stellantis dokumenterar utebliven kommunikation med säkerhetsstyrenheten bland interna nätverksfel. Koden fastställer varken stöldförsök eller felaktig låsfunktion.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0197",
+    "en": "Lost Communication With Telephone Control Module",
+    "ar": "فقدان الاتصال بـوحدة التحكم بالهاتف داخل السيارة",
+    "sv": "Förlorad kommunikation med telefonstyrenheten",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10121797-9999.pdf#page=2",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0197",
+        "code": "U0197",
+        "original": "Lost Communication With Telephone Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "FCA manufacturer bulletin – hands-free module fails to respond",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10121797-9999.pdf#page=2"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة التحكم بالهاتف داخل السيارة",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة التحكم بالهاتف داخل السيارة المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "توثق FCA حالة وحدة الهاتف المدمجة غير المستجيبة على الشبكة، لا يعني ذلك بالضرورة وجود عطل في هاتف المستخدم.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Telephone Control Module",
+            "meaning": "A receiving controller did not obtain the expected communication from telephone control module. This is not a confirmed module failure.",
+            "detected": "FCA documents a vehicle hands-free module failing to respond on the network; this does not establish a fault in the personal phone.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med telefonstyrenheten",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från telefonstyrenheten. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "FCA dokumenterar hur bilens handsfree-modul inte svarar på nätverket; användarens telefon behöver inte vara felaktig.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0306",
+    "en": "Software Incompatibility with Fuel Injector Control Module",
+    "ar": "عدم توافق برمجي مع وحدة التحكم بحقن الوقود",
+    "sv": "Programvaruinkompatibilitet med bränsleinsprutningens styrenhet",
+    "source": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=43",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0306",
+        "code": "U0306",
+        "original": "Software Incompatibility with Fuel Injector Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford manufacturer OBD II five-digit code index",
+            "url": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=43"
+          },
+          {
+            "label": "Ford manufacturer submitted DTC record – software incompatibility with injector controller",
+            "url": "https://static.nhtsa.gov/odi/inv/2013/INRD-PE13003-57065P.PDF#page=54"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "عدم توافق برمجي مع وحدة التحكم بحقن الوقود",
+            "meaning": "لم تتوافق البيانات أو تهيئة التحكم بحقن الوقود مع متطلبات البرنامج المستقبِل. لا يدل الكود وحده على فقد الاتصال أو تلف البخاخات.",
+            "detected": "تسجل الوحدة حالة عدم التوافق البرمجي. يؤكد مرجع فورد تعريف الكود، ولا يحدد معيارًا موحدًا لرفض البيانات.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Software Incompatibility with Fuel Injector Control Module",
+            "meaning": "The injector-controller data or configuration was incompatible with the receiving software’s expectations. Communication loss or injector failure is not established.",
+            "detected": "The system registers a software compatibility fault. Ford confirms the code identity but gives no universal rejection criterion in this reference.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Programvaruinkompatibilitet med bränsleinsprutningens styrenhet",
+            "meaning": "Insprutningsstyrningens data eller konfiguration stämde inte med mottagarens programkrav. Koden fastställer inte kommunikationsbortfall eller defekta spridare.",
+            "detected": "Systemet registrerar inkompatibilitet. Fords register bekräftar kodens innebörd men anger inget universellt kriterium för avvisade data.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  }
+]
