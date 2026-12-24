@@ -1,0 +1,39 @@
+[
+  {
+    "id": "eu-vw-golf-v-2005-bkc-map-supply",
+    "source": "https://www.hella.com/techworld/en/bi/vw-golf-5-with-problems-when-starting-engine/",
+    "en": "Volkswagen Golf V · 2005 build · 1.9 TDI BKC · MAP supply check for hard starting (possible code 17036). Use the vehicle wiring diagram to identify supply and sensor ground. With ignition on and the sensor connected, expect 5 V between them. If lower, recheck at the harness with the sensor disconnected. A return to 5 V points to a faulty sensor. This is the supply, not the pressure signal.",
+    "sv": "Volkswagen Golf V · tillverkad 2005 · 1.9 TDI BKC · MAP-givarens matning vid startsvårigheter (möjlig felkod 17036). Identifiera matning och givarjord i bilens kopplingsschema. Med tändningen på och givaren ansluten ska spänningen mellan dem vara 5 V. Vid lägre värde, mät igen på kabelstammen med givaren urkopplad. Återgång till 5 V tyder på givarfel. Mätningen avser matningen, inte trycksignalen.",
+    "ar": "Volkswagen Golf V · إنتاج 2005 · 1.9 TDI BKC · فحص تغذية حساس ضغط مجمع السحب MAP عند صعوبة التشغيل، وقد يظهر الرمز 17036. حدّد طرف التغذية وأرضي الحساس من مخطط السيارة. مع تشغيل الإشعال والحساس موصول، الجهد المتوقع بينهما 5 فولت. إذا كان أقل، أعد القياس على الضفيرة والحساس مفصول. عودة الجهد إلى 5 فولت تشير إلى خلل في الحساس. القياس يخص التغذية وليس إشارة الضغط.",
+    "values": {
+      "schemaVersion": 1,
+      "cardId": "sensorTests",
+      "contentType": "sensor-measurement",
+      "scope": {
+        "make": "Volkswagen",
+        "model": "Golf",
+        "modelYear": 2005,
+        "market": "EU",
+        "engineCode": "BKC",
+        "fuelType": "diesel",
+        "part": "MAP sensor"
+      },
+      "locator": "HELLA · VW Golf 5 · poor engine starting behaviour · 1.9 TDI BKC · 2005 build · Engine starting problems · 6PP 009 400-471",
+      "content": {
+        "sensor": "Intake manifold pressure sensor (MAP)",
+        "connector": "MAP sensor connector, connected for the initial test",
+        "terminal": "Positive supply terminal identified from vehicle wiring diagram",
+        "referencePoint": "Sensor ground terminal identified from vehicle wiring diagram",
+        "signal": "DC supply voltage",
+        "conditions": "Golf V built in 2005, 1.9 TDI BKC. Ignition on, sensor connected. If below 5 V, repeat on the harness with the sensor disconnected. Recovery to 5 V indicates a sensor fault.",
+        "expected": {
+          "minimum": 5,
+          "maximum": 5,
+          "unit": "V"
+        }
+      },
+      "fitmentVerified": true,
+      "publish": true
+    }
+  }
+]
