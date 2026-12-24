@@ -1,0 +1,616 @@
+[
+  {
+    "ar": "التحكم بمحرك مضخة ABS",
+    "en": "ABS Pump Motor Control",
+    "id": "C0020",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1",
+    "sv": "Styrning av ABS-pumpmotor",
+    "values": {
+      "record": {
+        "code": "C0020",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف التلامس الكهربائي داخل محرك المضخة هو أحد الأمثلة الموثّقة لدى مازدا."
+            ],
+            "definition": "التحكم بمحرك مضخة ABS",
+            "detected": "في أنواع فرعية موثّقة لدى مازدا، رصدت الوحدة أن إشارة متابعة المحرك لا تتوافق مع الحالة المطلوبة أو لا تتغير كما هو متوقع. وتوثّق فيات كرايسلر نوعاً فرعياً يدل على خلل كهربائي عام.",
+            "meaning": "يشير الكود إلى التحكم بالمحرك الذي يدير مضخة ABS الهيدروليكية. وتساعد المضخة على تنظيم ضغط الفرامل عندما يحتاج النظام إلى ذلك.",
+            "note": "الكود العام يحدد وظيفة التحكم بمحرك المضخة ولا يثبت تلفه أو سبب الخلل أو كيفية عمل السيارة فعلياً. يتحدد نوع الحالة الدقيقة من اللاحقة."
+          },
+          "en": {
+            "causes": [
+              "A poor electrical contact within the pump motor is a documented Mazda example."
+            ],
+            "definition": "ABS Pump Motor Control",
+            "detected": "In documented Mazda subtypes, the controller detected that motor feedback did not correspond to the commanded state or did not change as expected. FCA documents a general electrical subtype.",
+            "meaning": "The code concerns control of the motor that drives the ABS hydraulic pump. The pump assists hydraulic pressure regulation when the braking system requires it.",
+            "note": "The generic code identifies the pump motor control function but does not confirm the motor is faulty, a particular cause or exact vehicle operation. The detailed subtype determines what was detected."
+          },
+          "sv": {
+            "causes": [
+              "Dålig elektrisk kontakt i pumpmotorn är ett dokumenterat Mazda-exempel."
+            ],
+            "definition": "Styrning av ABS-pumpmotor",
+            "detected": "I dokumenterade Mazda-undertyper upptäckte styrenheten att motorns återkoppling inte stämde med det begärda läget eller inte förändrades som förväntat. FCA beskriver en allmän elektrisk undertyp.",
+            "meaning": "Koden avser styrningen av motorn som driver ABS-systemets hydraulpump. Pumpen bidrar till att reglera bromstrycket när bromssystemet behöver det.",
+            "note": "Grundkoden anger pumpmotorstyrningen men bekräftar inte att motorn är defekt, någon viss orsak eller hur bilen fungerar i praktiken. Undertypen anger det upptäckta tillståndet."
+          }
+        },
+        "diagram": null,
+        "key": "C0020",
+        "original": "ABS Pump Motor Control",
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0020",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1"
+          },
+          {
+            "label": "Mazda bulletin 04-002/13, ABS motor monitoring examples",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10053757-3542.pdf#page=1"
+          },
+          {
+            "label": "FCA GPOP C0020-01 electrical subtype",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10175611-9999.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "الصمام الكهرومغناطيسي لمؤازر الفرامل",
+    "en": "Brake Booster Solenoid",
+    "id": "C0022",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1",
+    "sv": "Magnetventil för bromsservon",
+    "values": {
+      "record": {
+        "code": "C0022",
+        "copy": {
+          "ar": {
+            "causes": [
+              "مشكلة في التوصيل مرتبطة بالرطوبة أو تلف نقاط التلامس الكهربائية (مثال موثّق من فولفو)."
+            ],
+            "definition": "الصمام الكهرومغناطيسي لمؤازر الفرامل",
+            "detected": "سجلت وحدة التحكم خللاً مرتبطاً بوظيفة هذا الصمام. وتوثّق نشرة فولفو مثالاً يتعلق بالكود BCM-C002201 وخلل متقطّع، لكن النشرة لا تحدد معايير الكشف الدقيقة.",
+            "meaning": "يشير الكود إلى صمام يعمل كهربائياً ويرتبط بمؤازر الفرامل، وهو النظام الذي يساعد على تقليل الجهد المطلوب للكبح.",
+            "note": "الكود الأساسي يحدد وظيفة الصمام ولا يحدد الخلل الكهربائي أو الميكانيكي بدقة. ولا يثبت تلف القطعة أو مقدار المساعدة المتاحة للفرامل. مثال فولفو خاص بسيارات محددة ولا ينطبق كتشخيص عام."
+          },
+          "en": {
+            "causes": [
+              "A connection issue associated with moisture or damaged electrical contacts is a documented Volvo example."
+            ],
+            "definition": "Brake Booster Solenoid",
+            "detected": "A control unit recorded a malfunction associated with the brake booster solenoid function. A Volvo technical journal documents an example involving code BCM-C002201 and an intermittent condition; the journal does not specify the exact monitor criteria.",
+            "meaning": "The code concerns an electrically operated valve associated with brake assistance. The brake booster helps reduce the effort required for braking.",
+            "note": "The base code identifies the valve function, not the exact electrical or mechanical fault. It does not confirm the component is defective or establish the available braking assistance. The published Volvo example has a restricted vehicle scope and is not a universal diagnosis."
+          },
+          "sv": {
+            "causes": [
+              "Anslutningsproblem kopplade till fukt eller skadade elektriska kontaktytor är ett dokumenterat Volvo-exempel."
+            ],
+            "definition": "Magnetventil för bromsservon",
+            "detected": "Styrenheten registrerade ett fel kopplat till magnetventilens funktion. En teknisk journal från Volvo beskriver ett exempel med BCM-C002201 och ett intermittent fel; journalen anger inte de exakta övervakningskriterierna.",
+            "meaning": "Koden avser en elektriskt styrd ventil som hör till bromsservon, systemet som hjälper till att minska kraftbehovet vid bromsning.",
+            "note": "Grundkoden identifierar ventilens funktion men inte exakt elektriskt eller mekaniskt fel. Den bekräftar inte en defekt komponent eller hur mycket bromsassistans som finns kvar. Volvo-exemplet gäller en avgränsad fordonsgrupp, inte en allmän diagnos."
+          }
+        },
+        "diagram": null,
+        "key": "C0022",
+        "original": "Brake Booster Solenoid",
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0022",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1"
+          },
+          {
+            "label": "Volvo Technical Journal TJ 31473.3.0, BCM-C002201 example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10087452-5448.pdf#page=2"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "حلقة إشارة سرعة العجلة الأمامية اليسرى",
+    "en": "Left Front Tone Wheel",
+    "id": "C0030",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1",
+    "sv": "Pulskrans vänster fram",
+    "values": {
+      "record": {
+        "code": "C0030",
+        "copy": {
+          "ar": {
+            "causes": [
+              "تراكم أوساخ بين الحساس وحلقة الإشارة (مثال موثّق من لاند روفر)."
+            ],
+            "definition": "حلقة إشارة سرعة العجلة الأمامية اليسرى",
+            "detected": "رُصد خلل مرتبط بحلقة إشارة العجلة الأمامية اليسرى. وفي مثال موثّق من لاند روفر، حددت لاحقة الكود أن تردد الإشارة غير صحيح.",
+            "meaning": "يشير الكود إلى حلقة إشارة سرعة العجلة الأمامية اليسرى، وهي الجزء الدوّار الذي يعتمد عليه حساس السرعة لقراءة حركة العجلة.",
+            "note": "الكود الأساسي يحدد حلقة الإشارة وليس نوع خلل كهربائي محدد. تحدد لاحقة الكود وتعريف السيارة الحالة التي رصدتها الوحدة؛ ولا يثبت الكود أن الحلقة مكسورة."
+          },
+          "en": {
+            "causes": [
+              "Contamination between the wheel-speed sensor and its encoder ring (Land Rover example)."
+            ],
+            "definition": "Left Front Tone Wheel",
+            "detected": "The control unit detected a fault associated with the left front encoder ring. In documented Land Rover fault suffixes, the detected condition was an incorrect signal frequency.",
+            "meaning": "This code refers to the left front wheel-speed encoder ring, the rotating reference from which the speed sensor obtains its signal.",
+            "note": "The generic base code names the encoder ring rather than a specific electrical failure. The detailed subtype and vehicle-specific definition determine what was detected; the code does not prove a broken ring."
+          },
+          "sv": {
+            "causes": [
+              "Förorening mellan hjulhastighetsgivaren och pulskransen (Land Rover-exempel)."
+            ],
+            "definition": "Pulskrans vänster fram",
+            "detected": "Styrenheten registrerade ett fel kopplat till pulskransen vänster fram. I ett dokumenterat Land Rover-exempel angav felkodens undertyp en felaktig signalfrekvens.",
+            "meaning": "Koden avser pulskransen vid hjulet vänster fram, den roterande referens som hjulhastighetsgivaren använder för att läsa av hjulets rörelse.",
+            "note": "Grundkoden identifierar pulskransen, inte ett visst elektriskt fel. Den exakta undertypen och fordonets definition avgör vad som upptäckts; koden bevisar inte att kransen är trasig."
+          }
+        },
+        "diagram": null,
+        "key": "C0030",
+        "original": "Left Front Tone Wheel",
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0030",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1"
+          },
+          {
+            "label": "FCA ABS module GPOP issue reference, exact tone-wheel position and suffix example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10141265-9999.pdf#page=1"
+          },
+          {
+            "label": "Jaguar Land Rover TOPIx SSM71883, tone-wheel frequency and contamination example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10106167-9340.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "حساس سرعة العجلة الأمامية اليسرى",
+    "en": "Left Front Wheel Speed Sensor",
+    "id": "C0031",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1",
+    "sv": "Hjulhastighetsgivare vänster fram",
+    "values": {
+      "record": {
+        "code": "C0031",
+        "copy": {
+          "ar": {
+            "causes": [
+              "برادة معدنية عند الحساس أو حلقة الإشارة (مثال موثّق من فورد).",
+              "تأكسد أو دخول ماء إلى الحساس (مثال موثّق لدى فيات كرايسلر لسيارات رينيغيد وكومباس في سوق أمريكا اللاتينية)."
+            ],
+            "definition": "حساس سرعة العجلة الأمامية اليسرى",
+            "detected": "رصدت وحدة التحكم خللاً مرتبطاً بسرعة العجلة الأمامية اليسرى. تحدد لاحقة الكود نوعه؛ ومن الأمثلة الموثّقة لدى مجموعة فيات كرايسلر لسيارات رينيغيد وكومباس في سوق أمريكا اللاتينية: خلل كهربائي، قراءة غير صالحة، أو خلل في مقارنة الإشارة.",
+            "meaning": "يشير الكود إلى الحساس الذي ينقل سرعة دوران العجلة الأمامية اليسرى إلى نظام الفرامل والثبات.",
+            "note": "الكود الأساسي يحدد العجلة ووظيفة الحساس، ولكنه لا يبين هل الخلل كهربائي أم في جودة الإشارة أم من نوع آخر. ولا يثبت تلف الحساس نفسه."
+          },
+          "en": {
+            "causes": [
+              "Metal debris at the sensor or encoder ring (Ford example).",
+              "Oxidation or water ingress into the sensor (documented FCA example, LATAM Renegade/Compass)."
+            ],
+            "definition": "Left Front Wheel Speed Sensor",
+            "detected": "The controller detected a fault associated with the left front wheel speed. The detailed subtype identifies the particular condition: documented FCA examples for LATAM Renegade/Compass include electrical faults, invalid readings and signal-comparison failures.",
+            "meaning": "The code concerns the sensor that reports rotation speed of the left front wheel to the braking and stability-control systems.",
+            "note": "The base code identifies the wheel and sensor function but cannot establish whether the fault is electrical, a signal-quality issue or another subtype. It does not prove the sensor itself is faulty."
+          },
+          "sv": {
+            "causes": [
+              "Metallpartiklar vid givaren eller pulskransen (Ford-exempel).",
+              "Oxidation eller vatteninträngning i givaren (dokumenterat FCA-exempel, Renegade/Compass på den latinamerikanska marknaden)."
+            ],
+            "definition": "Hjulhastighetsgivare vänster fram",
+            "detected": "Styrenheten registrerade ett fel kopplat till hjulhastigheten vänster fram. Felkodens undertyp anger tillståndet; dokumenterade FCA-exempel för Renegade/Compass på den latinamerikanska marknaden omfattar elfel, ogiltig signal och fel vid signaljämförelse.",
+            "meaning": "Koden avser givaren som rapporterar rotationshastigheten för hjulet vänster fram till broms- och stabilitetssystemen.",
+            "note": "Grundkoden identifierar hjulet och givarens funktion men avgör inte om felet är elektriskt, gäller signalkvaliteten eller har en annan undertyp. Den bevisar inte att givaren är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "C0031",
+        "original": "Left Front Wheel Speed Sensor",
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0031",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1"
+          },
+          {
+            "label": "Ford SSM 49433, ABS wheel speed codes and contamination example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10186400-0001.pdf#page=1"
+          },
+          {
+            "label": "FCA bulletin 05-001-20, electrical/signal subtypes (LATAM Renegade/Compass)",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10183067-9999.pdf#page=1"
+          },
+          {
+            "label": "Jaguar Land Rover TOPIx SSM71883, contamination and mounting-related suffix example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10106167-9340.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "حلقة إشارة سرعة العجلة الأمامية اليمنى",
+    "en": "Right Front Tone Wheel",
+    "id": "C0033",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1",
+    "sv": "Pulskrans höger fram",
+    "values": {
+      "record": {
+        "code": "C0033",
+        "copy": {
+          "ar": {
+            "causes": [
+              "تراكم أوساخ بين الحساس وحلقة الإشارة (مثال موثّق من لاند روفر)."
+            ],
+            "definition": "حلقة إشارة سرعة العجلة الأمامية اليمنى",
+            "detected": "رُصد خلل مرتبط بحلقة إشارة العجلة الأمامية اليمنى. وفي مثال موثّق من لاند روفر، حددت لاحقة الكود أن تردد الإشارة غير صحيح.",
+            "meaning": "يشير الكود إلى حلقة إشارة سرعة العجلة الأمامية اليمنى، وهي الجزء الدوّار الذي يعتمد عليه حساس السرعة لقراءة حركة العجلة.",
+            "note": "الكود الأساسي يحدد حلقة الإشارة وليس نوع خلل كهربائي محدد. تحدد لاحقة الكود وتعريف السيارة الحالة التي رصدتها الوحدة؛ ولا يثبت الكود أن الحلقة مكسورة."
+          },
+          "en": {
+            "causes": [
+              "Contamination between the wheel-speed sensor and its encoder ring (Land Rover example)."
+            ],
+            "definition": "Right Front Tone Wheel",
+            "detected": "The control unit detected a fault associated with the right front encoder ring. In documented Land Rover fault suffixes, the detected condition was an incorrect signal frequency.",
+            "meaning": "This code refers to the right front wheel-speed encoder ring, the rotating reference from which the speed sensor obtains its signal.",
+            "note": "The generic base code names the encoder ring rather than a specific electrical failure. The detailed subtype and vehicle-specific definition determine what was detected; the code does not prove a broken ring."
+          },
+          "sv": {
+            "causes": [
+              "Förorening mellan hjulhastighetsgivaren och pulskransen (Land Rover-exempel)."
+            ],
+            "definition": "Pulskrans höger fram",
+            "detected": "Styrenheten registrerade ett fel kopplat till pulskransen höger fram. I ett dokumenterat Land Rover-exempel angav felkodens undertyp en felaktig signalfrekvens.",
+            "meaning": "Koden avser pulskransen vid hjulet höger fram, den roterande referens som hjulhastighetsgivaren använder för att läsa av hjulets rörelse.",
+            "note": "Grundkoden identifierar pulskransen, inte ett visst elektriskt fel. Den exakta undertypen och fordonets definition avgör vad som upptäckts; koden bevisar inte att kransen är trasig."
+          }
+        },
+        "diagram": null,
+        "key": "C0033",
+        "original": "Right Front Tone Wheel",
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0033",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1"
+          },
+          {
+            "label": "FCA ABS module GPOP issue reference, exact tone-wheel position and suffix example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10141265-9999.pdf#page=1"
+          },
+          {
+            "label": "Jaguar Land Rover TOPIx SSM71883, tone-wheel frequency and contamination example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10106167-9340.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "حساس سرعة العجلة الأمامية اليمنى",
+    "en": "Right Front Wheel Speed Sensor",
+    "id": "C0034",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1",
+    "sv": "Hjulhastighetsgivare höger fram",
+    "values": {
+      "record": {
+        "code": "C0034",
+        "copy": {
+          "ar": {
+            "causes": [
+              "برادة معدنية عند الحساس أو حلقة الإشارة (مثال موثّق من فورد).",
+              "تأكسد أو دخول ماء إلى الحساس (مثال موثّق لدى فيات كرايسلر لسيارات رينيغيد وكومباس في سوق أمريكا اللاتينية)."
+            ],
+            "definition": "حساس سرعة العجلة الأمامية اليمنى",
+            "detected": "رصدت وحدة التحكم خللاً مرتبطاً بسرعة العجلة الأمامية اليمنى. تحدد لاحقة الكود نوعه؛ ومن الأمثلة الموثّقة لدى مجموعة فيات كرايسلر لسيارات رينيغيد وكومباس في سوق أمريكا اللاتينية: خلل كهربائي، قراءة غير صالحة، أو خلل في مقارنة الإشارة.",
+            "meaning": "يشير الكود إلى الحساس الذي ينقل سرعة دوران العجلة الأمامية اليمنى إلى نظام الفرامل والثبات.",
+            "note": "الكود الأساسي يحدد العجلة ووظيفة الحساس، ولكنه لا يبين هل الخلل كهربائي أم في جودة الإشارة أم من نوع آخر. ولا يثبت تلف الحساس نفسه."
+          },
+          "en": {
+            "causes": [
+              "Metal debris at the sensor or encoder ring (Ford example).",
+              "Oxidation or water ingress into the sensor (documented FCA example, LATAM Renegade/Compass)."
+            ],
+            "definition": "Right Front Wheel Speed Sensor",
+            "detected": "The controller detected a fault associated with the right front wheel speed. The detailed subtype identifies the particular condition: documented FCA examples for LATAM Renegade/Compass include electrical faults, invalid readings and signal-comparison failures.",
+            "meaning": "The code concerns the sensor that reports rotation speed of the right front wheel to the braking and stability-control systems.",
+            "note": "The base code identifies the wheel and sensor function but cannot establish whether the fault is electrical, a signal-quality issue or another subtype. It does not prove the sensor itself is faulty."
+          },
+          "sv": {
+            "causes": [
+              "Metallpartiklar vid givaren eller pulskransen (Ford-exempel).",
+              "Oxidation eller vatteninträngning i givaren (dokumenterat FCA-exempel, Renegade/Compass på den latinamerikanska marknaden)."
+            ],
+            "definition": "Hjulhastighetsgivare höger fram",
+            "detected": "Styrenheten registrerade ett fel kopplat till hjulhastigheten höger fram. Felkodens undertyp anger tillståndet; dokumenterade FCA-exempel för Renegade/Compass på den latinamerikanska marknaden omfattar elfel, ogiltig signal och fel vid signaljämförelse.",
+            "meaning": "Koden avser givaren som rapporterar rotationshastigheten för hjulet höger fram till broms- och stabilitetssystemen.",
+            "note": "Grundkoden identifierar hjulet och givarens funktion men avgör inte om felet är elektriskt, gäller signalkvaliteten eller har en annan undertyp. Den bevisar inte att givaren är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "C0034",
+        "original": "Right Front Wheel Speed Sensor",
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0034",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1"
+          },
+          {
+            "label": "Ford SSM 49433, ABS wheel speed codes and contamination example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10186400-0001.pdf#page=1"
+          },
+          {
+            "label": "FCA bulletin 05-001-20, electrical/signal subtypes (LATAM Renegade/Compass)",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10183067-9999.pdf#page=1"
+          },
+          {
+            "label": "Jaguar Land Rover TOPIx SSM71883, contamination and mounting-related suffix example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10106167-9340.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "حلقة إشارة سرعة العجلة الخلفية اليسرى",
+    "en": "Left Rear Tone Wheel",
+    "id": "C0036",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1",
+    "sv": "Pulskrans vänster bak",
+    "values": {
+      "record": {
+        "code": "C0036",
+        "copy": {
+          "ar": {
+            "causes": [
+              "تراكم أوساخ بين الحساس وحلقة الإشارة (مثال موثّق من لاند روفر)."
+            ],
+            "definition": "حلقة إشارة سرعة العجلة الخلفية اليسرى",
+            "detected": "رُصد خلل مرتبط بحلقة إشارة العجلة الخلفية اليسرى. وفي مثال موثّق من لاند روفر، حددت لاحقة الكود أن تردد الإشارة غير صحيح.",
+            "meaning": "يشير الكود إلى حلقة إشارة سرعة العجلة الخلفية اليسرى، وهي الجزء الدوّار الذي يعتمد عليه حساس السرعة لقراءة حركة العجلة.",
+            "note": "الكود الأساسي يحدد حلقة الإشارة وليس نوع خلل كهربائي محدد. تحدد لاحقة الكود وتعريف السيارة الحالة التي رصدتها الوحدة؛ ولا يثبت الكود أن الحلقة مكسورة."
+          },
+          "en": {
+            "causes": [
+              "Contamination between the wheel-speed sensor and its encoder ring (Land Rover example)."
+            ],
+            "definition": "Left Rear Tone Wheel",
+            "detected": "The control unit detected a fault associated with the left rear encoder ring. In documented Land Rover fault suffixes, the detected condition was an incorrect signal frequency.",
+            "meaning": "This code refers to the left rear wheel-speed encoder ring, the rotating reference from which the speed sensor obtains its signal.",
+            "note": "The generic base code names the encoder ring rather than a specific electrical failure. The detailed subtype and vehicle-specific definition determine what was detected; the code does not prove a broken ring."
+          },
+          "sv": {
+            "causes": [
+              "Förorening mellan hjulhastighetsgivaren och pulskransen (Land Rover-exempel)."
+            ],
+            "definition": "Pulskrans vänster bak",
+            "detected": "Styrenheten registrerade ett fel kopplat till pulskransen vänster bak. I ett dokumenterat Land Rover-exempel angav felkodens undertyp en felaktig signalfrekvens.",
+            "meaning": "Koden avser pulskransen vid hjulet vänster bak, den roterande referens som hjulhastighetsgivaren använder för att läsa av hjulets rörelse.",
+            "note": "Grundkoden identifierar pulskransen, inte ett visst elektriskt fel. Den exakta undertypen och fordonets definition avgör vad som upptäckts; koden bevisar inte att kransen är trasig."
+          }
+        },
+        "diagram": null,
+        "key": "C0036",
+        "original": "Left Rear Tone Wheel",
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0036",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1"
+          },
+          {
+            "label": "FCA ABS module GPOP issue reference, exact tone-wheel position and suffix example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10141265-9999.pdf#page=1"
+          },
+          {
+            "label": "Jaguar Land Rover TOPIx SSM71883, tone-wheel frequency and contamination example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10106167-9340.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "حساس سرعة العجلة الخلفية اليسرى",
+    "en": "Left Rear Wheel Speed Sensor",
+    "id": "C0037",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1",
+    "sv": "Hjulhastighetsgivare vänster bak",
+    "values": {
+      "record": {
+        "code": "C0037",
+        "copy": {
+          "ar": {
+            "causes": [
+              "برادة معدنية عند الحساس أو حلقة الإشارة (مثال موثّق من فورد).",
+              "تأكسد أو دخول ماء إلى الحساس (مثال موثّق لدى فيات كرايسلر لسيارات رينيغيد وكومباس في سوق أمريكا اللاتينية)."
+            ],
+            "definition": "حساس سرعة العجلة الخلفية اليسرى",
+            "detected": "رصدت وحدة التحكم خللاً مرتبطاً بسرعة العجلة الخلفية اليسرى. تحدد لاحقة الكود نوعه؛ ومن الأمثلة الموثّقة لدى مجموعة فيات كرايسلر لسيارات رينيغيد وكومباس في سوق أمريكا اللاتينية: خلل كهربائي، قراءة غير صالحة، أو خلل في مقارنة الإشارة.",
+            "meaning": "يشير الكود إلى الحساس الذي ينقل سرعة دوران العجلة الخلفية اليسرى إلى نظام الفرامل والثبات.",
+            "note": "الكود الأساسي يحدد العجلة ووظيفة الحساس، ولكنه لا يبين هل الخلل كهربائي أم في جودة الإشارة أم من نوع آخر. ولا يثبت تلف الحساس نفسه."
+          },
+          "en": {
+            "causes": [
+              "Metal debris at the sensor or encoder ring (Ford example).",
+              "Oxidation or water ingress into the sensor (documented FCA example, LATAM Renegade/Compass)."
+            ],
+            "definition": "Left Rear Wheel Speed Sensor",
+            "detected": "The controller detected a fault associated with the left rear wheel speed. The detailed subtype identifies the particular condition: documented FCA examples for LATAM Renegade/Compass include electrical faults, invalid readings and signal-comparison failures.",
+            "meaning": "The code concerns the sensor that reports rotation speed of the left rear wheel to the braking and stability-control systems.",
+            "note": "The base code identifies the wheel and sensor function but cannot establish whether the fault is electrical, a signal-quality issue or another subtype. It does not prove the sensor itself is faulty."
+          },
+          "sv": {
+            "causes": [
+              "Metallpartiklar vid givaren eller pulskransen (Ford-exempel).",
+              "Oxidation eller vatteninträngning i givaren (dokumenterat FCA-exempel, Renegade/Compass på den latinamerikanska marknaden)."
+            ],
+            "definition": "Hjulhastighetsgivare vänster bak",
+            "detected": "Styrenheten registrerade ett fel kopplat till hjulhastigheten vänster bak. Felkodens undertyp anger tillståndet; dokumenterade FCA-exempel för Renegade/Compass på den latinamerikanska marknaden omfattar elfel, ogiltig signal och fel vid signaljämförelse.",
+            "meaning": "Koden avser givaren som rapporterar rotationshastigheten för hjulet vänster bak till broms- och stabilitetssystemen.",
+            "note": "Grundkoden identifierar hjulet och givarens funktion men avgör inte om felet är elektriskt, gäller signalkvaliteten eller har en annan undertyp. Den bevisar inte att givaren är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "C0037",
+        "original": "Left Rear Wheel Speed Sensor",
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0037",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1"
+          },
+          {
+            "label": "Ford SSM 49433, ABS wheel speed codes and contamination example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10186400-0001.pdf#page=1"
+          },
+          {
+            "label": "FCA bulletin 05-001-20, electrical/signal subtypes (LATAM Renegade/Compass)",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10183067-9999.pdf#page=1"
+          },
+          {
+            "label": "Jaguar Land Rover TOPIx SSM71883, contamination and mounting-related suffix example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10106167-9340.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "حلقة إشارة سرعة العجلة الخلفية اليمنى",
+    "en": "Right Rear Tone Wheel",
+    "id": "C0039",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1",
+    "sv": "Pulskrans höger bak",
+    "values": {
+      "record": {
+        "code": "C0039",
+        "copy": {
+          "ar": {
+            "causes": [
+              "تراكم أوساخ بين الحساس وحلقة الإشارة (مثال موثّق من لاند روفر)."
+            ],
+            "definition": "حلقة إشارة سرعة العجلة الخلفية اليمنى",
+            "detected": "رُصد خلل مرتبط بحلقة إشارة العجلة الخلفية اليمنى. وفي مثال موثّق من لاند روفر، حددت لاحقة الكود أن تردد الإشارة غير صحيح.",
+            "meaning": "يشير الكود إلى حلقة إشارة سرعة العجلة الخلفية اليمنى، وهي الجزء الدوّار الذي يعتمد عليه حساس السرعة لقراءة حركة العجلة.",
+            "note": "الكود الأساسي يحدد حلقة الإشارة وليس نوع خلل كهربائي محدد. تحدد لاحقة الكود وتعريف السيارة الحالة التي رصدتها الوحدة؛ ولا يثبت الكود أن الحلقة مكسورة."
+          },
+          "en": {
+            "causes": [
+              "Contamination between the wheel-speed sensor and its encoder ring (Land Rover example)."
+            ],
+            "definition": "Right Rear Tone Wheel",
+            "detected": "The control unit detected a fault associated with the right rear encoder ring. In documented Land Rover fault suffixes, the detected condition was an incorrect signal frequency.",
+            "meaning": "This code refers to the right rear wheel-speed encoder ring, the rotating reference from which the speed sensor obtains its signal.",
+            "note": "The generic base code names the encoder ring rather than a specific electrical failure. The detailed subtype and vehicle-specific definition determine what was detected; the code does not prove a broken ring."
+          },
+          "sv": {
+            "causes": [
+              "Förorening mellan hjulhastighetsgivaren och pulskransen (Land Rover-exempel)."
+            ],
+            "definition": "Pulskrans höger bak",
+            "detected": "Styrenheten registrerade ett fel kopplat till pulskransen höger bak. I ett dokumenterat Land Rover-exempel angav felkodens undertyp en felaktig signalfrekvens.",
+            "meaning": "Koden avser pulskransen vid hjulet höger bak, den roterande referens som hjulhastighetsgivaren använder för att läsa av hjulets rörelse.",
+            "note": "Grundkoden identifierar pulskransen, inte ett visst elektriskt fel. Den exakta undertypen och fordonets definition avgör vad som upptäckts; koden bevisar inte att kransen är trasig."
+          }
+        },
+        "diagram": null,
+        "key": "C0039",
+        "original": "Right Rear Tone Wheel",
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C0039",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1"
+          },
+          {
+            "label": "FCA ABS module GPOP issue reference, exact tone-wheel position and suffix example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10141265-9999.pdf#page=1"
+          },
+          {
+            "label": "Jaguar Land Rover TOPIx SSM71883, tone-wheel frequency and contamination example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10106167-9340.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "حساس سرعة العجلة الخلفية اليمنى",
+    "en": "Right Rear Wheel Speed Sensor",
+    "id": "C003A",
+    "source": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1",
+    "sv": "Hjulhastighetsgivare höger bak",
+    "values": {
+      "record": {
+        "code": "C003A",
+        "copy": {
+          "ar": {
+            "causes": [
+              "برادة معدنية عند الحساس أو حلقة الإشارة (مثال موثّق من فورد).",
+              "تأكسد أو دخول ماء إلى الحساس (مثال موثّق لدى فيات كرايسلر لسيارات رينيغيد وكومباس في سوق أمريكا اللاتينية)."
+            ],
+            "definition": "حساس سرعة العجلة الخلفية اليمنى",
+            "detected": "رصدت وحدة التحكم خللاً مرتبطاً بسرعة العجلة الخلفية اليمنى. تحدد لاحقة الكود نوعه؛ ومن الأمثلة الموثّقة لدى مجموعة فيات كرايسلر لسيارات رينيغيد وكومباس في سوق أمريكا اللاتينية: خلل كهربائي، قراءة غير صالحة، أو خلل في مقارنة الإشارة.",
+            "meaning": "يشير الكود إلى الحساس الذي ينقل سرعة دوران العجلة الخلفية اليمنى إلى نظام الفرامل والثبات.",
+            "note": "الكود الأساسي يحدد العجلة ووظيفة الحساس، ولكنه لا يبين هل الخلل كهربائي أم في جودة الإشارة أم من نوع آخر. ولا يثبت تلف الحساس نفسه."
+          },
+          "en": {
+            "causes": [
+              "Metal debris at the sensor or encoder ring (Ford example).",
+              "Oxidation or water ingress into the sensor (documented FCA example, LATAM Renegade/Compass)."
+            ],
+            "definition": "Right Rear Wheel Speed Sensor",
+            "detected": "The controller detected a fault associated with the right rear wheel speed. The detailed subtype identifies the particular condition: documented FCA examples for LATAM Renegade/Compass include electrical faults, invalid readings and signal-comparison failures.",
+            "meaning": "The code concerns the sensor that reports rotation speed of the right rear wheel to the braking and stability-control systems.",
+            "note": "The base code identifies the wheel and sensor function but cannot establish whether the fault is electrical, a signal-quality issue or another subtype. It does not prove the sensor itself is faulty."
+          },
+          "sv": {
+            "causes": [
+              "Metallpartiklar vid givaren eller pulskransen (Ford-exempel).",
+              "Oxidation eller vatteninträngning i givaren (dokumenterat FCA-exempel, Renegade/Compass på den latinamerikanska marknaden)."
+            ],
+            "definition": "Hjulhastighetsgivare höger bak",
+            "detected": "Styrenheten registrerade ett fel kopplat till hjulhastigheten höger bak. Felkodens undertyp anger tillståndet; dokumenterade FCA-exempel för Renegade/Compass på den latinamerikanska marknaden omfattar elfel, ogiltig signal och fel vid signaljämförelse.",
+            "meaning": "Koden avser givaren som rapporterar rotationshastigheten för hjulet höger bak till broms- och stabilitetssystemen.",
+            "note": "Grundkoden identifierar hjulet och givarens funktion men avgör inte om felet är elektriskt, gäller signalkvaliteten eller har en annan undertyp. Den bevisar inte att givaren är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "C003A",
+        "original": "Right Rear Wheel Speed Sensor",
+        "sources": [
+          {
+            "label": "BMW Group SAE DTC reference, C003A",
+            "url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B123214_SAE_P-Code_List.pdf#page=1"
+          },
+          {
+            "label": "Ford SSM 49433, ABS wheel speed codes and contamination example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10186400-0001.pdf#page=1"
+          },
+          {
+            "label": "FCA bulletin 05-001-20, electrical/signal subtypes (LATAM Renegade/Compass)",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10183067-9999.pdf#page=1"
+          },
+          {
+            "label": "Jaguar Land Rover TOPIx SSM71883, contamination and mounting-related suffix example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10106167-9340.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  }
+]

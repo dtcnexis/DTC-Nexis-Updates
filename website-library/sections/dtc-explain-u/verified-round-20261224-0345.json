@@ -1,0 +1,435 @@
+[
+  {
+    "ar": "حالة انقطاع ناقل الاتصال B لوحدات التحكم عن الشبكة (bus-off)",
+    "en": "Control Module Communication Bus B Off",
+    "id": "U0074",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10112699-9999.pdf#page=2",
+    "sv": "Styrenheternas kommunikationsbuss B är frånkopplad (bus-off)",
+    "values": {
+      "record": {
+        "code": "U0074",
+        "copy": {
+          "ar": {
+            "causes": [
+              "خلل في التوصيل أو قصر كهربائي، كما ورد في مثال موثّق من ستيلانتيس."
+            ],
+            "definition": "حالة انقطاع ناقل الاتصال B لوحدات التحكم عن الشبكة (bus-off)",
+            "detected": "رصدت الوحدة حالة Bus-off، وليس مجرد غياب رسالة واحدة. ويختلف تحديد الشبكة B والوحدة المعنية حسب السيارة.",
+            "meaning": "يشير الكود إلى حالة توقف الاتصال Bus-off على ناقل البيانات B. وفي شبكات CAN يمكن أن تتوقف وحدة عن المشاركة المعتادة بالشبكة عند تراكم أخطاء الإرسال.",
+            "note": "الكود لا يحدد مكان انقطاع ولا يثبت تعطل كامل الشبكة أو تلف وحدة معينة."
+          },
+          "en": {
+            "causes": [
+              "An interruption at a connector or a shorted circuit are documented Stellantis examples."
+            ],
+            "definition": "Control Module Communication Bus B Off",
+            "detected": "The reporting controller detects a bus-off state rather than a single missing message. The precise network called B and the affected ECU depend on the vehicle.",
+            "meaning": "The code identifies a bus-off condition associated with communication bus B. In CAN terminology a node can stop its normal participation on the bus when transmission errors accumulate.",
+            "note": "Bus-off does not identify a break location or prove the whole network or a particular ECU has failed."
+          },
+          "sv": {
+            "causes": [
+              "Anslutningsfel eller kortslutning är dokumenterade exempel hos Stellantis."
+            ],
+            "definition": "Styrenheternas kommunikationsbuss B är frånkopplad (bus-off)",
+            "detected": "Den rapporterande enheten upptäcker ett bus-off-tillstånd snarare än ett enstaka uteblivet meddelande. Vilket nät B avser och vilken ECU som berörs varierar mellan bilar.",
+            "meaning": "Koden identifierar tillståndet bus-off kopplat till kommunikationsbuss B. I CAN kan en nod upphöra med normalt deltagande på bussen när sändningsfel samlas.",
+            "note": "Koden anger inte ett visst avbrott och bevisar inte att hela nätet eller en specifik styrenhet har gått sönder."
+          }
+        },
+        "diagram": null,
+        "key": "U0074",
+        "original": "Control Module Communication Bus B Off",
+        "sources": [
+          {
+            "label": "GM bulletin PI, U0074 Control Module Communication Bus B Off",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10112699-9999.pdf#page=2"
+          },
+          {
+            "label": "Stellantis S2408000087, bus-off example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11006200-0001.pdf#page=1"
+          },
+          {
+            "label": "Bosch CAN controller error confinement, bus-off state",
+            "url": "https://www.bosch-semiconductors.com/media/ip_modules/xs_can_r01d0_fmm_user_manual_v1-2.pdf#page=88"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "انقطع الاتصال مع وحدة رصد العوائق الجانبية اليسرى",
+    "en": "Lost Communication With Side Obstacle Detection Control Module Left",
+    "id": "U0232",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10105301-9340.pdf#page=1",
+    "sv": "Kommunikationen har brutits med vänster styrenhet för sidohinderdetektering",
+    "values": {
+      "record": {
+        "code": "U0232",
+        "copy": {
+          "ar": {
+            "causes": [
+              "دخول رطوبة أو تأكسد نقاط التوصيل (مثال موثّق من جنرال موتورز).",
+              "عدم توافق تهيئة تجهيزات السيارة (مثال موثّق من لاند روفر)."
+            ],
+            "definition": "انقطع الاتصال مع وحدة رصد العوائق الجانبية اليسرى",
+            "detected": "رصدت الوحدة المستقبلة غياب الرسائل المتوقعة من وحدة الجهة اليسرى. وتوثّق لاند روفر أيضاً إمكانية تسجيل الكود بسبب عدم توافق تهيئة التجهيزات حتى عند عدم وجود النظام.",
+            "meaning": "يشير الكود إلى فقدان الاتصال بوحدة رصد العوائق الجانبية اليسرى، وهي وحدة تستخدم في أنظمة مثل مراقبة النقطة العمياء.",
+            "note": "الكود لا يثبت تلف الحساس، أو انقطاع سلك في مكان محدد، أو أن السيارة مزودة فعلاً بالنظام."
+          },
+          "en": {
+            "causes": [
+              "Water ingress or corroded connector contacts (GM example).",
+              "Vehicle equipment configuration mismatch (Land Rover example)."
+            ],
+            "definition": "Lost Communication With Side Obstacle Detection Control Module Left",
+            "detected": "A receiving control unit recorded that expected messages from the left-side module were missing. Land Rover also documents a configuration mismatch that can cause this code when the equipment is not fitted.",
+            "meaning": "The code concerns missing communication with the left-side obstacle detection module, a module used in systems such as blind-spot monitoring.",
+            "note": "The code does not prove a failed sensor, a broken wire at a particular location, or that the vehicle is equipped with the system."
+          },
+          "sv": {
+            "causes": [
+              "Fuktinträngning eller korroderade kontaktstift (GM-exempel).",
+              "Avvikande fordonskonfiguration (Land Rover-exempel)."
+            ],
+            "definition": "Kommunikationen har brutits med vänster styrenhet för sidohinderdetektering",
+            "detected": "En mottagande styrenhet registrerade att förväntade meddelanden från enheten på vänster sida saknades. Land Rover dokumenterar också en konfigurationsavvikelse som kan ge koden om utrustningen inte finns.",
+            "meaning": "Koden gäller utebliven kommunikation med styrenheten för sidohinderdetektering på vänster sida, exempelvis i ett dödavinkelsystem.",
+            "note": "Koden bevisar inte en defekt givare, något avbrott på en bestämd plats eller att systemet faktiskt är installerat i bilen."
+          }
+        },
+        "diagram": {
+          "component": {
+            "ar": "وحدة رصد العوائق اليسرى",
+            "en": "Left side obstacle module",
+            "sv": "Vänster sidohindermodul"
+          },
+          "kind": "communication-missing",
+          "receiver": {
+            "ar": "وحدة التحكم المستقبلة",
+            "en": "Receiving control unit",
+            "sv": "Mottagande styrenhet"
+          }
+        },
+        "key": "U0232",
+        "original": "Lost Communication With Side Obstacle Detection Control Module Left",
+        "sources": [
+          {
+            "label": "Land Rover TOPIx, U0232/U0233 exact module identity and configuration example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10105301-9340.pdf#page=1"
+          },
+          {
+            "label": "GM bulletin 16-NA-178, side-obstacle communication codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10081969-2280.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "انقطع الاتصال مع وحدة رصد العوائق الجانبية اليمنى",
+    "en": "Lost Communication With Side Obstacle Detection Control Module Right",
+    "id": "U0233",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10105301-9340.pdf#page=1",
+    "sv": "Kommunikationen har brutits med höger styrenhet för sidohinderdetektering",
+    "values": {
+      "record": {
+        "code": "U0233",
+        "copy": {
+          "ar": {
+            "causes": [
+              "دخول رطوبة أو تأكسد نقاط التوصيل (مثال موثّق من جنرال موتورز).",
+              "عدم توافق تهيئة تجهيزات السيارة (مثال موثّق من لاند روفر)."
+            ],
+            "definition": "انقطع الاتصال مع وحدة رصد العوائق الجانبية اليمنى",
+            "detected": "رصدت الوحدة المستقبلة غياب الرسائل المتوقعة من وحدة الجهة اليمنى. وتوثّق لاند روفر أيضاً إمكانية تسجيل الكود بسبب عدم توافق تهيئة التجهيزات حتى عند عدم وجود النظام.",
+            "meaning": "يشير الكود إلى فقدان الاتصال بوحدة رصد العوائق الجانبية اليمنى، وهي وحدة تستخدم في أنظمة مثل مراقبة النقطة العمياء.",
+            "note": "الكود لا يثبت تلف الحساس، أو انقطاع سلك في مكان محدد، أو أن السيارة مزودة فعلاً بالنظام."
+          },
+          "en": {
+            "causes": [
+              "Water ingress or corroded connector contacts (GM example).",
+              "Vehicle equipment configuration mismatch (Land Rover example)."
+            ],
+            "definition": "Lost Communication With Side Obstacle Detection Control Module Right",
+            "detected": "A receiving control unit recorded that expected messages from the right-side module were missing. Land Rover also documents a configuration mismatch that can cause this code when the equipment is not fitted.",
+            "meaning": "The code concerns missing communication with the right-side obstacle detection module, a module used in systems such as blind-spot monitoring.",
+            "note": "The code does not prove a failed sensor, a broken wire at a particular location, or that the vehicle is equipped with the system."
+          },
+          "sv": {
+            "causes": [
+              "Fuktinträngning eller korroderade kontaktstift (GM-exempel).",
+              "Avvikande fordonskonfiguration (Land Rover-exempel)."
+            ],
+            "definition": "Kommunikationen har brutits med höger styrenhet för sidohinderdetektering",
+            "detected": "En mottagande styrenhet registrerade att förväntade meddelanden från enheten på höger sida saknades. Land Rover dokumenterar också en konfigurationsavvikelse som kan ge koden om utrustningen inte finns.",
+            "meaning": "Koden gäller utebliven kommunikation med styrenheten för sidohinderdetektering på höger sida, exempelvis i ett dödavinkelsystem.",
+            "note": "Koden bevisar inte en defekt givare, något avbrott på en bestämd plats eller att systemet faktiskt är installerat i bilen."
+          }
+        },
+        "diagram": {
+          "component": {
+            "ar": "وحدة رصد العوائق اليمنى",
+            "en": "Right side obstacle module",
+            "sv": "Höger sidohindermodul"
+          },
+          "kind": "communication-missing",
+          "receiver": {
+            "ar": "وحدة التحكم المستقبلة",
+            "en": "Receiving control unit",
+            "sv": "Mottagande styrenhet"
+          }
+        },
+        "key": "U0233",
+        "original": "Lost Communication With Side Obstacle Detection Control Module Right",
+        "sources": [
+          {
+            "label": "Land Rover TOPIx, U0232/U0233 exact module identity and configuration example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10105301-9340.pdf#page=1"
+          },
+          {
+            "label": "GM bulletin 16-NA-178, side-obstacle communication codes",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10081969-2280.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "عدم توافق برمجيات وحدة التحكم داخلياً",
+    "en": "Internal Control Module Software Incompatibility",
+    "id": "U0300",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10150806-9999.pdf#page=1",
+    "sv": "Programvaran är inkompatibel internt i styrenheten",
+    "values": {
+      "record": {
+        "code": "U0300",
+        "copy": {
+          "ar": {
+            "causes": [
+              "في مثال فولكسفاغن الموثّق، عدم توافق إصدارات البرامج بعد استبدال وحدة.",
+              "في مثال ستيلانتيس الموثّق، عدم توافق برنامج وحدة التحكم بالتعليق."
+            ],
+            "definition": "عدم توافق برمجيات وحدة التحكم داخلياً",
+            "detected": "رصدت وحدة التحكم أن البرنامج الموجود أو التهيئة المتوقعة غير متوافقين. وتختلف طريقة التحقق حسب الوحدة.",
+            "meaning": "يشير الكود إلى عدم توافق في برمجيات وحدة التحكم، وليس إلى عطل ميكانيكي.",
+            "note": "الكود العام لا يحدد الوحدة المعنية من دون معرفة الوحدة التي سجلته، ولا يثبت تلف المكونات الإلكترونية."
+          },
+          "en": {
+            "causes": [
+              "In a documented Volkswagen example, mismatched software levels after control-unit replacement.",
+              "In a documented Stellantis example, incompatible software within the suspension control module."
+            ],
+            "definition": "Internal Control Module Software Incompatibility",
+            "detected": "A control unit detects that the installed software or its expected configuration is incompatible. The exact compatibility check varies by module.",
+            "meaning": "The code concerns incompatibility of the control unit’s software rather than a mechanical fault.",
+            "note": "The generic code does not identify which ECU is affected without the reporting module, or prove that hardware is defective."
+          },
+          "sv": {
+            "causes": [
+              "I Volkswagen-exemplet dokumenteras olika programvarunivåer efter styrenhetsbyte.",
+              "I Stellantis-exemplet dokumenteras inkompatibel programvara i fjädringens styrenhet."
+            ],
+            "definition": "Programvaran är inkompatibel internt i styrenheten",
+            "detected": "Styrenheten upptäcker att den installerade programvaran eller den förväntade konfigurationen inte är kompatibel. Den exakta kontrollen varierar mellan styrenheter.",
+            "meaning": "Koden gäller inkompatibilitet i styrenhetens programvara snarare än ett mekaniskt fel.",
+            "note": "Grundkoden anger inte vilken ECU som berörs utan uppgift om rapporterande enhet, och bevisar inte ett hårdvarufel."
+          }
+        },
+        "diagram": null,
+        "key": "U0300",
+        "original": "Internal Control Module Software Incompatibility",
+        "sources": [
+          {
+            "label": "Volkswagen technical tip 01-18-10TT, U0300 software mismatch",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10150806-9999.pdf#page=1"
+          },
+          {
+            "label": "Stellantis TSB 08-109-22, U0300-00 example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10214618-9999.pdf#page=1"
+          },
+          {
+            "label": "Stellantis TSB 08-138-25, module software cause",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11017972-0001.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "عدم توافق البرمجيات مع وحدة التحكم بالمحرك أو بمجموعة نقل الحركة (ECM/PCM)",
+    "en": "Software Incompatibility with ECM/PCM",
+    "id": "U0301",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10150806-9999.pdf#page=1",
+    "sv": "Programvaran är inkompatibel med motor- eller drivlinestyrenheten (ECM/PCM)",
+    "values": {
+      "record": {
+        "code": "U0301",
+        "copy": {
+          "ar": {
+            "causes": [
+              "عدم توافق إصدارات البرامج بين الوحدات بعد الاستبدال، كما وثّقت فولكسفاغن."
+            ],
+            "definition": "عدم توافق البرمجيات مع وحدة التحكم بالمحرك أو بمجموعة نقل الحركة (ECM/PCM)",
+            "detected": "رصدت وحدة مسجّلة للكود عدم توافق متعلقاً بوحدة ECM/PCM. وفي مثال أودي الموثّق، تُسجّل الرسائل غير المنطقية كخلل في التوافق البرمجي.",
+            "meaning": "يشير الكود إلى توافق البرامج مع وحدة التحكم بالمحرك أو مجموعة نقل الحركة (ECM/PCM).",
+            "note": "الكود لا يثبت تلف وحدة المحرك أو انقطاع الاتصال بالكامل؛ وتختلف شروط التحقق حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Mismatched control-unit software levels after replacement, as documented by Volkswagen."
+            ],
+            "definition": "Software Incompatibility with ECM/PCM",
+            "detected": "A reporting module has detected an incompatibility related to the ECM/PCM. One Audi implementation treats implausible messages as a software compatibility fault.",
+            "meaning": "The code concerns software compatibility with the engine or powertrain controller (ECM/PCM).",
+            "note": "It does not prove that the ECM has failed or that communications have stopped entirely. The exact compatibility criterion depends on the vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Olika programvarunivåer mellan styrenheter efter byte, dokumenterat av Volkswagen."
+            ],
+            "definition": "Programvaran är inkompatibel med motor- eller drivlinestyrenheten (ECM/PCM)",
+            "detected": "En rapporterande styrenhet har upptäckt inkompatibilitet kopplad till ECM/PCM. Ett dokumenterat Audi-system behandlar orimliga meddelanden som ett fel i programvarukompatibiliteten.",
+            "meaning": "Koden gäller programvarans kompatibilitet med motor- eller drivlinestyrenheten (ECM/PCM).",
+            "note": "Koden bevisar inte att ECM är defekt eller att kommunikationen har upphört. Den exakta kompatibilitetskontrollen beror på bilen."
+          }
+        },
+        "diagram": null,
+        "key": "U0301",
+        "original": "Software Incompatibility with ECM/PCM",
+        "sources": [
+          {
+            "label": "Volkswagen technical tip 01-18-10TT, U0301",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10150806-9999.pdf#page=1"
+          },
+          {
+            "label": "Audi A8/A8L/S8 quick reference, U0301 communication plausibility concept",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10243913-9999.pdf#page=319"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم بعلبة التحويل",
+    "en": "Invalid Data Received From Transfer Case Control Module",
+    "id": "U0403",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11004876-0001.pdf#page=7",
+    "sv": "Ogiltiga data mottagna från fördelningslådans styrenhet",
+    "values": {
+      "record": {
+        "code": "U0403",
+        "copy": {
+          "ar": {
+            "causes": [
+              "تضرر حزمة أسلاك، وهو سياق موثّق لهذا الكود لدى جنرال موتورز.",
+              "توثّق فيات كرايسلر أيضاً حالات تتعلق بتوصيل كهربائي لأحد مكونات علبة التحويل."
+            ],
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم بعلبة التحويل",
+            "detected": "رصدت الوحدة المستقبلة أن معلومات علبة التحويل غير صالحة أو لا تتوافق مع التشغيل المتوقع. وهذا يختلف عن فقدان الاتصال.",
+            "meaning": "يشير الكود إلى أن وحدة استقبلت معلومات غير صالحة أو غير منطقية من وحدة التحكم بعلبة التحويل، وهي الجزء الذي ينسّق توزيع الدفع في السيارات المجهزة بها.",
+            "note": "الكود لا يحدد أي معلومة غير صالحة، أو أيّ وحدة سجلته، ولا يثبت تلف علبة التحويل."
+          },
+          "en": {
+            "causes": [
+              "Wiring-harness damage is a documented GM context for this code.",
+              "FCA also documents cases involving an electrical connection to a transfer case component."
+            ],
+            "definition": "Invalid Data Received From Transfer Case Control Module",
+            "detected": "The receiving module judges the received transfer case information to be invalid or not credible for its expected operation. This differs from a code reporting absent communication.",
+            "meaning": "The code means a module received invalid or implausible information attributed to the controller of the transfer case, the unit coordinating drive distribution where fitted.",
+            "note": "The code does not identify the invalid parameter, the reporting controller or a confirmed faulty transfer case."
+          },
+          "sv": {
+            "causes": [
+              "Skada på ledningsnät är ett dokumenterat GM-sammanhang för koden.",
+              "FCA dokumenterar också fall med en elektrisk anslutning till en komponent i fördelningslådan."
+            ],
+            "definition": "Ogiltiga data mottagna från fördelningslådans styrenhet",
+            "detected": "Den mottagande enheten bedömer informationen från fördelningslådan som ogiltig eller orimlig. Det skiljer sig från en kod om utebliven kommunikation.",
+            "meaning": "Koden betyder att en styrenhet har tagit emot ogiltig eller orimlig information från fördelningslådans styrenhet, den enhet som samordnar drivkraftsfördelning där sådan finns.",
+            "note": "Koden anger inte vilken uppgift som är ogiltig, vilken enhet som registrerade felet eller om fördelningslådan är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "U0403",
+        "original": "Invalid Data Received From Transfer Case Control Module",
+        "sources": [
+          {
+            "label": "GM bulletin 23-NA-102, U0403 invalid transfer case data and wiring example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11004876-0001.pdf#page=7"
+          },
+          {
+            "label": "FCA STAR S2308000097, U0403 implausible T-case data",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10243151-9999.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم بنظام الفرامل",
+    "en": "Invalid Data Received From Brake System Control Module",
+    "id": "U0418",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073845-2280.pdf#page=189",
+    "sv": "Ogiltiga data mottagna från bromssystemets styrenhet",
+    "values": {
+      "record": {
+        "code": "U0418",
+        "copy": {
+          "ar": {
+            "causes": [
+              "تضرر حزمة أسلاك، وهو سياق موثّق لهذا الكود لدى جنرال موتورز."
+            ],
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم بنظام الفرامل",
+            "detected": "رصدت الوحدة المستقبلة معلومات لا تعتبرها صالحة. وتوثّق أودي مثالاً للتحقق من منطقية معلومات سرعة السيارة المرتبطة بالفرامل بمقارنتها بحركة مجموعة نقل الحركة.",
+            "meaning": "يشير الكود إلى الحصول على بيانات غير صالحة من وحدة التحكم بنظام الفرامل. وتستخدم وحدات أخرى معلومات الفرملة وحركة السيارة الواردة من هذه الوحدة.",
+            "note": "الكود لا يثبت تلف وحدة الفرامل ولا يحدد المعلومة غير الصالحة بدقة ولا يثبت قدرة السيارة على الكبح. تعتمد الحالة الدقيقة على السيارة والوحدة المسجّلة."
+          },
+          "en": {
+            "causes": [
+              "Wiring-harness damage is a documented GM context for this code."
+            ],
+            "definition": "Invalid Data Received From Brake System Control Module",
+            "detected": "The receiving unit detected information it cannot regard as valid. Audi documents a plausibility check comparing brake-related vehicle-speed information with drivetrain motion.",
+            "meaning": "The code concerns invalid data received from the brake system control module. Other controllers depend on braking and vehicle-motion information supplied by that module.",
+            "note": "The code does not prove a failed brake unit, identify an exact data item or establish braking capability. The vehicle-specific monitor and reporting module are required to interpret the detected condition precisely."
+          },
+          "sv": {
+            "causes": [
+              "Skada på ledningsnät är ett dokumenterat GM-sammanhang för koden."
+            ],
+            "definition": "Ogiltiga data mottagna från bromssystemets styrenhet",
+            "detected": "Den mottagande enheten upptäckte information som den inte kan bedöma som giltig. Audi dokumenterar en rimlighetskontroll där bromsrelaterad hastighetsinformation jämförs med drivlinans rörelse.",
+            "meaning": "Koden gäller ogiltiga data från bromssystemets styrenhet. Andra styrenheter använder broms- och fordonsrörelseinformation som den enheten skickar.",
+            "note": "Koden bevisar inte att bromsenheten är defekt, anger inte exakt datafält och fastställer inte bilens bromsförmåga. Fordonets specifika övervakning och den rapporterande enheten avgör den exakta tolkningen."
+          }
+        },
+        "diagram": null,
+        "key": "U0418",
+        "original": "Invalid Data Received From Brake System Control Module",
+        "sources": [
+          {
+            "label": "Audi R8/Spyder quick reference, U0418 plausibility concept",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073845-2280.pdf#page=189"
+          },
+          {
+            "label": "GM bulletin 23-NA-102, U0418 wiring context",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11004876-0001.pdf#page=7"
+          },
+          {
+            "label": "FCA bulletin 18-011-17 Rev B, U0418 generic definition",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10121806-9999.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  }
+]

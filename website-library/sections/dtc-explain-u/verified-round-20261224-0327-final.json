@@ -1,0 +1,1239 @@
+[
+  {
+    "ar": "خلل في شبكة اتصال السيارة A",
+    "en": "Vehicle Communication Bus A",
+    "id": "U0028",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=17",
+    "sv": "Fel på fordonets kommunikationsbuss A",
+    "values": {
+      "record": {
+        "code": "U0028",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "definition": "خلل في شبكة اتصال السيارة A",
+            "detected": "في مثال موثق لفولكسفاغن، تتوقع وحدة التحكم استجابة للرسائل المرسلة عبر الشبكة، وقد تسجل الكود عند غياب الاستجابة.",
+            "meaning": "يشير الكود إلى خلل في اتصال وحدات السيارة عبر الشبكة المعينة بالحرف A. لا يحدد التعريف نوع بروتوكول الاتصال.",
+            "note": "الحرف A يحدد شبكة ضمن تصميم السيارة ولا يحدد مكان تلف في الأسلاك."
+          },
+          "en": {
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "definition": "Vehicle Communication Bus A",
+            "detected": "In a documented Volkswagen example, the controller expects feedback for transmitted network messages and can record the code when that feedback is absent.",
+            "meaning": "The code indicates a communication fault on the vehicle network designated A. Its definition does not specify the communication protocol.",
+            "note": "A identifies a network in the vehicle architecture, not a physical wiring-fault location."
+          },
+          "sv": {
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "definition": "Fel på fordonets kommunikationsbuss A",
+            "detected": "I ett dokumenterat Volkswagen-exempel väntar styrenheten på återkoppling för sända nätverksmeddelanden och kan registrera koden när återkopplingen uteblir.",
+            "meaning": "Koden avser ett kommunikationsfel på fordonets nätverk betecknat A. Definitionen anger inte kommunikationsprotokollet.",
+            "note": "A betecknar ett nätverk i fordonsarkitekturen, inte en fysisk plats för ledningsfel."
+          }
+        },
+        "diagram": null,
+        "key": "U0028",
+        "original": "Vehicle Communication Bus A",
+        "sources": [
+          {
+            "label": "VW Jetta Hybrid Quick Reference Specification Book, February 2014, p. 15",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=17"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "خلل في أداء شبكة اتصال السيارة A",
+    "en": "Vehicle Communication Bus A Performance",
+    "id": "U0029",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=17",
+    "sv": "Prestandafel på fordonets kommunikationsbuss A",
+    "values": {
+      "record": {
+        "code": "U0029",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "definition": "خلل في أداء شبكة اتصال السيارة A",
+            "detected": "في مثال موثق لفولكسفاغن، تراقب الوحدة وصول الرسائل خلال فترة المراقبة الخاصة بالسيارة، وتسجل الخلل إذا لم تصل البيانات المطلوبة.",
+            "meaning": "أداء الاتصال على الشبكة A لا يطابق ما تتوقعه وحدة التحكم التي تراقبه. لا يحدد الكود سرعة الشبكة أو نوع بروتوكولها.",
+            "note": "الحرف A يحدد شبكة ضمن تصميم السيارة ولا يحدد مكان تلف في الأسلاك."
+          },
+          "en": {
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "definition": "Vehicle Communication Bus A Performance",
+            "detected": "In a documented Volkswagen example, the controller monitors whether required messages arrive within vehicle-specific monitoring conditions and records a fault if they do not.",
+            "meaning": "Communication performance on network A is not as expected by the monitoring controller. The code does not specify network speed or protocol.",
+            "note": "A identifies a network in the vehicle architecture, not a physical wiring-fault location."
+          },
+          "sv": {
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "definition": "Prestandafel på fordonets kommunikationsbuss A",
+            "detected": "I ett dokumenterat Volkswagen-exempel övervakar styrenheten om förväntade meddelanden anländer enligt fordonets övervakningsvillkor och registrerar fel när dessa uteblir.",
+            "meaning": "Kommunikationsprestandan på nätverk A motsvarar inte övervakningens förväntningar. Koden anger inte nätverkets hastighet eller protokoll.",
+            "note": "A betecknar ett nätverk i fordonsarkitekturen, inte en fysisk plats för ledningsfel."
+          }
+        },
+        "diagram": null,
+        "key": "U0029",
+        "original": "Vehicle Communication Bus A Performance",
+        "sources": [
+          {
+            "label": "VW Jetta Hybrid Quick Reference Specification Book, February 2014, p. 15",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=17"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "فقدان الاتصال بوحدة التحكم بمثبت السرعة",
+    "en": "Lost Communication With Cruise Control Module",
+    "id": "U0104",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11010256-0001.pdf#page=1",
+    "sv": "Förlorad kommunikation med farthållarens styrenhet",
+    "values": {
+      "record": {
+        "code": "U0104",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة.",
+              "خلل برمجي محتمل في بعض التطبيقات الموثقة."
+            ],
+            "definition": "فقدان الاتصال بوحدة التحكم بمثبت السرعة",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "meaning": "لا تتمكن وحدة أخرى من التواصل مع وحدة إدارة تثبيت السرعة. لا يحدد الكود هل السرعة مضبوطة بشكل صحيح أو هل يعمل المثبت فعلياً.",
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module.",
+              "A software anomaly in certain documented applications."
+            ],
+            "definition": "Lost Communication With Cruise Control Module",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "meaning": "Another controller cannot communicate with the cruise-control module. The code does not establish whether the selected speed is correct or whether cruise control functions.",
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket.",
+              "Programvaruavvikelse i vissa dokumenterade tillämpningar."
+            ],
+            "definition": "Förlorad kommunikation med farthållarens styrenhet",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "meaning": "En annan styrenhet kan inte kommunicera med farthållarens styrenhet. Koden anger inte om inställd hastighet är korrekt eller om farthållaren faktiskt fungerar.",
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        },
+        "diagram": null,
+        "key": "U0104",
+        "original": "Lost Communication With Cruise Control Module",
+        "sources": [
+          {
+            "label": "Stellantis TSB 18-071-24 Rev B, November 2024",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11010256-0001.pdf#page=1"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "فقدان الاتصال بوحدة التحكم بشمعات التسخين (GPCM)",
+    "en": "Lost Communication With Glow Plug Control Module",
+    "id": "U0106",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1301.pdf#page=143",
+    "sv": "Förlorad kommunikation med glödstiftens styrenhet (GPCM)",
+    "values": {
+      "record": {
+        "code": "U0106",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "definition": "فقدان الاتصال بوحدة التحكم بشمعات التسخين (GPCM)",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "meaning": "لا تتمكن وحدة أخرى من التواصل مع وحدة إدارة تسخين محرك الديزل. لا يحدد الكود أي شمعة تسخين تالفة أو ما إن كانت تعمل.",
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "definition": "Lost Communication With Glow Plug Control Module",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "meaning": "Another controller has lost communication with the diesel glow-plug controller. The code does not identify a failed glow plug or whether individual plugs operate.",
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "definition": "Förlorad kommunikation med glödstiftens styrenhet (GPCM)",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "meaning": "En annan styrenhet har tappat kontakten med dieselmotorns glödstiftsenhet. Koden anger inte ett visst defekt glödstift eller om ett enskilt glödstift fungerar.",
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        },
+        "diagram": null,
+        "key": "U0106",
+        "original": "Lost Communication With Glow Plug Control Module",
+        "sources": [
+          {
+            "label": "Ford 2013 MY 6.7L Diesel OBD Operation Summary, June 2012, p. 143",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1301.pdf#page=143"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "فقدان الاتصال بوحدة التحكم بمشغل بوابة الهواء",
+    "en": "Lost Communication With Throttle Actuator Control Module",
+    "id": "U0107",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2006/2006file11_PCM.pdf#page=41",
+    "sv": "Förlorad kommunikation med gasspjällets styrenhet",
+    "values": {
+      "record": {
+        "code": "U0107",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "definition": "فقدان الاتصال بوحدة التحكم بمشغل بوابة الهواء",
+            "detected": "في مثال موثق من جنرال موتورز، تراقب وحدة مجموعة الدفع اتصال البيانات التسلسلي مع وحدة بوابة الهواء وتسجل الخلل عند تعطل الاتصال. يختلف تنفيذ المراقبة حسب السيارة.",
+            "meaning": "فقدت إحدى الوحدات التواصل مع وحدة إدارة حركة بوابة الهواء. لا يحدد الكود أن البوابة عالقة أو أن زاويتها خاطئة.",
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "definition": "Lost Communication With Throttle Actuator Control Module",
+            "detected": "In a documented GM example, the powertrain controller monitors the serial-data connection to the throttle controller and records the fault when communication fails. The monitoring implementation varies by vehicle.",
+            "meaning": "A controller has lost communication with the throttle-actuator controller. It does not show that the throttle is stuck or at an incorrect angle.",
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "definition": "Förlorad kommunikation med gasspjällets styrenhet",
+            "detected": "I ett dokumenterat GM-exempel övervakar drivlinestyrenheten den seriella datakommunikationen med gasspjällets enhet och registrerar fel när kommunikationen fallerar. Övervakningen varierar mellan fordon.",
+            "meaning": "En styrenhet har tappat kommunikationen med gasspjällets styrenhet. Koden visar inte att spjället har fastnat eller har fel vinkel.",
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        },
+        "diagram": null,
+        "key": "U0107",
+        "original": "Lost Communication With Throttle Actuator Control Module",
+        "sources": [
+          {
+            "label": "GM 2006 Engine Diagnostic Parameters, p. 41",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2006/2006file11_PCM.pdf#page=41"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "فقدان الاتصال بوحدة التحكم بالوقود البديل",
+    "en": "Lost Communication With Alternative Fuel Control Module",
+    "id": "U0108",
+    "source": "https://www.roushcleantech.com/wp-content/uploads/sites/all/themes/roushcleantech/pdf/ServiceDocuments/ServiceandDiagnostics/Gen_4_F650-750_Service_and_Diagnostic_Manual.pdf#page=57",
+    "sv": "Förlorad kommunikation med styrenheten för alternativt bränsle",
+    "values": {
+      "record": {
+        "code": "U0108",
+        "copy": {
+          "ar": {
+            "causes": [
+              "فقدان التغذية الكهربائية عن وحدة التحكم أو أحد مكوّنات نظام الوقود البديل، بحسب تصميم النظام.",
+              "خلل في التوصيلات أو شبكة الاتصال.",
+              "خلل بوحدة من وحدات النظام."
+            ],
+            "definition": "فقدان الاتصال بوحدة التحكم بالوقود البديل",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "meaning": "تعذر التواصل مع وحدة إدارة نظام الوقود البديل في سيارة مجهزة بذلك النظام. الكود لا يحدد نوع الوقود البديل ولا يشير إلى ضغط الوقود بحد ذاته.",
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Loss of power to an alternative-fuel system controller or component, depending on system architecture.",
+              "A connection or network communication fault.",
+              "A fault within an associated controller."
+            ],
+            "definition": "Lost Communication With Alternative Fuel Control Module",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "meaning": "Communication with the alternative-fuel system controller is unavailable on a vehicle equipped with that system. The code does not specify the alternative fuel or the fuel pressure itself.",
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Bortfallen strömförsörjning till en styrenhet eller komponent i alternativbränslesystemet, beroende på uppbyggnad.",
+              "Fel i en anslutning eller nätverkskommunikationen.",
+              "Fel i en tillhörande styrenhet."
+            ],
+            "definition": "Förlorad kommunikation med styrenheten för alternativt bränsle",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "meaning": "Kommunikation med styrenheten för alternativbränslesystemet saknas i ett fordon med sådan utrustning. Koden anger inte bränsletyp eller själva bränsletrycket.",
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        },
+        "diagram": null,
+        "key": "U0108",
+        "original": "Lost Communication With Alternative Fuel Control Module",
+        "sources": [
+          {
+            "label": "Roush CleanTech Gen 4 F-650/F-750 propane service diagnostic manual, p. 57",
+            "url": "https://www.roushcleantech.com/wp-content/uploads/sites/all/themes/roushcleantech/pdf/ServiceDocuments/ServiceandDiagnostics/Gen_4_F650-750_Service_and_Diagnostic_Manual.pdf#page=57"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "فقدان الاتصال بوحدة التحكم بمحرك الدفع الكهربائي A",
+    "en": "Lost Communication With Drive Motor Control Module A",
+    "id": "U0110",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10069846-3639.pdf#page=184",
+    "sv": "Förlorad kommunikation med eldrivmotorns styrenhet A",
+    "values": {
+      "record": {
+        "code": "U0110",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "definition": "فقدان الاتصال بوحدة التحكم بمحرك الدفع الكهربائي A",
+            "detected": "تتوقع الوحدة المراقِبة رسائل من هذه الوحدة عبر الشبكة. عندما لا تصل الرسائل المتوقعة، يمكن تسجيل الكود وفق شروط المراقبة الخاصة بالسيارة.",
+            "meaning": "لا تصل الرسائل المتوقعة من وحدة إدارة محرك الدفع الكهربائي A. الحرف A تسمية تعتمد على بنية نظام الدفع؛ لا يحدد الكود حالة المحرك نفسه.",
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "definition": "Lost Communication With Drive Motor Control Module A",
+            "detected": "The monitoring controller expects network messages from this module. If expected messages are absent, it can record this code under vehicle-specific monitoring conditions.",
+            "meaning": "Expected messages from electric drive-motor controller A are missing. A is an architecture designation; the code does not establish motor condition.",
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "definition": "Förlorad kommunikation med eldrivmotorns styrenhet A",
+            "detected": "Den övervakande styrenheten väntar på nätverksmeddelanden från enheten. När förväntade meddelanden uteblir kan koden registreras enligt fordonets egna övervakningsvillkor.",
+            "meaning": "Förväntade meddelanden från eldrivmotorns styrenhet A uteblir. A är en konstruktionsbeteckning; koden avgör inte drivmotorns tillstånd.",
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        },
+        "diagram": {
+          "component": {
+            "ar": "وحدة محرك الدفع A",
+            "en": "Drive motor controller A",
+            "sv": "Eldriftens styrenhet A"
+          },
+          "kind": "communication-missing",
+          "receiver": {
+            "ar": "الوحدة المستقبلة",
+            "en": "Receiving unit",
+            "sv": "Mottagande enhet"
+          }
+        },
+        "key": "U0110",
+        "original": "Lost Communication With Drive Motor Control Module A",
+        "sources": [
+          {
+            "label": "VW Touareg Quick Reference Specification Book, November 2012, p. 174",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10069846-3639.pdf#page=184"
+          },
+          {
+            "label": "VW Jetta Hybrid Quick Reference Specification Book, February 2014, p. 15",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=17"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "فقدان الاتصال بوحدة إدارة طاقة البطارية A",
+    "en": "Lost Communication With Battery Energy Control Module “A”",
+    "id": "U0111",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10217284-0001.pdf#page=1",
+    "sv": "Förlorad kommunikation med batteriets energistyrenhet A",
+    "values": {
+      "record": {
+        "code": "U0111",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف اتصال كهربائي في توصيلات الوحدة كما في حالات موثقة.",
+              "حالة برمجية مرتبطة بالاتصال في بعض التطبيقات."
+            ],
+            "definition": "فقدان الاتصال بوحدة إدارة طاقة البطارية A",
+            "detected": "تتوقع الوحدة المراقِبة رسائل من هذه الوحدة عبر الشبكة. عندما لا تصل الرسائل المتوقعة، يمكن تسجيل الكود وفق شروط المراقبة الخاصة بالسيارة.",
+            "meaning": "تعذر التواصل مع وحدة إدارة طاقة البطارية A. الحرف A تسمية حسب تصميم السيارة، ولا يحدد الكود مستوى شحن البطارية أو سلامة خلاياها.",
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Poor electrical contact in module connections, as documented in certain applications.",
+              "A software-related communication condition in some applications."
+            ],
+            "definition": "Lost Communication With Battery Energy Control Module “A”",
+            "detected": "The monitoring controller expects network messages from this module. If expected messages are absent, it can record this code under vehicle-specific monitoring conditions.",
+            "meaning": "Communication with battery-energy controller A is unavailable. A is a vehicle-dependent designation; the code does not identify battery charge or cell condition.",
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Bristande elektrisk kontakt i enhetens anslutningar, dokumenterat i vissa tillämpningar.",
+              "Ett programvarurelaterat kommunikationstillstånd i vissa tillämpningar."
+            ],
+            "definition": "Förlorad kommunikation med batteriets energistyrenhet A",
+            "detected": "Den övervakande styrenheten väntar på nätverksmeddelanden från enheten. När förväntade meddelanden uteblir kan koden registreras enligt fordonets egna övervakningsvillkor.",
+            "meaning": "Kommunikation med batteriets energistyrenhet A saknas. A är en fordonsberoende beteckning; koden anger inte batteriets laddning eller cellernas tillstånd.",
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        },
+        "diagram": {
+          "component": {
+            "ar": "إدارة البطارية A",
+            "en": "Battery energy unit A",
+            "sv": "Batteriets styrenhet A"
+          },
+          "kind": "communication-missing",
+          "receiver": {
+            "ar": "الوحدة المستقبلة",
+            "en": "Receiving unit",
+            "sv": "Mottagande enhet"
+          }
+        },
+        "key": "U0111",
+        "original": "Lost Communication With Battery Energy Control Module “A”",
+        "sources": [
+          {
+            "label": "Jaguar Land Rover Technical Topics, SSM 75783, 2022",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10217284-0001.pdf#page=1"
+          },
+          {
+            "label": "Jaguar Land Rover Technical Topics, 2021",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190065-0001.pdf#page=1"
+          },
+          {
+            "label": "Volkswagen Touareg Quick Reference Specification Book, Feb 2014, p. 59",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241746-9999.pdf#page=61"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "فقدان الاتصال بوحدة إدارة طاقة البطارية B",
+    "en": "Lost Communication With Battery Energy Control Module “B”",
+    "id": "U0112",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10069846-3639.pdf#page=184",
+    "sv": "Förlorad kommunikation med batteriets energistyrenhet B",
+    "values": {
+      "record": {
+        "code": "U0112",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "definition": "فقدان الاتصال بوحدة إدارة طاقة البطارية B",
+            "detected": "تتوقع الوحدة المراقِبة رسائل من هذه الوحدة عبر الشبكة. عندما لا تصل الرسائل المتوقعة، يمكن تسجيل الكود وفق شروط المراقبة الخاصة بالسيارة.",
+            "meaning": "لا تصل الرسائل المتوقعة من وحدة إدارة طاقة البطارية B. الحرف B يميز وحدة حسب بنية السيارة ولا يعني وجود بطارية ثانية بالضرورة.",
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "definition": "Lost Communication With Battery Energy Control Module “B”",
+            "detected": "The monitoring controller expects network messages from this module. If expected messages are absent, it can record this code under vehicle-specific monitoring conditions.",
+            "meaning": "Expected messages from battery-energy controller B are missing. B identifies a controller according to vehicle design and does not necessarily mean a second battery is present.",
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "definition": "Förlorad kommunikation med batteriets energistyrenhet B",
+            "detected": "Den övervakande styrenheten väntar på nätverksmeddelanden från enheten. När förväntade meddelanden uteblir kan koden registreras enligt fordonets egna övervakningsvillkor.",
+            "meaning": "Förväntade meddelanden från batteriets energistyrenhet B uteblir. B betecknar en styrenhet enligt fordonsarkitekturen och innebär inte nödvändigtvis att ett andra batteri finns.",
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        },
+        "diagram": {
+          "component": {
+            "ar": "إدارة البطارية B",
+            "en": "Battery energy unit B",
+            "sv": "Batteriets styrenhet B"
+          },
+          "kind": "communication-missing",
+          "receiver": {
+            "ar": "الوحدة المستقبلة",
+            "en": "Receiving unit",
+            "sv": "Mottagande enhet"
+          }
+        },
+        "key": "U0112",
+        "original": "Lost Communication With Battery Energy Control Module “B”",
+        "sources": [
+          {
+            "label": "VW Touareg Quick Reference Specification Book, November 2012, p. 174",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10069846-3639.pdf#page=184"
+          },
+          {
+            "label": "VW Jetta Hybrid Quick Reference Specification Book, February 2014, p. 15",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=17"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "فقدان الاتصال بوحدة مراقبة ضغط الإطارات (TPMS)",
+    "en": "Lost Communication With Tire Pressure Monitor Module",
+    "id": "U0127",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10145029-9999.pdf#page=3",
+    "sv": "Förlorad kommunikation med däcktrycksövervakningens styrenhet (TPMS)",
+    "values": {
+      "record": {
+        "code": "U0127",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "definition": "فقدان الاتصال بوحدة مراقبة ضغط الإطارات (TPMS)",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "meaning": "الاتصال مع الوحدة التي تدير مراقبة ضغط الإطارات غير متاح. لا يعني ذلك بحد ذاته انخفاض ضغط إطار أو تلف حساس عجلة محدد.",
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "definition": "Lost Communication With Tire Pressure Monitor Module",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "meaning": "Communication with the controller that manages tire-pressure monitoring is unavailable. It does not by itself establish low tire pressure or a faulty wheel sensor.",
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "definition": "Förlorad kommunikation med däcktrycksövervakningens styrenhet (TPMS)",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "meaning": "Kommunikation med styrenheten för däcktrycksövervakning saknas. Det innebär inte i sig lågt däcktryck eller en defekt hjulgivare.",
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        },
+        "diagram": null,
+        "key": "U0127",
+        "original": "Lost Communication With Tire Pressure Monitor Module",
+        "sources": [
+          {
+            "label": "Honda F-CAN Bus Connected Unit Check, 2018, p. 3",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10145029-9999.pdf#page=3"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "فقدان الاتصال بوحدة التحكم بنظام المكابح",
+    "en": "Lost Communication With Brake System Control Module",
+    "id": "U0129",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10222992-9999.pdf#page=1",
+    "sv": "Förlorad kommunikation med bromssystemets styrenhet",
+    "values": {
+      "record": {
+        "code": "U0129",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "definition": "فقدان الاتصال بوحدة التحكم بنظام المكابح",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "meaning": "فقدت وحدة أخرى التواصل مع الوحدة التي تدير بعض وظائف المكابح حسب تصميم السيارة. لا يحدد الكود قوة الكبح أو حالة مكونات المكابح الميكانيكية.",
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "definition": "Lost Communication With Brake System Control Module",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "meaning": "Another controller has lost communication with the unit that manages braking-system functions according to vehicle design. This does not establish braking force or the condition of mechanical brake parts.",
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "definition": "Förlorad kommunikation med bromssystemets styrenhet",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "meaning": "En annan styrenhet har tappat kontakten med enheten som hanterar bromssystemets funktioner enligt fordonets uppbyggnad. Koden anger inte bromskraft eller mekaniska bromsdelars tillstånd.",
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        },
+        "diagram": null,
+        "key": "U0129",
+        "original": "Lost Communication With Brake System Control Module",
+        "sources": [
+          {
+            "label": "FCA TSB 18-012-22, January 2022",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10222992-9999.pdf#page=1"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "فقدان الاتصال بوحدة التحكم بهيكل السيارة A",
+    "en": "Lost Communication With Body Control Module “A”",
+    "id": "U0141",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10222992-9999.pdf#page=1",
+    "sv": "Förlorad kommunikation med karossens styrenhet A",
+    "values": {
+      "record": {
+        "code": "U0141",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "definition": "فقدان الاتصال بوحدة التحكم بهيكل السيارة A",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "meaning": "الاتصال مع وحدة التحكم بوظائف الهيكل A غير متاح للوحدة التي سجلت الكود. الحرف A تسمية تعتمد على تصميم السيارة ولا يحدد الكود أي وظيفة من وظائف الهيكل متوقفة.",
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "definition": "Lost Communication With Body Control Module “A”",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "meaning": "The controller that logged the code cannot communicate with body controller A. A is a vehicle-specific designation and the code does not identify which body function is unavailable.",
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "definition": "Förlorad kommunikation med karossens styrenhet A",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "meaning": "Styrenheten som registrerade koden saknar kommunikation med karossens styrenhet A. A är en fordonsberoende beteckning och koden anger inte vilken karossfunktion som saknas.",
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        },
+        "diagram": null,
+        "key": "U0141",
+        "original": "Lost Communication With Body Control Module “A”",
+        "sources": [
+          {
+            "label": "FCA TSB 18-012-22, January 2022",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10222992-9999.pdf#page=1"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "فقدان الاتصال بوحدة المساعدة على الركن A",
+    "en": "Lost Communication With Parking Assist Control Module A",
+    "id": "U0159",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10231709-9999.pdf#page=1",
+    "sv": "Förlorad kommunikation med parkeringsassistansens styrenhet A",
+    "values": {
+      "record": {
+        "code": "U0159",
+        "copy": {
+          "ar": {
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة.",
+              "خلل برمجي محتمل في بعض التطبيقات الموثقة."
+            ],
+            "definition": "فقدان الاتصال بوحدة المساعدة على الركن A",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "meaning": "فقدت إحدى الوحدات التواصل مع وحدة نظام المساعدة على الركن. الحرف A تسمية تعتمد على بنية النظام؛ لا يشير إلى حساس ركن معين.",
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module.",
+              "A software anomaly in certain documented applications."
+            ],
+            "definition": "Lost Communication With Parking Assist Control Module A",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "meaning": "A controller has lost communication with the parking-assistance module. A is an architecture designation, not an identifier for a particular parking sensor.",
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket.",
+              "Programvaruavvikelse i vissa dokumenterade tillämpningar."
+            ],
+            "definition": "Förlorad kommunikation med parkeringsassistansens styrenhet A",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "meaning": "En styrenhet har tappat kontakten med parkeringsassistansens styrenhet. A är en konstruktionsbeteckning, inte en viss parkeringssensor.",
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        },
+        "diagram": null,
+        "key": "U0159",
+        "original": "Lost Communication With Parking Assist Control Module A",
+        "sources": [
+          {
+            "label": "Stellantis STAR S2208000172, January 2023",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10231709-9999.pdf#page=1"
+          },
+          {
+            "label": "GM PIT5507E, May 2018",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10141372-9999.pdf#page=1"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم بالمحرك أو مجموعة الدفع A",
+    "en": "Invalid Data Received From ECM/PCM A",
+    "id": "U0401",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=18",
+    "sv": "Ogiltiga data mottagna från motor- eller drivlinestyrenhet A (ECM/PCM)",
+    "values": {
+      "record": {
+        "code": "U0401",
+        "copy": {
+          "ar": {
+            "causes": [
+              "محتوى رسائل غير معقول في بعض التطبيقات.",
+              "عدم تطابق بنية بيانات الرسالة مع ما تتوقعه الوحدة المستقبلة، وفق تطبيقات موثقة."
+            ],
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم بالمحرك أو مجموعة الدفع A",
+            "detected": "تصل بيانات من وحدة التحكم بالمحرك أو مجموعة نقل الحركة (ECM/PCM)، لكن وحدة الاستقبال تجد محتواها غير صالح أو غير متوافق مع ما تتوقعه. تختلف قواعد التحقق حسب السيارة.",
+            "meaning": "وصلت بيانات من وحدة المحرك أو مجموعة الدفع المشار إليها بالحرف A، لكن وحدة الاستقبال لم تقبلها. الحرف A لا يحدد موقعاً مادياً عاماً.",
+            "note": "هذا يختلف عن فقدان الاتصال: الخلل في صلاحية البيانات المستقبلة، ولا يثبت تلف الوحدة المرسلة."
+          },
+          "en": {
+            "causes": [
+              "Implausible message content in certain applications.",
+              "Message structure not matching receiver expectations, as documented on some vehicles."
+            ],
+            "definition": "Invalid Data Received From ECM/PCM A",
+            "detected": "Data arrives from the ECM/PCM, but the receiver finds its contents invalid or inconsistent with expectations. Validation rules differ between vehicles.",
+            "meaning": "Data from engine or powertrain controller A reached a receiver but was not accepted. A does not identify a universal physical location.",
+            "note": "This differs from lost communication: the issue is the validity of received data, not proof of a defective transmitting module."
+          },
+          "sv": {
+            "causes": [
+              "Orimligt meddelandeinnehåll i vissa tillämpningar.",
+              "Meddelandestruktur som inte motsvarar mottagarens förväntningar, dokumenterat för vissa fordon."
+            ],
+            "definition": "Ogiltiga data mottagna från motor- eller drivlinestyrenhet A (ECM/PCM)",
+            "detected": "Data kommer från ECM/PCM, men mottagaren bedömer innehållet som ogiltigt eller oförenligt med förväntningarna. Kontrollreglerna varierar mellan fordon.",
+            "meaning": "Data från motor- eller drivlinestyrenhet A nådde mottagaren men godkändes inte. A anger inte någon allmän fysisk plats.",
+            "note": "Detta skiljer sig från kommunikationsförlust: felet gäller mottagna datas giltighet och bevisar inte att sändaren är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "U0401",
+        "original": "Invalid Data Received From ECM/PCM A",
+        "sources": [
+          {
+            "label": "VW Jetta Hybrid Quick Reference Specification Book, February 2014, p. 16",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=18"
+          },
+          {
+            "label": "Subaru Legacy and Outback New Technology Training, June 2014, p. 152",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10069730-0699.pdf#page=152"
+          },
+          {
+            "label": "Audi R8/Spyder Quick Reference Specification Book, September 2013, p. 178",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10121467-9999.pdf#page=188"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم بمثبت السرعة",
+    "en": "Invalid Data Received From Cruise Control Module",
+    "id": "U0405",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11010256-0001.pdf#page=1",
+    "sv": "Ogiltiga data mottagna från farthållarens styrenhet",
+    "values": {
+      "record": {
+        "code": "U0405",
+        "copy": {
+          "ar": {
+            "causes": [
+              "خلل برمجي محتمل في بعض التطبيقات الموثقة."
+            ],
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم بمثبت السرعة",
+            "detected": "تصل بيانات من وحدة مثبت السرعة لكن وحدة الاستقبال تجد محتواها غير صالح أو غير متوافق مع ما تتوقعه. تختلف قواعد التحقق حسب السيارة.",
+            "meaning": "بيانات وحدة مثبت السرعة وصلت إلى وحدة أخرى لكنها لم تقبلها. لا يعني هذا بالضرورة انقطاع الاتصال مع المثبت أو تلف زر من أزراره.",
+            "note": "هذا يختلف عن فقدان الاتصال: الخلل في صلاحية البيانات المستقبلة، ولا يثبت تلف الوحدة المرسلة."
+          },
+          "en": {
+            "causes": [
+              "A software anomaly in certain documented applications."
+            ],
+            "definition": "Invalid Data Received From Cruise Control Module",
+            "detected": "Data arrives from the cruise-control module, but the receiver finds its contents invalid or inconsistent with expectations. Validation rules differ between vehicles.",
+            "meaning": "Cruise-control data reached another controller, but it was rejected. This does not necessarily mean communication stopped or that a cruise-control switch failed.",
+            "note": "This differs from lost communication: the issue is the validity of received data, not proof of a defective transmitting module."
+          },
+          "sv": {
+            "causes": [
+              "Programvaruavvikelse i vissa dokumenterade tillämpningar."
+            ],
+            "definition": "Ogiltiga data mottagna från farthållarens styrenhet",
+            "detected": "Data kommer från farthållarens styrenhet, men mottagaren bedömer innehållet som ogiltigt eller oförenligt med förväntningarna. Kontrollreglerna varierar mellan fordon.",
+            "meaning": "Farthållardata nådde en annan styrenhet men godkändes inte. Det behöver inte innebära kommunikationsavbrott eller en defekt farthållarknapp.",
+            "note": "Detta skiljer sig från kommunikationsförlust: felet gäller mottagna datas giltighet och bevisar inte att sändaren är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "U0405",
+        "original": "Invalid Data Received From Cruise Control Module",
+        "sources": [
+          {
+            "label": "Stellantis TSB 18-071-24 Rev B, November 2024",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11010256-0001.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "استقبال بيانات غير صالحة من وحدة إدارة طاقة البطارية A",
+    "en": "Invalid Data Received From Battery Energy Control Module A",
+    "id": "U0412",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=18",
+    "sv": "Ogiltiga data mottagna från batteriets energistyrenhet A",
+    "values": {
+      "record": {
+        "code": "U0412",
+        "copy": {
+          "ar": {
+            "causes": [
+              "رسائل تحتوي بيانات غير معقولة وفق شروط الوحدة المستقبلة، كما في مثال موثق لنظام إدارة البطارية."
+            ],
+            "definition": "استقبال بيانات غير صالحة من وحدة إدارة طاقة البطارية A",
+            "detected": "تصل بيانات من وحدة إدارة طاقة البطارية A لكن وحدة الاستقبال تجد محتواها غير صالح أو غير متوافق مع ما تتوقعه. تختلف قواعد التحقق حسب السيارة.",
+            "meaning": "وحدة مستقبلة لا تقبل بيانات وحدة إدارة طاقة البطارية A. يتعلق الكود بصلاحية البيانات ولا يحدد حالة خلية بطارية معينة أو مستوى الشحن. الحرف A تسمية حسب تصميم السيارة.",
+            "note": "هذا يختلف عن فقدان الاتصال: الخلل في صلاحية البيانات المستقبلة، ولا يثبت تلف الوحدة المرسلة."
+          },
+          "en": {
+            "causes": [
+              "Messages with implausible data under receiver criteria, as documented for one battery-management application."
+            ],
+            "definition": "Invalid Data Received From Battery Energy Control Module A",
+            "detected": "Data arrives from battery-energy controller A, but the receiver finds its contents invalid or inconsistent with expectations. Validation rules differ between vehicles.",
+            "meaning": "A receiver does not accept data from battery-energy controller A. This concerns data validity and does not specify a cell condition or battery state of charge. A is vehicle-dependent.",
+            "note": "This differs from lost communication: the issue is the validity of received data, not proof of a defective transmitting module."
+          },
+          "sv": {
+            "causes": [
+              "Meddelanden med orimliga data enligt mottagarens villkor, dokumenterat i en batterihanteringstillämpning."
+            ],
+            "definition": "Ogiltiga data mottagna från batteriets energistyrenhet A",
+            "detected": "Data kommer från batteriets energistyrenhet A, men mottagaren bedömer innehållet som ogiltigt eller oförenligt med förväntningarna. Kontrollreglerna varierar mellan fordon.",
+            "meaning": "En mottagare godkänner inte data från batteriets energistyrenhet A. Koden gäller datagiltighet och anger inte tillståndet hos en battericell eller laddningsnivån. A är fordonsberoende.",
+            "note": "Detta skiljer sig från kommunikationsförlust: felet gäller mottagna datas giltighet och bevisar inte att sändaren är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "U0412",
+        "original": "Invalid Data Received From Battery Energy Control Module A",
+        "sources": [
+          {
+            "label": "VW Jetta Hybrid Quick Reference Specification Book, February 2014, p. 16",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=18"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "استقبال بيانات غير صالحة من وحدة إدارة طاقة البطارية B",
+    "en": "Invalid Data Received From Battery Energy Control Module B",
+    "id": "U0413",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=18",
+    "sv": "Ogiltiga data mottagna från batteriets energistyrenhet B",
+    "values": {
+      "record": {
+        "code": "U0413",
+        "copy": {
+          "ar": {
+            "causes": [
+              "رسائل تحتوي بيانات غير معقولة وفق شروط الوحدة المستقبلة، كما في مثال موثق لنظام إدارة البطارية."
+            ],
+            "definition": "استقبال بيانات غير صالحة من وحدة إدارة طاقة البطارية B",
+            "detected": "تصل بيانات من وحدة إدارة طاقة البطارية B لكن وحدة الاستقبال تجد محتواها غير صالح أو غير متوافق مع ما تتوقعه. تختلف قواعد التحقق حسب السيارة.",
+            "meaning": "وصلت بيانات وحدة إدارة طاقة البطارية B لكن وحدة أخرى تعتبرها غير صالحة. الحرف B يميز الوحدة حسب تركيب السيارة ولا يثبت وجود بطارية ثانية أو عطل فيها.",
+            "note": "هذا يختلف عن فقدان الاتصال: الخلل في صلاحية البيانات المستقبلة، ولا يثبت تلف الوحدة المرسلة."
+          },
+          "en": {
+            "causes": [
+              "Messages with implausible data under receiver criteria, as documented for one battery-management application."
+            ],
+            "definition": "Invalid Data Received From Battery Energy Control Module B",
+            "detected": "Data arrives from battery-energy controller B, but the receiver finds its contents invalid or inconsistent with expectations. Validation rules differ between vehicles.",
+            "meaning": "Data from battery-energy controller B arrived but another controller considers it invalid. B identifies the controller according to vehicle design and does not establish the presence or failure of a second battery.",
+            "note": "This differs from lost communication: the issue is the validity of received data, not proof of a defective transmitting module."
+          },
+          "sv": {
+            "causes": [
+              "Meddelanden med orimliga data enligt mottagarens villkor, dokumenterat i en batterihanteringstillämpning."
+            ],
+            "definition": "Ogiltiga data mottagna från batteriets energistyrenhet B",
+            "detected": "Data kommer från batteriets energistyrenhet B, men mottagaren bedömer innehållet som ogiltigt eller oförenligt med förväntningarna. Kontrollreglerna varierar mellan fordon.",
+            "meaning": "Data från batteriets energistyrenhet B har mottagits men bedömts som ogiltiga av en annan styrenhet. B betecknar enheten enligt fordonets uppbyggnad och innebär inte att ett andra batteri finns eller är defekt.",
+            "note": "Detta skiljer sig från kommunikationsförlust: felet gäller mottagna datas giltighet och bevisar inte att sändaren är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "U0413",
+        "original": "Invalid Data Received From Battery Energy Control Module B",
+        "sources": [
+          {
+            "label": "VW Jetta Hybrid Quick Reference Specification Book, February 2014, p. 16",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=18"
+          },
+          {
+            "label": "Volkswagen Touareg Quick Reference Specification Book, Feb 2014, p. 59",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241746-9999.pdf#page=61"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم بديناميكية السيارة",
+    "en": "Invalid Data Received From Vehicle Dynamics Control Module",
+    "id": "U0416",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=18",
+    "sv": "Ogiltiga data mottagna från styrenheten för fordonsdynamik",
+    "values": {
+      "record": {
+        "code": "U0416",
+        "copy": {
+          "ar": {
+            "causes": [
+              "محتوى رسالة لا يطابق شروط المعقولية في بعض التطبيقات.",
+              "مشكلة في تبادل بيانات الشبكة بحسب تطبيقات موثقة."
+            ],
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم بديناميكية السيارة",
+            "detected": "تصل بيانات من وحدة ديناميكية السيارة لكن وحدة الاستقبال تجد محتواها غير صالح أو غير متوافق مع ما تتوقعه. تختلف قواعد التحقق حسب السيارة.",
+            "meaning": "وصلت بيانات من وحدة إدارة ديناميكية السيارة والثبات، لكن وحدة مستقبلة لم تقبلها. الكود لا يحدد عطل حساس بعينه أو حالة الثبات الفعلية.",
+            "note": "هذا يختلف عن فقدان الاتصال: الخلل في صلاحية البيانات المستقبلة، ولا يثبت تلف الوحدة المرسلة."
+          },
+          "en": {
+            "causes": [
+              "Message content failing plausibility checks in some implementations.",
+              "A network data-exchange fault in documented implementations."
+            ],
+            "definition": "Invalid Data Received From Vehicle Dynamics Control Module",
+            "detected": "Data arrives from the vehicle dynamics controller, but the receiver finds its contents invalid or inconsistent with expectations. Validation rules differ between vehicles.",
+            "meaning": "Vehicle dynamics and stability data arrived but were rejected by a receiving controller. The code does not identify a particular faulty sensor or the actual stability state.",
+            "note": "This differs from lost communication: the issue is the validity of received data, not proof of a defective transmitting module."
+          },
+          "sv": {
+            "causes": [
+              "Meddelandeinnehåll som inte uppfyller rimlighetskontroller i vissa tillämpningar.",
+              "Störning i nätverkets datautbyte i dokumenterade tillämpningar."
+            ],
+            "definition": "Ogiltiga data mottagna från styrenheten för fordonsdynamik",
+            "detected": "Data kommer från fordonsdynamikens styrenhet, men mottagaren bedömer innehållet som ogiltigt eller oförenligt med förväntningarna. Kontrollreglerna varierar mellan fordon.",
+            "meaning": "Data från fordonsdynamik- och stabilitetsenheten har mottagits men godkändes inte. Koden anger inte en viss defekt givare eller det faktiska stabilitetstillståndet.",
+            "note": "Detta skiljer sig från kommunikationsförlust: felet gäller mottagna datas giltighet och bevisar inte att sändaren är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "U0416",
+        "original": "Invalid Data Received From Vehicle Dynamics Control Module",
+        "sources": [
+          {
+            "label": "VW Jetta Hybrid Quick Reference Specification Book, February 2014, p. 16",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073289-2280.pdf#page=18"
+          },
+          {
+            "label": "Subaru Legacy and Outback New Technology Training, June 2014, p. 152",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10069730-0699.pdf#page=152"
+          },
+          {
+            "label": "Audi R8/Spyder Quick Reference Specification Book, September 2013, p. 178",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10121467-9999.pdf#page=188"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم بمؤازرة التوجيه",
+    "en": "Invalid Data Received From Power Steering Control Module",
+    "id": "U0420",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11018679-0001.pdf#page=1",
+    "sv": "Ogiltiga data mottagna från servostyrningens styrenhet",
+    "values": {
+      "record": {
+        "code": "U0420",
+        "copy": {
+          "ar": {
+            "causes": [
+              "خلل برمجي محتمل في بعض التطبيقات الموثقة.",
+              "عدم اكتمال جاهزية أنظمة السيارة عند تبادل البيانات، وفق مثال موثق."
+            ],
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم بمؤازرة التوجيه",
+            "detected": "تصل بيانات من وحدة مؤازرة التوجيه لكن وحدة الاستقبال تجد محتواها غير صالح أو غير متوافق مع ما تتوقعه. تختلف قواعد التحقق حسب السيارة.",
+            "meaning": "وصلت بيانات من وحدة إدارة المساعدة على التوجيه، لكن وحدة مستقبلة لم تعتبرها صالحة. لا يحدد الكود مقدار المساعدة الفعلية أو عطل أجزاء المقود.",
+            "note": "هذا يختلف عن فقدان الاتصال: الخلل في صلاحية البيانات المستقبلة، ولا يثبت تلف الوحدة المرسلة."
+          },
+          "en": {
+            "causes": [
+              "A software anomaly in certain documented applications.",
+              "Vehicle systems not being fully ready during data exchange, as documented in one application."
+            ],
+            "definition": "Invalid Data Received From Power Steering Control Module",
+            "detected": "Data arrives from the power steering controller, but the receiver finds its contents invalid or inconsistent with expectations. Validation rules differ between vehicles.",
+            "meaning": "Power-steering controller data reached a receiver but were judged invalid. The code does not identify actual steering assistance or a faulty steering component.",
+            "note": "This differs from lost communication: the issue is the validity of received data, not proof of a defective transmitting module."
+          },
+          "sv": {
+            "causes": [
+              "Programvaruavvikelse i vissa dokumenterade tillämpningar.",
+              "Fordonsystem som inte är helt redo när data utbyts, dokumenterat i en tillämpning."
+            ],
+            "definition": "Ogiltiga data mottagna från servostyrningens styrenhet",
+            "detected": "Data kommer från servostyrningens styrenhet, men mottagaren bedömer innehållet som ogiltigt eller oförenligt med förväntningarna. Kontrollreglerna varierar mellan fordon.",
+            "meaning": "Data från servostyrningens styrenhet nådde mottagaren men bedömdes som ogiltiga. Koden anger inte den faktiska styrassistansen eller en defekt styrkomponent.",
+            "note": "Detta skiljer sig från kommunikationsförlust: felet gäller mottagna datas giltighet och bevisar inte att sändaren är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "U0420",
+        "original": "Invalid Data Received From Power Steering Control Module",
+        "sources": [
+          {
+            "label": "Stellantis TSB 08-095-25 Rev B, May 2025",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11018679-0001.pdf#page=1"
+          },
+          {
+            "label": "GM 17-NA-190, March 2018",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10137405-9999.pdf#page=1"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  },
+  {
+    "ar": "استقبال بيانات غير صالحة من وحدة حساس زاوية التوجيه",
+    "en": "Invalid Data Received From Steering Angle Sensor Module",
+    "id": "U0428",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10224933-9999.pdf#page=2",
+    "sv": "Ogiltiga data mottagna från rattvinkelgivarens styrenhet",
+    "values": {
+      "record": {
+        "code": "U0428",
+        "copy": {
+          "ar": {
+            "causes": [
+              "عدم توافق بيانات وحدة حساس زاوية التوجيه مع شروط استقبالها.",
+              "وجود حالة مرتبطة ببرمجيات وحدة الاستقبال في بعض التطبيقات الموثقة."
+            ],
+            "definition": "استقبال بيانات غير صالحة من وحدة حساس زاوية التوجيه",
+            "detected": "تصل بيانات من وحدة حساس زاوية التوجيه لكن وحدة الاستقبال تجد محتواها غير صالح أو غير متوافق مع ما تتوقعه. تختلف قواعد التحقق حسب السيارة.",
+            "meaning": "وصلت بيانات وحدة حساس زاوية التوجيه، لكن كمبيوتر آخر اعتبرها غير صالحة. لا يحدد الكود قيمة زاوية معينة ولا يثبت تلف الحساس.",
+            "note": "هذا يختلف عن فقدان الاتصال: الخلل في صلاحية البيانات المستقبلة، ولا يثبت تلف الوحدة المرسلة."
+          },
+          "en": {
+            "causes": [
+              "Steering-angle module data not meeting receiver criteria.",
+              "A receiver software-related condition in certain documented applications."
+            ],
+            "definition": "Invalid Data Received From Steering Angle Sensor Module",
+            "detected": "Data arrives from the steering-angle sensor module, but the receiver finds its contents invalid or inconsistent with expectations. Validation rules differ between vehicles.",
+            "meaning": "Steering-angle sensor module data reached another controller but were considered invalid. The code does not identify a specific angle value or prove sensor failure.",
+            "note": "This differs from lost communication: the issue is the validity of received data, not proof of a defective transmitting module."
+          },
+          "sv": {
+            "causes": [
+              "Rattvinkelgivarens data som inte uppfyller mottagarvillkoren.",
+              "Ett programvarurelaterat tillstånd i mottagaren i vissa dokumenterade tillämpningar."
+            ],
+            "definition": "Ogiltiga data mottagna från rattvinkelgivarens styrenhet",
+            "detected": "Data kommer från rattvinkelgivarens styrenhet, men mottagaren bedömer innehållet som ogiltigt eller oförenligt med förväntningarna. Kontrollreglerna varierar mellan fordon.",
+            "meaning": "Data från rattvinkelgivarens styrenhet nådde en annan styrenhet men bedömdes som ogiltiga. Koden anger inte ett visst vinkelvärde eller bevisar givarfel.",
+            "note": "Detta skiljer sig från kommunikationsförlust: felet gäller mottagna datas giltighet och bevisar inte att sändaren är defekt."
+          }
+        },
+        "diagram": null,
+        "key": "U0428",
+        "original": "Invalid Data Received From Steering Angle Sensor Module",
+        "sources": [
+          {
+            "label": "FCA TSB 18-013-17 Rev A, October 2017, p. 2",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10224933-9999.pdf#page=2"
+          }
+        ]
+      },
+      "schemaVersion": 1
+    }
+  }
+]
