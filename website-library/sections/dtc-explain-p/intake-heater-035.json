@@ -1,0 +1,112 @@
+[
+  {
+    "id": "P0541",
+    "en": "1) Intake Air Heater “A” Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة سخان هواء السحب A",
+    "sv": "Lågt elektriskt tillstånd i insugsluftvärmarens krets A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10225625-0001.pdf#page=25",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0541",
+        "code": "P0541",
+        "original": "1) Intake Air Heater “A” Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Mack truck manufacturer troubleshooting table – intake air heater A electrical circuit low/open examples",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10225625-0001.pdf#page=25"
+          },
+          {
+            "label": "Volvo heavy-truck manufacturer bulletin – preheater relay software robustness example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211039-0001.pdf#page=3"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة سخان هواء السحب A",
+            "meaning": "رصد الكمبيوتر حالة كهربائية منخفضة في دائرة تشغيل السخان الذي يسخّن الهواء الداخل إلى المحرك. لا يعني ذلك بالضرورة أن حرارة الهواء منخفضة.",
+            "detected": "في مثال Mack الموثق، تراقب الوحدة الجهد على أحد أطراف دائرة السخان بالنسبة إلى جهد التغذية. هذا مثال شاحنة ولا يحدد جهدًا أو طرفًا لجميع السيارات.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "1) Intake Air Heater “A” Circuit Low",
+            "meaning": "The intake-air heater A circuit registered an electrically low condition. It does not necessarily mean intake air temperature is low.",
+            "detected": "The documented Mack truck application monitors circuit voltage relative to supply voltage. This is a truck example, not a universal voltage or terminal specification.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i insugsluftvärmarens krets A",
+            "meaning": "Ett elektriskt lågt tillstånd registrerades i kretsen för värmaren som värmer motorns insugsluft. Det innebär inte automatiskt låg lufttemperatur.",
+            "detected": "Mack-exemplet övervakar kretsspänningen i förhållande till matningsspänningen. Detta är inte en allmängiltig spänning eller anslutning.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0543",
+    "en": "1) Intake Air Heater “A” Circuit Open",
+    "ar": "خلل أو انقطاع بدائرة سخان هواء السحب A",
+    "sv": "Avbrott i insugsluftvärmarens krets A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10225625-0001.pdf#page=25",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0543",
+        "code": "P0543",
+        "original": "1) Intake Air Heater “A” Circuit Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Mack truck manufacturer troubleshooting table – intake air heater A electrical circuit low/open examples",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10225625-0001.pdf#page=25"
+          },
+          {
+            "label": "Volvo heavy-truck manufacturer bulletin – preheater relay software robustness example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211039-0001.pdf#page=3"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع بدائرة سخان هواء السحب A",
+            "meaning": "رصد الكمبيوتر حالة تتوافق مع دائرة مفتوحة في مسار تشغيل سخان الهواء A. لا يحدد الكود موضع الانقطاع ولا يثبت تلف عنصر التسخين.",
+            "detected": "في مثال Mack الموثق، تُراقب استجابة الجهد بدائرة السخان مقارنة بجهد التغذية لكشف حالة الدائرة المفتوحة؛ طريقة المراقبة تختلف حسب المركبة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "1) Intake Air Heater “A” Circuit Open",
+            "meaning": "The intake-air heater A circuit registered a condition consistent with an open circuit. It does not locate a break or establish a failed heating element.",
+            "detected": "The Mack truck example monitors circuit-voltage response relative to supply voltage to detect an open-circuit condition. The monitoring method varies by vehicle.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Avbrott i insugsluftvärmarens krets A",
+            "meaning": "Värmarens krets uppvisade ett tillstånd som motsvarar ett kretsavbrott. Koden fastställer inte var avbrottet finns eller att värmeelementet är defekt.",
+            "detected": "I Mack-exemplet övervakas kretsspänningens respons i förhållande till matningsspänningen för att upptäcka avbrott. Metoden varierar mellan fordon.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  }
+]
