@@ -92,7 +92,10 @@ class SharedTechnicalRouteTest(unittest.TestCase):
         from website_channel import registry_only
         current = json.loads((ROOT / "website-library/sections.json").read_text())
         extra = ["dtc-oem", "component-directory", "symptom-diagnostics"]
-        old_names = [name for name in current if name not in extra]
+        # Preserve this historical 43-route fixture when the exact V9 routes become live.
+        # Do not silently ignore unrecognized future routes.
+        from github_owner_preview import V9_INITIAL_SECTIONS
+        old_names = [name for name in current if name not in {*extra, *V9_INITIAL_SECTIONS}]
         self.assertEqual(len(old_names), 43)
         path = "website-library/sections.json"
         old = {"sections": {name: {} for name in old_names},
