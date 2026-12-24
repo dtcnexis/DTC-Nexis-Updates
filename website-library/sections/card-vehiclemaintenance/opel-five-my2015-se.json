@@ -1,0 +1,2648 @@
+[
+  {
+    "id": "maint.se.opel.adam.2015.b10xfl.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=199",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا. قد تقصر الفترة في ظروف التشغيل الشاقة.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise. Severe use may shorten the interval.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat. Vid tung körning kan intervallet bli kortare.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFL"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFL · Europeiska serviceintervaller · PDF 199 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xfl.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=82",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFL"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFL · inom en vecka eller 500 km · PDF 82 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xfl.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=153",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFL"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFL · Motorolja Kontrollera regelbundet · PDF 153 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xfl.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=174",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFL"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFL · var fjortonde dag · PDF 174 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xfl.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=174",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFL"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFL · att hjulen inte är skadade · PDF 174 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xfl.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=120",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة. لا يعمل التبريد إذا كانت الحرارة الخارجية منخفضة جدًا.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year. Cooling is unavailable at very low outside temperatures.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt. Kylningen fungerar inte vid för låg utetemperatur.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFL"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFL · minuter en gång i månaden · PDF 120 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xfl.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=120",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFL"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFL · årligen med början · PDF 120 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xft.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=199",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا. قد تقصر الفترة في ظروف التشغيل الشاقة.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise. Severe use may shorten the interval.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat. Vid tung körning kan intervallet bli kortare.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFT"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFT · Europeiska serviceintervaller · PDF 199 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xft.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=82",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFT"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFT · inom en vecka eller 500 km · PDF 82 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xft.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=153",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFT"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFT · Motorolja Kontrollera regelbundet · PDF 153 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xft.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=174",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFT"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFT · var fjortonde dag · PDF 174 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xft.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=174",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFT"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFT · att hjulen inte är skadade · PDF 174 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xft.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=120",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة. لا يعمل التبريد إذا كانت الحرارة الخارجية منخفضة جدًا.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year. Cooling is unavailable at very low outside temperatures.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt. Kylningen fungerar inte vid för låg utetemperatur.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFT"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFT · minuter en gång i månaden · PDF 120 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.adam.2015.b10xft.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/adam/my15-instruktionsbok.pdf#page=120",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Adam",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B10XFT"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Adam MY2015 · SE · B10XFT · årligen med början · PDF 120 · Motordata PDF 207",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.b16dtl.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=281",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا. قد تقصر الفترة في ظروف التشغيل الشاقة.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise. Severe use may shorten the interval.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat. Vid tung körning kan intervallet bli kortare.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B16DTL"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Astra MY2015 · SE · B16DTL · Europeiska serviceintervaller · PDF 281 · Motordata PDF 290",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.b16dtl.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=111",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B16DTL"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Astra MY2015 · SE · B16DTL · inom en vecka eller 500 km · PDF 111 · Motordata PDF 290",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.b16dtl.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=223",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B16DTL"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Astra MY2015 · SE · B16DTL · Motorolja Kontrollera regelbundet · PDF 223 · Motordata PDF 290",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.b16dtl.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=257",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B16DTL"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Astra MY2015 · SE · B16DTL · var fjortonde dag · PDF 257 · Motordata PDF 290",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.b16dtl.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=257",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B16DTL"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Astra MY2015 · SE · B16DTL · att hjulen inte är skadade · PDF 257 · Motordata PDF 290",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.b16dtl.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=158",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة. لا يعمل التبريد إذا كانت الحرارة الخارجية منخفضة جدًا.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year. Cooling is unavailable at very low outside temperatures.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt. Kylningen fungerar inte vid för låg utetemperatur.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B16DTL"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Astra MY2015 · SE · B16DTL · minuter en gång i månaden · PDF 158 · Motordata PDF 290",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.b16dtl.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=158",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B16DTL"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Astra MY2015 · SE · B16DTL · årligen med början · PDF 158 · Motordata PDF 290",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a16xer.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=281",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا. قد تقصر الفترة في ظروف التشغيل الشاقة.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise. Severe use may shorten the interval.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat. Vid tung körning kan intervallet bli kortare.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Astra MY2015 · SE · A16XER · Europeiska serviceintervaller · PDF 281 · Motordata PDF 289",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a16xer.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=111",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Astra MY2015 · SE · A16XER · inom en vecka eller 500 km · PDF 111 · Motordata PDF 289",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a16xer.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=223",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Astra MY2015 · SE · A16XER · Motorolja Kontrollera regelbundet · PDF 223 · Motordata PDF 289",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a16xer.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=257",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Astra MY2015 · SE · A16XER · var fjortonde dag · PDF 257 · Motordata PDF 289",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a16xer.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=257",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Astra MY2015 · SE · A16XER · att hjulen inte är skadade · PDF 257 · Motordata PDF 289",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a16xer.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=158",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة. لا يعمل التبريد إذا كانت الحرارة الخارجية منخفضة جدًا.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year. Cooling is unavailable at very low outside temperatures.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt. Kylningen fungerar inte vid för låg utetemperatur.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Astra MY2015 · SE · A16XER · minuter en gång i månaden · PDF 158 · Motordata PDF 289",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a16xer.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=158",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Astra MY2015 · SE · A16XER · årligen med början · PDF 158 · Motordata PDF 289",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a20dth.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=281",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا. قد تقصر الفترة في ظروف التشغيل الشاقة.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise. Severe use may shorten the interval.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat. Vid tung körning kan intervallet bli kortare.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Astra MY2015 · SE · A20DTH · Europeiska serviceintervaller · PDF 281 · Motordata PDF 291",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a20dth.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=111",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Astra MY2015 · SE · A20DTH · inom en vecka eller 500 km · PDF 111 · Motordata PDF 291",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a20dth.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=223",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Astra MY2015 · SE · A20DTH · Motorolja Kontrollera regelbundet · PDF 223 · Motordata PDF 291",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a20dth.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=257",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Astra MY2015 · SE · A20DTH · var fjortonde dag · PDF 257 · Motordata PDF 291",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a20dth.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=257",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Astra MY2015 · SE · A20DTH · att hjulen inte är skadade · PDF 257 · Motordata PDF 291",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a20dth.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=158",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة. لا يعمل التبريد إذا كانت الحرارة الخارجية منخفضة جدًا.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year. Cooling is unavailable at very low outside temperatures.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt. Kylningen fungerar inte vid för låg utetemperatur.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Astra MY2015 · SE · A20DTH · minuter en gång i månaden · PDF 158 · Motordata PDF 291",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.astra.2015.a20dth.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/astra/my15-instruktionsbok.pdf#page=158",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Astra",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Astra MY2015 · SE · A20DTH · årligen med början · PDF 158 · Motordata PDF 291",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dtr.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=261",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTR"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTR · Europeiska serviceintervaller · PDF 261 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dtr.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=102",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTR"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTR · inom en vecka eller 500 km · PDF 102 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dtr.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=215",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTR"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTR · Motorolja Kontrollera regelbundet · PDF 215 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dtr.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=241",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTR"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTR · var fjortonde dag · PDF 241 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dtr.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=240",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTR"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTR · att hjulen inte är skadade · PDF 240 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dtr.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=150",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTR"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTR · minuter en gång i månaden · PDF 150 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dtr.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=150",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTR"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTR · årligen med början · PDF 150 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dth.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=261",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTH · Europeiska serviceintervaller · PDF 261 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dth.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=102",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTH · inom en vecka eller 500 km · PDF 102 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dth.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=215",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTH · Motorolja Kontrollera regelbundet · PDF 215 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dth.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=241",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTH · var fjortonde dag · PDF 241 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dth.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=240",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTH · att hjulen inte är skadade · PDF 240 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dth.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=150",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTH · minuter en gång i månaden · PDF 150 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20dth.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=150",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20DTH"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20DTH · årligen med början · PDF 150 · Motordata PDF 270",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a16xht.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=261",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XHT"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A16XHT · Europeiska serviceintervaller · PDF 261 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a16xht.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=102",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XHT"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A16XHT · inom en vecka eller 500 km · PDF 102 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a16xht.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=215",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XHT"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A16XHT · Motorolja Kontrollera regelbundet · PDF 215 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a16xht.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=241",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XHT"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A16XHT · var fjortonde dag · PDF 241 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a16xht.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=240",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XHT"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A16XHT · att hjulen inte är skadade · PDF 240 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a16xht.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=150",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XHT"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A16XHT · minuter en gång i månaden · PDF 150 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a16xht.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=150",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XHT"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A16XHT · årligen med början · PDF 150 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20nht.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=261",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20NHT"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20NHT · Europeiska serviceintervaller · PDF 261 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20nht.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=102",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20NHT"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20NHT · inom en vecka eller 500 km · PDF 102 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20nht.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=215",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20NHT"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20NHT · Motorolja Kontrollera regelbundet · PDF 215 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20nht.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=241",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20NHT"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20NHT · var fjortonde dag · PDF 241 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20nht.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=240",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20NHT"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20NHT · att hjulen inte är skadade · PDF 240 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20nht.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=150",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20NHT"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20NHT · minuter en gång i månaden · PDF 150 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a20nht.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=150",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A20NHT"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A20NHT · årligen med början · PDF 150 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a28ner.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=261",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A28NER"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A28NER · Europeiska serviceintervaller · PDF 261 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a28ner.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=102",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A28NER"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A28NER · inom en vecka eller 500 km · PDF 102 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a28ner.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=215",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A28NER"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A28NER · Motorolja Kontrollera regelbundet · PDF 215 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a28ner.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=241",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A28NER"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A28NER · var fjortonde dag · PDF 241 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a28ner.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=240",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A28NER"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A28NER · att hjulen inte är skadade · PDF 240 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a28ner.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=150",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A28NER"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A28NER · minuter en gång i månaden · PDF 150 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.insignia.2015.a28ner.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/insignia/my15-instruktionsbok.pdf#page=150",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Insignia",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A28NER"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Insignia MY2015 · SE · A28NER · årligen med början · PDF 150 · Motordata PDF 269",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.meriva.2015.b14net.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/meriva/my15-instruktionsbok.pdf#page=214",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا. قد تقصر الفترة في ظروف التشغيل الشاقة.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise. Severe use may shorten the interval.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat. Vid tung körning kan intervallet bli kortare.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Meriva",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B14NET"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Meriva MY2015 · SE · B14NET · Europeiska serviceintervaller · PDF 214 · Motordata PDF 222",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.meriva.2015.b14net.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/meriva/my15-instruktionsbok.pdf#page=91",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Meriva",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B14NET"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Meriva MY2015 · SE · B14NET · inom en vecka eller 500 km · PDF 91 · Motordata PDF 222",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.meriva.2015.b14net.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/meriva/my15-instruktionsbok.pdf#page=168",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Meriva",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B14NET"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Meriva MY2015 · SE · B14NET · Motorolja Kontrollera regelbundet · PDF 168 · Motordata PDF 222",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.meriva.2015.b14net.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/meriva/my15-instruktionsbok.pdf#page=191",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Meriva",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B14NET"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Meriva MY2015 · SE · B14NET · var fjortonde dag · PDF 191–192 · Motordata PDF 222",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.meriva.2015.b14net.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/meriva/my15-instruktionsbok.pdf#page=191",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Meriva",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B14NET"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Meriva MY2015 · SE · B14NET · att hjulen inte är skadade · PDF 191 · Motordata PDF 222",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.meriva.2015.b14net.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/meriva/my15-instruktionsbok.pdf#page=132",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة. لا يعمل التبريد إذا كانت الحرارة الخارجية منخفضة جدًا.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year. Cooling is unavailable at very low outside temperatures.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt. Kylningen fungerar inte vid för låg utetemperatur.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Meriva",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B14NET"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Meriva MY2015 · SE · B14NET · minuter en gång i månaden · PDF 132 · Motordata PDF 222",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.meriva.2015.b14net.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/meriva/my15-instruktionsbok.pdf#page=132",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Meriva",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "B14NET"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Meriva MY2015 · SE · B14NET · årligen med början · PDF 132 · Motordata PDF 222",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a14net.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=196",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا. قد تقصر الفترة في ظروف التشغيل الشاقة.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise. Severe use may shorten the interval.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat. Vid tung körning kan intervallet bli kortare.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A14NET"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A14NET · Europeiska serviceintervaller · PDF 196 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a14net.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=81",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A14NET"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A14NET · inom en vecka eller 500 km · PDF 81 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a14net.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=157",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A14NET"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A14NET · Motorolja Kontrollera regelbundet · PDF 157 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a14net.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=176",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A14NET"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A14NET · var fjortonde dag · PDF 176 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a14net.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=176",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A14NET"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A14NET · att hjulen inte är skadade · PDF 176 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a14net.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=118",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة. لا يعمل التبريد إذا كانت الحرارة الخارجية منخفضة جدًا.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year. Cooling is unavailable at very low outside temperatures.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt. Kylningen fungerar inte vid för låg utetemperatur.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A14NET"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A14NET · minuter en gång i månaden · PDF 118 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a14net.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=118",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A14NET"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A14NET · årligen med början · PDF 118 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a16xer.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=196",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا. قد تقصر الفترة في ظروف التشغيل الشاقة.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise. Severe use may shorten the interval.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat. Vid tung körning kan intervallet bli kortare.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A16XER · Europeiska serviceintervaller · PDF 196 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a16xer.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=81",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A16XER · inom en vecka eller 500 km · PDF 81 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a16xer.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=157",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A16XER · Motorolja Kontrollera regelbundet · PDF 157 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a16xer.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=176",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A16XER · var fjortonde dag · PDF 176 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a16xer.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=176",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A16XER · att hjulen inte är skadade · PDF 176 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a16xer.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=118",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة. لا يعمل التبريد إذا كانت الحرارة الخارجية منخفضة جدًا.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year. Cooling is unavailable at very low outside temperatures.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt. Kylningen fungerar inte vid för låg utetemperatur.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A16XER · minuter en gång i månaden · PDF 118 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a16xer.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=118",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A16XER"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A16XER · årligen med början · PDF 118 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a17dts.scheduled-service",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=196",
+    "ar": "الصيانة الدورية في السويد كل 30 000 كم أو سنة، أيهما أسبق، ما لم تعرض شاشة الصيانة موعدًا مختلفًا. قد تقصر الفترة في ظروف التشغيل الشاقة.",
+    "en": "In Sweden, service every 30,000 km or one year, whichever comes first, unless the service display indicates otherwise. Severe use may shorten the interval.",
+    "sv": "I Sverige gäller service var 30 000 km eller varje år, det som inträffar först, om inte servicedisplayen visar annat. Vid tung körning kan intervallet bli kortare.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A17DTS"
+      },
+      "content": {
+        "task": "scheduled-service",
+        "conditions": "european-schedule-display-priority",
+        "interval": "first-of:30000-km:1-year"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A17DTS · Europeiska serviceintervaller · PDF 196 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a17dts.engine-oil-and-filter",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=81",
+    "ar": "عند ظهور تنبيه تغيير الزيت الصادر عن نظام مراقبة عمر الزيت، اطلب من ورشة تغيير الزيت والفلتر خلال أسبوع أو 500 كم، أيهما أسبق.",
+    "en": "After the oil-life system signals an oil change, have a workshop change the oil and filter within one week or 500 km, whichever comes first.",
+    "sv": "När oljelivslängdssystemet signalerar oljebyte ska en verkstad byta olja och filter inom en vecka eller 500 km, det som inträffar först.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A17DTS"
+      },
+      "content": {
+        "task": "engine-oil-and-filter",
+        "conditions": "oil-life-change-alert",
+        "interval": "after-alert:first-of:7-days:500-km"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A17DTS · inom en vecka eller 500 km · PDF 81 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a17dts.engine-oil",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=157",
+    "ar": "افحص مستوى زيت المحرك يدويًا بانتظام على أرض مستوية. يجب أن يكون المحرك قد بلغ حرارة التشغيل وتوقّف منذ 5 دقائق على الأقل.",
+    "en": "Check the engine oil level manually at regular intervals on level ground. The engine must have reached operating temperature and been switched off for at least 5 minutes.",
+    "sv": "Kontrollera motoroljenivån manuellt med jämna mellanrum på plan mark. Motorn ska ha nått arbetstemperatur och varit avstängd i minst 5 minuter.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A17DTS"
+      },
+      "content": {
+        "task": "engine-oil",
+        "conditions": "manual-level-check",
+        "interval": "periodic"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A17DTS · Motorolja Kontrollera regelbundet · PDF 157 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a17dts.tyre-pressure",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=176",
+    "ar": "افحص ضغط الإطارات وهي باردة مرة كل أسبوعين على الأقل وقبل كل رحلة طويلة. افحص الإطار الاحتياطي إن وجد، حتى مع وجود نظام مراقبة الضغط.",
+    "en": "Check cold tyre pressures at least every two weeks and before each long journey. Include the spare if fitted, even with tyre pressure monitoring.",
+    "sv": "Kontrollera trycket i kalla däck minst varannan vecka och före varje längre resa. Ta med eventuellt reservhjul även om bilen har däcktrycksövervakning.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A17DTS"
+      },
+      "content": {
+        "task": "tyre-pressure",
+        "conditions": "cold-including-spare-if-fitted",
+        "interval": "max-days:14;before-long-trips"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A17DTS · var fjortonde dag · PDF 176 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a17dts.wheels",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=176",
+    "ar": "افحص العجلات بانتظام بحثًا عن تلف. راجع ورشة عند وجود تلف أو تآكل غير معتاد.",
+    "en": "Check wheels regularly for damage. Consult a workshop if you find damage or unusual wear.",
+    "sv": "Kontrollera hjulen regelbundet. Kontakta en verkstad vid skador eller onormalt slitage.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A17DTS"
+      },
+      "content": {
+        "task": "wheels",
+        "conditions": "inspect-damage-and-wear",
+        "interval": "periodic"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A17DTS · att hjulen inte är skadade · PDF 176 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a17dts.air-conditioning",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=118",
+    "ar": "إذا كانت السيارة مجهزة بمكيّف، شغّل التبريد لبضع دقائق مرة كل شهر طوال السنة. لا يعمل التبريد إذا كانت الحرارة الخارجية منخفضة جدًا.",
+    "en": "If fitted, run the air conditioning in cooling mode for a few minutes once a month throughout the year. Cooling is unavailable at very low outside temperatures.",
+    "sv": "Om bilen har luftkonditionering, kör kylningen några minuter en gång i månaden året runt. Kylningen fungerar inte vid för låg utetemperatur.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A17DTS"
+      },
+      "content": {
+        "task": "air-conditioning",
+        "conditions": "cooling-if-equipped",
+        "interval": "monthly"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A17DTS · minuter en gång i månaden · PDF 118 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  },
+  {
+    "id": "maint.se.opel.mokka.2015.a17dts.climate-control",
+    "source": "https://dokument.opel.se/instruktionsbocker/mokka/my15-instruktionsbok.pdf#page=118",
+    "ar": "للسيارات المزودة بتكييف، توصي أوبل بفحص النظام سنويًا بدءًا من مرور ثلاث سنوات على أول تسجيل للسيارة.",
+    "en": "For cars with air conditioning, Opel recommends an annual system inspection starting three years after first registration.",
+    "sv": "För bilar med luftkonditionering rekommenderar Opel årlig kontroll av systemet från tre år efter första registreringen.",
+    "values": {
+      "cardId": "vehicleMaintenance",
+      "contentType": "maintenance-interval",
+      "schemaVersion": 1,
+      "scope": {
+        "make": "Opel",
+        "model": "Mokka",
+        "modelYear": 2015,
+        "market": "SE",
+        "engineCode": "A17DTS"
+      },
+      "content": {
+        "task": "climate-control",
+        "conditions": "inspection-if-equipped",
+        "interval": "annual-from-first-registration-plus-3-years"
+      },
+      "locator": "Opel Mokka MY2015 · SE · A17DTS · årligen med början · PDF 118 · Motordata PDF 204",
+      "publish": true,
+      "fitmentVerified": true
+    }
+  }
+]
