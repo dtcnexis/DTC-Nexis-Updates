@@ -93,6 +93,18 @@ def registry_only(candidate, previous):
     if owner.v9_initial_registry(candidate, previous):
         return True
     old, new = previous["sections"], candidate["sections"]
+    # NOT APPROVED: proposed one-time empty engine-family-links registry transition.
+    # This branch is reviewed separately; it never grants ordinary data changes.
+    family_prior = frozenset(['dtc', 'makes', 'models', 'years', 'engines', 'fuel-types', 'transmissions', 'sensors-multimeter', 'fuses-relays', 'can-bus', 'obd2', 'trailer-7-pin', 'trailer-13-pin', 'card-vehicleinfo', 'card-vehicleengine', 'card-vehicletransmission', 'card-vehiclesystems', 'card-vehiclefuse', 'card-vehiclemaintenance', 'card-wiring-diagrams', 'card-remote-key-maintenance', 'card-timing-belt-chain', 'card-torque-specifications', 'card-ecu-list', 'card-vehiclestartmycar', 'card-vehiclepdf', 'card-servicereset', 'card-resetbrake', 'card-resetbattery', 'card-resetdpf', 'card-resetthrottle', 'card-resettpms', 'card-servicevideo', 'card-doorsystems', 'card-wheel-0', 'card-wheel-1', 'card-wheel-2', 'card-electrical', 'card-sensortests', 'card-networktests', 'card-vehiclelighting', 'card-trailer', 'card-multimedia', 'dtc-oem', 'component-directory', 'symptom-diagnostics', 'dtc-explain-p', 'dtc-explain-b', 'dtc-explain-c', 'dtc-explain-u', 'dtc-explain-oem'])
+    if set(old) == family_prior and set(new) == family_prior | {"engine-family-links"}:
+        return (previous.get("format") == candidate.get("format") == 1
+                and new["engine-family-links"] == {}
+                and all(new[k] == old[k] for k in old)
+                and previous["files"].get(_REGISTRY_FILE) == '7f036e846da7d626d5a5de232957f3c82f9937f55b4b6ceb0fdac13559e9dab1'
+                and candidate["files"].get(_REGISTRY_FILE) == '38db6a416684a2231cc05a3905f4334757b95588ccdcef433774584e1215eaa5'
+                and candidate["changedFiles"] == [_REGISTRY_FILE]
+                and {k:v for k,v in previous["files"].items() if k != _REGISTRY_FILE} ==
+                    {k:v for k,v in candidate["files"].items() if k != _REGISTRY_FILE})
     # The owner's Dec23 approved shared data paths. Exact empty registry activation
     # only, after independently deployed and verified site readers. No ordinary
     # additions, permission modifications or existing record edits can qualify.

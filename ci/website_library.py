@@ -175,7 +175,7 @@ def build(root, revision, previous=None):
             require(key not in sections[section], f"duplicate {section}/{key}")
             sections[section][key] = row
     old = previous or {"files": {}, "sections": {}}
-    if any(k in sections for k in ("dtc-oem", "component-directory", "symptom-diagnostics")) or any(k.startswith("card-") for k in sections):
+    if any(k in sections for k in ("dtc-oem", "component-directory", "symptom-diagnostics", "engine-family-links")) or any(k.startswith("card-") for k in sections):
         import subprocess
         validator = Path(__file__).with_name("website_cards.mjs")
         result = subprocess.run(["node", str(validator)], input=encode(sections), text=True,
