@@ -1,0 +1,2113 @@
+[
+  {
+    "id": "P0600",
+    "en": "Serial Communication Link",
+    "ar": "خلل في رابط الاتصال التسلسلي",
+    "sv": "Fel i seriell kommunikationslänk",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=104",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0600",
+        "code": "P0600",
+        "original": "Serial Communication Link",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – control module monitors",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=104"
+          },
+          {
+            "label": "Ford 2023 diesel OBD summary – control module monitor conditions",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=105"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في رابط الاتصال التسلسلي",
+            "meaning": "رصد النظام خللاً في تبادل البيانات التسلسلية. لا يعني ذلك بالضرورة انقطاع شبكة السيارة الرئيسية.",
+            "detected": "في مثال فورد تُراقب إمكانية تبادل البيانات وسلامة البيانات بين دوائر التحكم الإلكترونية.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Serial Communication Link",
+            "meaning": "A serial communication link fault was detected; it need not be failure of the vehicle’s main network.",
+            "detected": "The Ford example checks internal electronic data-transfer availability and integrity.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i seriell kommunikationslänk",
+            "meaning": "Fel i seriell dataöverföring registrerades; det innebär inte nödvändigtvis avbrott i fordonets huvudnätverk.",
+            "detected": "Fords exempel kontrollerar intern elektronisk dataöverföring och dataintegritet.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0601",
+    "en": "Internal Control Module Memory Check Sum Error",
+    "ar": "خطأ في مجموع التحقق من ذاكرة وحدة التحكم",
+    "sv": "Kontrollsummefel i styrenhetens minne",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10074008-2280.pdf#page=116",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0601",
+        "code": "P0601",
+        "original": "Internal Control Module Memory Check Sum Error",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW manufacturer DTC chart – control module and electrical monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10074008-2280.pdf#page=116"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خطأ في مجموع التحقق من ذاكرة وحدة التحكم",
+            "meaning": "لم تتطابق قيمة التحقق المحسوبة للبيانات المخزنة مع القيمة المتوقعة، مما يشير إلى خلل بسلامة البيانات.",
+            "detected": "يفحص الكمبيوتر اتساق بيانات الذاكرة داخليًا عبر حساب قيمة تحقق ومقارنتها بالمطلوب.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Internal Control Module Memory Check Sum Error",
+            "meaning": "A checksum mismatch was detected for internal memory data, indicating a data-integrity fault.",
+            "detected": "The controller checks integrity by comparing a calculated memory-data checksum with its expected value.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Kontrollsummefel i styrenhetens minne",
+            "meaning": "Den beräknade kontrollsumman av lagrade data stämde inte med förväntat värde, vilket anger ett dataintegritetsfel.",
+            "detected": "Styrenheten kontrollerar minnesdata genom att jämföra beräknad kontrollsumma med förväntad.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0603",
+    "en": "Internal Control Module Keep Alive Memory (KAM) Error",
+    "ar": "خلل في ذاكرة الاحتفاظ بالقيم KAM داخل وحدة التحكم",
+    "sv": "Fel i styrenhetens bestående arbetsminne KAM",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=104",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0603",
+        "code": "P0603",
+        "original": "Internal Control Module Keep Alive Memory (KAM) Error",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – control module monitors",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=104"
+          },
+          {
+            "label": "Ford 2023 diesel OBD summary – control module monitor conditions",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=105"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في ذاكرة الاحتفاظ بالقيم KAM داخل وحدة التحكم",
+            "meaning": "رصد النظام خللاً متعلقًا بالذاكرة التي تحتفظ ببعض القيم بعد إطفاء السيارة؛ لا يثبت تلف شريحة الذاكرة.",
+            "detected": "في مثال فورد تُراقب التغذية المستمرة لدائرة التوقيت الداخلية التي تعمل بعد إطفاء الوحدة الرئيسية.",
+            "causes": [
+              "انخفاض التغذية المستمرة في التطبيق الموثق"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Internal Control Module Keep Alive Memory (KAM) Error",
+            "meaning": "The system detected a condition affecting memory retention after power-off; it does not establish a damaged memory chip.",
+            "detected": "Ford documents monitoring the separate retained supply for an internal engine-off timing circuit.",
+            "causes": [
+              "Low retained power supply in the documented implementation"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i styrenhetens bestående arbetsminne KAM",
+            "meaning": "Systemet registrerade ett fel kopplat till bevarande av minnesvärden efter avstängning; en defekt minneskrets är inte fastställd.",
+            "detected": "Ford dokumenterar övervakning av separat kvarvarande matning till intern avstängningstimer.",
+            "causes": [
+              "Låg kvarvarande matning i dokumenterad tillämpning"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0604",
+    "en": "Internal Control Module Random Access Memory (RAM) Error",
+    "ar": "خلل في ذاكرة العمل RAM لوحدة التحكم",
+    "sv": "Fel i styrenhetens arbetsminne RAM",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10074008-2280.pdf#page=116",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0604",
+        "code": "P0604",
+        "original": "Internal Control Module Random Access Memory (RAM) Error",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW manufacturer DTC chart – control module and electrical monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10074008-2280.pdf#page=116"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في ذاكرة العمل RAM لوحدة التحكم",
+            "meaning": "رصد الفحص الداخلي خللاً في الذاكرة المستخدمة لمعالجة البيانات أثناء التشغيل.",
+            "detected": "يستخدم مثال فولكسفاغن اختبار قدرة الذاكرة على كتابة البيانات.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Internal Control Module Random Access Memory (RAM) Error",
+            "meaning": "An internal check detected a fault associated with the control module working memory (RAM).",
+            "detected": "Volkswagen documents checking memory write ability.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i styrenhetens arbetsminne RAM",
+            "meaning": "En intern kontroll registrerade fel kopplat till styrenhetens arbetsminne.",
+            "detected": "Volkswagen dokumenterar kontroll av minnets skrivförmåga.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0605",
+    "en": "Internal Control Module Read Only Memory (ROM) Error",
+    "ar": "خلل في ذاكرة القراءة ROM داخل وحدة التحكم",
+    "sv": "Fel i styrenhetens läsminne ROM",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10074008-2280.pdf#page=116",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0605",
+        "code": "P0605",
+        "original": "Internal Control Module Read Only Memory (ROM) Error",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW manufacturer DTC chart – control module and electrical monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10074008-2280.pdf#page=116"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في ذاكرة القراءة ROM داخل وحدة التحكم",
+            "meaning": "لم ينجح الفحص الداخلي للذاكرة التي تحتوي على بيانات أو برنامج ثابت، ولا يحدد الكود سبب الفشل.",
+            "detected": "يوثق فولكسفاغن اختبار سلامة ذاكرة القراءة داخل الكمبيوتر.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Internal Control Module Read Only Memory (ROM) Error",
+            "meaning": "The self-check of read-only memory that contains fixed data or program information failed; the underlying cause is not established.",
+            "detected": "Volkswagen documents an internal ROM check.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i styrenhetens läsminne ROM",
+            "meaning": "Självkontrollen av minnet för fasta data eller programinformation misslyckades; orsaken är inte fastställd.",
+            "detected": "Volkswagen dokumenterar en intern ROM-kontroll.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0606",
+    "en": "Control Module Processor",
+    "ar": "خلل في معالج وحدة التحكم",
+    "sv": "Fel i styrenhetens processor",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=104",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0606",
+        "code": "P0606",
+        "original": "Control Module Processor",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – control module monitors",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=104"
+          },
+          {
+            "label": "Ford 2023 diesel OBD summary – control module monitor conditions",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=105"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في معالج وحدة التحكم",
+            "meaning": "سجلت المراقبة الداخلية خللاً في وظيفة المعالج أو الدوائر التي تتيح له العمل، وليس تحديدًا أن المعالج تالف.",
+            "detected": "في مثال فورد تُراقب سلامة الاتصال بين الدوائر الإلكترونية الداخلية وحالة التغذية الكهربائية.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Control Module Processor",
+            "meaning": "Internal monitoring detected a processor-related control-module fault, without proving that the processor itself is defective.",
+            "detected": "The Ford example monitors internal electronic communication and electrical supply integrity.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i styrenhetens processor",
+            "meaning": "Intern övervakning registrerade ett processorrelaterat fel; själva processorn är inte fastställd som trasig.",
+            "detected": "Fords exempel övervakar intern elektronisk kommunikation och matningens integritet.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0607",
+    "en": "Control Module Performance",
+    "ar": "خلل بأداء وحدة التحكم",
+    "sv": "Prestandafel i styrenheten",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=104",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0607",
+        "code": "P0607",
+        "original": "Control Module Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – control module monitors",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=104"
+          },
+          {
+            "label": "Ford 2023 diesel OBD summary – control module monitor conditions",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=105"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بأداء وحدة التحكم",
+            "meaning": "رصد الكمبيوتر خللاً في أداء إحدى وظائفه الداخلية، ولا يحدد الكود وحده أي وظيفة أو قطعة هي السبب.",
+            "detected": "في مثال فورد تُراقب أخطاء تبادل البيانات بين الوحدة الرئيسية ووحدة المراقبة الداخلية.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Control Module Performance",
+            "meaning": "The controller detected an internal performance deviation, but the code alone does not establish which internal function caused it.",
+            "detected": "Ford documents monitoring data-transfer errors between the main controller and its internal monitoring electronics.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel i styrenheten",
+            "meaning": "Styrenheten registrerade avvikande intern funktion, utan att fastställa vilken funktion som orsakat felet.",
+            "detected": "Ford dokumenterar övervakning av kommunikationsfel mellan huvudstyrningen och den interna övervakningselektroniken.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0611",
+    "en": "Fuel Injector Control Module Performance",
+    "ar": "خلل بأداء وحدة التحكم ببخاخات الوقود",
+    "sv": "Prestandafel i insprutarnas styrenhet",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=104",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0611",
+        "code": "P0611",
+        "original": "Fuel Injector Control Module Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – control module monitors",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=104"
+          },
+          {
+            "label": "Ford 2023 diesel OBD summary – control module monitor conditions",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=105"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بأداء وحدة التحكم ببخاخات الوقود",
+            "meaning": "رصد النظام خللاً بوظيفة التحكم الكهربائية بالبخاخات، لا يثبت أن بخاخًا معينًا تالف.",
+            "detected": "في مثال فورد، تُراقب قراءة داخلية متعلقة بمعايرة الجهد المستخدم في نظام الحقن.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Injector Control Module Performance",
+            "meaning": "Injector control module performance deviated from expectations, without identifying a failed injector.",
+            "detected": "Ford documents monitoring an internal voltage measurement associated with fuel-system calibration.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Prestandafel i insprutarnas styrenhet",
+            "meaning": "Insprutningsstyrningens funktion avvek från förväntan; en enskild defekt insprutare fastställs inte.",
+            "detected": "Ford dokumenterar övervakning av en intern spänningsmätning relaterad till bränslesystemets kalibrering.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0627",
+    "en": "Fuel Pump “A” Control Circuit /Open",
+    "ar": "خلل أو انقطاع في دائرة التحكم بمضخة الوقود A",
+    "sv": "Fel eller avbrott i styrkretsen för bränslepump A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10239201-9999.pdf#page=134",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0627",
+        "code": "P0627",
+        "original": "Fuel Pump “A” Control Circuit /Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW Jetta SportWagen manufacturer DTC chart – fuel pump output monitor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10239201-9999.pdf#page=134"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دائرة التحكم بمضخة الوقود A",
+            "meaning": "المشكلة في الحالة الكهربائية لدائرة التحكم بالمضخة، لا في قيمة ضغط الوقود المقاسة بالضرورة.",
+            "detected": "يوثق مثال فولكسفاغن مراقبة حالة انقطاع الدائرة عبر إشارة خرج التحكم.",
+            "causes": [
+              "حالة انقطاع الدائرة في التطبيق الموثق"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Pump “A” Control Circuit /Open",
+            "meaning": "The fuel pump A control circuit registered a fault or open condition; actual fuel pressure is not established.",
+            "detected": "Volkswagen documents monitoring output-driver feedback for open circuit.",
+            "causes": [
+              "Open circuit in the documented application"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i styrkretsen för bränslepump A",
+            "meaning": "Pumpens elektriska styrning avvek; verkligt bränsletryck fastställs inte.",
+            "detected": "Volkswagen dokumenterar övervakning av utgångsstegets återkoppling för avbrott.",
+            "causes": [
+              "Avbrott i dokumenterad tillämpning"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0628",
+    "en": "Fuel Pump “A” Control Circuit Low",
+    "ar": "حالة كهربائية منخفضة في دائرة التحكم بمضخة الوقود A",
+    "sv": "Lågt elektriskt tillstånd i styrkretsen för bränslepump A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10239201-9999.pdf#page=134",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0628",
+        "code": "P0628",
+        "original": "Fuel Pump “A” Control Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW Jetta SportWagen manufacturer DTC chart – fuel pump output monitor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10239201-9999.pdf#page=134"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة في دائرة التحكم بمضخة الوقود A",
+            "meaning": "المشكلة في الحالة الكهربائية لدائرة التحكم بالمضخة، لا في قيمة ضغط الوقود المقاسة بالضرورة.",
+            "detected": "يوثق مثال فولكسفاغن مراقبة حالة قصر الدائرة إلى الأرضي عبر إشارة خرج التحكم.",
+            "causes": [
+              "حالة قصر الدائرة إلى الأرضي في التطبيق الموثق"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Pump “A” Control Circuit Low",
+            "meaning": "The fuel pump A control circuit registered a electrically low condition; actual fuel pressure is not established.",
+            "detected": "Volkswagen documents monitoring output-driver feedback for short to ground.",
+            "causes": [
+              "Short to ground in the documented application"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i styrkretsen för bränslepump A",
+            "meaning": "Pumpens elektriska styrning avvek; verkligt bränsletryck fastställs inte.",
+            "detected": "Volkswagen dokumenterar övervakning av utgångsstegets återkoppling för kortslutning mot jord.",
+            "causes": [
+              "Kortslutning mot jord i dokumenterad tillämpning"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0629",
+    "en": "Fuel Pump “A” Control Circuit High",
+    "ar": "حالة كهربائية مرتفعة في دائرة التحكم بمضخة الوقود A",
+    "sv": "Högt elektriskt tillstånd i styrkretsen för bränslepump A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10239201-9999.pdf#page=134",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0629",
+        "code": "P0629",
+        "original": "Fuel Pump “A” Control Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW Jetta SportWagen manufacturer DTC chart – fuel pump output monitor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10239201-9999.pdf#page=134"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة في دائرة التحكم بمضخة الوقود A",
+            "meaning": "المشكلة في الحالة الكهربائية لدائرة التحكم بالمضخة، لا في قيمة ضغط الوقود المقاسة بالضرورة.",
+            "detected": "يوثق مثال فولكسفاغن مراقبة حالة زيادة التيار الكهربائي عبر إشارة خرج التحكم.",
+            "causes": [
+              "حالة زيادة التيار الكهربائي في التطبيق الموثق"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Pump “A” Control Circuit High",
+            "meaning": "The fuel pump A control circuit registered a electrically high condition; actual fuel pressure is not established.",
+            "detected": "Volkswagen documents monitoring output-driver feedback for overcurrent.",
+            "causes": [
+              "Overcurrent in the documented application"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i styrkretsen för bränslepump A",
+            "meaning": "Pumpens elektriska styrning avvek; verkligt bränsletryck fastställs inte.",
+            "detected": "Volkswagen dokumenterar övervakning av utgångsstegets återkoppling för överström.",
+            "causes": [
+              "Överström i dokumenterad tillämpning"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0634",
+    "en": "Control Module Internal Temperature A Too High",
+    "ar": "درجة الحرارة الداخلية لوحدة التحكم A أعلى من المسموح",
+    "sv": "För hög intern temperatur i styrenhet A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10239201-9999.pdf#page=134",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0634",
+        "code": "P0634",
+        "original": "Control Module Internal Temperature A Too High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW Jetta SportWagen manufacturer DTC chart – fuel pump output monitor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10239201-9999.pdf#page=134"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "درجة الحرارة الداخلية لوحدة التحكم A أعلى من المسموح",
+            "meaning": "سجل النظام ارتفاع الحرارة داخل وحدة التحكم المحددة بالرمز A، وليس بالضرورة أن حرارة سائل تبريد المحرك مرتفعة.",
+            "detected": "في مثال فولكسفاغن تُراقب إشارة زيادة الحرارة الصادرة من مرحلة الخرج الكهربائية.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Control Module Internal Temperature A Too High",
+            "meaning": "Internal control-module temperature A was judged excessive, not necessarily engine coolant temperature.",
+            "detected": "Volkswagen documents monitoring an overtemperature indication from the output driver.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "För hög intern temperatur i styrenhet A",
+            "meaning": "Styrenhetens interna temperatur bedömdes som för hög; det innebär inte nödvändigtvis hög kylvätsketemperatur.",
+            "detected": "Volkswagen dokumenterar övervakning av övertemperaturindikation från utgångssteget.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0641",
+    "en": "Sensor Reference Voltage “A” Circuit/Open",
+    "ar": "خلل أو انقطاع بدائرة الجهد المرجعي للحساسات A",
+    "sv": "Fel eller avbrott i givarnas referensspänningskrets A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0641",
+        "code": "P0641",
+        "original": "Sensor Reference Voltage “A” Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع بدائرة الجهد المرجعي للحساسات A",
+            "meaning": "خلل في جهد التغذية المرجعي لمجموعة الحساسات A. هذا ليس بالضرورة خللاً في قراءة حساس واحد أو في جهد البطارية.",
+            "detected": "يراقب الكمبيوتر جهد المرجع الكهربائي ويكشف انحرافه عن المجال المتوقع. الحرف يحدد الدائرة ولا يحدد الحساسات المرتبطة بها لكل سيارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Sensor Reference Voltage “A” Circuit/Open",
+            "meaning": "The sensor reference supply A registered a fault or open condition. This is a shared/reference supply condition, not necessarily a sensor measurement or battery-voltage fault.",
+            "detected": "The controller monitors the reference supply against expected electrical bounds. The letter identifies a circuit, not a universal sensor list.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i givarnas referensspänningskrets A",
+            "meaning": "Referensmatningen A registrerades med en avvikelse; det innebär inte nödvändigtvis fel mätvärde på en givare eller fel batterispänning.",
+            "detected": "Styrenheten övervakar referensspänningen mot förväntat område. Bokstaven betecknar kretsen, inte en universell givarlista.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0642",
+    "en": "Sensor Reference Voltage “A” Circuit Low",
+    "ar": "انخفاض الجهد بدائرة الجهد المرجعي للحساسات A",
+    "sv": "Låg spänning i givarnas referensspänningskrets A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0642",
+        "code": "P0642",
+        "original": "Sensor Reference Voltage “A” Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "انخفاض الجهد بدائرة الجهد المرجعي للحساسات A",
+            "meaning": "خلل في جهد التغذية المرجعي لمجموعة الحساسات A. هذا ليس بالضرورة خللاً في قراءة حساس واحد أو في جهد البطارية.",
+            "detected": "يراقب الكمبيوتر جهد المرجع الكهربائي ويكشف انحرافه عن المجال المتوقع. الحرف يحدد الدائرة ولا يحدد الحساسات المرتبطة بها لكل سيارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Sensor Reference Voltage “A” Circuit Low",
+            "meaning": "The sensor reference supply A registered a low voltage. This is a shared/reference supply condition, not necessarily a sensor measurement or battery-voltage fault.",
+            "detected": "The controller monitors the reference supply against expected electrical bounds. The letter identifies a circuit, not a universal sensor list.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Låg spänning i givarnas referensspänningskrets A",
+            "meaning": "Referensmatningen A registrerades med en avvikelse; det innebär inte nödvändigtvis fel mätvärde på en givare eller fel batterispänning.",
+            "detected": "Styrenheten övervakar referensspänningen mot förväntat område. Bokstaven betecknar kretsen, inte en universell givarlista.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0643",
+    "en": "Sensor Reference Voltage “A” Circuit High",
+    "ar": "ارتفاع الجهد بدائرة الجهد المرجعي للحساسات A",
+    "sv": "Hög spänning i givarnas referensspänningskrets A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0643",
+        "code": "P0643",
+        "original": "Sensor Reference Voltage “A” Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "ارتفاع الجهد بدائرة الجهد المرجعي للحساسات A",
+            "meaning": "خلل في جهد التغذية المرجعي لمجموعة الحساسات A. هذا ليس بالضرورة خللاً في قراءة حساس واحد أو في جهد البطارية.",
+            "detected": "يراقب الكمبيوتر جهد المرجع الكهربائي ويكشف انحرافه عن المجال المتوقع. الحرف يحدد الدائرة ولا يحدد الحساسات المرتبطة بها لكل سيارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Sensor Reference Voltage “A” Circuit High",
+            "meaning": "The sensor reference supply A registered a high voltage. This is a shared/reference supply condition, not necessarily a sensor measurement or battery-voltage fault.",
+            "detected": "The controller monitors the reference supply against expected electrical bounds. The letter identifies a circuit, not a universal sensor list.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Hög spänning i givarnas referensspänningskrets A",
+            "meaning": "Referensmatningen A registrerades med en avvikelse; det innebär inte nödvändigtvis fel mätvärde på en givare eller fel batterispänning.",
+            "detected": "Styrenheten övervakar referensspänningen mot förväntat område. Bokstaven betecknar kretsen, inte en universell givarlista.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0651",
+    "en": "Sensor Reference Voltage “B” Circuit/Open",
+    "ar": "خلل أو انقطاع بدائرة الجهد المرجعي للحساسات B",
+    "sv": "Fel eller avbrott i givarnas referensspänningskrets B",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0651",
+        "code": "P0651",
+        "original": "Sensor Reference Voltage “B” Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع بدائرة الجهد المرجعي للحساسات B",
+            "meaning": "خلل في جهد التغذية المرجعي لمجموعة الحساسات B. هذا ليس بالضرورة خللاً في قراءة حساس واحد أو في جهد البطارية.",
+            "detected": "يراقب الكمبيوتر جهد المرجع الكهربائي ويكشف انحرافه عن المجال المتوقع. الحرف يحدد الدائرة ولا يحدد الحساسات المرتبطة بها لكل سيارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Sensor Reference Voltage “B” Circuit/Open",
+            "meaning": "The sensor reference supply B registered a fault or open condition. This is a shared/reference supply condition, not necessarily a sensor measurement or battery-voltage fault.",
+            "detected": "The controller monitors the reference supply against expected electrical bounds. The letter identifies a circuit, not a universal sensor list.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i givarnas referensspänningskrets B",
+            "meaning": "Referensmatningen B registrerades med en avvikelse; det innebär inte nödvändigtvis fel mätvärde på en givare eller fel batterispänning.",
+            "detected": "Styrenheten övervakar referensspänningen mot förväntat område. Bokstaven betecknar kretsen, inte en universell givarlista.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0652",
+    "en": "Sensor Reference Voltage “B” Circuit Low",
+    "ar": "انخفاض الجهد بدائرة الجهد المرجعي للحساسات B",
+    "sv": "Låg spänning i givarnas referensspänningskrets B",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0652",
+        "code": "P0652",
+        "original": "Sensor Reference Voltage “B” Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "انخفاض الجهد بدائرة الجهد المرجعي للحساسات B",
+            "meaning": "خلل في جهد التغذية المرجعي لمجموعة الحساسات B. هذا ليس بالضرورة خللاً في قراءة حساس واحد أو في جهد البطارية.",
+            "detected": "يراقب الكمبيوتر جهد المرجع الكهربائي ويكشف انحرافه عن المجال المتوقع. الحرف يحدد الدائرة ولا يحدد الحساسات المرتبطة بها لكل سيارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Sensor Reference Voltage “B” Circuit Low",
+            "meaning": "The sensor reference supply B registered a low voltage. This is a shared/reference supply condition, not necessarily a sensor measurement or battery-voltage fault.",
+            "detected": "The controller monitors the reference supply against expected electrical bounds. The letter identifies a circuit, not a universal sensor list.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Låg spänning i givarnas referensspänningskrets B",
+            "meaning": "Referensmatningen B registrerades med en avvikelse; det innebär inte nödvändigtvis fel mätvärde på en givare eller fel batterispänning.",
+            "detected": "Styrenheten övervakar referensspänningen mot förväntat område. Bokstaven betecknar kretsen, inte en universell givarlista.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0653",
+    "en": "Sensor Reference Voltage “B” Circuit High",
+    "ar": "ارتفاع الجهد بدائرة الجهد المرجعي للحساسات B",
+    "sv": "Hög spänning i givarnas referensspänningskrets B",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0653",
+        "code": "P0653",
+        "original": "Sensor Reference Voltage “B” Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "ارتفاع الجهد بدائرة الجهد المرجعي للحساسات B",
+            "meaning": "خلل في جهد التغذية المرجعي لمجموعة الحساسات B. هذا ليس بالضرورة خللاً في قراءة حساس واحد أو في جهد البطارية.",
+            "detected": "يراقب الكمبيوتر جهد المرجع الكهربائي ويكشف انحرافه عن المجال المتوقع. الحرف يحدد الدائرة ولا يحدد الحساسات المرتبطة بها لكل سيارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Sensor Reference Voltage “B” Circuit High",
+            "meaning": "The sensor reference supply B registered a high voltage. This is a shared/reference supply condition, not necessarily a sensor measurement or battery-voltage fault.",
+            "detected": "The controller monitors the reference supply against expected electrical bounds. The letter identifies a circuit, not a universal sensor list.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Hög spänning i givarnas referensspänningskrets B",
+            "meaning": "Referensmatningen B registrerades med en avvikelse; det innebär inte nödvändigtvis fel mätvärde på en givare eller fel batterispänning.",
+            "detected": "Styrenheten övervakar referensspänningen mot förväntat område. Bokstaven betecknar kretsen, inte en universell givarlista.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0657",
+    "en": "Actuator Supply Voltage “A” Circuit/Open",
+    "ar": "خلل أو انقطاع في دائرة تغذية المشغلات A",
+    "sv": "Fel eller avbrott i ställdonsmatning A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0657",
+        "code": "P0657",
+        "original": "Actuator Supply Voltage “A” Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دائرة تغذية المشغلات A",
+            "meaning": "رُصد خلل بدائرة تغذية المشغلات المحددة بالرمز A، وليس بالضرورة أن أحد المشغلات توقف ميكانيكيًا.",
+            "detected": "يراقب مثال أودي جهد دائرة تغذية المشغلات.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Actuator Supply Voltage “A” Circuit/Open",
+            "meaning": "The actuator supply circuit A registered a fault or open condition; the actual mechanical function of an actuator is not established.",
+            "detected": "Audi documents monitoring actuator supply circuit voltage.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i ställdonsmatning A",
+            "meaning": "Matningen till ställdonskrets A avvek elektriskt; mekaniskt ställdonsfel fastställs inte.",
+            "detected": "Audi dokumenterar övervakning av ställdonens matningsspänning.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0658",
+    "en": "Actuator Supply Voltage “A” Circuit Low",
+    "ar": "حالة كهربائية منخفضة في دائرة تغذية المشغلات A",
+    "sv": "Lågt elektriskt tillstånd i ställdonsmatning A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0658",
+        "code": "P0658",
+        "original": "Actuator Supply Voltage “A” Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة في دائرة تغذية المشغلات A",
+            "meaning": "رُصد خلل بدائرة تغذية المشغلات المحددة بالرمز A، وليس بالضرورة أن أحد المشغلات توقف ميكانيكيًا.",
+            "detected": "يراقب مثال أودي جهد دائرة تغذية المشغلات.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Actuator Supply Voltage “A” Circuit Low",
+            "meaning": "The actuator supply circuit A registered a electrically low condition; the actual mechanical function of an actuator is not established.",
+            "detected": "Audi documents monitoring actuator supply circuit voltage.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i ställdonsmatning A",
+            "meaning": "Matningen till ställdonskrets A avvek elektriskt; mekaniskt ställdonsfel fastställs inte.",
+            "detected": "Audi dokumenterar övervakning av ställdonens matningsspänning.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0659",
+    "en": "Actuator Supply Voltage “A” Circuit High",
+    "ar": "حالة كهربائية مرتفعة في دائرة تغذية المشغلات A",
+    "sv": "Högt elektriskt tillstånd i ställdonsmatning A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0659",
+        "code": "P0659",
+        "original": "Actuator Supply Voltage “A” Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة في دائرة تغذية المشغلات A",
+            "meaning": "رُصد خلل بدائرة تغذية المشغلات المحددة بالرمز A، وليس بالضرورة أن أحد المشغلات توقف ميكانيكيًا.",
+            "detected": "يراقب مثال أودي التيار الكهربائي غير الطبيعي في دائرة التغذية.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Actuator Supply Voltage “A” Circuit High",
+            "meaning": "The actuator supply circuit A registered a electrically high condition; the actual mechanical function of an actuator is not established.",
+            "detected": "Audi documents monitoring abnormal actuator supply current.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i ställdonsmatning A",
+            "meaning": "Matningen till ställdonskrets A avvek elektriskt; mekaniskt ställdonsfel fastställs inte.",
+            "detected": "Audi dokumenterar övervakning av avvikande matningsström.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0685",
+    "en": "ECM/PCM Power Relay Control Circuit /Open",
+    "ar": "خلل أو انقطاع بدائرة التحكم بمرحل تغذية كمبيوتر المحرك",
+    "sv": "Fel eller avbrott i styrkretsen för motorstyrenhetens matningsrelä",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0685",
+        "code": "P0685",
+        "original": "ECM/PCM Power Relay Control Circuit /Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع بدائرة التحكم بمرحل تغذية كمبيوتر المحرك",
+            "meaning": "رصد الكمبيوتر حالة كهربائية غير مقبولة في دائرة تشغيل مرحل التغذية؛ لا يثبت أن المرحل نفسه تالف.",
+            "detected": "تراقب بعض التصاميم الحالة الكهربائية لدائرة التحكم وتقارنها بإشارة التغذية العائدة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "ECM/PCM Power Relay Control Circuit /Open",
+            "meaning": "The ECM/PCM power relay control circuit registered a fault or open condition, without proving the relay itself is defective.",
+            "detected": "Some designs evaluate the electrical state of the relay control path with supply feedback.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i styrkretsen för motorstyrenhetens matningsrelä",
+            "meaning": "Styrkretsens elektriska tillstånd avvek; reläet är inte därmed fastställt som defekt.",
+            "detected": "Vissa konstruktioner övervakar styrkretsens elektriska tillstånd tillsammans med matningens återkoppling.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0686",
+    "en": "ECM/PCM Power Relay Control Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة التحكم بمرحل تغذية كمبيوتر المحرك",
+    "sv": "Lågt elektriskt tillstånd i styrkretsen för motorstyrenhetens matningsrelä",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0686",
+        "code": "P0686",
+        "original": "ECM/PCM Power Relay Control Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة التحكم بمرحل تغذية كمبيوتر المحرك",
+            "meaning": "رصد الكمبيوتر حالة كهربائية غير مقبولة في دائرة تشغيل مرحل التغذية؛ لا يثبت أن المرحل نفسه تالف.",
+            "detected": "تراقب بعض التصاميم الحالة الكهربائية لدائرة التحكم وتقارنها بإشارة التغذية العائدة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "ECM/PCM Power Relay Control Circuit Low",
+            "meaning": "The ECM/PCM power relay control circuit registered a electrically low condition, without proving the relay itself is defective.",
+            "detected": "Some designs evaluate the electrical state of the relay control path with supply feedback.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i styrkretsen för motorstyrenhetens matningsrelä",
+            "meaning": "Styrkretsens elektriska tillstånd avvek; reläet är inte därmed fastställt som defekt.",
+            "detected": "Vissa konstruktioner övervakar styrkretsens elektriska tillstånd tillsammans med matningens återkoppling.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0687",
+    "en": "ECM/PCM Power Relay Control Circuit High",
+    "ar": "حالة كهربائية مرتفعة بدائرة التحكم بمرحل تغذية كمبيوتر المحرك",
+    "sv": "Högt elektriskt tillstånd i styrkretsen för motorstyrenhetens matningsrelä",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0687",
+        "code": "P0687",
+        "original": "ECM/PCM Power Relay Control Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة بدائرة التحكم بمرحل تغذية كمبيوتر المحرك",
+            "meaning": "رصد الكمبيوتر حالة كهربائية غير مقبولة في دائرة تشغيل مرحل التغذية؛ لا يثبت أن المرحل نفسه تالف.",
+            "detected": "تراقب بعض التصاميم الحالة الكهربائية لدائرة التحكم وتقارنها بإشارة التغذية العائدة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "ECM/PCM Power Relay Control Circuit High",
+            "meaning": "The ECM/PCM power relay control circuit registered a electrically high condition, without proving the relay itself is defective.",
+            "detected": "Some designs evaluate the electrical state of the relay control path with supply feedback.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i styrkretsen för motorstyrenhetens matningsrelä",
+            "meaning": "Styrkretsens elektriska tillstånd avvek; reläet är inte därmed fastställt som defekt.",
+            "detected": "Vissa konstruktioner övervakar styrkretsens elektriska tillstånd tillsammans med matningens återkoppling.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0688",
+    "en": "ECM/PCM Power Relay Sense Circuit /Open",
+    "ar": "خلل أو انقطاع في دائرة مراقبة تغذية مرحل كمبيوتر المحرك",
+    "sv": "Fel eller avbrott i återkopplingen från motorstyrenhetens matningsrelä",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0688",
+        "code": "P0688",
+        "original": "ECM/PCM Power Relay Sense Circuit /Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دائرة مراقبة تغذية مرحل كمبيوتر المحرك",
+            "meaning": "إشارة التغذية العائدة إلى الكمبيوتر من دائرة المرحل غير موجودة أو غير مقبولة. هذا يختلف عن خلل أمر تشغيل المرحل.",
+            "detected": "تراقب بعض الأنظمة جهد دائرة الاستشعار للتأكد من وجود حالة التغذية المتوقعة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "ECM/PCM Power Relay Sense Circuit /Open",
+            "meaning": "The ECM/PCM power-relay sense feedback is missing or unacceptable, distinct from a fault in the relay command path.",
+            "detected": "Some systems evaluate sense-circuit voltage to verify expected supply feedback.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i återkopplingen från motorstyrenhetens matningsrelä",
+            "meaning": "Matningsreläets återkoppling saknas eller avviker, till skillnad från ett fel i styrsignalen till reläet.",
+            "detected": "Vissa system övervakar återkopplingskretsens spänning för att verifiera förväntat matningstillstånd.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0697",
+    "en": "Sensor Reference Voltage “C” Circuit/Open",
+    "ar": "خلل أو انقطاع بدائرة الجهد المرجعي للحساسات C",
+    "sv": "Fel eller avbrott i givarnas referensspänningskrets C",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0697",
+        "code": "P0697",
+        "original": "Sensor Reference Voltage “C” Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع بدائرة الجهد المرجعي للحساسات C",
+            "meaning": "خلل في جهد التغذية المرجعي لمجموعة الحساسات C. هذا ليس بالضرورة خللاً في قراءة حساس واحد أو في جهد البطارية.",
+            "detected": "يراقب الكمبيوتر جهد المرجع الكهربائي ويكشف انحرافه عن المجال المتوقع. الحرف يحدد الدائرة ولا يحدد الحساسات المرتبطة بها لكل سيارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Sensor Reference Voltage “C” Circuit/Open",
+            "meaning": "The sensor reference supply C registered a fault or open condition. This is a shared/reference supply condition, not necessarily a sensor measurement or battery-voltage fault.",
+            "detected": "The controller monitors the reference supply against expected electrical bounds. The letter identifies a circuit, not a universal sensor list.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i givarnas referensspänningskrets C",
+            "meaning": "Referensmatningen C registrerades med en avvikelse; det innebär inte nödvändigtvis fel mätvärde på en givare eller fel batterispänning.",
+            "detected": "Styrenheten övervakar referensspänningen mot förväntat område. Bokstaven betecknar kretsen, inte en universell givarlista.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0698",
+    "en": "Sensor Reference Voltage “C” Circuit Low",
+    "ar": "انخفاض الجهد بدائرة الجهد المرجعي للحساسات C",
+    "sv": "Låg spänning i givarnas referensspänningskrets C",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0698",
+        "code": "P0698",
+        "original": "Sensor Reference Voltage “C” Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "انخفاض الجهد بدائرة الجهد المرجعي للحساسات C",
+            "meaning": "خلل في جهد التغذية المرجعي لمجموعة الحساسات C. هذا ليس بالضرورة خللاً في قراءة حساس واحد أو في جهد البطارية.",
+            "detected": "يراقب الكمبيوتر جهد المرجع الكهربائي ويكشف انحرافه عن المجال المتوقع. الحرف يحدد الدائرة ولا يحدد الحساسات المرتبطة بها لكل سيارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Sensor Reference Voltage “C” Circuit Low",
+            "meaning": "The sensor reference supply C registered a low voltage. This is a shared/reference supply condition, not necessarily a sensor measurement or battery-voltage fault.",
+            "detected": "The controller monitors the reference supply against expected electrical bounds. The letter identifies a circuit, not a universal sensor list.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Låg spänning i givarnas referensspänningskrets C",
+            "meaning": "Referensmatningen C registrerades med en avvikelse; det innebär inte nödvändigtvis fel mätvärde på en givare eller fel batterispänning.",
+            "detected": "Styrenheten övervakar referensspänningen mot förväntat område. Bokstaven betecknar kretsen, inte en universell givarlista.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0699",
+    "en": "Sensor Reference Voltage “C” Circuit High",
+    "ar": "ارتفاع الجهد بدائرة الجهد المرجعي للحساسات C",
+    "sv": "Hög spänning i givarnas referensspänningskrets C",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0699",
+        "code": "P0699",
+        "original": "Sensor Reference Voltage “C” Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi manufacturer DTC chart – sensor and actuator supply monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=318"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "ارتفاع الجهد بدائرة الجهد المرجعي للحساسات C",
+            "meaning": "خلل في جهد التغذية المرجعي لمجموعة الحساسات C. هذا ليس بالضرورة خللاً في قراءة حساس واحد أو في جهد البطارية.",
+            "detected": "يراقب الكمبيوتر جهد المرجع الكهربائي ويكشف انحرافه عن المجال المتوقع. الحرف يحدد الدائرة ولا يحدد الحساسات المرتبطة بها لكل سيارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Sensor Reference Voltage “C” Circuit High",
+            "meaning": "The sensor reference supply C registered a high voltage. This is a shared/reference supply condition, not necessarily a sensor measurement or battery-voltage fault.",
+            "detected": "The controller monitors the reference supply against expected electrical bounds. The letter identifies a circuit, not a universal sensor list.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Hög spänning i givarnas referensspänningskrets C",
+            "meaning": "Referensmatningen C registrerades med en avvikelse; det innebär inte nödvändigtvis fel mätvärde på en givare eller fel batterispänning.",
+            "detected": "Styrenheten övervakar referensspänningen mot förväntat område. Bokstaven betecknar kretsen, inte en universell givarlista.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2146",
+    "en": "Fuel Injector Group “A” Supply Voltage Circuit/Open",
+    "ar": "خلل أو انقطاع في دائرة تغذية مجموعة بخاخات الوقود A",
+    "sv": "Fel eller avbrott i matningskretsen för insprutargrupp A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241740-9999.pdf#page=89",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2146",
+        "code": "P2146",
+        "original": "Fuel Injector Group “A” Supply Voltage Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW Passat manufacturer DTC chart – injector group supply circuit monitor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241740-9999.pdf#page=89"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دائرة تغذية مجموعة بخاخات الوقود A",
+            "meaning": "رصد الكمبيوتر خللاً في مسار التغذية الكهربائية لمجموعة البخاخات A. لا يحدد الكود بخاخًا معينًا أو مقدار الوقود المحقون.",
+            "detected": "تراقب بعض التصاميم تيار جانب التغذية للكشف عن خلل بالدائرة؛ لا يحدد الحرف ترتيب الأسطوانات لكل سيارة.",
+            "causes": [
+              "انقطاع أو قصر بالدائرة في بعض التطبيقات الموثقة"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Injector Group “A” Supply Voltage Circuit/Open",
+            "meaning": "The electrical supply path for injector group A registered a fault or open condition. It does not identify a particular injector or injected quantity.",
+            "detected": "Some designs monitor supply-side current for electrical abnormalities. Group letters do not define a universal cylinder assignment.",
+            "causes": [
+              "Open or short circuit in some documented implementations"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i matningskretsen för insprutargrupp A",
+            "meaning": "Insprutargrupp A har avvikande elektrisk matning; koden fastställer inte en enskild insprutare eller doseringsmängd.",
+            "detected": "Vissa konstruktioner övervakar matningsströmmen för elektriska fel. Gruppbokstaven anger inte en universell cylindertilldelning.",
+            "causes": [
+              "Avbrott eller kortslutning i dokumenterade tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2147",
+    "en": "Fuel Injector Group “A” Supply Voltage Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة تغذية مجموعة بخاخات الوقود A",
+    "sv": "Lågt elektriskt tillstånd i matningen till insprutargrupp A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2147",
+        "code": "P2147",
+        "original": "Fuel Injector Group “A” Supply Voltage Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – injector group supply monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة تغذية مجموعة بخاخات الوقود A",
+            "meaning": "رصد النظام حالة كهربائية غير طبيعية في تغذية مجموعة البخاخات، وليس ضغط الوقود أو كمية الحقن.",
+            "detected": "مثال فورد يراقب تشخيص القصر في دوائر تغذية المجموعة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Injector Group “A” Supply Voltage Circuit Low",
+            "meaning": "Injector group A supply circuit registered an electrically low condition, not a direct fuel pressure or injection quantity measurement.",
+            "detected": "Ford documents monitoring driver indications of a short circuit in the group.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i matningen till insprutargrupp A",
+            "meaning": "Insprutargruppens matning avvek elektriskt; koden anger inte bränsletryck eller doseringsmängd.",
+            "detected": "Ford dokumenterar övervakning av styrkretsens kortslutningsindikation.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2148",
+    "en": "Fuel Injector Group “A” Supply Voltage Circuit High",
+    "ar": "حالة كهربائية مرتفعة بدائرة تغذية مجموعة بخاخات الوقود A",
+    "sv": "Högt elektriskt tillstånd i matningen till insprutargrupp A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2148",
+        "code": "P2148",
+        "original": "Fuel Injector Group “A” Supply Voltage Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – injector group supply monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة بدائرة تغذية مجموعة بخاخات الوقود A",
+            "meaning": "رصد النظام حالة كهربائية غير طبيعية في تغذية مجموعة البخاخات، وليس ضغط الوقود أو كمية الحقن.",
+            "detected": "مثال فورد يراقب حالة خلل داخل دائرة تحكم خرج البخاخات.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Injector Group “A” Supply Voltage Circuit High",
+            "meaning": "Injector group A supply circuit registered an electrically high condition, not a direct fuel pressure or injection quantity measurement.",
+            "detected": "Ford documents monitoring internal fault status of the injector output driver circuit.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i matningen till insprutargrupp A",
+            "meaning": "Insprutargruppens matning avvek elektriskt; koden anger inte bränsletryck eller doseringsmängd.",
+            "detected": "Ford dokumenterar övervakning av intern felstatus i insprutarnas utgångssteg.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2149",
+    "en": "Fuel Injector Group “B” Supply Voltage Circuit/Open",
+    "ar": "خلل أو انقطاع في دائرة تغذية مجموعة بخاخات الوقود B",
+    "sv": "Fel eller avbrott i matningskretsen för insprutargrupp B",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241740-9999.pdf#page=89",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2149",
+        "code": "P2149",
+        "original": "Fuel Injector Group “B” Supply Voltage Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW Passat manufacturer DTC chart – injector group supply circuit monitor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241740-9999.pdf#page=89"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دائرة تغذية مجموعة بخاخات الوقود B",
+            "meaning": "رصد الكمبيوتر خللاً في مسار التغذية الكهربائية لمجموعة البخاخات B. لا يحدد الكود بخاخًا معينًا أو مقدار الوقود المحقون.",
+            "detected": "تراقب بعض التصاميم تيار جانب التغذية للكشف عن خلل بالدائرة؛ لا يحدد الحرف ترتيب الأسطوانات لكل سيارة.",
+            "causes": [
+              "انقطاع أو قصر بالدائرة في بعض التطبيقات الموثقة"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Injector Group “B” Supply Voltage Circuit/Open",
+            "meaning": "The electrical supply path for injector group B registered a fault or open condition. It does not identify a particular injector or injected quantity.",
+            "detected": "Some designs monitor supply-side current for electrical abnormalities. Group letters do not define a universal cylinder assignment.",
+            "causes": [
+              "Open or short circuit in some documented implementations"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i matningskretsen för insprutargrupp B",
+            "meaning": "Insprutargrupp B har avvikande elektrisk matning; koden fastställer inte en enskild insprutare eller doseringsmängd.",
+            "detected": "Vissa konstruktioner övervakar matningsströmmen för elektriska fel. Gruppbokstaven anger inte en universell cylindertilldelning.",
+            "causes": [
+              "Avbrott eller kortslutning i dokumenterade tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2150",
+    "en": "Fuel Injector Group “B” Supply Voltage Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة تغذية مجموعة بخاخات الوقود B",
+    "sv": "Lågt elektriskt tillstånd i matningen till insprutargrupp B",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2150",
+        "code": "P2150",
+        "original": "Fuel Injector Group “B” Supply Voltage Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – injector group supply monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة تغذية مجموعة بخاخات الوقود B",
+            "meaning": "رصد النظام حالة كهربائية غير طبيعية في تغذية مجموعة البخاخات، وليس ضغط الوقود أو كمية الحقن.",
+            "detected": "مثال فورد يراقب تشخيص القصر في دوائر تغذية المجموعة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Injector Group “B” Supply Voltage Circuit Low",
+            "meaning": "Injector group B supply circuit registered an electrically low condition, not a direct fuel pressure or injection quantity measurement.",
+            "detected": "Ford documents monitoring driver indications of a short circuit in the group.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i matningen till insprutargrupp B",
+            "meaning": "Insprutargruppens matning avvek elektriskt; koden anger inte bränsletryck eller doseringsmängd.",
+            "detected": "Ford dokumenterar övervakning av styrkretsens kortslutningsindikation.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2151",
+    "en": "Fuel Injector Group “B” Supply Voltage Circuit High",
+    "ar": "حالة كهربائية مرتفعة بدائرة تغذية مجموعة بخاخات الوقود B",
+    "sv": "Högt elektriskt tillstånd i matningen till insprutargrupp B",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2151",
+        "code": "P2151",
+        "original": "Fuel Injector Group “B” Supply Voltage Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – injector group supply monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة بدائرة تغذية مجموعة بخاخات الوقود B",
+            "meaning": "رصد النظام حالة كهربائية غير طبيعية في تغذية مجموعة البخاخات، وليس ضغط الوقود أو كمية الحقن.",
+            "detected": "مثال فورد يراقب حالة خلل داخل دائرة تحكم خرج البخاخات.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Injector Group “B” Supply Voltage Circuit High",
+            "meaning": "Injector group B supply circuit registered an electrically high condition, not a direct fuel pressure or injection quantity measurement.",
+            "detected": "Ford documents monitoring internal fault status of the injector output driver circuit.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i matningen till insprutargrupp B",
+            "meaning": "Insprutargruppens matning avvek elektriskt; koden anger inte bränsletryck eller doseringsmängd.",
+            "detected": "Ford dokumenterar övervakning av intern felstatus i insprutarnas utgångssteg.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2152",
+    "en": "Fuel Injector Group “C” Supply Voltage Circuit/Open",
+    "ar": "خلل أو انقطاع في دائرة تغذية مجموعة بخاخات الوقود C",
+    "sv": "Fel eller avbrott i matningskretsen för insprutargrupp C",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241740-9999.pdf#page=89",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2152",
+        "code": "P2152",
+        "original": "Fuel Injector Group “C” Supply Voltage Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW Passat manufacturer DTC chart – injector group supply circuit monitor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241740-9999.pdf#page=89"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دائرة تغذية مجموعة بخاخات الوقود C",
+            "meaning": "رصد الكمبيوتر خللاً في مسار التغذية الكهربائية لمجموعة البخاخات C. لا يحدد الكود بخاخًا معينًا أو مقدار الوقود المحقون.",
+            "detected": "تراقب بعض التصاميم تيار جانب التغذية للكشف عن خلل بالدائرة؛ لا يحدد الحرف ترتيب الأسطوانات لكل سيارة.",
+            "causes": [
+              "انقطاع أو قصر بالدائرة في بعض التطبيقات الموثقة"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Injector Group “C” Supply Voltage Circuit/Open",
+            "meaning": "The electrical supply path for injector group C registered a fault or open condition. It does not identify a particular injector or injected quantity.",
+            "detected": "Some designs monitor supply-side current for electrical abnormalities. Group letters do not define a universal cylinder assignment.",
+            "causes": [
+              "Open or short circuit in some documented implementations"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i matningskretsen för insprutargrupp C",
+            "meaning": "Insprutargrupp C har avvikande elektrisk matning; koden fastställer inte en enskild insprutare eller doseringsmängd.",
+            "detected": "Vissa konstruktioner övervakar matningsströmmen för elektriska fel. Gruppbokstaven anger inte en universell cylindertilldelning.",
+            "causes": [
+              "Avbrott eller kortslutning i dokumenterade tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2153",
+    "en": "Fuel Injector Group “C” Supply Voltage Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة تغذية مجموعة بخاخات الوقود C",
+    "sv": "Lågt elektriskt tillstånd i matningen till insprutargrupp C",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2153",
+        "code": "P2153",
+        "original": "Fuel Injector Group “C” Supply Voltage Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – injector group supply monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة تغذية مجموعة بخاخات الوقود C",
+            "meaning": "رصد النظام حالة كهربائية غير طبيعية في تغذية مجموعة البخاخات، وليس ضغط الوقود أو كمية الحقن.",
+            "detected": "مثال فورد يراقب تشخيص القصر في دوائر تغذية المجموعة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Injector Group “C” Supply Voltage Circuit Low",
+            "meaning": "Injector group C supply circuit registered an electrically low condition, not a direct fuel pressure or injection quantity measurement.",
+            "detected": "Ford documents monitoring driver indications of a short circuit in the group.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i matningen till insprutargrupp C",
+            "meaning": "Insprutargruppens matning avvek elektriskt; koden anger inte bränsletryck eller doseringsmängd.",
+            "detected": "Ford dokumenterar övervakning av styrkretsens kortslutningsindikation.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2154",
+    "en": "Fuel Injector Group “C” Supply Voltage Circuit High",
+    "ar": "حالة كهربائية مرتفعة بدائرة تغذية مجموعة بخاخات الوقود C",
+    "sv": "Högt elektriskt tillstånd i matningen till insprutargrupp C",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2154",
+        "code": "P2154",
+        "original": "Fuel Injector Group “C” Supply Voltage Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – injector group supply monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=15"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة بدائرة تغذية مجموعة بخاخات الوقود C",
+            "meaning": "رصد النظام حالة كهربائية غير طبيعية في تغذية مجموعة البخاخات، وليس ضغط الوقود أو كمية الحقن.",
+            "detected": "مثال فورد يراقب حالة خلل داخل دائرة تحكم خرج البخاخات.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Injector Group “C” Supply Voltage Circuit High",
+            "meaning": "Injector group C supply circuit registered an electrically high condition, not a direct fuel pressure or injection quantity measurement.",
+            "detected": "Ford documents monitoring internal fault status of the injector output driver circuit.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i matningen till insprutargrupp C",
+            "meaning": "Insprutargruppens matning avvek elektriskt; koden anger inte bränsletryck eller doseringsmängd.",
+            "detected": "Ford dokumenterar övervakning av intern felstatus i insprutarnas utgångssteg.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2155",
+    "en": "Fuel Injector Group “D” Supply Voltage Circuit/Open",
+    "ar": "خلل أو انقطاع في دائرة تغذية مجموعة بخاخات الوقود D",
+    "sv": "Fel eller avbrott i matningskretsen för insprutargrupp D",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241740-9999.pdf#page=89",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2155",
+        "code": "P2155",
+        "original": "Fuel Injector Group “D” Supply Voltage Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW Passat manufacturer DTC chart – injector group supply circuit monitor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241740-9999.pdf#page=89"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دائرة تغذية مجموعة بخاخات الوقود D",
+            "meaning": "رصد الكمبيوتر خللاً في مسار التغذية الكهربائية لمجموعة البخاخات D. لا يحدد الكود بخاخًا معينًا أو مقدار الوقود المحقون.",
+            "detected": "تراقب بعض التصاميم تيار جانب التغذية للكشف عن خلل بالدائرة؛ لا يحدد الحرف ترتيب الأسطوانات لكل سيارة.",
+            "causes": [
+              "انقطاع أو قصر بالدائرة في بعض التطبيقات الموثقة"
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Fuel Injector Group “D” Supply Voltage Circuit/Open",
+            "meaning": "The electrical supply path for injector group D registered a fault or open condition. It does not identify a particular injector or injected quantity.",
+            "detected": "Some designs monitor supply-side current for electrical abnormalities. Group letters do not define a universal cylinder assignment.",
+            "causes": [
+              "Open or short circuit in some documented implementations"
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i matningskretsen för insprutargrupp D",
+            "meaning": "Insprutargrupp D har avvikande elektrisk matning; koden fastställer inte en enskild insprutare eller doseringsmängd.",
+            "detected": "Vissa konstruktioner övervakar matningsströmmen för elektriska fel. Gruppbokstaven anger inte en universell cylindertilldelning.",
+            "causes": [
+              "Avbrott eller kortslutning i dokumenterade tillämpningar"
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2291",
+    "en": "Injector Control Pressure Too Low . Engine Cranking",
+    "ar": "ضغط التحكم بالحقن منخفض أثناء تدوير المحرك",
+    "sv": "För lågt insprutningsstyrtryck vid startmotorkörning",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=60",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2291",
+        "code": "P2291",
+        "original": "Injector Control Pressure Too Low . Engine Cranking",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – injection control pressure during cranking",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=60"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "ضغط التحكم بالحقن منخفض أثناء تدوير المحرك",
+            "meaning": "رصد الكمبيوتر أن ضغط التحكم بالحقن لم يصل إلى المستوى المطلوب أثناء محاولة تشغيل المحرك، وليس مجرد انخفاض جهد حساس.",
+            "detected": "يقارن الكمبيوتر الضغط المراقب بالمستوى المطلوب في مرحلة تدوير المحرك.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Injector Control Pressure Too Low . Engine Cranking",
+            "meaning": "Injection control pressure was insufficient during engine cranking, rather than merely a low sensor-voltage indication.",
+            "detected": "The monitor compares pressure feedback with the required condition during cranking.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "För lågt insprutningsstyrtryck vid startmotorkörning",
+            "meaning": "Insprutningens styrtryck nådde inte förväntad nivå när motorn drogs runt; det är inte enbart låg givarspänning.",
+            "detected": "Övervakningen jämför tryckåterkoppling med förväntat tillstånd vid startmotorkörning.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2507",
+    "en": "1) ECM/PCM Power Input Signal Low",
+    "ar": "إشارة تغذية كمبيوتر المحرك منخفضة",
+    "sv": "Låg matningssignal till motorstyrenheten",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=105",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2507",
+        "code": "P2507",
+        "original": "1) ECM/PCM Power Input Signal Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – ECM power input monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=105"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة تغذية كمبيوتر المحرك منخفضة",
+            "meaning": "رصد الكمبيوتر إشارة كهربائية غير طبيعية مرتبطة بتغذيته. لا يعني هذا بالضرورة أن جهد البطارية نفسه غير طبيعي.",
+            "detected": "في مثال فورد تُراقب تغذية داخلية خاصة بوحدة التحكم وتقارن بمجالها المتوقع.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "1) ECM/PCM Power Input Signal Low",
+            "meaning": "An electrically low ECM/PCM power input signal was registered; this does not establish actual vehicle battery voltage.",
+            "detected": "Ford documents monitoring an internal module supply against expected bounds.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Låg matningssignal till motorstyrenheten",
+            "meaning": "En avvikande elektrisk matningssignal registrerades; detta fastställer inte verklig batterispänning.",
+            "detected": "Ford dokumenterar övervakning av en intern matning mot förväntat område.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2508",
+    "en": "1) ECM/PCM Power Input Signal High",
+    "ar": "إشارة تغذية كمبيوتر المحرك مرتفعة",
+    "sv": "Hög matningssignal till motorstyrenheten",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=106",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2508",
+        "code": "P2508",
+        "original": "1) ECM/PCM Power Input Signal High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 2023 diesel OBD summary – ECM power input monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=106"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة تغذية كمبيوتر المحرك مرتفعة",
+            "meaning": "رصد الكمبيوتر إشارة كهربائية غير طبيعية مرتبطة بتغذيته. لا يعني هذا بالضرورة أن جهد البطارية نفسه غير طبيعي.",
+            "detected": "في مثال فورد تُراقب تغذية داخلية خاصة بوحدة التحكم وتقارن بمجالها المتوقع.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "1) ECM/PCM Power Input Signal High",
+            "meaning": "An electrically high ECM/PCM power input signal was registered; this does not establish actual vehicle battery voltage.",
+            "detected": "Ford documents monitoring an internal module supply against expected bounds.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Hög matningssignal till motorstyrenheten",
+            "meaning": "En avvikande elektrisk matningssignal registrerades; detta fastställer inte verklig batterispänning.",
+            "detected": "Ford dokumenterar övervakning av en intern matning mot förväntat område.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  }
+]
