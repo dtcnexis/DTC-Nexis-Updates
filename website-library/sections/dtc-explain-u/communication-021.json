@@ -1,0 +1,677 @@
+[
+  {
+    "id": "U0037",
+    "en": "Vehicle Communication Bus B",
+    "ar": "خلل في شبكة اتصال المركبة B",
+    "sv": "Fel på fordonets kommunikationsbuss B",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=319",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0037",
+        "code": "U0037",
+        "original": "Vehicle Communication Bus B",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi A8 manufacturer DTC chart – network and compatibility monitors",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=319"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في شبكة اتصال المركبة B",
+            "meaning": "رصد النظام خللاً في مسار الاتصال المسمى B. لا يحدد الرمز وحدة معينة أو مكان قطع بالسلك.",
+            "detected": "في مثال أودي يراقب النظام حالة الاتصال الداخلية لشبكة CAN؛ تسمية B تختلف حسب بنية السيارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Vehicle Communication Bus B",
+            "meaning": "A fault was registered in vehicle communication bus B. It does not identify a particular module or physical fault location.",
+            "detected": "Audi documents monitoring internal CAN communication status; bus designation is vehicle-specific.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Fel på fordonets kommunikationsbuss B",
+            "meaning": "Ett fel registrerades i kommunikationsbuss B; koden fastställer varken en specifik styrenhet eller fysisk felplats.",
+            "detected": "Audi dokumenterar intern CAN-övervakning; bussens beteckning beror på fordonets nätverksarkitektur.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0115",
+    "en": "Lost Communication With ECM/PCM “B”",
+    "ar": "فقدان الاتصال بـكمبيوتر المحرك/مجموعة الدفع B",
+    "sv": "Förlorad kommunikation med motor-/drivlinestyrenhet B",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=319",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0115",
+        "code": "U0115",
+        "original": "Lost Communication With ECM/PCM “B”",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi A8 manufacturer DTC chart – network and compatibility monitors",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=319"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـكمبيوتر المحرك/مجموعة الدفع B",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل كمبيوتر المحرك/مجموعة الدفع B المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "في مثال أودي تراقب الوحدة وصول رسالة متوقعة من الكمبيوتر الثاني؛ عدم وصولها يسجل الخلل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With ECM/PCM “B”",
+            "meaning": "A receiving controller did not obtain the expected communication from engine/powertrain controller B. This is not a confirmed module failure.",
+            "detected": "Audi documents missing expected messages from the second controller; the B designation is vehicle-specific.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med motor-/drivlinestyrenhet B",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från motor-/drivlinestyrenhet B. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Audi dokumenterar uteblivna meddelanden från den andra styrenheten; beteckningen B är fordonsspecifik.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0121",
+    "en": "Lost Communication With Anti-Lock Brake System (ABS) Control Module",
+    "ar": "فقدان الاتصال بـوحدة نظام منع انغلاق المكابح ABS",
+    "sv": "Förlorad kommunikation med ABS-styrenheten",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10074001-2280.pdf#page=11",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0121",
+        "code": "U0121",
+        "original": "Lost Communication With Anti-Lock Brake System (ABS) Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW Jetta manufacturer DTC chart – ABS CAN message loss",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10074001-2280.pdf#page=11"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة نظام منع انغلاق المكابح ABS",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة نظام منع انغلاق المكابح ABS المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "يوثق مثال فولكسفاغن عدم وصول رسائل CAN من وحدة ABS. هذا ليس كود حساس سرعة عجلة بعينه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Anti-Lock Brake System (ABS) Control Module",
+            "meaning": "A receiving controller did not obtain the expected communication from the ABS control module. This is not a confirmed module failure.",
+            "detected": "Volkswagen documents absence of ABS CAN messages; this is not an individual wheel-speed sensor code.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med ABS-styrenheten",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från ABS-styrenheten. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Volkswagen dokumenterar uteblivna CAN-meddelanden från ABS; koden gäller inte en enskild hjulhastighetsgivare.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0132",
+    "en": "Lost Communication With Suspension Control Module A",
+    "ar": "فقدان الاتصال بـوحدة التحكم بالتعليق A",
+    "sv": "Förlorad kommunikation med fjädringsstyrenhet A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10221133-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0132",
+        "code": "U0132",
+        "original": "Lost Communication With Suspension Control Module A",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "FCA STAR communication – missing and implausible suspension data",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10221133-9999.pdf#page=1"
+          },
+          {
+            "label": "GM service information – multiple receivers lose automatic leveling module communication",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10184107-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة التحكم بالتعليق A",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة التحكم بالتعليق A المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "في مثال FCA تسجل لوحة العدادات غياب اتصال وحدة التعليق. لا يحدد الرمز A مكان الوحدة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Suspension Control Module A",
+            "meaning": "A receiving controller did not obtain the expected communication from suspension control module A. This is not a confirmed module failure.",
+            "detected": "FCA documents the instrument cluster recording loss of suspension controller communication. A is not a physical location.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med fjädringsstyrenhet A",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från fjädringsstyrenhet A. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "FCA dokumenterar hur instrumentpanelen registrerar bortfall av kommunikationen med fjädringsstyrningen. A anger inte en fysisk plats.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0137",
+    "en": "Lost Communication With Trailer Brake Control Module",
+    "ar": "فقدان الاتصال بـوحدة التحكم بمكابح المقطورة",
+    "sv": "Förlorad kommunikation med släpvagnens bromsstyrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11012136-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0137",
+        "code": "U0137",
+        "original": "Lost Communication With Trailer Brake Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford SSM 53236 – trailer module not communicating",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11012136-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة التحكم بمكابح المقطورة",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة التحكم بمكابح المقطورة المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "توثق فورد حالة غياب اتصال وحدة المقطورة عبر شبكة CAN؛ قد تظهر رسالة تحذير في السيارات المعنية.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Trailer Brake Control Module",
+            "meaning": "A receiving controller did not obtain the expected communication from trailer brake control module. This is not a confirmed module failure.",
+            "detected": "Ford documents a trailer module not communicating on CAN, with a related warning in affected vehicles.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med släpvagnens bromsstyrenhet",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från släpvagnens bromsstyrenhet. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Ford dokumenterar utebliven CAN-kommunikation från släpvagnsmodulen med tillhörande varning i berörda fordon.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0167",
+    "en": "Lost Communication With Vehicle Immobilizer Control Module",
+    "ar": "فقدان الاتصال بـوحدة مانع تشغيل المحرك Immobilizer",
+    "sv": "Förlorad kommunikation med startspärrens styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10069730-0699.pdf#page=52",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0167",
+        "code": "U0167",
+        "original": "Lost Communication With Vehicle Immobilizer Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Subaru factory training – network communication check sheet",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10069730-0699.pdf#page=52"
+          },
+          {
+            "label": "Triumph manufacturer bulletin – immobilizer communication fault following calibration",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11000796-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة مانع تشغيل المحرك Immobilizer",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة مانع تشغيل المحرك Immobilizer المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "يميز مخطط سوبارو فقد الاتصال بوحدة مانع التشغيل عن خلل وظيفي محلي. لا يثبت الكود رفض المفتاح أو تلفه.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Vehicle Immobilizer Control Module",
+            "meaning": "A receiving controller did not obtain the expected communication from vehicle immobilizer control module. This is not a confirmed module failure.",
+            "detected": "Subaru distinguishes immobilizer communication faults from local operating faults. This does not establish key rejection or failure.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med startspärrens styrenhet",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från startspärrens styrenhet. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Subaru skiljer startspärrens kommunikationsfel från lokala funktionsfel. Koden fastställer inte att nyckeln har avvisats eller är defekt.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0169",
+    "en": "Lost Communication With Sunroof Control Module",
+    "ar": "فقدان الاتصال بـوحدة التحكم بفتحة السقف",
+    "sv": "Förlorad kommunikation med takluckans styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10069730-0699.pdf#page=52",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0169",
+        "code": "U0169",
+        "original": "Lost Communication With Sunroof Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Subaru factory training – network communication check sheet",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10069730-0699.pdf#page=52"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة التحكم بفتحة السقف",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة التحكم بفتحة السقف المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "يسجل فحص شبكة سوبارو غياب الاتصال بوحدة فتحة السقف بشكل منفصل عن الأعطال التشغيلية؛ لا يحدد الكود موضع الفتحة الفعلي.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Sunroof Control Module",
+            "meaning": "A receiving controller did not obtain the expected communication from sunroof control module. This is not a confirmed module failure.",
+            "detected": "Subaru’s communication chart separates sunroof communication failure from operating faults; actual roof position is not established.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med takluckans styrenhet",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från takluckans styrenhet. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Subarus nätverkskontroll skiljer kommunikationsfel med takluckan från funktionsfel; luckans faktiska läge fastställs inte.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0180",
+    "en": "Lost Communication With Automatic Lighting Control Module",
+    "ar": "فقدان الاتصال بـوحدة التحكم بالإنارة التلقائية",
+    "sv": "Förlorad kommunikation med styrenheten för automatisk belysning",
+    "source": "https://static.nhtsa.gov/odi/rcl/2016/RCRIT-16V888-7912.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0180",
+        "code": "U0180",
+        "original": "Lost Communication With Automatic Lighting Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Honda manufacturer recall bulletin – automatic lighting controller communication",
+            "url": "https://static.nhtsa.gov/odi/rcl/2016/RCRIT-16V888-7912.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة التحكم بالإنارة التلقائية",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة التحكم بالإنارة التلقائية المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "في مثال هوندا تسجل وحدة المناخ غياب اتصالها بوحدة أو حساس التحكم بالإنارة. لا يحدد الكود مصباحًا تالفًا.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Automatic Lighting Control Module",
+            "meaning": "A receiving controller did not obtain the expected communication from automatic lighting control module. This is not a confirmed module failure.",
+            "detected": "Honda documents the climate controller recording loss of communication with the automatic lighting controller/sensor; no failed lamp is established.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med styrenheten för automatisk belysning",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från styrenheten för automatisk belysning. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Honda dokumenterar att klimatanläggningen registrerar utebliven kommunikation med automatisk belysningsstyrning eller givare; en defekt lampa fastställs inte.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0181",
+    "en": "Lost Communication With Headlamp Leveling Control Module",
+    "ar": "فقدان الاتصال بـوحدة ضبط مستوى المصابيح الأمامية",
+    "sv": "Förlorad kommunikation med styrenheten för strålkastarnas nivåreglering",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10069730-0699.pdf#page=52",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0181",
+        "code": "U0181",
+        "original": "Lost Communication With Headlamp Leveling Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Subaru factory training – network communication check sheet",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10069730-0699.pdf#page=52"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة ضبط مستوى المصابيح الأمامية",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة ضبط مستوى المصابيح الأمامية المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "يميز مخطط سوبارو غياب الاتصال بوحدة مستوى المصابيح عن الخلل الوظيفي. لا يثبت الكود زاوية المصباح الفعلية.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Headlamp Leveling Control Module",
+            "meaning": "A receiving controller did not obtain the expected communication from headlamp leveling control module. This is not a confirmed module failure.",
+            "detected": "Subaru separates loss of communication with the headlamp leveling module from local operating faults; actual headlamp aim is not established.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med styrenheten för strålkastarnas nivåreglering",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från styrenheten för strålkastarnas nivåreglering. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Subaru skiljer bortfall av kommunikation från lokala funktionsfel i strålkastarnas nivåreglering; faktisk ljusriktning fastställs inte.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0214",
+    "en": "Lost Communication With Remote Function Actuation",
+    "ar": "فقدان الاتصال بـوحدة تشغيل الوظائف عن بُعد RFA",
+    "sv": "Förlorad kommunikation med styrenheten för fjärrmanövrerade funktioner RFA",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10235085-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0214",
+        "code": "U0214",
+        "original": "Lost Communication With Remote Function Actuation",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford SSM 51571 – remote function actuation unavailable after update",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10235085-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بـوحدة تشغيل الوظائف عن بُعد RFA",
+            "meaning": "لم تصل إلى إحدى الوحدات رسائل وحدة تشغيل الوظائف عن بُعد RFA المتوقعة. لا يثبت الكود أن الوحدة نفسها تالفة.",
+            "detected": "توثق فورد حالة عدم استجابة وحدة RFA عندما تبقى في وضع برمجة بعد تحديث.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Remote Function Actuation",
+            "meaning": "A receiving controller did not obtain the expected communication from remote function actuation module. This is not a confirmed module failure.",
+            "detected": "Ford documents a case in which the remote function module became unavailable after remaining in programming mode following an update.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med styrenheten för fjärrmanövrerade funktioner RFA",
+            "meaning": "En mottagande styrenhet saknade förväntad kommunikation från styrenheten för fjärrmanövrerade funktioner RFA. Koden fastställer inte att styrenheten är defekt.",
+            "detected": "Ford dokumenterar ett fall där fjärrfunktionsmodulen blev otillgänglig efter att ha fastnat i programmeringsläge efter en uppdatering.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0322",
+    "en": "Software Incompatibility with Body Control Module",
+    "ar": "عدم توافق برمجي مع وحدة التحكم بهيكل السيارة BCM",
+    "sv": "Programvaruinkompatibilitet med karossens styrenhet BCM",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=319",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0322",
+        "code": "U0322",
+        "original": "Software Incompatibility with Body Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi A8 manufacturer DTC chart – network and compatibility monitors",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10123813-9999.pdf#page=319"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "عدم توافق برمجي مع وحدة التحكم بهيكل السيارة BCM",
+            "meaning": "البيانات أو تهيئة النظام المرتبطة بوحدة الهيكل لا تتوافق مع ما يتوقعه البرنامج المستقبِل. لا يعني ذلك فقدان جميع الرسائل.",
+            "detected": "في مثال أودي ترتبط حالة عدم التوافق بقيمة غير مقبولة لدرجة الحرارة المستلمة عبر الشبكة؛ معيار التوافق يختلف حسب التطبيق.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Software Incompatibility with Body Control Module",
+            "meaning": "The receiving software found the body controller’s data or configuration incompatible with its expectations. Complete communication loss is not established.",
+            "detected": "Audi documents an example involving an unacceptable temperature value received over CAN; the compatibility rule is application-specific.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Programvaruinkompatibilitet med karossens styrenhet BCM",
+            "meaning": "Mottagarens program bedömde karossdata eller konfigurationen som inkompatibel. Ett totalt kommunikationsavbrott fastställs inte.",
+            "detected": "Audi dokumenterar ett exempel med ett oacceptabelt temperaturvärde via CAN; kompatibilitetsregeln är tillämpningsspecifik.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0404",
+    "en": "Invalid Data Received From Gear Shift Control Module A",
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم باختيار الغيار A",
+    "sv": "Ogiltiga data från växelväljarens styrenhet A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073952-2280.pdf#page=185",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0404",
+        "code": "U0404",
+        "original": "Invalid Data Received From Gear Shift Control Module A",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi Q7 manufacturer DTC chart – gear shift message counter plausibility",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073952-2280.pdf#page=185"
+          },
+          {
+            "label": "FCA transmission bulletin – exact gear shift control module A code",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10221548-9999.pdf#page=2"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم باختيار الغيار A",
+            "meaning": "وصلت بيانات من وحدة اختيار الغيار A لكنها لم تكن مقبولة حسب منطق النظام المستقبِل. لا يثبت الكود حدوث خلل ميكانيكي في صندوق السرعات.",
+            "detected": "في مثال أودي تتم مراقبة عداد الرسائل للتأكد من تغيّره بصورة متوقعة؛ القيم الثابتة أو التغيّر غير المعقول يسجلان خللاً.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Invalid Data Received From Gear Shift Control Module A",
+            "meaning": "Data from gear shift control module A was received but not accepted by the receiver. Mechanical transmission failure is not established.",
+            "detected": "Audi documents checking message-counter progression for frozen or implausibly changing values.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Ogiltiga data från växelväljarens styrenhet A",
+            "meaning": "Data från växelväljarens styrenhet A mottogs men accepterades inte. Koden fastställer inte ett mekaniskt växellådsfel.",
+            "detected": "Audi dokumenterar övervakning av meddelanderäknarens förändring för fastlåsta eller orimligt ändrade värden.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0421",
+    "en": "Invalid Data Received From Suspension Control Module A",
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم بالتعليق A",
+    "sv": "Ogiltiga data från fjädringsstyrenhet A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10221133-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0421",
+        "code": "U0421",
+        "original": "Invalid Data Received From Suspension Control Module A",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "FCA STAR communication – missing and implausible suspension data",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10221133-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم بالتعليق A",
+            "meaning": "وحدة مستقبلة رفضت بيانات صادرة من وحدة التعليق A، بخلاف غياب الاتصال بالكامل. لا يثبت الكود خللًا ميكانيكيًا في التعليق.",
+            "detected": "توثق FCA مثالاً تسجل فيه لوحة العدادات بيانات غير معقولة من وحدة التعليق؛ لا يحدد المرجع القيمة المرفوضة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Invalid Data Received From Suspension Control Module A",
+            "meaning": "A receiving controller rejected data from suspension control module A, distinct from complete communication loss. Mechanical suspension failure is not established.",
+            "detected": "FCA documents the instrument cluster recording implausible suspension controller data without specifying the rejected value.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Ogiltiga data från fjädringsstyrenhet A",
+            "meaning": "En mottagande styrenhet avvisade data från fjädringsstyrenhet A, till skillnad från totalt kommunikationsbortfall. Mekaniskt fjädringsfel fastställs inte.",
+            "detected": "FCA dokumenterar att instrumentpanelen registrerar orimliga data från fjädringsstyrningen, utan att ange det avvisade värdet.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  }
+]
