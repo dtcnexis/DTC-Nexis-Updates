@@ -1,0 +1,67 @@
+[
+  {
+    "id": "U0100",
+    "en": "Lost Communication with ECM/PCM “A”",
+    "ar": "فقدان الاتصال بوحدة التحكم بالمحرك ECM/PCM A",
+    "sv": "Förlorad kommunikation med ECM/PCM A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10065771-3639.pdf#page=115",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0100",
+        "code": "U0100",
+        "original": "Lost Communication with ECM/PCM “A”",
+        "diagram": "U0100",
+        "sources": [
+          {
+            "label": "Subaru Electrical Systems 602",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10065771-3639.pdf#page=115"
+          },
+          {
+            "label": "VW Technical Tip 01-19-05TT",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11005818-0001.pdf#page=2"
+          },
+          {
+            "label": "Honda F-CAN Service Manual Update",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10145029-9999.pdf#page=2"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة التحكم بالمحرك ECM/PCM A",
+            "meaning": "وحدة تحكم كانت تنتظر بيانات من كمبيوتر المحرك لكنها لم تستقبل الرسائل المطلوبة.",
+            "detected": "تتبادل الوحدات رسائل عبر CAN. إذا لم تصل الرسائل المتوقعة من ECM/PCM خلال المدة المحددة لنظام السيارة، قد تسجل الوحدة المستقبلة الكود.",
+            "causes": [
+              "خلل في تغذية كمبيوتر المحرك",
+              "خلل في التوصيلات أو شبكة CAN",
+              "خلل داخلي في وحدة التحكم"
+            ],
+            "note": "الكود لا يحدد سبب غياب الرسائل أو مكان الخلل ولا يثبت توقف الشبكة بالكامل."
+          },
+          "en": {
+            "definition": "Lost Communication with ECM/PCM “A”",
+            "meaning": "A control module did not receive expected messages from the engine control module.",
+            "detected": "Modules exchange CAN messages. If the expected ECM/PCM messages do not arrive within the system-specific monitoring period, the receiving module may set U0100.",
+            "causes": [
+              "Engine control module power supply fault",
+              "CAN wiring, connector or network fault",
+              "Internal control module fault"
+            ],
+            "note": "The code does not locate the fault or establish that the entire network has failed."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med ECM/PCM A",
+            "meaning": "En styrenhet tog inte emot förväntade meddelanden från motorstyrenheten.",
+            "detected": "Styrenheter utbyter CAN-meddelanden. Om förväntade meddelanden från ECM/PCM uteblir under systemets övervakningstid kan mottagande styrenhet lagra U0100.",
+            "causes": [
+              "Fel i motorstyrenhetens strömförsörjning",
+              "Fel på CAN-ledningar, kontakter eller nätverk",
+              "Internt styrenhetsfel"
+            ],
+            "note": "Koden anger inte platsen för felet och bevisar inte att hela nätverket slutat fungera."
+          }
+        }
+      }
+    }
+  }
+]
