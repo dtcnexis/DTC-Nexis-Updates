@@ -1,0 +1,630 @@
+[
+  {
+    "id": "P0720",
+    "en": "Output Speed Sensor Circuit",
+    "ar": "خلل في دائرة حساس سرعة خرج ناقل الحركة",
+    "sv": "Fel i givarkretsen för växellådans utgående varvtal",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1604.pdf#page=270",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0720",
+        "code": "P0720",
+        "original": "Output Speed Sensor Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford DPS6 OBD certification – input and output shaft sensor circuit and signal tests",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1604.pdf#page=270"
+          },
+          {
+            "label": "Ford 8FMid OBD certification – speed signal plausibility, electrical and intermittent checks",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=357"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دائرة حساس سرعة خرج ناقل الحركة",
+            "meaning": "رصدت وحدة التحكم مشكلة كهربائية في مسار إشارة الحساس الذي يقيس سرعة خرج ناقل الحركة. لا يثبت الكود أن العمود توقف عن الدوران.",
+            "detected": "يوثق فورد مراقبة حالة الدائرة بواسطة إلكترونيات وحدة ناقل الحركة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Output Speed Sensor Circuit",
+            "meaning": "A circuit fault was recorded in the sensor that measures transmission output speed. It does not establish that the shaft stopped rotating.",
+            "detected": "Ford documents hardware-based checks of the sensor circuit.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i givarkretsen för växellådans utgående varvtal",
+            "meaning": "Ett elektriskt fel registrerades i kretsen som mäter växellådans utgående varvtal. Koden fastställer inte att axeln har stannat.",
+            "detected": "Ford dokumenterar elektronisk kontroll av givarkretsen.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0721",
+    "en": "Output Speed Sensor Circuit Range/Performance",
+    "ar": "خلل بمجال أو أداء إشارة حساس سرعة خرج ناقل الحركة",
+    "sv": "Avvikande område eller funktion hos signalen för växellådans utgående varvtal",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans13.pdf#page=5",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0721",
+        "code": "P0721",
+        "original": "Output Speed Sensor Circuit Range/Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM 5AT certification – countershaft speed signal comparison, missing or noisy pulses",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans13.pdf#page=5"
+          },
+          {
+            "label": "Ford 8FMid OBD certification – speed signal plausibility, electrical and intermittent checks",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=357"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بمجال أو أداء إشارة حساس سرعة خرج ناقل الحركة",
+            "meaning": "إشارة الحساس الذي يقيس سرعة خرج ناقل الحركة ليست معقولة بالنسبة إلى تشغيل ناقل الحركة، حتى لو وصلت إشارة إلى الوحدة.",
+            "detected": "يوثق المرجع مقارنة إشارة الدوران بقيم متوقعة من وضع التعشيق وقياسات سرعة أخرى.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Output Speed Sensor Circuit Range/Performance",
+            "meaning": "The sensor signal for transmission output speed does not behave as expected, even when a signal is present.",
+            "detected": "The cited monitor compares rotational data with expected values derived from gear state and other speed measurements.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Avvikande område eller funktion hos signalen för växellådans utgående varvtal",
+            "meaning": "Givarsignalen är inte rimlig för växellådans driftläge, även om en signal finns.",
+            "detected": "Referensen dokumenterar jämförelse med förväntat varvtal utifrån växelläge och andra varvtalsmätningar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0722",
+    "en": "Output Speed Sensor Circuit No Signal",
+    "ar": "غياب إشارة حساس سرعة خرج ناقل الحركة",
+    "sv": "Signal saknas från givaren för växellådans utgående varvtal",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans13.pdf#page=5",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0722",
+        "code": "P0722",
+        "original": "Output Speed Sensor Circuit No Signal",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM 5AT certification – countershaft speed signal comparison, missing or noisy pulses",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans13.pdf#page=5"
+          },
+          {
+            "label": "Ford DPS6 OBD certification – input and output shaft sensor circuit and signal tests",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1604.pdf#page=270"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "غياب إشارة حساس سرعة خرج ناقل الحركة",
+            "meaning": "لم تستقبل الوحدة إشارة الدوران المتوقعة من حساس سرعة خرج ناقل الحركة عند تحقق شروط المراقبة. لا يعني ذلك بالضرورة توقف العمود.",
+            "detected": "يوثق المرجع مراقبة غياب النبضات أو معلومات سرعة الدوران عند توقع وجودها.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Output Speed Sensor Circuit No Signal",
+            "meaning": "Expected rotational information for transmission output speed was absent under the applicable monitor conditions; this does not establish a stationary shaft.",
+            "detected": "The cited monitor checks for missing pulses or absent rotational-speed information when expected.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Signal saknas från givaren för växellådans utgående varvtal",
+            "meaning": "Förväntad rotationsinformation saknades under övervakningsvillkoren. Det fastställer inte att axeln står stilla.",
+            "detected": "Referensen dokumenterar övervakning av uteblivna pulser eller varvtalsuppgifter när de förväntas.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0723",
+    "en": "Output Speed Sensor Circuit Intermittent",
+    "ar": "إشارة متقطعة من حساس سرعة خرج ناقل الحركة",
+    "sv": "Intermittent signal från givaren för växellådans utgående varvtal",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=357",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0723",
+        "code": "P0723",
+        "original": "Output Speed Sensor Circuit Intermittent",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 8FMid OBD certification – speed signal plausibility, electrical and intermittent checks",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=357"
+          },
+          {
+            "label": "GM 5AT certification – countershaft speed signal comparison, missing or noisy pulses",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans13.pdf#page=5"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة متقطعة من حساس سرعة خرج ناقل الحركة",
+            "meaning": "إشارة قياس سرعة خرج ناقل الحركة تصل بصورة غير مستقرة أو تنقطع أحيانًا. لا يحدد الكود موضع المشكلة.",
+            "detected": "يوثق فورد مراقبة أعطال الدائرة العابرة أو الاضطراب المتكرر في إشارة الدوران.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Output Speed Sensor Circuit Intermittent",
+            "meaning": "The signal measuring transmission output speed is intermittently absent or unstable; the fault location is not established.",
+            "detected": "Ford documents monitoring brief circuit faults or repeated disturbance of the rotation signal.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Intermittent signal från givaren för växellådans utgående varvtal",
+            "meaning": "Signalen från givaren är periodvis instabil eller uteblir. Koden fastställer inte var felet finns.",
+            "detected": "Ford dokumenterar övervakning av kortvariga kretsfel eller återkommande störningar i varvtalssignalen.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0792",
+    "en": "Intermediate Shaft Speed Sensor “A” Circuit Range/Performance",
+    "ar": "خلل بمجال أو أداء إشارة حساس سرعة العمود الوسيط لناقل الحركة A",
+    "sv": "Avvikande område eller funktion hos signalen för mellanaxelns varvtal A",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=357",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0792",
+        "code": "P0792",
+        "original": "Intermediate Shaft Speed Sensor “A” Circuit Range/Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 8FMid OBD certification – speed signal plausibility, electrical and intermittent checks",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=357"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بمجال أو أداء إشارة حساس سرعة العمود الوسيط لناقل الحركة A",
+            "meaning": "إشارة الحساس الذي يقيس سرعة العمود الوسيط لناقل الحركة A ليست معقولة بالنسبة إلى تشغيل ناقل الحركة، حتى لو وصلت إشارة إلى الوحدة.",
+            "detected": "يوثق المرجع مقارنة إشارة الدوران بقيم متوقعة من وضع التعشيق وقياسات سرعة أخرى.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Intermediate Shaft Speed Sensor “A” Circuit Range/Performance",
+            "meaning": "The sensor signal for intermediate shaft speed A does not behave as expected, even when a signal is present.",
+            "detected": "The cited monitor compares rotational data with expected values derived from gear state and other speed measurements.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Avvikande område eller funktion hos signalen för mellanaxelns varvtal A",
+            "meaning": "Givarsignalen är inte rimlig för växellådans driftläge, även om en signal finns.",
+            "detected": "Referensen dokumenterar jämförelse med förväntat varvtal utifrån växelläge och andra varvtalsmätningar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0794",
+    "en": "Intermediate Shaft Speed Sensor “A” Circuit Intermittent",
+    "ar": "إشارة متقطعة من حساس سرعة العمود الوسيط لناقل الحركة A",
+    "sv": "Intermittent signal från givaren för mellanaxelns varvtal A",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=357",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0794",
+        "code": "P0794",
+        "original": "Intermediate Shaft Speed Sensor “A” Circuit Intermittent",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 8FMid OBD certification – speed signal plausibility, electrical and intermittent checks",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=357"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة متقطعة من حساس سرعة العمود الوسيط لناقل الحركة A",
+            "meaning": "إشارة قياس سرعة العمود الوسيط لناقل الحركة A تصل بصورة غير مستقرة أو تنقطع أحيانًا. لا يحدد الكود موضع المشكلة.",
+            "detected": "يوثق فورد مراقبة أعطال الدائرة العابرة أو الاضطراب المتكرر في إشارة الدوران.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Intermediate Shaft Speed Sensor “A” Circuit Intermittent",
+            "meaning": "The signal measuring intermediate shaft speed A is intermittently absent or unstable; the fault location is not established.",
+            "detected": "Ford documents monitoring brief circuit faults or repeated disturbance of the rotation signal.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Intermittent signal från givaren för mellanaxelns varvtal A",
+            "meaning": "Signalen från givaren är periodvis instabil eller uteblir. Koden fastställer inte var felet finns.",
+            "detected": "Ford dokumenterar övervakning av kortvariga kretsfel eller återkommande störningar i varvtalssignalen.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2745",
+    "en": "Intermediate Shaft Speed Sensor “B” Circuit",
+    "ar": "خلل في دائرة حساس سرعة العمود الوسيط لناقل الحركة B",
+    "sv": "Fel i givarkretsen för mellanaxelns varvtal B",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=328",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2745",
+        "code": "P2745",
+        "original": "Intermediate Shaft Speed Sensor “B” Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 10R80 OBD certification – intermediate shaft B speed signal monitoring",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=328"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دائرة حساس سرعة العمود الوسيط لناقل الحركة B",
+            "meaning": "رصدت وحدة التحكم مشكلة كهربائية في مسار إشارة الحساس الذي يقيس سرعة العمود الوسيط لناقل الحركة B. لا يثبت الكود أن العمود توقف عن الدوران.",
+            "detected": "يوثق مثال فورد مراقبة فقدان استمرارية المسار الكهربائي للحساس.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Intermediate Shaft Speed Sensor “B” Circuit",
+            "meaning": "A circuit fault was recorded in the sensor that measures intermediate shaft speed B. It does not establish that the shaft stopped rotating.",
+            "detected": "In the Ford example, the circuit is monitored for loss of electrical continuity.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i givarkretsen för mellanaxelns varvtal B",
+            "meaning": "Ett elektriskt fel registrerades i kretsen som mäter mellanaxelns varvtal B. Koden fastställer inte att axeln har stannat.",
+            "detected": "Ford-exemplet övervakar avbrott i givarens elektriska krets.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2746",
+    "en": "Intermediate Shaft Speed Sensor “B” Circuit Range/Performance",
+    "ar": "خلل بمجال أو أداء إشارة حساس سرعة العمود الوسيط لناقل الحركة B",
+    "sv": "Avvikande område eller funktion hos signalen för mellanaxelns varvtal B",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=328",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2746",
+        "code": "P2746",
+        "original": "Intermediate Shaft Speed Sensor “B” Circuit Range/Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 10R80 OBD certification – intermediate shaft B speed signal monitoring",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=328"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بمجال أو أداء إشارة حساس سرعة العمود الوسيط لناقل الحركة B",
+            "meaning": "إشارة الحساس الذي يقيس سرعة العمود الوسيط لناقل الحركة B ليست معقولة بالنسبة إلى تشغيل ناقل الحركة، حتى لو وصلت إشارة إلى الوحدة.",
+            "detected": "يوثق المرجع مقارنة إشارة الدوران بقيم متوقعة من وضع التعشيق وقياسات سرعة أخرى.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Intermediate Shaft Speed Sensor “B” Circuit Range/Performance",
+            "meaning": "The sensor signal for intermediate shaft speed B does not behave as expected, even when a signal is present.",
+            "detected": "The cited monitor compares rotational data with expected values derived from gear state and other speed measurements.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Avvikande område eller funktion hos signalen för mellanaxelns varvtal B",
+            "meaning": "Givarsignalen är inte rimlig för växellådans driftläge, även om en signal finns.",
+            "detected": "Referensen dokumenterar jämförelse med förväntat varvtal utifrån växelläge och andra varvtalsmätningar.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2748",
+    "en": "Intermediate Shaft Speed Sensor “B” Circuit Intermittent",
+    "ar": "إشارة متقطعة من حساس سرعة العمود الوسيط لناقل الحركة B",
+    "sv": "Intermittent signal från givaren för mellanaxelns varvtal B",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=328",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2748",
+        "code": "P2748",
+        "original": "Intermediate Shaft Speed Sensor “B” Circuit Intermittent",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford 10R80 OBD certification – intermediate shaft B speed signal monitoring",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1900.pdf#page=328"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة متقطعة من حساس سرعة العمود الوسيط لناقل الحركة B",
+            "meaning": "إشارة قياس سرعة العمود الوسيط لناقل الحركة B تصل بصورة غير مستقرة أو تنقطع أحيانًا. لا يحدد الكود موضع المشكلة.",
+            "detected": "يوثق فورد مراقبة أعطال الدائرة العابرة أو الاضطراب المتكرر في إشارة الدوران.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Intermediate Shaft Speed Sensor “B” Circuit Intermittent",
+            "meaning": "The signal measuring intermediate shaft speed B is intermittently absent or unstable; the fault location is not established.",
+            "detected": "Ford documents monitoring brief circuit faults or repeated disturbance of the rotation signal.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Intermittent signal från givaren för mellanaxelns varvtal B",
+            "meaning": "Signalen från givaren är periodvis instabil eller uteblir. Koden fastställer inte var felet finns.",
+            "detected": "Ford dokumenterar övervakning av kortvariga kretsfel eller återkommande störningar i varvtalssignalen.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2765",
+    "en": "Input/Turbine Speed Sensor “B” Circuit",
+    "ar": "خلل في دائرة حساس سرعة دخل ناقل الحركة/التوربين B",
+    "sv": "Fel i givarkretsen för ingående varvtal/turbinvarvtal B",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1604.pdf#page=270",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2765",
+        "code": "P2765",
+        "original": "Input/Turbine Speed Sensor “B” Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford DPS6 OBD certification – input and output shaft sensor circuit and signal tests",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1604.pdf#page=270"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دائرة حساس سرعة دخل ناقل الحركة/التوربين B",
+            "meaning": "رصدت وحدة التحكم مشكلة كهربائية في مسار إشارة الحساس الذي يقيس سرعة دخل ناقل الحركة/التوربين B. لا يثبت الكود أن العمود توقف عن الدوران.",
+            "detected": "يوثق فورد مراقبة حالة الدائرة بواسطة إلكترونيات وحدة ناقل الحركة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Input/Turbine Speed Sensor “B” Circuit",
+            "meaning": "A circuit fault was recorded in the sensor that measures input/turbine speed B. It does not establish that the shaft stopped rotating.",
+            "detected": "Ford documents hardware-based checks of the sensor circuit.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i givarkretsen för ingående varvtal/turbinvarvtal B",
+            "meaning": "Ett elektriskt fel registrerades i kretsen som mäter ingående varvtal/turbinvarvtal B. Koden fastställer inte att axeln har stannat.",
+            "detected": "Ford dokumenterar elektronisk kontroll av givarkretsen.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2766",
+    "en": "Input/Turbine Speed Sensor “B” Circuit Range/Performance",
+    "ar": "خلل بمجال أو أداء إشارة حساس سرعة دخل ناقل الحركة/التوربين B",
+    "sv": "Avvikande område eller funktion hos signalen för ingående varvtal/turbinvarvtal B",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1604.pdf#page=270",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2766",
+        "code": "P2766",
+        "original": "Input/Turbine Speed Sensor “B” Circuit Range/Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford DPS6 OBD certification – input and output shaft sensor circuit and signal tests",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1604.pdf#page=270"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بمجال أو أداء إشارة حساس سرعة دخل ناقل الحركة/التوربين B",
+            "meaning": "إشارة الحساس الذي يقيس سرعة دخل ناقل الحركة/التوربين B ليست معقولة بالنسبة إلى تشغيل ناقل الحركة، حتى لو وصلت إشارة إلى الوحدة.",
+            "detected": "يوثق فورد مراقبة اضطراب إشارة سرعة العمود.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Input/Turbine Speed Sensor “B” Circuit Range/Performance",
+            "meaning": "The sensor signal for input/turbine speed B does not behave as expected, even when a signal is present.",
+            "detected": "Ford documents monitoring erratic shaft-speed signals.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Avvikande område eller funktion hos signalen för ingående varvtal/turbinvarvtal B",
+            "meaning": "Givarsignalen är inte rimlig för växellådans driftläge, även om en signal finns.",
+            "detected": "Ford dokumenterar övervakning av instabil varvtalssignal.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2767",
+    "en": "Input/Turbine Speed Sensor “B” Circuit No Signal",
+    "ar": "غياب إشارة حساس سرعة دخل ناقل الحركة/التوربين B",
+    "sv": "Signal saknas från givaren för ingående varvtal/turbinvarvtal B",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1604.pdf#page=270",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2767",
+        "code": "P2767",
+        "original": "Input/Turbine Speed Sensor “B” Circuit No Signal",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford DPS6 OBD certification – input and output shaft sensor circuit and signal tests",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1604.pdf#page=270"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "غياب إشارة حساس سرعة دخل ناقل الحركة/التوربين B",
+            "meaning": "لم تستقبل الوحدة إشارة الدوران المتوقعة من حساس سرعة دخل ناقل الحركة/التوربين B عند تحقق شروط المراقبة. لا يعني ذلك بالضرورة توقف العمود.",
+            "detected": "يوثق المرجع مراقبة غياب النبضات أو معلومات سرعة الدوران عند توقع وجودها.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Input/Turbine Speed Sensor “B” Circuit No Signal",
+            "meaning": "Expected rotational information for input/turbine speed B was absent under the applicable monitor conditions; this does not establish a stationary shaft.",
+            "detected": "The cited monitor checks for missing pulses or absent rotational-speed information when expected.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Signal saknas från givaren för ingående varvtal/turbinvarvtal B",
+            "meaning": "Förväntad rotationsinformation saknades under övervakningsvillkoren. Det fastställer inte att axeln står stilla.",
+            "detected": "Referensen dokumenterar övervakning av uteblivna pulser eller varvtalsuppgifter när de förväntas.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  }
+]
