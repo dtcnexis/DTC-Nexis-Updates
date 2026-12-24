@@ -87,15 +87,76 @@ class WebsiteLibraryTest(unittest.TestCase):
 
 
 class SharedTechnicalRouteTest(unittest.TestCase):
+    @staticmethod
+    def historical_registry_43():
+        # Pin the original reviewed registry, not a filtered current registry.
+        return [
+            "dtc", "makes", "models", "years", "engines", "fuel-types", "transmissions",
+            "sensors-multimeter", "fuses-relays", "can-bus", "obd2", "trailer-7-pin", "trailer-13-pin",
+            "card-vehicleinfo", "card-vehicleengine", "card-vehicletransmission", "card-vehiclesystems",
+            "card-vehiclefuse", "card-vehiclemaintenance", "card-wiring-diagrams", "card-remote-key-maintenance",
+            "card-timing-belt-chain", "card-torque-specifications", "card-ecu-list", "card-vehiclestartmycar",
+            "card-vehiclepdf", "card-servicereset", "card-resetbrake", "card-resetbattery", "card-resetdpf",
+            "card-resetthrottle", "card-resettpms", "card-servicevideo", "card-doorsystems", "card-wheel-0",
+            "card-wheel-1", "card-wheel-2", "card-electrical", "card-sensortests", "card-networktests",
+            "card-vehiclelighting", "card-trailer", "card-multimedia"
+        ]
+
+    def test_exact_known_registry_and_empty_engine_family_transition(self):
+        import copy
+        from website_channel import additive_only, registry_only
+        path = "website-library/sections.json"
+        format_registry = lambda names: json.dumps(names, indent=2) + "\n"
+        historical = self.historical_registry_43()
+        shared = [*historical, "dtc-oem", "component-directory", "symptom-diagnostics"]
+        old_names = [*shared, "dtc-explain-p", "dtc-explain-b", "dtc-explain-c", "dtc-explain-u", "dtc-explain-oem"]
+        route = "engine-family-links"
+        new_names = [*old_names, route]
+        self.assertEqual(len(historical), 43)
+        self.assertEqual(len(old_names), 51)
+        self.assertEqual(len(new_names), 52)
+        self.assertEqual(sha(format_registry(historical)), "5626b6c70feecea72172b50958a79c828fef8993e047c698b4d704b688c93977")
+        self.assertEqual(sha(format_registry(shared)), "2f4281944573477b2039672828e11f6c6c0f2be2feb2efd23edc70c955fc9979")
+        old_hash = "7f036e846da7d626d5a5de232957f3c82f9937f55b4b6ceb0fdac13559e9dab1"
+        new_hash = "38db6a416684a2231cc05a3905f4334757b95588ccdcef433774584e1215eaa5"
+        self.assertEqual(sha(format_registry(old_names)), old_hash)
+        self.assertEqual(sha(format_registry(new_names)), new_hash)
+        # Only the two exact currently approved states are accepted. Unknown future
+        # routes or registry byte changes must require an explicit new test review.
+        current = (ROOT / path).read_text(encoding="utf8")
+        self.assertIn(current, (format_registry(old_names), format_registry(new_names)))
+        source = "website-library/sections/dtc/existing.json"
+        old = {"format": 1, "sections": {name: {} for name in old_names},
+               "files": {path: old_hash, source: "1" * 64}, "changedFiles": []}
+        old["sections"]["dtc"]["P0001"] = {"id": "P0001", "en": "test"}
+        new = copy.deepcopy(old)
+        new["sections"][route] = {}
+        new["files"][path] = new_hash
+        new["changedFiles"] = [path]
+        self.assertTrue(registry_only(new, old))
+        self.assertFalse(additive_only(new, old))
+        for mode in ("nonempty", "extra-route", "existing-record", "edited-record", "bad-hash",
+                     "old-file", "extra-file", "extra-path", "duplicate-path", "missing-route", "format"):
+            changed = copy.deepcopy(new)
+            if mode == "nonempty": changed["sections"][route]["x"] = {"id": "x", "source": "https://example.com"}
+            elif mode == "extra-route": changed["sections"]["unrelated"] = {}
+            elif mode == "existing-record": changed["sections"]["dtc"].clear()
+            elif mode == "edited-record": changed["sections"]["dtc"]["P0001"]["en"] = "wrong"
+            elif mode == "bad-hash": changed["files"][path] = "invalid"
+            elif mode == "old-file": changed["files"][source] = "2" * 64
+            elif mode == "extra-file": changed["files"]["unrelated"] = "invalid"
+            elif mode == "extra-path": changed["changedFiles"].append("ci/website_channel.py")
+            elif mode == "duplicate-path": changed["changedFiles"].append(path)
+            elif mode == "missing-route": changed["sections"].pop("dtc")
+            elif mode == "format": changed["format"] = 2
+            self.assertFalse(registry_only(changed, old), mode)
+            self.assertFalse(additive_only(changed, old), mode)
+
     def test_exact_empty_registry_activation_and_reject_mutations(self):
         import copy
         from website_channel import registry_only
-        current = json.loads((ROOT / "website-library/sections.json").read_text())
+        old_names = self.historical_registry_43()
         extra = ["dtc-oem", "component-directory", "symptom-diagnostics"]
-        # Preserve this historical 43-route fixture when the exact V9 routes become live.
-        # Do not silently ignore unrecognized future routes.
-        from github_owner_preview import V9_INITIAL_SECTIONS
-        old_names = [name for name in current if name not in {*extra, *V9_INITIAL_SECTIONS}]
         self.assertEqual(len(old_names), 43)
         path = "website-library/sections.json"
         old = {"sections": {name: {} for name in old_names},
