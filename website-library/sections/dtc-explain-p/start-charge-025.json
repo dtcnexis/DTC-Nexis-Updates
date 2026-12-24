@@ -1,0 +1,528 @@
+[
+  {
+    "id": "P0512",
+    "en": "Starter Request Circuit",
+    "ar": "خلل في دائرة طلب تشغيل بادئ الحركة (السلف)",
+    "sv": "Fel i kretsen för startbegäran",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10140160-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0512",
+        "code": "P0512",
+        "original": "Starter Request Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Jeep Cherokee manufacturer bulletin – starter request circuit, European vehicle example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10140160-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دائرة طلب تشغيل بادئ الحركة (السلف)",
+            "meaning": "أمر طلب تدوير المحرك لم يطابق ما يتوقعه النظام في مساره الكهربائي. لا يعني الكود أن السلف نفسه تالف.",
+            "detected": "تراقب الوحدة مسار طلب التشغيل؛ توثق Jeep حالة تسجيل الكود بالتزامن مع تعذر تشغيل المحرك، دون تحديد معيار مراقبة عام.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Starter Request Circuit",
+            "meaning": "The starter request circuit registered a fault. This does not establish a failed starter motor.",
+            "detected": "The controller monitors the start-request path. Jeep documents a no-start case with this code, without specifying a universal criterion.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i kretsen för startbegäran",
+            "meaning": "Den elektriska vägen för startbegäran har registrerat ett fel. Koden fastställer inte att startmotorn är defekt.",
+            "detected": "Styrenheten övervakar startbegäran. Jeep dokumenterar ett startproblem med koden utan att ange en universell övervakningsregel.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0615",
+    "en": "Starter Relay Circuit",
+    "ar": "خلل في دائرة ريليه بادئ الحركة (السلف)",
+    "sv": "Fel i startreläets krets",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2003/2003file3.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0615",
+        "code": "P0615",
+        "original": "Starter Relay Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM certification documentation – starter relay control circuit monitor",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2003/2003file3.pdf#page=16"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دائرة ريليه بادئ الحركة (السلف)",
+            "meaning": "يراقب الكمبيوتر الدائرة الكهربائية التي تتحكم بريليه تشغيل بادئ الحركة. هذا الكود لا يثبت سلامة أو تلف محرك السلف نفسه.",
+            "detected": "يراقب مثال GM الجهد بدائرة تشغيل الريليه عندما تكون إشارة التحكم في حالات التشغيل والإيقاف. يتضمن المثال مراقبة انقطاع الدائرة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Starter Relay Circuit",
+            "meaning": "The starter relay control circuit registered a fault. The condition of the starter motor itself is not established.",
+            "detected": "A GM example monitors voltage on the relay-control path during commanded on and off states. The documented example includes an open-circuit monitor.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i startreläets krets",
+            "meaning": "Styrenheten registrerade ett fel i den elektriska styrningen av startreläet. Startmotorns skick fastställs inte.",
+            "detected": "GM:s exempel övervakar spänningen i reläets styrkrets vid aktivering och avaktivering. Exemplet omfattar avbrottsövervakning.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0616",
+    "en": "Starter Relay Circuit Low",
+    "ar": "حالة كهربائية منخفضة في دائرة ريليه بادئ الحركة (السلف)",
+    "sv": "Lågt elektriskt tillstånd i startreläets krets",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2003/2003file3.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0616",
+        "code": "P0616",
+        "original": "Starter Relay Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM certification documentation – starter relay control circuit monitor",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2003/2003file3.pdf#page=16"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة في دائرة ريليه بادئ الحركة (السلف)",
+            "meaning": "يراقب الكمبيوتر الدائرة الكهربائية التي تتحكم بريليه تشغيل بادئ الحركة. هذا الكود لا يثبت سلامة أو تلف محرك السلف نفسه.",
+            "detected": "يراقب مثال GM الجهد بدائرة تشغيل الريليه عندما تكون إشارة التحكم في حالات التشغيل والإيقاف.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Starter Relay Circuit Low",
+            "meaning": "The starter relay control circuit registered a electrically low condition. The condition of the starter motor itself is not established.",
+            "detected": "A GM example monitors voltage on the relay-control path during commanded on and off states.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i startreläets krets",
+            "meaning": "Styrenheten registrerade ett fel i den elektriska styrningen av startreläet. Startmotorns skick fastställs inte.",
+            "detected": "GM:s exempel övervakar spänningen i reläets styrkrets vid aktivering och avaktivering.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0617",
+    "en": "Starter Relay Circuit High",
+    "ar": "حالة كهربائية مرتفعة في دائرة ريليه بادئ الحركة (السلف)",
+    "sv": "Högt elektriskt tillstånd i startreläets krets",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2003/2003file3.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0617",
+        "code": "P0617",
+        "original": "Starter Relay Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM certification documentation – starter relay control circuit monitor",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2003/2003file3.pdf#page=16"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة في دائرة ريليه بادئ الحركة (السلف)",
+            "meaning": "يراقب الكمبيوتر الدائرة الكهربائية التي تتحكم بريليه تشغيل بادئ الحركة. هذا الكود لا يثبت سلامة أو تلف محرك السلف نفسه.",
+            "detected": "يراقب مثال GM الجهد بدائرة تشغيل الريليه عندما تكون إشارة التحكم في حالات التشغيل والإيقاف.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Starter Relay Circuit High",
+            "meaning": "The starter relay control circuit registered a electrically high condition. The condition of the starter motor itself is not established.",
+            "detected": "A GM example monitors voltage on the relay-control path during commanded on and off states.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i startreläets krets",
+            "meaning": "Styrenheten registrerade ett fel i den elektriska styrningen av startreläet. Startmotorns skick fastställs inte.",
+            "detected": "GM:s exempel övervakar spänningen i reläets styrkrets vid aktivering och avaktivering.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0623",
+    "en": "Generator Lamp Control Circuit",
+    "ar": "خلل في دائرة التحكم بمؤشر شحن المولد",
+    "sv": "Fel i styrkretsen för generatorns laddningsindikator",
+    "source": "https://performanceparts.ford.com/download/boss302spdfs/2014/2014%20BOSS%20302S%20OBDII%20Codes.pdf#page=21",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0623",
+        "code": "P0623",
+        "original": "Generator Lamp Control Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford manufacturer DTC index – generator warning lamp control circuit",
+            "url": "https://performanceparts.ford.com/download/boss302spdfs/2014/2014%20BOSS%20302S%20OBDII%20Codes.pdf#page=21"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دائرة التحكم بمؤشر شحن المولد",
+            "meaning": "المسار الذي يتحكم بمؤشر الشحن الكهربائي سجل خللاً. هذا غير قياس جهد شحن البطارية.",
+            "detected": "ترصد الوحدة حالة دائرة التحكم بمؤشر الشحن؛ يؤكد مرجع فورد تعريف الكود لكنه لا يحدد معيارًا موحدًا لكشف الخلل.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Generator Lamp Control Circuit",
+            "meaning": "The control circuit associated with the charging indicator registered a fault. This does not establish the battery charging voltage.",
+            "detected": "The controller detects an abnormal indicator-control circuit condition. Ford confirms the code identity without specifying a universal criterion.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i styrkretsen för generatorns laddningsindikator",
+            "meaning": "Styrkretsen för laddningsindikatorn har registrerat ett fel. Batteriets laddningsspänning fastställs inte.",
+            "detected": "Styrenheten övervakar indikatorns styrkrets. Fords register bekräftar kodens innebörd utan en universell övervakningsregel.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2500",
+    "en": "Generator Lamp/L-Terminal Circuit Low",
+    "ar": "حالة كهربائية منخفضة في دائرة مؤشر المولد أو الطرف L",
+    "sv": "Lågt elektriskt tillstånd i generatorns lampkrets/L-anslutning",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2003/2003file3.pdf#page=21",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2500",
+        "code": "P2500",
+        "original": "Generator Lamp/L-Terminal Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM certification documentation – generator lamp terminal status monitor",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2003/2003file3.pdf#page=21"
+          },
+          {
+            "label": "Ford manufacturer OBD II code index – charging system voltage",
+            "url": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=39"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة في دائرة مؤشر المولد أو الطرف L",
+            "meaning": "خلل في حالة الدائرة المرتبطة بإشارة التحكم بمؤشر الشحن. ليس قياسًا مباشرًا لقيمة شحن البطارية.",
+            "detected": "يراقب مثال GM حالة الطرف L تبعًا لحالة تشغيل المحرك، ويكشف تناقضها مع الحالة المتوقعة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Generator Lamp/L-Terminal Circuit Low",
+            "meaning": "The generator lamp/L-terminal circuit registered an electrically low state. This is not a direct measurement of battery charging voltage.",
+            "detected": "GM documents checking generator L-terminal state against engine operating status.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i generatorns lampkrets/L-anslutning",
+            "meaning": "Felindikeringen gäller laddningsindikatorns styrkrets, inte ett direkt mått på batteriets laddningsspänning.",
+            "detected": "GM dokumenterar övervakning av L-anslutningens tillstånd i förhållande till motorns driftstatus.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2501",
+    "en": "Generator Lamp/L-Terminal Circuit High",
+    "ar": "حالة كهربائية مرتفعة في دائرة مؤشر المولد أو الطرف L",
+    "sv": "Högt elektriskt tillstånd i generatorns lampkrets/L-anslutning",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2003/2003file3.pdf#page=21",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2501",
+        "code": "P2501",
+        "original": "Generator Lamp/L-Terminal Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM certification documentation – generator lamp terminal status monitor",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2003/2003file3.pdf#page=21"
+          },
+          {
+            "label": "Ford manufacturer OBD II code index – charging system voltage",
+            "url": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=39"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة في دائرة مؤشر المولد أو الطرف L",
+            "meaning": "خلل في حالة الدائرة المرتبطة بإشارة التحكم بمؤشر الشحن. ليس قياسًا مباشرًا لقيمة شحن البطارية.",
+            "detected": "يراقب مثال GM حالة الطرف L تبعًا لحالة تشغيل المحرك، ويكشف تناقضها مع الحالة المتوقعة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Generator Lamp/L-Terminal Circuit High",
+            "meaning": "The generator lamp/L-terminal circuit registered an electrically high state. This is not a direct measurement of battery charging voltage.",
+            "detected": "GM documents checking generator L-terminal state against engine operating status.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i generatorns lampkrets/L-anslutning",
+            "meaning": "Felindikeringen gäller laddningsindikatorns styrkrets, inte ett direkt mått på batteriets laddningsspänning.",
+            "detected": "GM dokumenterar övervakning av L-anslutningens tillstånd i förhållande till motorns driftstatus.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2502",
+    "en": "Charging System Voltage",
+    "ar": "خلل في جهد نظام الشحن",
+    "sv": "Avvikande laddningsspänning",
+    "source": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=39",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2502",
+        "code": "P2502",
+        "original": "Charging System Voltage",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford manufacturer OBD II code index – charging system voltage",
+            "url": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=39"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في جهد نظام الشحن",
+            "meaning": "رصد النظام أن جهد الشحن لا يتوافق مع المطلوب. بخلاف P2503 وP2504 لا يحدد هذا الكود اتجاه الانحراف.",
+            "detected": "يراقب الكمبيوتر جهد منظومة الشحن؛ يؤكد مرجع فورد تعريف الكود دون تحديد قيمة أو طريقة قياس موحدة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Charging System Voltage",
+            "meaning": "Charging-system voltage did not meet expectations; unlike P2503 and P2504 this code does not specify the direction.",
+            "detected": "The controller monitors charging voltage. Ford confirms the code identity without specifying a universal measurement point or threshold.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Avvikande laddningsspänning",
+            "meaning": "Laddningsspänningen stämde inte med förväntat beteende; till skillnad från P2503 och P2504 anger denna kod ingen bestämd riktning.",
+            "detected": "Styrenheten övervakar laddningsspänningen. Fords register bekräftar kodens innebörd utan en universell mätpunkt eller gräns.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2503",
+    "en": "Charging System Voltage Low",
+    "ar": "جهد نظام الشحن منخفض",
+    "sv": "För låg laddningsspänning",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10227722-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2503",
+        "code": "P2503",
+        "original": "Charging System Voltage Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Stellantis manufacturer communication – charging output high and low",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10227722-9999.pdf#page=1"
+          },
+          {
+            "label": "Ford manufacturer OBD II code index – charging system voltage",
+            "url": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=39"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "جهد نظام الشحن منخفض",
+            "meaning": "رصد نظام الشحن أن الجهد منخفض مقارنة بالمجال الذي يتوقعه النظام. لا يثبت الكود أن البطارية أو المولد تالفان.",
+            "detected": "تراقب الوحدة جهد منظومة الشحن وتكشف خروجه من المجال المطلوب. توثق Stellantis حالات تغير جهد الشحن في الاتجاهين.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Charging System Voltage Low",
+            "meaning": "The charging-system voltage was registered as too low for expected operation. This alone does not establish a failed battery or generator.",
+            "detected": "The system monitors charging voltage for out-of-range behavior. Stellantis documents cases of charging voltage fluctuating above and below expectations.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "För låg laddningsspänning",
+            "meaning": "Laddningsspänningen registrerades som för låg i förhållande till förväntad drift. Koden fastställer inte ett defekt batteri eller en defekt generator.",
+            "detected": "Systemet övervakar laddningsspänningen mot förväntat område. Stellantis dokumenterar fall med både för hög och för låg laddningsspänning.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2504",
+    "en": "Charging System Voltage High",
+    "ar": "جهد نظام الشحن مرتفع",
+    "sv": "För hög laddningsspänning",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10227722-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2504",
+        "code": "P2504",
+        "original": "Charging System Voltage High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Stellantis manufacturer communication – charging output high and low",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10227722-9999.pdf#page=1"
+          },
+          {
+            "label": "Ford manufacturer OBD II code index – charging system voltage",
+            "url": "https://performanceparts.ford.com/Download/BOSS302SPDFs/2012_BOSS302S_OBDII_codes.pdf#page=39"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "جهد نظام الشحن مرتفع",
+            "meaning": "رصد نظام الشحن أن الجهد مرتفع مقارنة بالمجال الذي يتوقعه النظام. لا يثبت الكود أن البطارية أو المولد تالفان.",
+            "detected": "تراقب الوحدة جهد منظومة الشحن وتكشف خروجه من المجال المطلوب. توثق Stellantis حالات تغير جهد الشحن في الاتجاهين.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Charging System Voltage High",
+            "meaning": "The charging-system voltage was registered as too high for expected operation. This alone does not establish a failed battery or generator.",
+            "detected": "The system monitors charging voltage for out-of-range behavior. Stellantis documents cases of charging voltage fluctuating above and below expectations.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "För hög laddningsspänning",
+            "meaning": "Laddningsspänningen registrerades som för hög i förhållande till förväntad drift. Koden fastställer inte ett defekt batteri eller en defekt generator.",
+            "detected": "Systemet övervakar laddningsspänningen mot förväntat område. Stellantis dokumenterar fall med både för hög och för låg laddningsspänning.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  }
+]

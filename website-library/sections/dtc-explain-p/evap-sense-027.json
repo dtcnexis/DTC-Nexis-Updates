@@ -1,0 +1,371 @@
+[
+  {
+    "id": "P2024",
+    "en": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Circuit",
+    "ar": "خلل في دائرة حساس حرارة أبخرة الوقود (EVAP)",
+    "sv": "Fel i givarkretsen för bränsleångans temperatur (EVAP)",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073840-2280.pdf#page=259",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2024",
+        "code": "P2024",
+        "original": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi A6/S6 DTC chart – EVAP fuel vapor temperature circuit and functional checks",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073840-2280.pdf#page=259"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دائرة حساس حرارة أبخرة الوقود (EVAP)",
+            "meaning": "رصد الكمبيوتر حالة كهربائية غير مقبولة في دائرة قياس حرارة أبخرة الوقود. لا يشير الكود وحده إلى حرارة الوقود الفعلية.",
+            "detected": "يوثق دليل أودي مراقبة جهد الإشارة للكشف عن خلل بالدائرة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Circuit",
+            "meaning": "The fuel vapor temperature sensor circuit registered an unacceptable electrical condition; the actual vapor temperature is not established.",
+            "detected": "Audi documents a signal-voltage check for this circuit fault.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i givarkretsen för bränsleångans temperatur (EVAP)",
+            "meaning": "En otillåten elektrisk signal registrerades i kretsen som mäter bränsleångans temperatur. Den faktiska temperaturen fastställs inte av koden.",
+            "detected": "Audi dokumenterar en kontroll av signalspänningen för kretsfelet.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2025",
+    "en": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Performance",
+    "ar": "خلل في أداء حساس حرارة أبخرة الوقود (EVAP)",
+    "sv": "Avvikande funktion hos temperaturgivaren för bränsleånga (EVAP)",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073840-2280.pdf#page=259",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2025",
+        "code": "P2025",
+        "original": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi A6/S6 DTC chart – EVAP fuel vapor temperature circuit and functional checks",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073840-2280.pdf#page=259"
+          },
+          {
+            "label": "Audi A5/S5 DTC chart – fuel vapor temperature performance and electrical checks",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073839-2280.pdf#page=233"
+          },
+          {
+            "label": "VW service bulletin – selected EVAP fault codes and ECM software",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10243957-0001.pdf#page=2"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في أداء حساس حرارة أبخرة الوقود (EVAP)",
+            "meaning": "بيانات الحرارة أو استجابة وحدة القياس لا تتوافق مع ما يتوقعه الكمبيوتر. لا يقتصر الكود على ارتفاع أو انخفاض جهد الإشارة.",
+            "detected": "يوثق أودي مراقبة معقولية الحرارة بمقارنتها بقياسات أخرى، ومتابعة تغيرها واستجابة الوحدة.",
+            "causes": [
+              "برمجيات وحدة التحكم في تطبيقات فولكسفاغن المحددة بالنشرة."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Performance",
+            "meaning": "Temperature data or the response of the measuring module did not meet expectations; this is not limited to a high or low circuit voltage.",
+            "detected": "Audi documents temperature plausibility against other measurements, temperature change over time, and module response checks.",
+            "causes": [
+              "Control module software in the specified Volkswagen applications."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Avvikande funktion hos temperaturgivaren för bränsleånga (EVAP)",
+            "meaning": "Temperaturuppgifterna eller mätenhetens svar avviker från förväntat beteende. Koden gäller inte enbart hög eller låg signalspänning.",
+            "detected": "Audi dokumenterar rimlighetskontroll mot andra temperaturmätningar samt kontroll av temperaturförändring och modulsvar.",
+            "causes": [
+              "Styrenhetens programvara i de specificerade Volkswagen-tillämpningarna."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2026",
+    "en": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Circuit Low Voltage",
+    "ar": "جهد منخفض بدائرة حساس حرارة أبخرة الوقود (EVAP)",
+    "sv": "För låg spänning i temperaturgivarkretsen för bränsleånga (EVAP)",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073840-2280.pdf#page=259",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2026",
+        "code": "P2026",
+        "original": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Circuit Low Voltage",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi A6/S6 DTC chart – EVAP fuel vapor temperature circuit and functional checks",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073840-2280.pdf#page=259"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "جهد منخفض بدائرة حساس حرارة أبخرة الوقود (EVAP)",
+            "meaning": "رصد الكمبيوتر حالة جهد منخفض في دائرة الحساس. لا يعني ذلك بالضرورة انخفاض حرارة أبخرة الوقود.",
+            "detected": "في مثال أودي تراقب الوحدة جهد الإشارة مقابل مجالها الكهربائي المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Circuit Low Voltage",
+            "meaning": "The sensor circuit registered a low electrical voltage condition, not necessarily a low vapor temperature.",
+            "detected": "Audi documents monitoring the signal voltage against its electrical range.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "För låg spänning i temperaturgivarkretsen för bränsleånga (EVAP)",
+            "meaning": "En låg elektrisk spänning registrerades i givarkretsen. Det innebär inte automatiskt låg temperatur hos bränsleångan.",
+            "detected": "Audi dokumenterar kontroll av signalspänningen mot dess tillåtna elektriska område.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2027",
+    "en": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Circuit High Voltage",
+    "ar": "جهد مرتفع بدائرة حساس حرارة أبخرة الوقود (EVAP)",
+    "sv": "För hög spänning i temperaturgivarkretsen för bränsleånga (EVAP)",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073839-2280.pdf#page=233",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2027",
+        "code": "P2027",
+        "original": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Circuit High Voltage",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Audi A5/S5 DTC chart – fuel vapor temperature performance and electrical checks",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10073839-2280.pdf#page=233"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "جهد مرتفع بدائرة حساس حرارة أبخرة الوقود (EVAP)",
+            "meaning": "رصد الكمبيوتر حالة كهربائية مرتفعة بدائرة الحساس. لا يعني ذلك بالضرورة ارتفاع حرارة أبخرة الوقود.",
+            "detected": "في تطبيق أودي الموثق تستخدم الوحدة مراقبة تيار الإشارة للكشف عن هذه الحالة الكهربائية.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Evaporative Emissions (EVAP) Fuel Vapor Temperature Sensor Circuit High Voltage",
+            "meaning": "The sensor circuit registered an electrically high condition, not necessarily high vapor temperature.",
+            "detected": "In the documented Audi application the monitor uses signal current to detect this electrical condition.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "För hög spänning i temperaturgivarkretsen för bränsleånga (EVAP)",
+            "meaning": "Ett elektriskt högt tillstånd registrerades i givarkretsen. Det innebär inte automatiskt hög temperatur hos bränsleångan.",
+            "detected": "I den dokumenterade Audi-tillämpningen övervakas signalströmmen för att upptäcka tillståndet.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2403",
+    "en": "Evaporative Emission System Leak Detection Pump Sense Circuit/Open",
+    "ar": "خلل أو انقطاع بدائرة إشارة مضخة كشف تسرب أبخرة الوقود (EVAP)",
+    "sv": "Fel eller avbrott i återkopplingskretsen för EVAP-systemets läckagepump",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156123-9999.pdf#page=206",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2403",
+        "code": "P2403",
+        "original": "Evaporative Emission System Leak Detection Pump Sense Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW Golf/GTI DTC chart – EVAP pump sense circuit electrical monitoring",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156123-9999.pdf#page=206"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع بدائرة إشارة مضخة كشف تسرب أبخرة الوقود (EVAP)",
+            "meaning": "المشكلة المسجلة تخص إشارة المتابعة القادمة من مضخة الكشف عن التسرب، لا أمر تشغيل المضخة ولا إثبات وجود تسرب فعلي.",
+            "detected": "يوثق فولكسفاغن مراقبة استمرار حالة جهد منخفض بإشارة المتابعة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Evaporative Emission System Leak Detection Pump Sense Circuit/Open",
+            "meaning": "The fault concerns the feedback circuit of the EVAP leak-detection pump, rather than its command circuit or confirmation of a vapor leak.",
+            "detected": "Volkswagen documents monitoring a sustained low-voltage condition in the sense signal.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i återkopplingskretsen för EVAP-systemets läckagepump",
+            "meaning": "Felet gäller pumpens återkoppling, inte dess styrkommando eller ett fastställt ångläckage.",
+            "detected": "Volkswagen dokumenterar övervakning av ett kvarstående lågt spänningstillstånd i återkopplingssignalen.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2421",
+    "en": "Evaporative Emission System Vent Valve Stuck Open",
+    "ar": "صمام تهوية نظام أبخرة الوقود (EVAP): حالة بقاء الصمام مفتوحًا",
+    "sv": "EVAP-systemets avluftningsventil bedöms vara kvar i öppet läge",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10243957-0001.pdf#page=2",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2421",
+        "code": "P2421",
+        "original": "Evaporative Emission System Vent Valve Stuck Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "VW service bulletin – selected EVAP fault codes and ECM software",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10243957-0001.pdf#page=2"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "صمام تهوية نظام أبخرة الوقود (EVAP): حالة بقاء الصمام مفتوحًا",
+            "meaning": "سجل النظام حالة تتوافق مع بقاء صمام التهوية مفتوحًا حين كان المطلوب إغلاقه. لا يثبت الكود أن الصمام عالق فعليًا.",
+            "detected": "المراقبة تتعلق بعدم تحقق حالة الإغلاق المتوقعة؛ نشرة فولكسفاغن تثبت تعريف الكود وتوضح أن البرمجيات قد تؤثر في تسجيله في تطبيقات محددة.",
+            "causes": [
+              "برمجيات وحدة التحكم في تطبيقات فولكسفاغن المحددة بالنشرة."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Evaporative Emission System Vent Valve Stuck Open",
+            "meaning": "The system reported behavior consistent with a vent valve remaining open when it should be closed. This does not prove that the valve is physically stuck.",
+            "detected": "The monitored fault concerns failure to achieve the expected closed state. Volkswagen confirms the code identity and documents software-related registration in specified applications.",
+            "causes": [
+              "Control module software in the specified Volkswagen applications."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "EVAP-systemets avluftningsventil bedöms vara kvar i öppet läge",
+            "meaning": "Systemet rapporterade ett beteende som motsvarar en ventil som förblir öppen när stängning förväntas. Koden bevisar inte att ventilen har fastnat mekaniskt.",
+            "detected": "Övervakningen avser uteblivet förväntat stängt läge. Volkswagen bekräftar kodens betydelse och dokumenterar programvarurelaterad registrering i specificerade tillämpningar.",
+            "causes": [
+              "Styrenhetens programvara i de specificerade Volkswagen-tillämpningarna."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2422",
+    "en": "Evaporative Emission System Vent Valve Stuck Closed",
+    "ar": "صمام تهوية نظام أبخرة الوقود (EVAP): حالة بقاء الصمام مغلقًا",
+    "sv": "EVAP-systemets avluftningsventil bedöms vara kvar i stängt läge",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2012/12OBDG01A%20HYBRID%20Diagnostics.pdf#page=125",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2422",
+        "code": "P2422",
+        "original": "Evaporative Emission System Vent Valve Stuck Closed",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM certification documentation – sealed fuel EVAP vent valve opening response",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2012/12OBDG01A%20HYBRID%20Diagnostics.pdf#page=125"
+          },
+          {
+            "label": "VW service bulletin – selected EVAP fault codes and ECM software",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10243957-0001.pdf#page=2"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "صمام تهوية نظام أبخرة الوقود (EVAP): حالة بقاء الصمام مغلقًا",
+            "meaning": "سجل النظام حالة تتوافق مع بقاء صمام التهوية مغلقًا عند طلب فتحه. لا يحدد الكود سبب عدم تحقق الفتح.",
+            "detected": "يوثق GM مراقبة تغير ضغط خزان الوقود بعد طلب فتح صمام التهوية؛ ضعف الاستجابة قد يشير إلى عدم تحقق الفتح.",
+            "causes": [
+              "برمجيات وحدة التحكم في تطبيقات فولكسفاغن المحددة بالنشرة."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Evaporative Emission System Vent Valve Stuck Closed",
+            "meaning": "The venting system behaved as if its valve remained closed after an opening request. The reason is not established.",
+            "detected": "GM documents evaluating the fuel tank pressure change following a command to open the vent valve; inadequate response can indicate failure to achieve opening.",
+            "causes": [
+              "Control module software in the specified Volkswagen applications."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "EVAP-systemets avluftningsventil bedöms vara kvar i stängt läge",
+            "meaning": "Systemet uppvisade ett beteende som motsvarar en ventil som förblir stängd när öppning begärs. Orsaken fastställs inte.",
+            "detected": "GM dokumenterar kontroll av förändring i tanktryck när ventilen begärs öppnad; otillräcklig respons kan indikera utebliven öppning.",
+            "causes": [
+              "Styrenhetens programvara i de specificerade Volkswagen-tillämpningarna."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  }
+]
