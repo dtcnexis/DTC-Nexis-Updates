@@ -1,0 +1,743 @@
+[
+  {
+    "id": "U0001",
+    "en": "High Speed CAN Communication Bus",
+    "ar": "خلل في شبكة اتصال CAN عالية السرعة",
+    "sv": "Fel i höghastighets-CAN-bussen",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156122-9999.pdf#page=158",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0001",
+        "code": "U0001",
+        "original": "High Speed CAN Communication Bus",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Volkswagen CC Quick Reference Specification Book, Sep 2012, p. 148",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156122-9999.pdf#page=158"
+          },
+          {
+            "label": "VW Golf & GTI Quick Reference Specification Book, January 2014, p. 34",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073689-2280.pdf#page=36"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في شبكة اتصال CAN عالية السرعة",
+            "meaning": "رصد نظام المراقبة خللاً على شبكة CAN عالية السرعة. هذه الشبكة تنقل البيانات بين وحدات السيارة.",
+            "detected": "في مثال فولكسفاغن، يراقب النظام حالة الاتصال على الشبكة، وقد يسجل الكود عند غياب استجابة الرسائل أو دخول واجهة الاتصال في حالة توقف.",
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "note": "الكود لا يحدد مكان حدوث المشكلة أو وحدة تالفة بعينها."
+          },
+          "en": {
+            "definition": "High Speed CAN Communication Bus",
+            "meaning": "The monitored high-speed CAN network has a communication fault. This network transports data between vehicle controllers.",
+            "detected": "In Volkswagen examples, the network interface monitors communication and may register the code if message feedback is absent or the controller enters a bus-off state.",
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "note": "The code does not identify a fault location or prove failure of a particular controller."
+          },
+          "sv": {
+            "definition": "Fel i höghastighets-CAN-bussen",
+            "meaning": "Den övervakade höghastighets-CAN-bussen har ett kommunikationsfel. Nätverket överför data mellan fordonets styrenheter.",
+            "detected": "I Volkswagen-exempel övervakar nätverksgränssnittet kommunikationen och kan registrera koden när meddelandebekräftelse uteblir eller styrenheten går till bus-off.",
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "note": "Koden anger inte felplatsen och bevisar inte att en viss styrenhet är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0002",
+    "en": "High Speed CAN Communication Bus Performance",
+    "ar": "خلل في أداء شبكة اتصال CAN عالية السرعة",
+    "sv": "Prestandafel i höghastighets-CAN-bussen",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156122-9999.pdf#page=158",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0002",
+        "code": "U0002",
+        "original": "High Speed CAN Communication Bus Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Volkswagen CC Quick Reference Specification Book, Sep 2012, p. 148",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156122-9999.pdf#page=158"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في أداء شبكة اتصال CAN عالية السرعة",
+            "meaning": "شبكة CAN عالية السرعة لا تعمل بالطريقة التي يتوقعها نظام المراقبة. التعريف يتعلق بأداء الاتصال وليس سرعة السيارة.",
+            "detected": "في مثال موثق لفولكسفاغن، يسجل النظام تجاوز مهلة الاتصال العامة، أي إن الاتصال المتوقع لم يكتمل ضمن شروط مراقبة السيارة.",
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "note": "الكود لا يحدد مكان حدوث المشكلة أو وحدة تالفة بعينها."
+          },
+          "en": {
+            "definition": "High Speed CAN Communication Bus Performance",
+            "meaning": "The monitored communication on the high-speed CAN network does not perform as expected. The definition concerns communication performance, not vehicle speed.",
+            "detected": "One documented Volkswagen monitor uses an overall communication timeout: expected communication is not completed under vehicle-specific monitoring conditions.",
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "note": "The code does not identify a fault location or prove failure of a particular controller."
+          },
+          "sv": {
+            "definition": "Prestandafel i höghastighets-CAN-bussen",
+            "meaning": "Kommunikationen på höghastighets-CAN-bussen fungerar inte enligt övervakningens förväntningar. Definitionen gäller kommunikationsprestanda, inte fordonets hastighet.",
+            "detected": "I ett dokumenterat Volkswagen-exempel registreras en övergripande kommunikationstimeout när förväntad kommunikation inte fullföljs enligt fordonets övervakningsvillkor.",
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "note": "Koden anger inte felplatsen och bevisar inte att en viss styrenhet är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0073",
+    "en": "Control Module Communication Bus A Off",
+    "ar": "توقف الاتصال على شبكة وحدات التحكم A (Bus Off)",
+    "sv": "Styrenheternas kommunikationsbuss A i bus-off-läge",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10234868-9999.pdf#page=115",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0073",
+        "code": "U0073",
+        "original": "Control Module Communication Bus A Off",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Subaru Electrical Systems Operation and Diagnosis, June 2013, p. 115",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10234868-9999.pdf#page=115"
+          },
+          {
+            "label": "Ford Diesel OBD System Operation Summary, 2010, p. 134",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1101.pdf#page=134"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "توقف الاتصال على شبكة وحدات التحكم A (Bus Off)",
+            "meaning": "رصدت وحدة التحكم توقف واجهة الاتصال على الشبكة المشار إليها بالحرف A. لا يعني ذلك بالضرورة توقف جميع شبكات السيارة.",
+            "detected": "تراقب الوحدة سلامة واجهة الاتصال. من الأمثلة الموثقة تسجيل العطل عند اكتشاف حالة غير طبيعية في خطوط الاتصال.",
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "note": "الحرف A تسمية للشبكة حسب تصميم السيارة، وليس موقع سلك أو وحدة بعينها."
+          },
+          "en": {
+            "definition": "Control Module Communication Bus A Off",
+            "meaning": "A controller detects that its communication interface on the network designated A has gone offline. Other vehicle networks need not be affected.",
+            "detected": "The controller monitors its network interface. Documented implementations register the fault when a network-line abnormality is detected.",
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "note": "The letter A identifies a bus according to vehicle design, not a particular wire or module location."
+          },
+          "sv": {
+            "definition": "Styrenheternas kommunikationsbuss A i bus-off-läge",
+            "meaning": "En styrenhet upptäcker att kommunikationsgränssnittet på nätverket betecknat A har gått från aktiv kommunikation. Det innebär inte att alla fordonets nätverk har upphört att fungera.",
+            "detected": "Styrenheten övervakar nätverksgränssnittet. Dokumenterade tillämpningar registrerar felet när en avvikelse på kommunikationsledningarna upptäcks.",
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "note": "Bokstaven A betecknar en buss enligt fordonets konstruktion, inte en viss ledning eller enhet."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0103",
+    "en": "Lost Communication With Gear Shift Control Module A",
+    "ar": "فقدان الاتصال بوحدة التحكم باختيار الغيارات A",
+    "sv": "Förlorad kommunikation med växelväljarens styrenhet A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11002527-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0103",
+        "code": "U0103",
+        "original": "Lost Communication With Gear Shift Control Module A",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Stellantis STAR S2408000065, June 2024",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11002527-0001.pdf#page=1"
+          },
+          {
+            "label": "Stellantis TSB 08-084-23, April 2023",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236909-9999.pdf#page=1"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة التحكم باختيار الغيارات A",
+            "meaning": "فقدت وحدة أخرى الاتصال مع الوحدة المسؤولة عن اختيار الغيارات. الحرف A يميّز الوحدة حسب تصميم السيارة، ولا يثبت الكود وجود عطل ميكانيكي في علبة السرعة.",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "causes": [
+              "ضعف اتصال كهربائي في تغذية الوحدة أو موصلاتها.",
+              "خلل برمجي في بعض التطبيقات الموثقة."
+            ],
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "definition": "Lost Communication With Gear Shift Control Module A",
+            "meaning": "A controller has lost communication with the gear-selection controller. A identifies the module according to vehicle architecture; this does not establish a mechanical transmission fault.",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "causes": [
+              "Poor electrical contact in module power or connectors.",
+              "A software anomaly in certain documented applications."
+            ],
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med växelväljarens styrenhet A",
+            "meaning": "En styrenhet har tappat kommunikationen med växelväljarens styrenhet. A betecknar enheten enligt fordonets uppbyggnad och koden bevisar inte ett mekaniskt växellådsfel.",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "causes": [
+              "Bristande elektrisk kontakt i enhetens matning eller anslutningar.",
+              "Programvaruavvikelse i vissa dokumenterade tillämpningar."
+            ],
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0109",
+    "en": "Lost Communication With Fuel Pump Control Module",
+    "ar": "فقدان الاتصال بوحدة التحكم بمضخة الوقود",
+    "sv": "Förlorad kommunikation med bränslepumpens styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10253053-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0109",
+        "code": "U0109",
+        "original": "Lost Communication With Fuel Pump Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Genesis TSB 21-FL-003G",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10253053-0001.pdf#page=1"
+          },
+          {
+            "label": "Stellantis STAR S2308000132",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10247453-9999.pdf#page=1"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة التحكم بمضخة الوقود",
+            "meaning": "لم تعد إحدى الوحدات قادرة على التواصل مع وحدة إدارة مضخة الوقود. معنى الكود هو فقدان الاتصال وليس بالضرورة انخفاض ضغط الوقود.",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "definition": "Lost Communication With Fuel Pump Control Module",
+            "meaning": "A controller has lost communication with the unit that manages fuel-pump operation. The code describes communication loss, not necessarily low fuel pressure.",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med bränslepumpens styrenhet",
+            "meaning": "En styrenhet har tappat kommunikationen med enheten som styr bränslepumpen. Koden beskriver kommunikationsförlust, inte nödvändigtvis lågt bränsletryck.",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0146",
+    "en": "Lost Communication With Gateway “A”",
+    "ar": "فقدان الاتصال ببوابة الشبكة A",
+    "sv": "Förlorad kommunikation med nätverksgateway A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156122-9999.pdf#page=158",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0146",
+        "code": "U0146",
+        "original": "Lost Communication With Gateway “A”",
+        "diagram": {
+          "kind": "communication-missing",
+          "component": {
+            "ar": "بوابة الشبكة A",
+            "en": "Gateway A",
+            "sv": "Gateway A"
+          },
+          "receiver": {
+            "ar": "الوحدة المستقبلة",
+            "en": "Receiving unit",
+            "sv": "Mottagande enhet"
+          }
+        },
+        "sources": [
+          {
+            "label": "Volkswagen CC Quick Reference Specification Book, Sep 2012, p. 148",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156122-9999.pdf#page=158"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال ببوابة الشبكة A",
+            "meaning": "لا تصل الرسائل المتوقعة من البوابة التي تنسّق تبادل البيانات بين أجزاء من شبكة السيارة. الحرف A تسمية حسب تصميم الشبكة ولا يحدد مكان البوابة.",
+            "detected": "تتوقع الوحدة المراقِبة رسائل من هذه الوحدة عبر الشبكة. عندما لا تصل الرسائل المتوقعة، يمكن تسجيل الكود وفق شروط المراقبة الخاصة بالسيارة.",
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "definition": "Lost Communication With Gateway “A”",
+            "meaning": "Expected messages from the gateway that coordinates communication between vehicle network segments are absent. A is an architecture designation, not a gateway location.",
+            "detected": "The monitoring controller expects network messages from this module. If expected messages are absent, it can record this code under vehicle-specific monitoring conditions.",
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med nätverksgateway A",
+            "meaning": "Förväntade meddelanden från gatewayen som samordnar kommunikationen mellan fordonsnätets delar uteblir. A är en konstruktionsbeteckning, inte en fysisk plats.",
+            "detected": "Den övervakande styrenheten väntar på nätverksmeddelanden från enheten. När förväntade meddelanden uteblir kan koden registreras enligt fordonets egna övervakningsvillkor.",
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0199",
+    "en": "Lost Communication With “Door Control Module A”",
+    "ar": "فقدان الاتصال بوحدة التحكم بالباب A",
+    "sv": "Förlorad kommunikation med dörrstyrenhet A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132850-9999.pdf#page=3",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0199",
+        "code": "U0199",
+        "original": "Lost Communication With “Door Control Module A”",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Toyota T-SB-0145-16, October 2016, p. 3",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132850-9999.pdf#page=3"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة التحكم بالباب A",
+            "meaning": "الاتصال بوحدة إدارة وظائف أحد الأبواب غير متاح. الحرف A لا يحدد الباب الأيمن أو الأيسر بصورة عامة؛ تحديده يعتمد على السيارة.",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "definition": "Lost Communication With “Door Control Module A”",
+            "meaning": "Communication with the controller for a door's functions is unavailable. A does not universally identify left or right; its identity depends on the vehicle.",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med dörrstyrenhet A",
+            "meaning": "Kommunikation med styrenheten för en dörrs funktioner saknas. A betecknar inte generellt vänster eller höger utan beror på fordonet.",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0200",
+    "en": "Lost Communication With “Door Control Module B”",
+    "ar": "فقدان الاتصال بوحدة التحكم بالباب B",
+    "sv": "Förlorad kommunikation med dörrstyrenhet B",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132850-9999.pdf#page=3",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0200",
+        "code": "U0200",
+        "original": "Lost Communication With “Door Control Module B”",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Toyota T-SB-0145-16, October 2016, p. 3",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132850-9999.pdf#page=3"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة التحكم بالباب B",
+            "meaning": "تعذر التواصل مع وحدة الباب المشار إليها بالحرف B. لا يحدد التعريف أي باب أو ما إذا كانت نافذته أو قفله يعملان.",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "definition": "Lost Communication With “Door Control Module B”",
+            "meaning": "Communication with the door controller designated B is unavailable. The definition does not identify a particular door or whether its window or lock operates.",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med dörrstyrenhet B",
+            "meaning": "Kommunikation med dörrstyrenheten betecknad B saknas. Definitionen anger inte en viss dörr eller om dess fönster eller lås fungerar.",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0208",
+    "en": "Lost Communication With “Seat Control Module A”",
+    "ar": "فقدان الاتصال بوحدة التحكم بالمقعد A",
+    "sv": "Förlorad kommunikation med sätesstyrenhet A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132850-9999.pdf#page=3",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0208",
+        "code": "U0208",
+        "original": "Lost Communication With “Seat Control Module A”",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Toyota T-SB-0145-16, October 2016, p. 3",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132850-9999.pdf#page=3"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة التحكم بالمقعد A",
+            "meaning": "الاتصال بوحدة إدارة وظائف المقعد غير متاح. الحرف A تسمية خاصة ببنية السيارة وليس دليلاً على مقعد بعينه أو عطل بمحرك تحريكه.",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "definition": "Lost Communication With “Seat Control Module A”",
+            "meaning": "Communication with the seat-function controller is unavailable. A is a vehicle architecture designation, not proof of a particular seat position or motor failure.",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med sätesstyrenhet A",
+            "meaning": "Kommunikationen med styrenheten för sätets funktioner saknas. A är en beteckning i fordonets uppbyggnad, inte en viss sittplats eller ett bevis på motorfel.",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0230",
+    "en": "Lost Communication With Rear Gate Module",
+    "ar": "فقدان الاتصال بوحدة التحكم بالباب الخلفي",
+    "sv": "Förlorad kommunikation med bakluckans styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10185709-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0230",
+        "code": "U0230",
+        "original": "Lost Communication With Rear Gate Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM PIT5776B, December 2020",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10185709-9999.pdf#page=1"
+          },
+          {
+            "label": "Subaru TechTIPS, Diagnosing Network U-Codes, Oct 2021, p. 6",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203860-0001.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة التحكم بالباب الخلفي",
+            "meaning": "فقدت وحدة أخرى الاتصال مع وحدة إدارة وظائف الباب الخلفي أو غطاء صندوق الأمتعة حسب تصميم السيارة. لا يحدد الكود عطل قفل أو محرك بعينه.",
+            "detected": "تسجّل وحدة مراقِبة فقدان الاتصال مع الوحدة المذكورة. لا يحدّد التعريف العام بروتوكول الاتصال أو شروط المراقبة الدقيقة.",
+            "causes": [
+              "ضعف تغذية الوحدة أو اتصالها بالأرضي.",
+              "خلل في توصيلات أو أسلاك شبكة الاتصال.",
+              "خلل في إحدى وحدات الشبكة."
+            ],
+            "note": "الكود لا يحدّد مكان الخلل ولا يثبت تلف الوحدة. تختلف بنية الشبكة حسب السيارة."
+          },
+          "en": {
+            "definition": "Lost Communication With Rear Gate Module",
+            "meaning": "Another controller has lost communication with the rear-gate controller, which manages rear-gate or liftgate functions according to vehicle design. No specific latch or motor fault is identified.",
+            "detected": "A monitoring controller records loss of communication with the named module. The general definition does not specify the protocol or precise monitoring conditions.",
+            "causes": [
+              "Insufficient module power or ground.",
+              "A fault in network wiring or connector contacts.",
+              "A fault within a network module."
+            ],
+            "note": "The code does not locate the fault or establish that the module has failed. Network layout varies by vehicle."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med bakluckans styrenhet",
+            "meaning": "En annan styrenhet har tappat kontakten med bakluckans styrenhet, som hanterar bakluckans funktioner enligt fordonets konstruktion. Koden pekar inte ut lås- eller motorfel.",
+            "detected": "En övervakande styrenhet registrerar kommunikationsförlust med den angivna enheten. Den generella definitionen anger inte protokoll eller exakta övervakningsvillkor.",
+            "causes": [
+              "Otillräcklig strömförsörjning eller jordanslutning.",
+              "Fel på nätverksledning eller kontaktanslutningar.",
+              "Fel i en styrenhet på nätverket."
+            ],
+            "note": "Koden anger inte var felet sitter och bevisar inte att enheten är defekt. Nätverkets uppbyggnad varierar mellan fordon."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0302",
+    "en": "Software Incompatibility with Transmission Control Module",
+    "ar": "عدم توافق البرنامج مع وحدة التحكم بناقل الحركة",
+    "sv": "Programvaruinkompatibilitet med växellådans styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156122-9999.pdf#page=158",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0302",
+        "code": "U0302",
+        "original": "Software Incompatibility with Transmission Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Volkswagen CC Quick Reference Specification Book, Sep 2012, p. 148",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156122-9999.pdf#page=158"
+          },
+          {
+            "label": "VW Golf & GTI Quick Reference Specification Book, January 2014, p. 34",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073689-2280.pdf#page=36"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "عدم توافق البرنامج مع وحدة التحكم بناقل الحركة",
+            "meaning": "توجد مشكلة توافق بين برمجيات أو إعدادات الوحدات المعنية بناقل الحركة؛ لا يعني الكود أن ناقل الحركة نفسه تالف.",
+            "detected": "تكتشف وحدة تحكم أن تعريف أو إعداد نظام ناقل الحركة لا يطابق ما تتوقعه. في مثال موثق لفولكسفاغن، قد لا تتطابق تهيئة نوع ناقل الحركة مع التجهيز الحقيقي.",
+            "causes": [
+              "عدم تطابق تهيئة نوع ناقل الحركة مع تجهيز السيارة في بعض التطبيقات الموثقة."
+            ],
+            "note": "لا يعيّن الكود إصدار برنامج محدداً؛ تختلف قواعد التوافق حسب السيارة."
+          },
+          "en": {
+            "definition": "Software Incompatibility with Transmission Control Module",
+            "meaning": "A software or configuration compatibility problem exists involving the transmission controller. This does not establish a mechanical transmission failure.",
+            "detected": "A controller detects that transmission-system identification or configuration does not match expectations. A documented Volkswagen example is a transmission-type configuration that does not match actual vehicle equipment.",
+            "causes": [
+              "A mismatch between transmission-type configuration and vehicle equipment in certain documented applications."
+            ],
+            "note": "The code does not identify a particular software version; compatibility criteria vary by vehicle."
+          },
+          "sv": {
+            "definition": "Programvaruinkompatibilitet med växellådans styrenhet",
+            "meaning": "Ett kompatibilitetsproblem i programvara eller konfiguration berör växellådans styrenhet. Koden bevisar inte ett mekaniskt växellådsfel.",
+            "detected": "En styrenhet upptäcker att växellådssystemets identifiering eller konfiguration inte stämmer med förväntningarna. Ett dokumenterat Volkswagen-exempel är en växellådskonfiguration som inte motsvarar fordonets utrustning.",
+            "causes": [
+              "En växellådskonfiguration som inte motsvarar fordonsutrustningen i vissa dokumenterade tillämpningar."
+            ],
+            "note": "Koden anger inte en viss programversion; kompatibilitetsvillkoren varierar mellan fordon."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0423",
+    "en": "Invalid Data Received From Instrument Panel Control Module",
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم بلوحة العدادات",
+    "sv": "Ogiltiga data mottagna från instrumentpanelens styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156122-9999.pdf#page=158",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0423",
+        "code": "U0423",
+        "original": "Invalid Data Received From Instrument Panel Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Volkswagen CC Quick Reference Specification Book, Sep 2012, p. 148",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156122-9999.pdf#page=158"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم بلوحة العدادات",
+            "meaning": "استقبلت وحدة أخرى بيانات لوحة العدادات لكنها لم تعتبرها صالحة. ليس المقصود بالضرورة توقف الاتصال أو توقف العدادات.",
+            "detected": "تراقب الوحدة صلاحية البيانات المستقبلة. في مثال فولكسفاغن، قد تكون قيمة حرارة الجو الواردة من لوحة العدادات غير معقولة.",
+            "causes": [
+              "بيانات مرسلة من لوحة العدادات لا تحقق شروط المعقولية، مثل قيمة حرارة الجو في تطبيق موثق."
+            ],
+            "note": "الكود لا يثبت تلف لوحة العدادات أو حساس معين؛ يصف صلاحية البيانات المستقبلة."
+          },
+          "en": {
+            "definition": "Invalid Data Received From Instrument Panel Control Module",
+            "meaning": "Another controller received data from the instrument-panel controller but judged it invalid. This does not necessarily mean communication stopped or that the instruments failed.",
+            "detected": "The controller monitors validity of incoming data. A Volkswagen example is an implausible outside-temperature value received from the instrument cluster.",
+            "causes": [
+              "Instrument-cluster data that fail plausibility checks, such as an outside-temperature value in a documented application."
+            ],
+            "note": "The code does not prove that the instrument panel or a sensor has failed; it describes validity of received data."
+          },
+          "sv": {
+            "definition": "Ogiltiga data mottagna från instrumentpanelens styrenhet",
+            "meaning": "En annan styrenhet tog emot data från instrumentpanelens styrenhet men bedömde dem som ogiltiga. Det innebär inte nödvändigtvis kommunikationsavbrott eller defekta instrument.",
+            "detected": "Styrenheten övervakar giltigheten hos mottagna data. Ett Volkswagen-exempel är ett orimligt utomhustemperaturvärde från instrumentklustret.",
+            "causes": [
+              "Instrumentklusterdata som inte uppfyller rimlighetskontroller, exempelvis ett utomhustemperaturvärde i en dokumenterad tillämpning."
+            ],
+            "note": "Koden bevisar inte fel på instrumentpanelen eller en viss givare; den beskriver giltigheten hos mottagna data."
+          }
+        }
+      }
+    }
+  }
+]
