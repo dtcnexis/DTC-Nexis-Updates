@@ -1,3 +1,4 @@
+import {engineFamilySection,validateEngineFamilies} from './engine-family-contract.mjs';
 import {EXPLANATION_ROUTES,explanationRowsFromSections} from './dtc-explanation-contract.mjs';
 import {validateGearboxDirectory} from './gearbox-catalog.mjs';
 import {symptomSection,validateSymptoms} from './symptom-diagnostics.mjs';
@@ -114,12 +115,14 @@ export function checkSections(sections){
  if(hasComponents)validateComponentDirectory(sections[componentSection]);
  const hasSymptoms=Object.hasOwn(sections,symptomSection);
  if(hasSymptoms)validateSymptoms(sections[symptomSection],sections[componentSection]??{});
+ const hasFamilies=Object.hasOwn(sections,engineFamilySection);
+ if(hasFamilies)validateEngineFamilies(sections[engineFamilySection],sections.engines);
  const explanations=explanationRowsFromSections(sections);
- const count=Object.keys(sections).length-Number(hasScoped)-Number(hasComponents)-Number(hasSymptoms)-(explanations===null?0:EXPLANATION_ROUTES.length);
+ const count=Object.keys(sections).length-Number(hasScoped)-Number(hasComponents)-Number(hasSymptoms)-Number(hasFamilies)-(explanations===null?0:EXPLANATION_ROUTES.length);
  require(count===registry.length||count===registry.length+routes.size,'Incomplete card registry');
  const seen=new Map();
  for(const [section,rows] of Object.entries(sections)){
-  if(registry.includes(section)||section===scopedSection||section===componentSection||section===symptomSection||EXPLANATION_ROUTES.includes(section))continue;
+  if(registry.includes(section)||section===scopedSection||section===componentSection||section===symptomSection||section===engineFamilySection||EXPLANATION_ROUTES.includes(section))continue;
   const id=routes.get(section);
   require(id&&plain(rows),'Unregistered route');
   for(const [key,row] of Object.entries(rows)){
