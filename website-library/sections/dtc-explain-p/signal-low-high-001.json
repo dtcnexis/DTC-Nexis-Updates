@@ -1,0 +1,440 @@
+[
+  {
+    "id": "P0107",
+    "en": "Manifold Absolute Pressure/Barometric Pressure Sensor Circuit Low",
+    "ar": "حساس ضغط مجمّع السحب أو الضغط الجوي (MAP/BARO) – جهد منخفض في الدارة",
+    "sv": "Tryckgivare för insug eller atmosfär (MAP/BARO) – låg spänning i kretsen",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1801.pdf#page=145",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0107",
+        "code": "P0107",
+        "original": "Manifold Absolute Pressure/Barometric Pressure Sensor Circuit Low",
+        "diagram": {
+          "kind": "signal-low",
+          "component": {
+            "ar": "حساس MAP/BARO",
+            "en": "MAP/BARO sensor",
+            "sv": "MAP/BARO-givare"
+          },
+          "receiver": {
+            "ar": "كمبيوتر المحرك",
+            "en": "Engine ECU",
+            "sv": "Motorstyrenhet"
+          }
+        },
+        "sources": [
+          {
+            "label": "Ford diesel OBD monitor summary 2018, p.145",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1801.pdf#page=145"
+          },
+          {
+            "label": "GM PI0759 MAP circuit bulletin",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/SB-10045519-6364.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حساس ضغط مجمّع السحب أو الضغط الجوي (MAP/BARO) – جهد منخفض في الدارة",
+            "meaning": "رصد كمبيوتر السيارة جهدًا أقل من المجال المسموح للدارة المراقبة.",
+            "detected": "يقيس الحساس الضغط ويحوّله إلى إشارة يراقبها كمبيوتر المحرك. يقارن الكمبيوتر الجهد المقاس بحدوده المبرمجة؛ تسجيله تحت الحد عند تحقق شروط المراقبة قد يولّد هذا الكود.",
+            "causes": [
+              "تماس في مسار الإشارة مع الأرضي",
+              "خلل في تغذية الحساس أو موصله",
+              "خلل كهربائي داخل الحساس أو دارة قراءة الكمبيوتر"
+            ],
+            "note": "انخفاض أو ارتفاع إشارة الدارة لا يعني أن الضغط بحد ذاته غير طبيعي. الحدود وطريقة المراقبة تختلف حسب السيارة؛ الرسم مثال توضيحي وليس قياسًا فعليًا أو تحديدًا للقطعة التالفة."
+          },
+          "en": {
+            "definition": "Manifold Absolute Pressure/Barometric Pressure Sensor Circuit Low",
+            "meaning": "The ECU detected circuit voltage below its permitted range.",
+            "detected": "The sensor converts pressure to an electrical signal monitored by the engine ECU. When monitoring conditions are met, voltage below the calibrated limit can set this code.",
+            "causes": [
+              "Signal circuit pulled towards ground",
+              "Sensor supply or connector fault",
+              "Electrical fault in the sensor or ECU input circuit"
+            ],
+            "note": "A circuit signal fault does not by itself establish an abnormal pressure reading. Limits and monitor design vary by vehicle. The drawing is conceptual, not an actual measurement or diagnosis of a failed part."
+          },
+          "sv": {
+            "definition": "Tryckgivare för insug eller atmosfär (MAP/BARO) – låg spänning i kretsen",
+            "meaning": "Styrenheten registrerade en kretsspänning under det tillåtna området.",
+            "detected": "Givaren omvandlar tryck till en elektrisk signal som motorstyrenheten övervakar. När övervakningsvillkoren är uppfyllda kan spänning under den kalibrerade gränsen utlösa koden.",
+            "causes": [
+              "Signalkrets dragen mot jord",
+              "Fel i givarens matning eller kontakt",
+              "Elektriskt fel i givaren eller styrenhetens ingångskrets"
+            ],
+            "note": "Ett kretsfel visar inte i sig att det verkliga trycket är onormalt. Gränser och övervakning varierar mellan fordon. Bilden är schematisk, inte en verklig mätning eller ett bevis på en trasig del."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0108",
+    "en": "Manifold Absolute Pressure/Barometric Pressure Sensor Circuit High",
+    "ar": "حساس ضغط مجمّع السحب أو الضغط الجوي (MAP/BARO) – جهد مرتفع في الدارة",
+    "sv": "Tryckgivare för insug eller atmosfär (MAP/BARO) – hög spänning i kretsen",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1801.pdf#page=145",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0108",
+        "code": "P0108",
+        "original": "Manifold Absolute Pressure/Barometric Pressure Sensor Circuit High",
+        "diagram": {
+          "kind": "signal-high",
+          "component": {
+            "ar": "حساس MAP/BARO",
+            "en": "MAP/BARO sensor",
+            "sv": "MAP/BARO-givare"
+          },
+          "receiver": {
+            "ar": "كمبيوتر المحرك",
+            "en": "Engine ECU",
+            "sv": "Motorstyrenhet"
+          }
+        },
+        "sources": [
+          {
+            "label": "Ford diesel OBD monitor summary 2018, p.145",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1801.pdf#page=145"
+          },
+          {
+            "label": "GM PI0759 MAP circuit bulletin",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/SB-10045519-6364.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حساس ضغط مجمّع السحب أو الضغط الجوي (MAP/BARO) – جهد مرتفع في الدارة",
+            "meaning": "رصد كمبيوتر السيارة جهدًا أعلى من المجال المسموح للدارة المراقبة.",
+            "detected": "يقيس الحساس الضغط ويحوّله إلى إشارة يراقبها كمبيوتر المحرك. يقارن الكمبيوتر الجهد المقاس بحدوده المبرمجة؛ تسجيله فوق الحد عند تحقق شروط المراقبة قد يولّد هذا الكود.",
+            "causes": [
+              "تماس في مسار الإشارة مع تغذية الجهد",
+              "خلل في الأرضي أو موصل الحساس بحسب تصميم الدارة",
+              "خلل كهربائي داخل الحساس أو دارة قراءة الكمبيوتر"
+            ],
+            "note": "انخفاض أو ارتفاع إشارة الدارة لا يعني أن الضغط بحد ذاته غير طبيعي. الحدود وطريقة المراقبة تختلف حسب السيارة؛ الرسم مثال توضيحي وليس قياسًا فعليًا أو تحديدًا للقطعة التالفة."
+          },
+          "en": {
+            "definition": "Manifold Absolute Pressure/Barometric Pressure Sensor Circuit High",
+            "meaning": "The ECU detected circuit voltage above its permitted range.",
+            "detected": "The sensor converts pressure to an electrical signal monitored by the engine ECU. When monitoring conditions are met, voltage above the calibrated limit can set this code.",
+            "causes": [
+              "Signal circuit pulled towards supply voltage",
+              "Ground or connector fault depending on circuit design",
+              "Electrical fault in the sensor or ECU input circuit"
+            ],
+            "note": "A circuit signal fault does not by itself establish an abnormal pressure reading. Limits and monitor design vary by vehicle. The drawing is conceptual, not an actual measurement or diagnosis of a failed part."
+          },
+          "sv": {
+            "definition": "Tryckgivare för insug eller atmosfär (MAP/BARO) – hög spänning i kretsen",
+            "meaning": "Styrenheten registrerade en kretsspänning över det tillåtna området.",
+            "detected": "Givaren omvandlar tryck till en elektrisk signal som motorstyrenheten övervakar. När övervakningsvillkoren är uppfyllda kan spänning över den kalibrerade gränsen utlösa koden.",
+            "causes": [
+              "Signalkrets dragen mot matningsspänning",
+              "Jord- eller kontaktfel beroende på kretsens konstruktion",
+              "Elektriskt fel i givaren eller styrenhetens ingångskrets"
+            ],
+            "note": "Ett kretsfel visar inte i sig att det verkliga trycket är onormalt. Gränser och övervakning varierar mellan fordon. Bilden är schematisk, inte en verklig mätning eller ett bevis på en trasig del."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0122",
+    "en": "Throttle/Pedal Position Sensor/Switch “A” Circuit Low",
+    "ar": "حساس موضع الخانق أو دواسة الوقود A – جهد منخفض في الدارة",
+    "sv": "Lägesgivare A för gasspjäll eller gaspedal – låg spänning i kretsen",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=110",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0122",
+        "code": "P0122",
+        "original": "Throttle/Pedal Position Sensor/Switch “A” Circuit Low",
+        "diagram": {
+          "kind": "signal-low",
+          "component": {
+            "ar": "حساس الموضع A",
+            "en": "Position sensor A",
+            "sv": "Lägesgivare A"
+          },
+          "receiver": {
+            "ar": "كمبيوتر المحرك",
+            "en": "Engine ECU",
+            "sv": "Motorstyrenhet"
+          }
+        },
+        "sources": [
+          {
+            "label": "Ford gasoline OBD operation 2020–2023, p.110",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=110"
+          },
+          {
+            "label": "Volkswagen Jetta/GLI 2014 reference, p.71",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241736-9999.pdf#page=73"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حساس موضع الخانق أو دواسة الوقود A – جهد منخفض في الدارة",
+            "meaning": "رصد كمبيوتر السيارة جهدًا أقل من المجال المسموح للدارة المراقبة.",
+            "detected": "يحوّل الحساس موضع الجزء المتحرك إلى إشارة يراقبها كمبيوتر المحرك. يقارن الكمبيوتر الجهد المقاس بحدوده المبرمجة؛ تسجيله تحت الحد عند تحقق شروط المراقبة قد يولّد هذا الكود.",
+            "causes": [
+              "تماس في مسار الإشارة مع الأرضي",
+              "خلل في تغذية الحساس أو موصله",
+              "خلل كهربائي داخل الحساس أو دارة قراءة الكمبيوتر"
+            ],
+            "note": "الحرف A يحدد مسار الإشارة حسب تصميم السيارة، ولا يعني أن الخانق عالق ميكانيكيًا. الحدود وطريقة المراقبة تختلف حسب السيارة؛ الرسم مثال توضيحي وليس قياسًا فعليًا أو تحديدًا للقطعة التالفة."
+          },
+          "en": {
+            "definition": "Throttle/Pedal Position Sensor/Switch “A” Circuit Low",
+            "meaning": "The ECU detected circuit voltage below its permitted range.",
+            "detected": "The sensor represents the moving part’s position as an electrical signal monitored by the engine ECU. When monitoring conditions are met, voltage below the calibrated limit can set this code.",
+            "causes": [
+              "Signal circuit pulled towards ground",
+              "Sensor supply or connector fault",
+              "Electrical fault in the sensor or ECU input circuit"
+            ],
+            "note": "A identifies the monitored signal according to the vehicle design; it does not prove a mechanically stuck throttle. Limits and monitor design vary by vehicle. The drawing is conceptual, not an actual measurement or diagnosis of a failed part."
+          },
+          "sv": {
+            "definition": "Lägesgivare A för gasspjäll eller gaspedal – låg spänning i kretsen",
+            "meaning": "Styrenheten registrerade en kretsspänning under det tillåtna området.",
+            "detected": "Givaren omvandlar läget till en elektrisk signal som motorstyrenheten övervakar. När övervakningsvillkoren är uppfyllda kan spänning under den kalibrerade gränsen utlösa koden.",
+            "causes": [
+              "Signalkrets dragen mot jord",
+              "Fel i givarens matning eller kontakt",
+              "Elektriskt fel i givaren eller styrenhetens ingångskrets"
+            ],
+            "note": "A avser den övervakade signalen enligt bilens konstruktion; koden bevisar inte att spjället har fastnat. Gränser och övervakning varierar mellan fordon. Bilden är schematisk, inte en verklig mätning eller ett bevis på en trasig del."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0123",
+    "en": "Throttle/Pedal Position Sensor/Switch “A” Circuit High",
+    "ar": "حساس موضع الخانق أو دواسة الوقود A – جهد مرتفع في الدارة",
+    "sv": "Lägesgivare A för gasspjäll eller gaspedal – hög spänning i kretsen",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=110",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0123",
+        "code": "P0123",
+        "original": "Throttle/Pedal Position Sensor/Switch “A” Circuit High",
+        "diagram": {
+          "kind": "signal-high",
+          "component": {
+            "ar": "حساس الموضع A",
+            "en": "Position sensor A",
+            "sv": "Lägesgivare A"
+          },
+          "receiver": {
+            "ar": "كمبيوتر المحرك",
+            "en": "Engine ECU",
+            "sv": "Motorstyrenhet"
+          }
+        },
+        "sources": [
+          {
+            "label": "Ford gasoline OBD operation 2020–2023, p.110",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=110"
+          },
+          {
+            "label": "Volkswagen Jetta/GLI 2014 reference, p.71",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241736-9999.pdf#page=73"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حساس موضع الخانق أو دواسة الوقود A – جهد مرتفع في الدارة",
+            "meaning": "رصد كمبيوتر السيارة جهدًا أعلى من المجال المسموح للدارة المراقبة.",
+            "detected": "يحوّل الحساس موضع الجزء المتحرك إلى إشارة يراقبها كمبيوتر المحرك. يقارن الكمبيوتر الجهد المقاس بحدوده المبرمجة؛ تسجيله فوق الحد عند تحقق شروط المراقبة قد يولّد هذا الكود.",
+            "causes": [
+              "تماس في مسار الإشارة مع تغذية الجهد",
+              "خلل في الأرضي أو موصل الحساس بحسب تصميم الدارة",
+              "خلل كهربائي داخل الحساس أو دارة قراءة الكمبيوتر"
+            ],
+            "note": "الحرف A يحدد مسار الإشارة حسب تصميم السيارة، ولا يعني أن الخانق عالق ميكانيكيًا. الحدود وطريقة المراقبة تختلف حسب السيارة؛ الرسم مثال توضيحي وليس قياسًا فعليًا أو تحديدًا للقطعة التالفة."
+          },
+          "en": {
+            "definition": "Throttle/Pedal Position Sensor/Switch “A” Circuit High",
+            "meaning": "The ECU detected circuit voltage above its permitted range.",
+            "detected": "The sensor represents the moving part’s position as an electrical signal monitored by the engine ECU. When monitoring conditions are met, voltage above the calibrated limit can set this code.",
+            "causes": [
+              "Signal circuit pulled towards supply voltage",
+              "Ground or connector fault depending on circuit design",
+              "Electrical fault in the sensor or ECU input circuit"
+            ],
+            "note": "A identifies the monitored signal according to the vehicle design; it does not prove a mechanically stuck throttle. Limits and monitor design vary by vehicle. The drawing is conceptual, not an actual measurement or diagnosis of a failed part."
+          },
+          "sv": {
+            "definition": "Lägesgivare A för gasspjäll eller gaspedal – hög spänning i kretsen",
+            "meaning": "Styrenheten registrerade en kretsspänning över det tillåtna området.",
+            "detected": "Givaren omvandlar läget till en elektrisk signal som motorstyrenheten övervakar. När övervakningsvillkoren är uppfyllda kan spänning över den kalibrerade gränsen utlösa koden.",
+            "causes": [
+              "Signalkrets dragen mot matningsspänning",
+              "Jord- eller kontaktfel beroende på kretsens konstruktion",
+              "Elektriskt fel i givaren eller styrenhetens ingångskrets"
+            ],
+            "note": "A avser den övervakade signalen enligt bilens konstruktion; koden bevisar inte att spjället har fastnat. Gränser och övervakning varierar mellan fordon. Bilden är schematisk, inte en verklig mätning eller ett bevis på en trasig del."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0131",
+    "en": "O2 Sensor Circuit Low Voltage Bank 1 Sensor 1",
+    "ar": "دارة حساس الأكسجين (Bank 1، Sensor 1) – جهد منخفض في الدارة",
+    "sv": "Lambdasondens krets (Bank 1, Sensor 1) – låg spänning i kretsen",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10243900-9999.pdf#page=254",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0131",
+        "code": "P0131",
+        "original": "O2 Sensor Circuit Low Voltage Bank 1 Sensor 1",
+        "diagram": {
+          "kind": "signal-low",
+          "component": {
+            "ar": "حساس O2 – B1 S1",
+            "en": "O2 sensor – B1 S1",
+            "sv": "Lambdasond – B1 S1"
+          },
+          "receiver": {
+            "ar": "كمبيوتر المحرك",
+            "en": "Engine ECU",
+            "sv": "Motorstyrenhet"
+          }
+        },
+        "sources": [
+          {
+            "label": "Audi A6/S6 2013 reference, p.240",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10243900-9999.pdf#page=254"
+          },
+          {
+            "label": "Volkswagen Golf/GTI 2014 reference, p.65",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073689-2280.pdf#page=67"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "دارة حساس الأكسجين (Bank 1، Sensor 1) – جهد منخفض في الدارة",
+            "meaning": "رصد كمبيوتر السيارة جهدًا أقل من المجال المسموح للدارة المراقبة.",
+            "detected": "يراقب الكمبيوتر الدارة الكهربائية لحساس الأكسجين الأول في جهة الأسطوانات التي تشمل الأسطوانة رقم 1. يقارن الكمبيوتر الجهد المقاس بحدوده المبرمجة؛ تسجيله تحت الحد عند تحقق شروط المراقبة قد يولّد هذا الكود.",
+            "causes": [
+              "تماس في مسار الإشارة مع الأرضي",
+              "خلل في تغذية الحساس أو موصله",
+              "خلل كهربائي داخل الحساس أو دارة قراءة الكمبيوتر"
+            ],
+            "note": "هذه الدارة قد تكون جزءًا من حساس ضيق أو واسع النطاق؛ لا يعني الجهد وحده أن الخليط فقير أو غني. الحدود وطريقة المراقبة تختلف حسب السيارة؛ الرسم مثال توضيحي وليس قياسًا فعليًا أو تحديدًا للقطعة التالفة."
+          },
+          "en": {
+            "definition": "O2 Sensor Circuit Low Voltage Bank 1 Sensor 1",
+            "meaning": "The ECU detected circuit voltage below its permitted range.",
+            "detected": "The ECU monitors the electrical circuit of the first oxygen sensor on the cylinder bank containing cylinder 1. When monitoring conditions are met, voltage below the calibrated limit can set this code.",
+            "causes": [
+              "Signal circuit pulled towards ground",
+              "Sensor supply or connector fault",
+              "Electrical fault in the sensor or ECU input circuit"
+            ],
+            "note": "The monitored circuit differs between narrowband and wideband sensors; the voltage alone does not establish a lean or rich mixture. Limits and monitor design vary by vehicle. The drawing is conceptual, not an actual measurement or diagnosis of a failed part."
+          },
+          "sv": {
+            "definition": "Lambdasondens krets (Bank 1, Sensor 1) – låg spänning i kretsen",
+            "meaning": "Styrenheten registrerade en kretsspänning under det tillåtna området.",
+            "detected": "Styrenheten övervakar den elektriska kretsen för den första lambdasonden på cylinderbanken med cylinder 1. När övervakningsvillkoren är uppfyllda kan spänning under den kalibrerade gränsen utlösa koden.",
+            "causes": [
+              "Signalkrets dragen mot jord",
+              "Fel i givarens matning eller kontakt",
+              "Elektriskt fel i givaren eller styrenhetens ingångskrets"
+            ],
+            "note": "Kretsen skiljer sig mellan smalbands- och bredbandssonder; spänningen visar inte i sig att blandningen är mager eller fet. Gränser och övervakning varierar mellan fordon. Bilden är schematisk, inte en verklig mätning eller ett bevis på en trasig del."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0132",
+    "en": "O2 Sensor Circuit High Voltage Bank 1 Sensor 1",
+    "ar": "دارة حساس الأكسجين (Bank 1، Sensor 1) – جهد مرتفع في الدارة",
+    "sv": "Lambdasondens krets (Bank 1, Sensor 1) – hög spänning i kretsen",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10243900-9999.pdf#page=254",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0132",
+        "code": "P0132",
+        "original": "O2 Sensor Circuit High Voltage Bank 1 Sensor 1",
+        "diagram": {
+          "kind": "signal-high",
+          "component": {
+            "ar": "حساس O2 – B1 S1",
+            "en": "O2 sensor – B1 S1",
+            "sv": "Lambdasond – B1 S1"
+          },
+          "receiver": {
+            "ar": "كمبيوتر المحرك",
+            "en": "Engine ECU",
+            "sv": "Motorstyrenhet"
+          }
+        },
+        "sources": [
+          {
+            "label": "Audi A6/S6 2013 reference, p.240",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10243900-9999.pdf#page=254"
+          },
+          {
+            "label": "Volkswagen Golf/GTI 2014 reference, p.65",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10073689-2280.pdf#page=67"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "دارة حساس الأكسجين (Bank 1، Sensor 1) – جهد مرتفع في الدارة",
+            "meaning": "رصد كمبيوتر السيارة جهدًا أعلى من المجال المسموح للدارة المراقبة.",
+            "detected": "يراقب الكمبيوتر الدارة الكهربائية لحساس الأكسجين الأول في جهة الأسطوانات التي تشمل الأسطوانة رقم 1. يقارن الكمبيوتر الجهد المقاس بحدوده المبرمجة؛ تسجيله فوق الحد عند تحقق شروط المراقبة قد يولّد هذا الكود.",
+            "causes": [
+              "تماس في مسار الإشارة مع تغذية الجهد",
+              "خلل في الأرضي أو موصل الحساس بحسب تصميم الدارة",
+              "خلل كهربائي داخل الحساس أو دارة قراءة الكمبيوتر"
+            ],
+            "note": "هذه الدارة قد تكون جزءًا من حساس ضيق أو واسع النطاق؛ لا يعني الجهد وحده أن الخليط فقير أو غني. الحدود وطريقة المراقبة تختلف حسب السيارة؛ الرسم مثال توضيحي وليس قياسًا فعليًا أو تحديدًا للقطعة التالفة."
+          },
+          "en": {
+            "definition": "O2 Sensor Circuit High Voltage Bank 1 Sensor 1",
+            "meaning": "The ECU detected circuit voltage above its permitted range.",
+            "detected": "The ECU monitors the electrical circuit of the first oxygen sensor on the cylinder bank containing cylinder 1. When monitoring conditions are met, voltage above the calibrated limit can set this code.",
+            "causes": [
+              "Signal circuit pulled towards supply voltage",
+              "Ground or connector fault depending on circuit design",
+              "Electrical fault in the sensor or ECU input circuit"
+            ],
+            "note": "The monitored circuit differs between narrowband and wideband sensors; the voltage alone does not establish a lean or rich mixture. Limits and monitor design vary by vehicle. The drawing is conceptual, not an actual measurement or diagnosis of a failed part."
+          },
+          "sv": {
+            "definition": "Lambdasondens krets (Bank 1, Sensor 1) – hög spänning i kretsen",
+            "meaning": "Styrenheten registrerade en kretsspänning över det tillåtna området.",
+            "detected": "Styrenheten övervakar den elektriska kretsen för den första lambdasonden på cylinderbanken med cylinder 1. När övervakningsvillkoren är uppfyllda kan spänning över den kalibrerade gränsen utlösa koden.",
+            "causes": [
+              "Signalkrets dragen mot matningsspänning",
+              "Jord- eller kontaktfel beroende på kretsens konstruktion",
+              "Elektriskt fel i givaren eller styrenhetens ingångskrets"
+            ],
+            "note": "Kretsen skiljer sig mellan smalbands- och bredbandssonder; spänningen visar inte i sig att blandningen är mager eller fet. Gränser och övervakning varierar mellan fordon. Bilden är schematisk, inte en verklig mätning eller ett bevis på en trasig del."
+          }
+        }
+      }
+    }
+  }
+]
