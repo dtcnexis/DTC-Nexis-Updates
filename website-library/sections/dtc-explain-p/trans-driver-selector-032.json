@@ -1,0 +1,481 @@
+[
+  {
+    "id": "P0705",
+    "en": "Transmission Range Sensor A Circuit (PRNDL Input)",
+    "ar": "خلل في دائرة حساس وضع اختيار ناقل الحركة A (PRNDL)",
+    "sv": "Fel i växellägesgivarens krets A (PRNDL)",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD-Operations-Summary-Gasoline-2020-2023.pdf#page=161",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0705",
+        "code": "P0705",
+        "original": "Transmission Range Sensor A Circuit (PRNDL Input)",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford OBD operation summary – transmission range signal pattern and PWM monitors",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD-Operations-Summary-Gasoline-2020-2023.pdf#page=161"
+          },
+          {
+            "label": "Hyundai transmission range switch service bulletin – selected codes and switch-operation example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10065902-0699.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دائرة حساس وضع اختيار ناقل الحركة A (PRNDL)",
+            "meaning": "لم تصل إلى الكمبيوتر معلومات صالحة عن وضع الاختيار الذي طلبه السائق، مثل P أو R أو N أو D. لا يثبت الكود أن ناقل الحركة معشّق فعليًا في وضع خاطئ.",
+            "detected": "يراقب مثال فورد الرقمي تركيبة إشارات الحساس؛ بعض التركيبات لا تمثل وضع اختيار صالح.",
+            "causes": [
+              "عدم ضبط مفتاح وضع الاختيار أو خلل تشغيله في تطبيقات هيونداي المحددة بالنشرة."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Transmission Range Sensor A Circuit (PRNDL Input)",
+            "meaning": "The controller could not obtain a valid driver-selected range, such as P, R, N or D. Actual internal gear engagement is not established.",
+            "detected": "Ford documents checking the pattern of digital range-sensor inputs for combinations that do not represent a valid selection.",
+            "causes": [
+              "Incorrect adjustment or operation of the range switch in the specified Hyundai applications."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i växellägesgivarens krets A (PRNDL)",
+            "meaning": "Styrenheten fick inte en giltig uppgift om väljarens läge, exempelvis P, R, N eller D. Koden fastställer inte vilken växel som faktiskt är ilagd.",
+            "detected": "Ford dokumenterar kontroll av digitala signalmönster som inte motsvarar ett giltigt väljarläge.",
+            "causes": [
+              "Feljustering eller felaktig funktion hos växellägesomkopplaren i de specificerade Hyundai-tillämpningarna."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0706",
+    "en": "Transmission Range Sensor A Circuit Range/Performance",
+    "ar": "خلل بمجال أو أداء إشارة حساس وضع اختيار ناقل الحركة A",
+    "sv": "Avvikande område eller funktion hos växellägesgivare A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD-Operations-Summary-Gasoline-2020-2023.pdf#page=161",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0706",
+        "code": "P0706",
+        "original": "Transmission Range Sensor A Circuit Range/Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford OBD operation summary – transmission range signal pattern and PWM monitors",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD-Operations-Summary-Gasoline-2020-2023.pdf#page=161"
+          },
+          {
+            "label": "Hyundai transmission range switch service bulletin – selected codes and switch-operation example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10065902-0699.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل بمجال أو أداء إشارة حساس وضع اختيار ناقل الحركة A",
+            "meaning": "إشارة تحديد وضع الاختيار غير معقولة بحسب طريقة عمل الحساس، وقد تكون موجودة كهربائيًا رغم خلل أدائها.",
+            "detected": "في مثال فورد الذي يستخدم إشارة نبضية PWM، تراقب الوحدة تردد الإشارة للتأكد من وقوعه في المجال المتوقع.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Transmission Range Sensor A Circuit Range/Performance",
+            "meaning": "The transmission range-sensor signal does not meet its expected operating characteristics despite possible electrical signal presence.",
+            "detected": "In the Ford PWM implementation, the control unit checks whether signal frequency falls within its expected range.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Avvikande område eller funktion hos växellägesgivare A",
+            "meaning": "Givarens signal uppfyller inte förväntade funktionskrav även om en elektrisk signal finns.",
+            "detected": "I Fords PWM-tillämpning kontrolleras att signalfrekvensen ligger inom förväntat område.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0707",
+    "en": "Transmission Range Sensor A Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة حساس وضع اختيار ناقل الحركة A",
+    "sv": "Lågt elektriskt tillstånd i växellägesgivarens krets A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD-Operations-Summary-Gasoline-2020-2023.pdf#page=161",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0707",
+        "code": "P0707",
+        "original": "Transmission Range Sensor A Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford OBD operation summary – transmission range signal pattern and PWM monitors",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD-Operations-Summary-Gasoline-2020-2023.pdf#page=161"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة حساس وضع اختيار ناقل الحركة A",
+            "meaning": "رصد الكمبيوتر حالة إشارة منخفضة في دائرة تحديد وضع الاختيار. لا تعني هذه الحالة أن السائق اختار ترسًا منخفضًا أو مرتفعًا.",
+            "detected": "يوثق فورد مراقبة نسبة مدة النبضة في الإشارة النبضية PWM مقابل مجالها المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Transmission Range Sensor A Circuit Low",
+            "meaning": "The range-sensor circuit registered an electrically low condition, not selection of a lower or higher gear.",
+            "detected": "Ford documents monitoring the PWM duty cycle against its valid range.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i växellägesgivarens krets A",
+            "meaning": "Givarens elektriska signal är lågt; det betyder inte att en lägre eller högre växel har valts.",
+            "detected": "Ford dokumenterar kontroll av PWM-signalens pulskvot mot tillåtet område.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0708",
+    "en": "Transmission Range Sensor A Circuit High",
+    "ar": "حالة كهربائية مرتفعة بدائرة حساس وضع اختيار ناقل الحركة A",
+    "sv": "Högt elektriskt tillstånd i växellägesgivarens krets A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD-Operations-Summary-Gasoline-2020-2023.pdf#page=161",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0708",
+        "code": "P0708",
+        "original": "Transmission Range Sensor A Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford OBD operation summary – transmission range signal pattern and PWM monitors",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD-Operations-Summary-Gasoline-2020-2023.pdf#page=161"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة بدائرة حساس وضع اختيار ناقل الحركة A",
+            "meaning": "رصد الكمبيوتر حالة إشارة مرتفعة في دائرة تحديد وضع الاختيار. لا تعني هذه الحالة أن السائق اختار ترسًا منخفضًا أو مرتفعًا.",
+            "detected": "يوثق فورد مراقبة نسبة مدة النبضة في الإشارة النبضية PWM مقابل مجالها المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Transmission Range Sensor A Circuit High",
+            "meaning": "The range-sensor circuit registered an electrically high condition, not selection of a lower or higher gear.",
+            "detected": "Ford documents monitoring the PWM duty cycle against its valid range.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i växellägesgivarens krets A",
+            "meaning": "Givarens elektriska signal är högt; det betyder inte att en lägre eller högre växel har valts.",
+            "detected": "Ford dokumenterar kontroll av PWM-signalens pulskvot mot tillåtet område.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0815",
+    "en": "Upshift Switch Circuit",
+    "ar": "خلل في دائرة مفتاح الانتقال إلى غيار أعلى",
+    "sv": "Fel i kretsen för uppväxlingsbrytaren",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2014/14OBDG10%20Transmission%20Diagnostics.pdf#page=45",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0815",
+        "code": "P0815",
+        "original": "Upshift Switch Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM certification – manual up/down switches persistent active state",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2014/14OBDG10%20Transmission%20Diagnostics.pdf#page=45"
+          },
+          {
+            "label": "GM certification – up/down switch electrical and illegal-state checks",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2007/07%20GRP17_All%20Transmissions.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دائرة مفتاح الانتقال إلى غيار أعلى",
+            "meaning": "رصد الكمبيوتر إشارة غير طبيعية من مفتاح طلب الانتقال إلى غيار أعلى في وضع التبديل اليدوي. لا يعني الكود أن الغيار الفعلي تغيّر.",
+            "detected": "في مثال GM تراقب الوحدة استمرار إشارة المفتاح في حالة التنشيط لفترة غير متوقعة، مع مراعاة وضع الاختيار.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Upshift Switch Circuit",
+            "meaning": "An abnormal signal was recorded in the driver’s manual upshift request switch circuit. Actual gear change is not established.",
+            "detected": "GM documents monitoring an unexpectedly persistent active switch state in relation to selector range.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i kretsen för uppväxlingsbrytaren",
+            "meaning": "En avvikande signal registrerades i förarens manuella växlingsbegäran. Koden fastställer inte att växeln har ändrats.",
+            "detected": "GM dokumenterar övervakning av en oväntat kvarstående aktiv brytarsignal i förhållande till väljarläget.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0816",
+    "en": "Downshift Switch Circuit",
+    "ar": "خلل في دائرة مفتاح الانتقال إلى غيار أدنى",
+    "sv": "Fel i kretsen för nedväxlingsbrytaren",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2014/14OBDG10%20Transmission%20Diagnostics.pdf#page=45",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0816",
+        "code": "P0816",
+        "original": "Downshift Switch Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM certification – manual up/down switches persistent active state",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2014/14OBDG10%20Transmission%20Diagnostics.pdf#page=45"
+          },
+          {
+            "label": "GM certification – up/down switch electrical and illegal-state checks",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2007/07%20GRP17_All%20Transmissions.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دائرة مفتاح الانتقال إلى غيار أدنى",
+            "meaning": "رصد الكمبيوتر إشارة غير طبيعية من مفتاح طلب الانتقال إلى غيار أدنى في وضع التبديل اليدوي. لا يعني الكود أن الغيار الفعلي تغيّر.",
+            "detected": "في مثال GM تراقب الوحدة استمرار إشارة المفتاح في حالة التنشيط لفترة غير متوقعة، مع مراعاة وضع الاختيار.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Downshift Switch Circuit",
+            "meaning": "An abnormal signal was recorded in the driver’s manual downshift request switch circuit. Actual gear change is not established.",
+            "detected": "GM documents monitoring an unexpectedly persistent active switch state in relation to selector range.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i kretsen för nedväxlingsbrytaren",
+            "meaning": "En avvikande signal registrerades i förarens manuella växlingsbegäran. Koden fastställer inte att växeln har ändrats.",
+            "detected": "GM dokumenterar övervakning av en oväntat kvarstående aktiv brytarsignal i förhållande till väljarläget.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0826",
+    "en": "Up and Down Shift Switch Circuit",
+    "ar": "خلل في دائرة مفتاح رفع الغيار وخفضه",
+    "sv": "Fel i kretsen för upp- och nedväxlingsbrytaren",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2017/17OBDG03%20Transmisson%20Diagnostics.pdf#page=148",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0826",
+        "code": "P0826",
+        "original": "Up and Down Shift Switch Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM certification – tap up/down invalid state and manual mode signal levels",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2017/17OBDG03%20Transmisson%20Diagnostics.pdf#page=148"
+          },
+          {
+            "label": "GM certification – up/down switch electrical and illegal-state checks",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2007/07%20GRP17_All%20Transmissions.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دائرة مفتاح رفع الغيار وخفضه",
+            "meaning": "طلب التبديل اليدوي إلى غيار أعلى أو أدنى وصل إلى الكمبيوتر بحالة غير صالحة. لا يثبت ذلك خطأً ميكانيكيًا داخل ناقل الحركة.",
+            "detected": "يوثق GM اكتشاف حالة غير مسموحة لطلب التبديل المنقول إلكترونيًا، أو جهد خارج المجال في تطبيق آخر.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Up and Down Shift Switch Circuit",
+            "meaning": "The manual up/down shift request was reported in an invalid state. An internal mechanical transmission fault is not established.",
+            "detected": "GM documents an invalid electronically conveyed shift request, and an out-of-range circuit voltage monitor in another application.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel i kretsen för upp- och nedväxlingsbrytaren",
+            "meaning": "Den manuella växlingsbegäran registrerades i ett ogiltigt tillstånd. Koden fastställer inte ett mekaniskt fel i växellådan.",
+            "detected": "GM dokumenterar en ogiltig elektroniskt överförd växlingsbegäran, och i en annan tillämpning kontroll av spänning utanför området.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0827",
+    "en": "Up and Down Shift Switch Circuit Low",
+    "ar": "إشارة كهربائية منخفضة بدائرة مفتاح رفع الغيار وخفضه",
+    "sv": "För låg elektrisk signal i kretsen för upp- och nedväxlingsbrytaren",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2017/17OBDG03%20Transmisson%20Diagnostics.pdf#page=148",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0827",
+        "code": "P0827",
+        "original": "Up and Down Shift Switch Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM certification – tap up/down invalid state and manual mode signal levels",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2017/17OBDG03%20Transmisson%20Diagnostics.pdf#page=148"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة كهربائية منخفضة بدائرة مفتاح رفع الغيار وخفضه",
+            "meaning": "جهد إشارة طلب التبديل اليدوي خرج من المجال المسموح في الاتجاه منخفضة. لا يدل الكود وحده على اتجاه الغيار المطلوب أو الغيار الفعلي.",
+            "detected": "في مثال GM تقارن الوحدة مستوى جهد إشارة المفتاح بجهد التغذية لتحديد ما إذا كانت الإشارة ضمن المجال المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Up and Down Shift Switch Circuit Low",
+            "meaning": "The manual up/down shift switch signal voltage was too low. This does not establish which direction was requested or which gear is engaged.",
+            "detected": "GM documents comparing switch signal voltage with supply voltage to evaluate whether the signal is in range.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "För låg elektrisk signal i kretsen för upp- och nedväxlingsbrytaren",
+            "meaning": "Signalspänningen för manuell växlingsbegäran är för låg. Koden anger inte begärd växlingsriktning eller ilagd växel.",
+            "detected": "GM dokumenterar jämförelse mellan brytarens signalspänning och matningsspänning för att bedöma signalområdet.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0828",
+    "en": "Up and Down Shift Switch Circuit High",
+    "ar": "إشارة كهربائية مرتفعة بدائرة مفتاح رفع الغيار وخفضه",
+    "sv": "För hög elektrisk signal i kretsen för upp- och nedväxlingsbrytaren",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2017/17OBDG03%20Transmisson%20Diagnostics.pdf#page=148",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0828",
+        "code": "P0828",
+        "original": "Up and Down Shift Switch Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM certification – tap up/down invalid state and manual mode signal levels",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2017/17OBDG03%20Transmisson%20Diagnostics.pdf#page=148"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة كهربائية مرتفعة بدائرة مفتاح رفع الغيار وخفضه",
+            "meaning": "جهد إشارة طلب التبديل اليدوي خرج من المجال المسموح في الاتجاه مرتفعة. لا يدل الكود وحده على اتجاه الغيار المطلوب أو الغيار الفعلي.",
+            "detected": "في مثال GM تقارن الوحدة مستوى جهد إشارة المفتاح بجهد التغذية لتحديد ما إذا كانت الإشارة ضمن المجال المسموح.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Up and Down Shift Switch Circuit High",
+            "meaning": "The manual up/down shift switch signal voltage was too high. This does not establish which direction was requested or which gear is engaged.",
+            "detected": "GM documents comparing switch signal voltage with supply voltage to evaluate whether the signal is in range.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "För hög elektrisk signal i kretsen för upp- och nedväxlingsbrytaren",
+            "meaning": "Signalspänningen för manuell växlingsbegäran är för hög. Koden anger inte begärd växlingsriktning eller ilagd växel.",
+            "detected": "GM dokumenterar jämförelse mellan brytarens signalspänning och matningsspänning för att bedöma signalområdet.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  }
+]
