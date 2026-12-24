@@ -1,0 +1,1289 @@
+[
+  {
+    "id": "P0101",
+    "en": "Mass or Volume Air Flow Circuit Range/Performance",
+    "ar": "قراءة حساس تدفق الهواء (MAF) خارج المجال أو الأداء المتوقع",
+    "sv": "Luftmassemätare (MAF) – område eller prestanda avviker",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM803.pdf#page=25",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0101",
+        "code": "P0101",
+        "original": "Mass or Volume Air Flow Circuit Range/Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary, airflow monitor p.25",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM803.pdf#page=25"
+          },
+          {
+            "label": "Volkswagen technical tip 21-20-01TT, air-flow example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172567-0001.pdf#page=1"
+          },
+          {
+            "label": "GM intake airflow bulletin 2014, shifted reading or air leak",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10112168-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "قراءة حساس تدفق الهواء (MAF) خارج المجال أو الأداء المتوقع",
+            "meaning": "كمية الهواء التي يستدل عليها الكمبيوتر من إشارة الحساس لا تتوافق مع ظروف تشغيل المحرك.",
+            "detected": "تقارن بعض الوحدات قراءة تدفق الهواء بحدود متوقعة بناءً على سرعة المحرك وضغط السحب.",
+            "causes": [
+              "تسريب أو انفصال في مسار هواء الشحن",
+              "انحراف قراءة حساس تدفق الهواء"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Mass or Volume Air Flow Circuit Range/Performance",
+            "meaning": "The air quantity inferred from the sensor signal does not agree with the engine operating conditions.",
+            "detected": "Some controllers compare airflow readings with expected limits based on engine speed and intake pressure.",
+            "causes": [
+              "Leak or disconnected charge-air hose",
+              "Biased airflow sensor reading"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Luftmassemätare (MAF) – område eller prestanda avviker",
+            "meaning": "Luftmängden som styrenheten härleder från givaren stämmer inte med motorns driftförhållanden.",
+            "detected": "Vissa styrenheter jämför luftflödet med förväntade gränser utifrån motorvarv och insugstryck.",
+            "causes": [
+              "Läckage eller lossnad laddluftslang",
+              "Avvikande mätvärde från luftmassemätaren"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0106",
+    "en": "Manifold Absolute Pressure/Barometric Pressure Circuit Range/Performance",
+    "ar": "قراءة ضغط مجمع السحب أو الضغط الجوي (MAP/BARO) خارج المجال أو الأداء المتوقع",
+    "sv": "Insugstryck/barometertryck (MAP/BARO) – område eller prestanda avviker",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=54",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0106",
+        "code": "P0106",
+        "original": "Manifold Absolute Pressure/Barometric Pressure Circuit Range/Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD summary 2023, MAP rationality p.54",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=54"
+          },
+          {
+            "label": "Ford TSB 13-9-7, wiring return splice",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3643/tsb13-09-07.htm"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "قراءة ضغط مجمع السحب أو الضغط الجوي (MAP/BARO) خارج المجال أو الأداء المتوقع",
+            "meaning": "رصد الكمبيوتر أن قراءة الضغط لا تتوافق مع الضغط المتوقع من ظروف التشغيل.",
+            "detected": "يقدّر بعض الأنظمة ضغط مجمع السحب بناءً على ظروف المحرك ويقارن القيمة المحسوبة بالقيمة التي يبلغ عنها الحساس.",
+            "causes": [
+              "خلل في مسار عودة الإشارة أو توصيلاته"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Manifold Absolute Pressure/Barometric Pressure Circuit Range/Performance",
+            "meaning": "The controller detected pressure readings inconsistent with expected operating conditions.",
+            "detected": "Some systems estimate intake-manifold pressure from engine conditions and compare that estimate with the sensor reading.",
+            "causes": [
+              "Fault in signal return wiring or connection"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Insugstryck/barometertryck (MAP/BARO) – område eller prestanda avviker",
+            "meaning": "Styrenheten registrerade tryckvärden som inte stämde med förväntade driftförhållanden.",
+            "detected": "Vissa system uppskattar insugstrycket utifrån motorns drift och jämför det beräknade värdet med givarens mätvärde.",
+            "causes": [
+              "Fel i signalens returledning eller dess anslutning"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0112",
+    "en": "Intake Air Temperature Sensor 1 Circuit Low Bank 1",
+    "ar": "حساس حرارة هواء السحب 1 — Bank 1: جهد إشارة منخفض",
+    "sv": "Insugslufttemperaturgivare 1 – Bank 1: låg signalspänning",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=84",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0112",
+        "code": "P0112",
+        "original": "Intake Air Temperature Sensor 1 Circuit Low Bank 1",
+        "diagram": {
+          "kind": "signal-low",
+          "component": {
+            "ar": "حساس حرارة هواء السحب 1 — Bank 1",
+            "en": "Intake air temperature sensor 1",
+            "sv": "Insugslufttemperaturgivare 1 – Bank 1"
+          },
+          "receiver": {
+            "ar": "كمبيوتر المحرك",
+            "en": "Engine ECU",
+            "sv": "Motorstyrenhet"
+          }
+        },
+        "sources": [
+          {
+            "label": "Ford gasoline OBD summary, temperature input voltage p.84",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=84"
+          },
+          {
+            "label": "VW Passat Quick Reference 2014, temperature circuit criteria p.69",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10074004-2280.pdf#page=69"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD update, intake air temperature circuit p.122",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=122"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حساس حرارة هواء السحب 1 — Bank 1: جهد إشارة منخفض",
+            "meaning": "رصد الكمبيوتر جهد إشارة منخفض عن المجال المسموح للدارة. المقصود الجهد الكهربائي، وليس بالضرورة حرارة فعلية منخفضة.",
+            "detected": "في الدارات التماثلية يقيس الكمبيوتر جهد مدخل الحساس ويقارنه بالمجال الذي تسمح به معايرته.",
+            "causes": [
+              "تماس الإشارة مع الأرضي"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Intake Air Temperature Sensor 1 Circuit Low Bank 1",
+            "meaning": "The controller detected low input voltage outside the circuit’s allowed range. This refers to electrical voltage, not necessarily low actual temperature.",
+            "detected": "For analog circuits the controller reads the sensor input voltage and compares it against its calibrated permitted range.",
+            "causes": [
+              "Signal short to ground"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Insugslufttemperaturgivare 1 – Bank 1: låg signalspänning",
+            "meaning": "Styrenheten registrerade låg ingångsspänning utanför kretsens tillåtna område. Det gäller elektrisk spänning, inte nödvändigtvis låg verklig temperatur.",
+            "detected": "I analoga kretsar läser styrenheten givarens ingångsspänning och jämför den med det kalibrerade tillåtna området.",
+            "causes": [
+              "Kortslutning av signalen till jord"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0113",
+    "en": "Intake Air Temperature Sensor 1 Circuit High Bank 1",
+    "ar": "حساس حرارة هواء السحب 1 — Bank 1: جهد إشارة مرتفع",
+    "sv": "Insugslufttemperaturgivare 1 – Bank 1: hög signalspänning",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=84",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0113",
+        "code": "P0113",
+        "original": "Intake Air Temperature Sensor 1 Circuit High Bank 1",
+        "diagram": {
+          "kind": "signal-high",
+          "component": {
+            "ar": "حساس حرارة هواء السحب 1 — Bank 1",
+            "en": "Intake air temperature sensor 1",
+            "sv": "Insugslufttemperaturgivare 1 – Bank 1"
+          },
+          "receiver": {
+            "ar": "كمبيوتر المحرك",
+            "en": "Engine ECU",
+            "sv": "Motorstyrenhet"
+          }
+        },
+        "sources": [
+          {
+            "label": "Ford gasoline OBD summary, temperature input voltage p.84",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=84"
+          },
+          {
+            "label": "VW Passat Quick Reference 2014, temperature circuit criteria p.69",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10074004-2280.pdf#page=69"
+          },
+          {
+            "label": "Ford 2023 gasoline OBD update, intake air temperature circuit p.122",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=122"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حساس حرارة هواء السحب 1 — Bank 1: جهد إشارة مرتفع",
+            "meaning": "رصد الكمبيوتر جهد إشارة مرتفع عن المجال المسموح للدارة. المقصود الجهد الكهربائي، وليس بالضرورة حرارة فعلية مرتفعة.",
+            "detected": "في الدارات التماثلية يقيس الكمبيوتر جهد مدخل الحساس ويقارنه بالمجال الذي تسمح به معايرته.",
+            "causes": [
+              "انقطاع في الدارة أو تماس مع التغذية الموجبة"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Intake Air Temperature Sensor 1 Circuit High Bank 1",
+            "meaning": "The controller detected high input voltage outside the circuit’s allowed range. This refers to electrical voltage, not necessarily high actual temperature.",
+            "detected": "For analog circuits the controller reads the sensor input voltage and compares it against its calibrated permitted range.",
+            "causes": [
+              "Open circuit or short to the positive supply"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Insugslufttemperaturgivare 1 – Bank 1: hög signalspänning",
+            "meaning": "Styrenheten registrerade hög ingångsspänning utanför kretsens tillåtna område. Det gäller elektrisk spänning, inte nödvändigtvis hög verklig temperatur.",
+            "detected": "I analoga kretsar läser styrenheten givarens ingångsspänning och jämför den med det kalibrerade tillåtna området.",
+            "causes": [
+              "Kretsavbrott eller kortslutning till positiv matning"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0118",
+    "en": "Engine Coolant Temperature Circuit High",
+    "ar": "حساس حرارة سائل التبريد: جهد إشارة مرتفع",
+    "sv": "Kylvätsketemperaturgivare: hög signalspänning",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=84",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0118",
+        "code": "P0118",
+        "original": "Engine Coolant Temperature Circuit High",
+        "diagram": {
+          "kind": "signal-high",
+          "component": {
+            "ar": "حساس حرارة سائل التبريد",
+            "en": "Coolant temperature sensor",
+            "sv": "Kylvätsketemperaturgivare"
+          },
+          "receiver": {
+            "ar": "كمبيوتر المحرك",
+            "en": "Engine ECU",
+            "sv": "Motorstyrenhet"
+          }
+        },
+        "sources": [
+          {
+            "label": "Ford gasoline OBD summary, temperature input voltage p.84",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=84"
+          },
+          {
+            "label": "VW Passat Quick Reference 2014, temperature circuit criteria p.69",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10074004-2280.pdf#page=69"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حساس حرارة سائل التبريد: جهد إشارة مرتفع",
+            "meaning": "رصد الكمبيوتر جهد إشارة مرتفع عن المجال المسموح للدارة. المقصود الجهد الكهربائي، وليس بالضرورة حرارة فعلية مرتفعة.",
+            "detected": "في الدارات التماثلية يقيس الكمبيوتر جهد مدخل الحساس ويقارنه بالمجال الذي تسمح به معايرته.",
+            "causes": [
+              "انقطاع في الدارة أو تماس مع التغذية الموجبة"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Engine Coolant Temperature Circuit High",
+            "meaning": "The controller detected high input voltage outside the circuit’s allowed range. This refers to electrical voltage, not necessarily high actual temperature.",
+            "detected": "For analog circuits the controller reads the sensor input voltage and compares it against its calibrated permitted range.",
+            "causes": [
+              "Open circuit or short to the positive supply"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Kylvätsketemperaturgivare: hög signalspänning",
+            "meaning": "Styrenheten registrerade hög ingångsspänning utanför kretsens tillåtna område. Det gäller elektrisk spänning, inte nödvändigtvis hög verklig temperatur.",
+            "detected": "I analoga kretsar läser styrenheten givarens ingångsspänning och jämför den med det kalibrerade tillåtna området.",
+            "causes": [
+              "Kretsavbrott eller kortslutning till positiv matning"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0201",
+    "en": "Cylinder 1 Injector A Circuit/Open",
+    "ar": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 1",
+    "sv": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0201",
+        "code": "P0201",
+        "original": "Cylinder 1 Injector A Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary 2023, injector circuits p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16"
+          },
+          {
+            "label": "Ford gasoline OBD summary 2023, output drivers p.150",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150"
+          },
+          {
+            "label": "GM bulletin 23-NA-027, injector connector contact wear",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10239674-0001.pdf#page=1"
+          },
+          {
+            "label": "Stellantis STAR S2118000005, injector current interpretation",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10194029-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 1",
+            "meaning": "رصد كمبيوتر المحرك خللاً كهربائيًا في مسار تشغيل الحاقن المرتبط بالأسطوانة 1، وليس بالضرورة انسداد الحاقن.",
+            "detected": "تراقب بعض وحدات التحكم الاستجابة الكهربائية لدائرة تشغيل الحاقن عند طلب الحقن. إذا سجّلت استجابة توحي بانقطاع أو خلل بالدارة، يظهر الكود.",
+            "causes": [
+              "تماس كهربائي ضعيف أو تآكل في أطراف موصل الحاقن",
+              "انخفاض ضغط الوقود في بعض أنظمة الحقن، إذ قد يتغيّر التيار اللازم للتشغيل"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 1 Injector A Circuit/Open",
+            "meaning": "The control unit detected an electrical fault in the injector actuation circuit associated with cylinder 1, not necessarily a blocked injector.",
+            "detected": "Some controllers evaluate the electrical response of the injector drive circuit during injection demand and register a fault if it indicates an open or other circuit problem.",
+            "causes": [
+              "Poor electrical contact or worn connector terminals at the injector",
+              "Fuel pressure loss in certain injection systems, where it alters the required actuation current"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 1",
+            "meaning": "Motorstyrenheten registrerade ett elektriskt fel i insprutarens styrkrets för cylinder 1, inte nödvändigtvis en igensatt insprutare.",
+            "detected": "Vissa styrenheter bedömer kretsens elektriska respons när insprutning begärs och registrerar fel om den tyder på avbrott eller annat kretsfel.",
+            "causes": [
+              "Dålig elektrisk kontakt eller slitna kontaktstift vid insprutaren",
+              "Bränsletrycksförlust i vissa insprutningssystem som påverkar manöverströmmen"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0202",
+    "en": "Cylinder 2 Injector A Circuit/Open",
+    "ar": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 2",
+    "sv": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0202",
+        "code": "P0202",
+        "original": "Cylinder 2 Injector A Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary 2023, injector circuits p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16"
+          },
+          {
+            "label": "Ford gasoline OBD summary 2023, output drivers p.150",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150"
+          },
+          {
+            "label": "GM bulletin 23-NA-027, injector connector contact wear",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10239674-0001.pdf#page=1"
+          },
+          {
+            "label": "Stellantis STAR S2118000005, injector current interpretation",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10194029-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 2",
+            "meaning": "رصد كمبيوتر المحرك خللاً كهربائيًا في مسار تشغيل الحاقن المرتبط بالأسطوانة 2، وليس بالضرورة انسداد الحاقن.",
+            "detected": "تراقب بعض وحدات التحكم الاستجابة الكهربائية لدائرة تشغيل الحاقن عند طلب الحقن. إذا سجّلت استجابة توحي بانقطاع أو خلل بالدارة، يظهر الكود.",
+            "causes": [
+              "تماس كهربائي ضعيف أو تآكل في أطراف موصل الحاقن",
+              "انخفاض ضغط الوقود في بعض أنظمة الحقن، إذ قد يتغيّر التيار اللازم للتشغيل"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 2 Injector A Circuit/Open",
+            "meaning": "The control unit detected an electrical fault in the injector actuation circuit associated with cylinder 2, not necessarily a blocked injector.",
+            "detected": "Some controllers evaluate the electrical response of the injector drive circuit during injection demand and register a fault if it indicates an open or other circuit problem.",
+            "causes": [
+              "Poor electrical contact or worn connector terminals at the injector",
+              "Fuel pressure loss in certain injection systems, where it alters the required actuation current"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 2",
+            "meaning": "Motorstyrenheten registrerade ett elektriskt fel i insprutarens styrkrets för cylinder 2, inte nödvändigtvis en igensatt insprutare.",
+            "detected": "Vissa styrenheter bedömer kretsens elektriska respons när insprutning begärs och registrerar fel om den tyder på avbrott eller annat kretsfel.",
+            "causes": [
+              "Dålig elektrisk kontakt eller slitna kontaktstift vid insprutaren",
+              "Bränsletrycksförlust i vissa insprutningssystem som påverkar manöverströmmen"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0203",
+    "en": "Cylinder 3 Injector A Circuit/Open",
+    "ar": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 3",
+    "sv": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 3",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0203",
+        "code": "P0203",
+        "original": "Cylinder 3 Injector A Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary 2023, injector circuits p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16"
+          },
+          {
+            "label": "Ford gasoline OBD summary 2023, output drivers p.150",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150"
+          },
+          {
+            "label": "GM bulletin 23-NA-027, injector connector contact wear",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10239674-0001.pdf#page=1"
+          },
+          {
+            "label": "Stellantis STAR S2118000005, injector current interpretation",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10194029-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 3",
+            "meaning": "رصد كمبيوتر المحرك خللاً كهربائيًا في مسار تشغيل الحاقن المرتبط بالأسطوانة 3، وليس بالضرورة انسداد الحاقن.",
+            "detected": "تراقب بعض وحدات التحكم الاستجابة الكهربائية لدائرة تشغيل الحاقن عند طلب الحقن. إذا سجّلت استجابة توحي بانقطاع أو خلل بالدارة، يظهر الكود.",
+            "causes": [
+              "تماس كهربائي ضعيف أو تآكل في أطراف موصل الحاقن",
+              "انخفاض ضغط الوقود في بعض أنظمة الحقن، إذ قد يتغيّر التيار اللازم للتشغيل"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 3 Injector A Circuit/Open",
+            "meaning": "The control unit detected an electrical fault in the injector actuation circuit associated with cylinder 3, not necessarily a blocked injector.",
+            "detected": "Some controllers evaluate the electrical response of the injector drive circuit during injection demand and register a fault if it indicates an open or other circuit problem.",
+            "causes": [
+              "Poor electrical contact or worn connector terminals at the injector",
+              "Fuel pressure loss in certain injection systems, where it alters the required actuation current"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 3",
+            "meaning": "Motorstyrenheten registrerade ett elektriskt fel i insprutarens styrkrets för cylinder 3, inte nödvändigtvis en igensatt insprutare.",
+            "detected": "Vissa styrenheter bedömer kretsens elektriska respons när insprutning begärs och registrerar fel om den tyder på avbrott eller annat kretsfel.",
+            "causes": [
+              "Dålig elektrisk kontakt eller slitna kontaktstift vid insprutaren",
+              "Bränsletrycksförlust i vissa insprutningssystem som påverkar manöverströmmen"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0204",
+    "en": "Cylinder 4 Injector A Circuit/Open",
+    "ar": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 4",
+    "sv": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 4",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0204",
+        "code": "P0204",
+        "original": "Cylinder 4 Injector A Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary 2023, injector circuits p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16"
+          },
+          {
+            "label": "Ford gasoline OBD summary 2023, output drivers p.150",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150"
+          },
+          {
+            "label": "GM bulletin 23-NA-027, injector connector contact wear",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10239674-0001.pdf#page=1"
+          },
+          {
+            "label": "Stellantis STAR S2118000005, injector current interpretation",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10194029-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 4",
+            "meaning": "رصد كمبيوتر المحرك خللاً كهربائيًا في مسار تشغيل الحاقن المرتبط بالأسطوانة 4، وليس بالضرورة انسداد الحاقن.",
+            "detected": "تراقب بعض وحدات التحكم الاستجابة الكهربائية لدائرة تشغيل الحاقن عند طلب الحقن. إذا سجّلت استجابة توحي بانقطاع أو خلل بالدارة، يظهر الكود.",
+            "causes": [
+              "تماس كهربائي ضعيف أو تآكل في أطراف موصل الحاقن",
+              "انخفاض ضغط الوقود في بعض أنظمة الحقن، إذ قد يتغيّر التيار اللازم للتشغيل"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 4 Injector A Circuit/Open",
+            "meaning": "The control unit detected an electrical fault in the injector actuation circuit associated with cylinder 4, not necessarily a blocked injector.",
+            "detected": "Some controllers evaluate the electrical response of the injector drive circuit during injection demand and register a fault if it indicates an open or other circuit problem.",
+            "causes": [
+              "Poor electrical contact or worn connector terminals at the injector",
+              "Fuel pressure loss in certain injection systems, where it alters the required actuation current"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 4",
+            "meaning": "Motorstyrenheten registrerade ett elektriskt fel i insprutarens styrkrets för cylinder 4, inte nödvändigtvis en igensatt insprutare.",
+            "detected": "Vissa styrenheter bedömer kretsens elektriska respons när insprutning begärs och registrerar fel om den tyder på avbrott eller annat kretsfel.",
+            "causes": [
+              "Dålig elektrisk kontakt eller slitna kontaktstift vid insprutaren",
+              "Bränsletrycksförlust i vissa insprutningssystem som påverkar manöverströmmen"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0205",
+    "en": "Cylinder 5 Injector A Circuit/Open",
+    "ar": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 5",
+    "sv": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 5",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0205",
+        "code": "P0205",
+        "original": "Cylinder 5 Injector A Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary 2023, injector circuits p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16"
+          },
+          {
+            "label": "Ford gasoline OBD summary 2023, output drivers p.150",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150"
+          },
+          {
+            "label": "GM bulletin 23-NA-027, injector connector contact wear",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10239674-0001.pdf#page=1"
+          },
+          {
+            "label": "Stellantis STAR S2118000005, injector current interpretation",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10194029-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 5",
+            "meaning": "رصد كمبيوتر المحرك خللاً كهربائيًا في مسار تشغيل الحاقن المرتبط بالأسطوانة 5، وليس بالضرورة انسداد الحاقن.",
+            "detected": "تراقب بعض وحدات التحكم الاستجابة الكهربائية لدائرة تشغيل الحاقن عند طلب الحقن. إذا سجّلت استجابة توحي بانقطاع أو خلل بالدارة، يظهر الكود.",
+            "causes": [
+              "تماس كهربائي ضعيف أو تآكل في أطراف موصل الحاقن",
+              "انخفاض ضغط الوقود في بعض أنظمة الحقن، إذ قد يتغيّر التيار اللازم للتشغيل"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 5 Injector A Circuit/Open",
+            "meaning": "The control unit detected an electrical fault in the injector actuation circuit associated with cylinder 5, not necessarily a blocked injector.",
+            "detected": "Some controllers evaluate the electrical response of the injector drive circuit during injection demand and register a fault if it indicates an open or other circuit problem.",
+            "causes": [
+              "Poor electrical contact or worn connector terminals at the injector",
+              "Fuel pressure loss in certain injection systems, where it alters the required actuation current"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 5",
+            "meaning": "Motorstyrenheten registrerade ett elektriskt fel i insprutarens styrkrets för cylinder 5, inte nödvändigtvis en igensatt insprutare.",
+            "detected": "Vissa styrenheter bedömer kretsens elektriska respons när insprutning begärs och registrerar fel om den tyder på avbrott eller annat kretsfel.",
+            "causes": [
+              "Dålig elektrisk kontakt eller slitna kontaktstift vid insprutaren",
+              "Bränsletrycksförlust i vissa insprutningssystem som påverkar manöverströmmen"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0206",
+    "en": "Cylinder 6 Injector A Circuit/Open",
+    "ar": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 6",
+    "sv": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 6",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0206",
+        "code": "P0206",
+        "original": "Cylinder 6 Injector A Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary 2023, injector circuits p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16"
+          },
+          {
+            "label": "Ford gasoline OBD summary 2023, output drivers p.150",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150"
+          },
+          {
+            "label": "GM bulletin 23-NA-027, injector connector contact wear",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10239674-0001.pdf#page=1"
+          },
+          {
+            "label": "Stellantis STAR S2118000005, injector current interpretation",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10194029-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 6",
+            "meaning": "رصد كمبيوتر المحرك خللاً كهربائيًا في مسار تشغيل الحاقن المرتبط بالأسطوانة 6، وليس بالضرورة انسداد الحاقن.",
+            "detected": "تراقب بعض وحدات التحكم الاستجابة الكهربائية لدائرة تشغيل الحاقن عند طلب الحقن. إذا سجّلت استجابة توحي بانقطاع أو خلل بالدارة، يظهر الكود.",
+            "causes": [
+              "تماس كهربائي ضعيف أو تآكل في أطراف موصل الحاقن",
+              "انخفاض ضغط الوقود في بعض أنظمة الحقن، إذ قد يتغيّر التيار اللازم للتشغيل"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 6 Injector A Circuit/Open",
+            "meaning": "The control unit detected an electrical fault in the injector actuation circuit associated with cylinder 6, not necessarily a blocked injector.",
+            "detected": "Some controllers evaluate the electrical response of the injector drive circuit during injection demand and register a fault if it indicates an open or other circuit problem.",
+            "causes": [
+              "Poor electrical contact or worn connector terminals at the injector",
+              "Fuel pressure loss in certain injection systems, where it alters the required actuation current"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 6",
+            "meaning": "Motorstyrenheten registrerade ett elektriskt fel i insprutarens styrkrets för cylinder 6, inte nödvändigtvis en igensatt insprutare.",
+            "detected": "Vissa styrenheter bedömer kretsens elektriska respons när insprutning begärs och registrerar fel om den tyder på avbrott eller annat kretsfel.",
+            "causes": [
+              "Dålig elektrisk kontakt eller slitna kontaktstift vid insprutaren",
+              "Bränsletrycksförlust i vissa insprutningssystem som påverkar manöverströmmen"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0207",
+    "en": "Cylinder 7 Injector A Circuit/Open",
+    "ar": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 7",
+    "sv": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 7",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0207",
+        "code": "P0207",
+        "original": "Cylinder 7 Injector A Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary 2023, injector circuits p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16"
+          },
+          {
+            "label": "Ford gasoline OBD summary 2023, output drivers p.150",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150"
+          },
+          {
+            "label": "GM bulletin 23-NA-027, injector connector contact wear",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10239674-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 7",
+            "meaning": "رصد كمبيوتر المحرك خللاً كهربائيًا في مسار تشغيل الحاقن المرتبط بالأسطوانة 7، وليس بالضرورة انسداد الحاقن.",
+            "detected": "تراقب بعض وحدات التحكم الاستجابة الكهربائية لدائرة تشغيل الحاقن عند طلب الحقن. إذا سجّلت استجابة توحي بانقطاع أو خلل بالدارة، يظهر الكود.",
+            "causes": [
+              "تماس كهربائي ضعيف أو تآكل في أطراف موصل الحاقن"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 7 Injector A Circuit/Open",
+            "meaning": "The control unit detected an electrical fault in the injector actuation circuit associated with cylinder 7, not necessarily a blocked injector.",
+            "detected": "Some controllers evaluate the electrical response of the injector drive circuit during injection demand and register a fault if it indicates an open or other circuit problem.",
+            "causes": [
+              "Poor electrical contact or worn connector terminals at the injector"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 7",
+            "meaning": "Motorstyrenheten registrerade ett elektriskt fel i insprutarens styrkrets för cylinder 7, inte nödvändigtvis en igensatt insprutare.",
+            "detected": "Vissa styrenheter bedömer kretsens elektriska respons när insprutning begärs och registrerar fel om den tyder på avbrott eller annat kretsfel.",
+            "causes": [
+              "Dålig elektrisk kontakt eller slitna kontaktstift vid insprutaren"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0208",
+    "en": "Cylinder 8 Injector A Circuit/Open",
+    "ar": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 8",
+    "sv": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 8",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0208",
+        "code": "P0208",
+        "original": "Cylinder 8 Injector A Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary 2023, injector circuits p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM2300_2_MCS6938.pdf#page=16"
+          },
+          {
+            "label": "Ford gasoline OBD summary 2023, output drivers p.150",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150"
+          },
+          {
+            "label": "GM bulletin 23-NA-027, injector connector contact wear",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10239674-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع في دارة حاقن الوقود A للأسطوانة 8",
+            "meaning": "رصد كمبيوتر المحرك خللاً كهربائيًا في مسار تشغيل الحاقن المرتبط بالأسطوانة 8، وليس بالضرورة انسداد الحاقن.",
+            "detected": "تراقب بعض وحدات التحكم الاستجابة الكهربائية لدائرة تشغيل الحاقن عند طلب الحقن. إذا سجّلت استجابة توحي بانقطاع أو خلل بالدارة، يظهر الكود.",
+            "causes": [
+              "تماس كهربائي ضعيف أو تآكل في أطراف موصل الحاقن"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 8 Injector A Circuit/Open",
+            "meaning": "The control unit detected an electrical fault in the injector actuation circuit associated with cylinder 8, not necessarily a blocked injector.",
+            "detected": "Some controllers evaluate the electrical response of the injector drive circuit during injection demand and register a fault if it indicates an open or other circuit problem.",
+            "causes": [
+              "Poor electrical contact or worn connector terminals at the injector"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i bränsleinsprutare A:s krets för cylinder 8",
+            "meaning": "Motorstyrenheten registrerade ett elektriskt fel i insprutarens styrkrets för cylinder 8, inte nödvändigtvis en igensatt insprutare.",
+            "detected": "Vissa styrenheter bedömer kretsens elektriska respons när insprutning begärs och registrerar fel om den tyder på avbrott eller annat kretsfel.",
+            "causes": [
+              "Dålig elektrisk kontakt eller slitna kontaktstift vid insprutaren"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0335",
+    "en": "Crankshaft Position Sensor “A” Circuit",
+    "ar": "خلل في دارة حساس موضع عمود المرفق A (الكرنك)",
+    "sv": "Fel i vevaxelgivare A:s krets",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=101",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0335",
+        "code": "P0335",
+        "original": "Crankshaft Position Sensor “A” Circuit",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford OBD summary, crankshaft sensor monitor p.101",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=101"
+          },
+          {
+            "label": "GM 17-NA-175, crankshaft sensor harness example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10137670-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دارة حساس موضع عمود المرفق A (الكرنك)",
+            "meaning": "الكمبيوتر لا يستقبل إشارة موضع عمود المرفق بصورة صالحة؛ وهي الإشارة اللازمة لمعرفة الدوران والموضع.",
+            "detected": "في بعض الأنظمة يترقّب الكمبيوتر نبضات الحساس الناتجة عن دوران عمود المرفق؛ غياب الإشارة عندما تُنتظر قد يولّد الكود.",
+            "causes": [
+              "تلف أو خلل في ضفيرة أسلاك حساس الكرنك"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Crankshaft Position Sensor “A” Circuit",
+            "meaning": "The controller does not receive a valid crankshaft position signal, which it uses to establish rotation and position.",
+            "detected": "Some systems watch for pulses from the rotating crankshaft; a missing signal when expected can trigger this code.",
+            "causes": [
+              "Damage or fault in the crankshaft sensor wiring harness"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Fel i vevaxelgivare A:s krets",
+            "meaning": "Styrenheten tar inte emot en giltig vevaxellägesignal som behövs för att fastställa rotation och läge.",
+            "detected": "Vissa system väntar på pulser från den roterande vevaxeln. En saknad signal när den förväntas kan utlösa koden.",
+            "causes": [
+              "Skada eller fel i vevaxelgivarens kabelstam"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0336",
+    "en": "Crankshaft Position Sensor “A” Circuit Range/Performance",
+    "ar": "إشارة حساس موضع عمود المرفق A خارج المجال أو الأداء المتوقع",
+    "sv": "Vevaxelgivare A – område eller prestanda avviker",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=101",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0336",
+        "code": "P0336",
+        "original": "Crankshaft Position Sensor “A” Circuit Range/Performance",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford OBD summary, crankshaft sensor monitor p.101",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=101"
+          },
+          {
+            "label": "GM 17-NA-175, crankshaft sensor harness example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10137670-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة حساس موضع عمود المرفق A خارج المجال أو الأداء المتوقع",
+            "meaning": "الإشارة المرتبطة بدوران الكرنك غير منطقية مقارنة بنمط الدوران المتوقع.",
+            "detected": "في بعض الأنظمة يراقب الكمبيوتر عدد الحواف النبضية وتباعدها وتوافقها مع إشارة عمود الكامات.",
+            "causes": [
+              "تلف أو خلل في ضفيرة أسلاك حساس الكرنك"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Crankshaft Position Sensor “A” Circuit Range/Performance",
+            "meaning": "The signal associated with crankshaft rotation is implausible relative to the expected rotation pattern.",
+            "detected": "Some systems evaluate pulse edges, their spacing and consistency with the camshaft signal.",
+            "causes": [
+              "Damage or fault in the crankshaft sensor wiring harness"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Vevaxelgivare A – område eller prestanda avviker",
+            "meaning": "Signalen för vevaxelns rotation stämmer inte med det förväntade rotationsmönstret.",
+            "detected": "Vissa system bedömer pulsflankernas antal och avstånd samt överensstämmelsen med kamaxelns signal.",
+            "causes": [
+              "Skada eller fel i vevaxelgivarens kabelstam"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0340",
+    "en": "Camshaft Position Sensor “A” Circuit Bank 1 or Single Sensor",
+    "ar": "خلل في دارة حساس موضع عمود الكامات A — Bank 1 أو الحساس الوحيد",
+    "sv": "Fel i kamaxelgivare A:s krets – Bank 1 eller enda givaren",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=100",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0340",
+        "code": "P0340",
+        "original": "Camshaft Position Sensor “A” Circuit Bank 1 or Single Sensor",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford OBD summary, camshaft position monitor p.100",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=100"
+          },
+          {
+            "label": "Ford TSB 12-7-10, cam timing oscillation",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3555/tsb12-07-10.htm"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل في دارة حساس موضع عمود الكامات A — Bank 1 أو الحساس الوحيد",
+            "meaning": "رصد الكمبيوتر خللاً في إشارة تحديد موضع عمود الكامات، في الصف الذي يضم الأسطوانة الأولى أو من الحساس الوحيد حسب المحرك.",
+            "detected": "يتابع الكمبيوتر وصول نبضات تحديد الموضع وتزامنها عندما يكون المحرك في حالة تسمح بالمراقبة؛ قد ترصد بعض الأنظمة فقد التزامن.",
+            "causes": [
+              "اضطراب في توقيت عمود الكامات في بعض الأنظمة ذات التوقيت المتغيّر"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Camshaft Position Sensor “A” Circuit Bank 1 or Single Sensor",
+            "meaning": "The controller detected a camshaft position signal fault on the bank containing cylinder one, or on the single sensor where applicable.",
+            "detected": "The controller tracks position pulses and their synchronization under enabled monitor conditions; some systems detect loss of synchronization.",
+            "causes": [
+              "Camshaft timing oscillation in some variable valve timing systems"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Fel i kamaxelgivare A:s krets – Bank 1 eller enda givaren",
+            "meaning": "Styrenheten registrerade fel i kamaxelns lägessignal på cylinderraden med cylinder ett eller från den enda givaren om sådan används.",
+            "detected": "Styrenheten följer lägespulser och deras synkronisering under övervakningsvillkoren. Vissa system registrerar förlorad synkronisering.",
+            "causes": [
+              "Svängningar i kamaxeltimingen i vissa system med variabla ventiltider"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0341",
+    "en": "Camshaft Position Sensor “A” Circuit Range/Performance Bank 1 or Single Sensor",
+    "ar": "إشارة حساس موضع عمود الكامات A خارج المجال أو الأداء المتوقع — Bank 1 أو الحساس الوحيد",
+    "sv": "Kamaxelgivare A – område eller prestanda avviker, Bank 1 eller enda givaren",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=100",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0341",
+        "code": "P0341",
+        "original": "Camshaft Position Sensor “A” Circuit Range/Performance Bank 1 or Single Sensor",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford OBD summary, camshaft position monitor p.100",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=100"
+          },
+          {
+            "label": "Ford TSB 12-7-10, cam timing oscillation",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3555/tsb12-07-10.htm"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة حساس موضع عمود الكامات A خارج المجال أو الأداء المتوقع — Bank 1 أو الحساس الوحيد",
+            "meaning": "رصد الكمبيوتر أن موضع الكامات المستدل من الإشارة لا يطابق النمط المتوقع في ظروف المراقبة.",
+            "detected": "تقارن بعض الوحدات تتابع نبضات الكامات وتوقيتها بالنمط المعتمد للمحرك؛ عدد أو توقيت نبضات غير متوقع قد يسبب هذا الكود.",
+            "causes": [
+              "اضطراب في توقيت عمود الكامات في بعض الأنظمة ذات التوقيت المتغيّر"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Camshaft Position Sensor “A” Circuit Range/Performance Bank 1 or Single Sensor",
+            "meaning": "The controller detected that the camshaft position inferred from its signal did not agree with the expected pattern under monitoring conditions.",
+            "detected": "Some controllers compare the sequence and timing of camshaft signal edges with the calibrated engine pattern; an unexpected count or timing can trigger the code.",
+            "causes": [
+              "Camshaft timing oscillation in some variable valve timing systems"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Kamaxelgivare A – område eller prestanda avviker, Bank 1 eller enda givaren",
+            "meaning": "Styrenheten registrerade att kamaxelläget som härleds från signalen inte stämde med förväntat mönster.",
+            "detected": "Vissa styrenheter jämför kamaxelpulsernas följd och tidpunkt med motorns kalibrerade mönster. Oväntat antal eller tidpunkt kan utlösa koden.",
+            "causes": [
+              "Svängningar i kamaxeltimingen i vissa system med variabla ventiltider"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0344",
+    "en": "Camshaft Position Sensor “A” Circuit Intermittent Bank 1 or Single Sensor",
+    "ar": "إشارة متقطعة في دارة حساس عمود الكامات A — Bank 1 أو الحساس الوحيد",
+    "sv": "Intermittent signal i kamaxelgivare A:s krets – Bank 1 eller enda givaren",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=100",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0344",
+        "code": "P0344",
+        "original": "Camshaft Position Sensor “A” Circuit Intermittent Bank 1 or Single Sensor",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford OBD summary, camshaft position monitor p.100",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1201_16.pdf#page=100"
+          },
+          {
+            "label": "Honda bulletin 09-042, damaged camshaft position sensor",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2012/SB-10035005-8811.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة متقطعة في دارة حساس عمود الكامات A — Bank 1 أو الحساس الوحيد",
+            "meaning": "تصل إشارة تحديد موضع الكامات بصورة غير مستمرة أو غير منتظمة أثناء المراقبة.",
+            "detected": "في بعض المحركات يقيس الكمبيوتر الفترات بين نبضات الحساس ويرصد اضطرابها أو انقطاعها المتكرر.",
+            "causes": [
+              "تلف حساس الكامات نتيجة حركة محورية زائدة في بعض المحركات"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Camshaft Position Sensor “A” Circuit Intermittent Bank 1 or Single Sensor",
+            "meaning": "The camshaft position signal is intermittent or irregular during monitoring.",
+            "detected": "Some engines monitor the intervals between sensor pulses and detect repeated interruption or irregular timing.",
+            "causes": [
+              "Camshaft sensor damage due to excessive axial movement in certain engines"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Intermittent signal i kamaxelgivare A:s krets – Bank 1 eller enda givaren",
+            "meaning": "Kamaxelns lägessignal blir avbruten eller oregelbunden under övervakningen.",
+            "detected": "Vissa motorer övervakar intervallet mellan givarpulserna och registrerar upprepade avbrott eller oregelbunden tidpunkt.",
+            "causes": [
+              "Skadad kamaxelgivare till följd av för stort axialspel i vissa motorer"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0506",
+    "en": "Idle Control System RPM Lower Than Expected",
+    "ar": "سرعة دوران المحرك عند الخمول أقل من المطلوب",
+    "sv": "Tomgångsvarvtal lägre än begärt",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0506",
+        "code": "P0506",
+        "original": "Idle Control System RPM Lower Than Expected",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD summary, idle control monitor p.150",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150"
+          },
+          {
+            "label": "Ford TSB 12-7-4, electronic throttle and idle control context",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3589/tsb12-07-04.htm"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "سرعة دوران المحرك عند الخمول أقل من المطلوب",
+            "meaning": "رصد الكمبيوتر أن المحرك يدور بسرعة أقل من القيمة المستهدفة عندما يكون في وضع الخمول.",
+            "detected": "يراقب نظام الخمول الفرق بين سرعة الدوران المطلوبة والمقاسة ومدى قدرة التصحيح على الوصول للهدف عند تحقق الشروط.",
+            "causes": [
+              "خلل في تعلّم أو ضبط التحكم الإلكتروني ببوابة الهواء في بعض الأنظمة"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Idle Control System RPM Lower Than Expected",
+            "meaning": "Engine speed during idle was lower than the controller requested.",
+            "detected": "The idle control monitor compares actual and target speed and evaluates whether correction can reach the target under enabled conditions.",
+            "causes": [
+              "Electronic throttle control learning or calibration issue on certain systems"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Tomgångsvarvtal lägre än begärt",
+            "meaning": "Motorvarvet på tomgång var lägre än styrenhetens målvärde.",
+            "detected": "Tomgångsövervakningen jämför faktiskt och begärt varvtal och bedömer om regleringen når målet under övervakningsvillkoren.",
+            "causes": [
+              "Problem med elektronisk spjällanpassning eller reglerkalibrering i vissa system"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0507",
+    "en": "Idle Control System RPM Higher Than Expected",
+    "ar": "سرعة دوران المحرك عند الخمول أعلى من المطلوب",
+    "sv": "Tomgångsvarvtal högre än begärt",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0507",
+        "code": "P0507",
+        "original": "Idle Control System RPM Higher Than Expected",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD summary, idle control monitor p.150",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_System_Operation_Update.pdf#page=150"
+          },
+          {
+            "label": "Audi TSB 17 20 99, crankcase breather leak",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172895-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "سرعة دوران المحرك عند الخمول أعلى من المطلوب",
+            "meaning": "رصد الكمبيوتر أن المحرك يدور بسرعة أعلى من القيمة المستهدفة وهو في وضع الخمول.",
+            "detected": "يقارن نظام التحكم سرعة الخمول المطلوبة بالمقاسة ويرصد استمرار فرق لا يستطيع التصحيح إزالته ضمن شروط المراقبة.",
+            "causes": [
+              "دخول هواء زائد عبر تسريب في نظام تهوية علبة المرفق في بعض المحركات"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Idle Control System RPM Higher Than Expected",
+            "meaning": "Engine speed during idle was higher than the controller requested.",
+            "detected": "The idle control system compares target and measured idle speed and monitors for a persistent deviation that correction cannot eliminate under monitoring conditions.",
+            "causes": [
+              "Additional air entering via a crankcase ventilation leak on certain engines"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Tomgångsvarvtal högre än begärt",
+            "meaning": "Motorvarvet på tomgång var högre än styrenhetens målvärde.",
+            "detected": "Tomgångsregleringen jämför begärt och uppmätt varvtal och söker efter en kvarstående avvikelse som inte kan regleras bort under övervakningsvillkoren.",
+            "causes": [
+              "Extra luft via läckage i vevhusventilationen i vissa motorer"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0562",
+    "en": "System Voltage Low",
+    "ar": "جهد تغذية النظام الكهربائي منخفض",
+    "sv": "Systemets matningsspänning för låg",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBDSM1801-HEV-2018.pdf#page=184",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0562",
+        "code": "P0562",
+        "original": "System Voltage Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford HEV OBD summary, system supply voltage monitor p.184",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBDSM1801-HEV-2018.pdf#page=184"
+          },
+          {
+            "label": "GM PI1381, low 12V supply/charge",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/SB-10056832-6655.pdf#page=1"
+          },
+          {
+            "label": "GM PIT6347A, low state of charge",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11015642-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "جهد تغذية النظام الكهربائي منخفض",
+            "meaning": "رصدت وحدة التحكم جهد تغذية أقل من المجال المسموح لها؛ الكود بحد ذاته لا يحدد سبب هبوط الجهد أو وحدة بعينها.",
+            "detected": "تراقب الوحدة جهد تغذيتها وتتحقق من بقائه ضمن المجال المبرمج في ظروف العمل المحددة.",
+            "causes": [
+              "انخفاض شحن البطارية",
+              "نقص تغذية البطارية من نظام الشحن"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "System Voltage Low",
+            "meaning": "A controller detected supply voltage below its permitted range; the code alone does not identify the reason for the drop or a particular failed module.",
+            "detected": "The controller monitors its supply voltage against the calibrated range under defined operating conditions.",
+            "causes": [
+              "Low battery state of charge",
+              "Insufficient battery charging supply"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Systemets matningsspänning för låg",
+            "meaning": "En styrenhet registrerade matningsspänning under sitt tillåtna område. Koden anger inte i sig orsaken till spänningsfallet eller vilken del som är defekt.",
+            "detected": "Styrenheten övervakar sin matningsspänning mot det kalibrerade området under definierade driftvillkor.",
+            "causes": [
+              "Låg batteriladdningsgrad",
+              "Otillräcklig laddning av batteriet"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  }
+]
