@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "P0128",
+    "en": "Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)",
+    "ar": "حرارة سائل التبريد أقل من درجة تنظيم الثرموستات",
+    "sv": "Kylvätsketemperatur under termostatens regleringstemperatur",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM1801.pdf#page=124",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0128",
+        "code": "P0128",
+        "original": "Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary 2018, thermostat monitor, p.124",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM1801.pdf#page=124"
+          },
+          {
+            "label": "Ford gasoline OBD summary 2014, thermostat monitor, p.127",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=127"
+          },
+          {
+            "label": "Acura bulletin 2017, thermostat seal, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10125002-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حرارة سائل التبريد أقل من درجة تنظيم الثرموستات",
+            "meaning": "لم ترتفع حرارة سائل التبريد إلى المستوى المتوقع خلال ظروف المراقبة.",
+            "detected": "يقدّر الكمبيوتر تطور حرارة سائل التبريد المتوقع أثناء التسخين ويقارن القيمة المقاسة بالنموذج المبرمج في شروط الاختبار.",
+            "causes": [
+              "ثرموستات لا يغلق بصورة صحيحة"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)",
+            "meaning": "Coolant temperature did not reach the expected level under monitoring conditions.",
+            "detected": "During warm-up the controller estimates expected coolant temperature development and compares the measured temperature against a programmed model under enabled test conditions.",
+            "causes": [
+              "Thermostat that does not close correctly"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Kylvätsketemperatur under termostatens regleringstemperatur",
+            "meaning": "Kylvätskan nådde inte förväntad temperatur under övervakningsvillkoren.",
+            "detected": "Under uppvärmning beräknar styrenheten förväntad temperaturutveckling för kylvätskan och jämför den uppmätta temperaturen med den programmerade modellen när testvillkoren uppfylls.",
+            "causes": [
+              "Termostat som inte stänger korrekt"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0171",
+    "en": "System Too Lean Bank 1",
+    "ar": "خليط الهواء والوقود فقير بالوقود — Bank 1",
+    "sv": "För mager luft-bränsleblandning — Bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=18",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0171",
+        "code": "P0171",
+        "original": "System Too Lean Bank 1",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD update 2020–2023, fuel-system monitor, p.18",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=18"
+          },
+          {
+            "label": "Ford TSB 12-2-16, mixture adaptation example",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3581/tsb12-02-16.htm"
+          },
+          {
+            "label": "Ford TSB 04-17-4, intake vacuum leak example",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3602/tsb04-17-04.htm"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خليط الهواء والوقود فقير بالوقود — Bank 1",
+            "meaning": "رصد الكمبيوتر ميل الخليط لأن يكون فقير بالوقود، حتى إن التصحيح المطلوب تجاوز المجال المقبول في الصف الذي يضم الأسطوانة رقم 1.",
+            "detected": "أثناء التحكم المغلق بالخليط يراقب الكمبيوتر تصحيحات الوقود القصيرة والطويلة؛ ويستدل على المشكلة عندما يحتاج إلى زيادة كمية الوقود المحقون بما يتجاوز المجال المسموح.",
+            "causes": [
+              "هواء زائد غير مقاس يدخل إلى السحب",
+              "خلل في تكيّف الخليط أو معايرة التحكم في بعض الأنظمة"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "System Too Lean Bank 1",
+            "meaning": "The controller detected a mixture tendency that was too lean, requiring correction beyond the allowed range on the bank containing cylinder 1.",
+            "detected": "During closed-loop mixture control the controller monitors short- and long-term fuel corrections. It identifies the fault when it needs to add fuel beyond the allowed range.",
+            "causes": [
+              "Unmetered air entering the intake",
+              "Mixture adaptation or calibration issue in some systems"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "För mager luft-bränsleblandning — Bank 1",
+            "meaning": "Styrenheten registrerade en tendens till för mager blandning som krävde korrektion utanför tillåtet område på cylinderraden med cylinder 1.",
+            "detected": "Under sluten blandningsreglering övervakar styrenheten kort- och långsiktig bränslekorrektion. Felet registreras när den behöver öka bränslemängden utanför tillåtet område.",
+            "causes": [
+              "Ouppmätt luft in i insuget",
+              "Problem med blandningsanpassning eller kalibrering i vissa system"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0172",
+    "en": "System Too Rich Bank 1",
+    "ar": "خليط الهواء والوقود غني بالوقود — Bank 1",
+    "sv": "För fet luft-bränsleblandning — Bank 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=18",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0172",
+        "code": "P0172",
+        "original": "System Too Rich Bank 1",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD update 2020–2023, fuel-system monitor, p.18",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=18"
+          },
+          {
+            "label": "Ford TSB 12-2-16, mixture adaptation example",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3581/tsb12-02-16.htm"
+          },
+          {
+            "label": "GM 18-NA-246, fuel dilution example, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10161941-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خليط الهواء والوقود غني بالوقود — Bank 1",
+            "meaning": "رصد الكمبيوتر ميل الخليط لأن يكون غني بالوقود، حتى إن التصحيح المطلوب تجاوز المجال المقبول في الصف الذي يضم الأسطوانة رقم 1.",
+            "detected": "أثناء التحكم المغلق بالخليط يراقب الكمبيوتر تصحيحات الوقود القصيرة والطويلة؛ ويستدل على المشكلة عندما يحتاج إلى تقليل كمية الوقود المحقون بما يتجاوز المجال المسموح.",
+            "causes": [
+              "اختلاط الوقود بزيت المحرك في بعض الأنظمة",
+              "خلل في تكيّف الخليط أو معايرة التحكم في بعض الأنظمة"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "System Too Rich Bank 1",
+            "meaning": "The controller detected a mixture tendency that was too rich, requiring correction beyond the allowed range on the bank containing cylinder 1.",
+            "detected": "During closed-loop mixture control the controller monitors short- and long-term fuel corrections. It identifies the fault when it needs to remove fuel beyond the allowed range.",
+            "causes": [
+              "Fuel dilution of engine oil in some systems",
+              "Mixture adaptation or calibration issue in some systems"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "För fet luft-bränsleblandning — Bank 1",
+            "meaning": "Styrenheten registrerade en tendens till för fet blandning som krävde korrektion utanför tillåtet område på cylinderraden med cylinder 1.",
+            "detected": "Under sluten blandningsreglering övervakar styrenheten kort- och långsiktig bränslekorrektion. Felet registreras när den behöver minska bränslemängden utanför tillåtet område.",
+            "causes": [
+              "Bränsleutspädning av motoroljan i vissa system",
+              "Problem med blandningsanpassning eller kalibrering i vissa system"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0174",
+    "en": "System Too Lean Bank 2",
+    "ar": "خليط الهواء والوقود فقير بالوقود — Bank 2",
+    "sv": "För mager luft-bränsleblandning — Bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=18",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0174",
+        "code": "P0174",
+        "original": "System Too Lean Bank 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD update 2020–2023, fuel-system monitor, p.18",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=18"
+          },
+          {
+            "label": "Ford TSB 12-2-16, mixture adaptation example",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3581/tsb12-02-16.htm"
+          },
+          {
+            "label": "Ford TSB 04-17-4, intake vacuum leak example",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3602/tsb04-17-04.htm"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خليط الهواء والوقود فقير بالوقود — Bank 2",
+            "meaning": "رصد الكمبيوتر ميل الخليط لأن يكون فقير بالوقود، حتى إن التصحيح المطلوب تجاوز المجال المقبول في صف الأسطوانات الآخر عند وجود صفّين.",
+            "detected": "أثناء التحكم المغلق بالخليط يراقب الكمبيوتر تصحيحات الوقود القصيرة والطويلة؛ ويستدل على المشكلة عندما يحتاج إلى زيادة كمية الوقود المحقون بما يتجاوز المجال المسموح.",
+            "causes": [
+              "هواء زائد غير مقاس يدخل إلى السحب",
+              "خلل في تكيّف الخليط أو معايرة التحكم في بعض الأنظمة"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "System Too Lean Bank 2",
+            "meaning": "The controller detected a mixture tendency that was too lean, requiring correction beyond the allowed range on the other cylinder bank where two banks exist.",
+            "detected": "During closed-loop mixture control the controller monitors short- and long-term fuel corrections. It identifies the fault when it needs to add fuel beyond the allowed range.",
+            "causes": [
+              "Unmetered air entering the intake",
+              "Mixture adaptation or calibration issue in some systems"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "För mager luft-bränsleblandning — Bank 2",
+            "meaning": "Styrenheten registrerade en tendens till för mager blandning som krävde korrektion utanför tillåtet område på den andra cylinderraden där två rader finns.",
+            "detected": "Under sluten blandningsreglering övervakar styrenheten kort- och långsiktig bränslekorrektion. Felet registreras när den behöver öka bränslemängden utanför tillåtet område.",
+            "causes": [
+              "Ouppmätt luft in i insuget",
+              "Problem med blandningsanpassning eller kalibrering i vissa system"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0175",
+    "en": "System Too Rich Bank 2",
+    "ar": "خليط الهواء والوقود غني بالوقود — Bank 2",
+    "sv": "För fet luft-bränsleblandning — Bank 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=18",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0175",
+        "code": "P0175",
+        "original": "System Too Rich Bank 2",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD update 2020–2023, fuel-system monitor, p.18",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=18"
+          },
+          {
+            "label": "Ford TSB 12-2-16, mixture adaptation example",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3581/tsb12-02-16.htm"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خليط الهواء والوقود غني بالوقود — Bank 2",
+            "meaning": "رصد الكمبيوتر ميل الخليط لأن يكون غني بالوقود، حتى إن التصحيح المطلوب تجاوز المجال المقبول في صف الأسطوانات الآخر عند وجود صفّين.",
+            "detected": "أثناء التحكم المغلق بالخليط يراقب الكمبيوتر تصحيحات الوقود القصيرة والطويلة؛ ويستدل على المشكلة عندما يحتاج إلى تقليل كمية الوقود المحقون بما يتجاوز المجال المسموح.",
+            "causes": [
+              "خلل في تكيّف الخليط أو معايرة التحكم في بعض الأنظمة"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "System Too Rich Bank 2",
+            "meaning": "The controller detected a mixture tendency that was too rich, requiring correction beyond the allowed range on the other cylinder bank where two banks exist.",
+            "detected": "During closed-loop mixture control the controller monitors short- and long-term fuel corrections. It identifies the fault when it needs to remove fuel beyond the allowed range.",
+            "causes": [
+              "Mixture adaptation or calibration issue in some systems"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "För fet luft-bränsleblandning — Bank 2",
+            "meaning": "Styrenheten registrerade en tendens till för fet blandning som krävde korrektion utanför tillåtet område på den andra cylinderraden där två rader finns.",
+            "detected": "Under sluten blandningsreglering övervakar styrenheten kort- och långsiktig bränslekorrektion. Felet registreras när den behöver minska bränslemängden utanför tillåtet område.",
+            "causes": [
+              "Problem med blandningsanpassning eller kalibrering i vissa system"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0234",
+    "en": "Turbo/Super Charger A Overboost Condition",
+    "ar": "ضغط الشحن A أعلى من المطلوب",
+    "sv": "Laddtryck A över önskad nivå",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1202.pdf#page=157",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0234",
+        "code": "P0234",
+        "original": "Turbo/Super Charger A Overboost Condition",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD monitor summary 2012, boost monitor, p.157",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1202.pdf#page=157"
+          },
+          {
+            "label": "GM PIP5927D bulletin, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11029299-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "ضغط الشحن A أعلى من المطلوب",
+            "meaning": "رصد الكمبيوتر ضغط شحن أعلى من المستوى المطلوب في ظروف المراقبة. لا يعني ذلك تلف الشاحن نفسه.",
+            "detected": "يقارن الكمبيوتر ضغط الشحن المقاس بالقيمة المطلوبة عند تحقق شروط التحكم ويرصد الفرق غير المقبول.",
+            "causes": [
+              "خلل في مسار أو مشغل التحكم بضغط الشحن"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Turbo/Super Charger A Overboost Condition",
+            "meaning": "The monitored boost pressure was above the required level under monitoring conditions; this does not establish a failed turbocharger.",
+            "detected": "The controller compares measured and requested boost under enabled control conditions and detects an excessive deviation.",
+            "causes": [
+              "Fault in boost-control actuator or control path"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Laddtryck A över önskad nivå",
+            "meaning": "Styrenheten registrerade laddtryck över önskad nivå under övervakningsvillkoren. Det fastställer inte att laddaren är defekt.",
+            "detected": "Styrenheten jämför uppmätt och begärt laddtryck när regleringen övervakas och registrerar en för stor avvikelse.",
+            "causes": [
+              "Fel i laddtrycksregleringens manöverdon eller styrväg"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0299",
+    "en": "Turbo/Super Charger A Underboost Condition",
+    "ar": "ضغط الشحن A أقل من المطلوب",
+    "sv": "Laddtryck A under önskad nivå",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1202.pdf#page=157",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0299",
+        "code": "P0299",
+        "original": "Turbo/Super Charger A Underboost Condition",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD monitor summary 2012, boost monitor, p.157",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/OBDSM1202.pdf#page=157"
+          },
+          {
+            "label": "GM PIP5927D bulletin, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11029299-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "ضغط الشحن A أقل من المطلوب",
+            "meaning": "رصد الكمبيوتر ضغط شحن أقل من المستوى المطلوب في ظروف المراقبة. لا يعني ذلك تلف الشاحن نفسه.",
+            "detected": "يقارن الكمبيوتر ضغط الشحن المقاس بالقيمة المطلوبة عند تحقق شروط التحكم ويرصد الفرق غير المقبول.",
+            "causes": [
+              "تسريب أو تلف بمسار هواء الشحن"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Turbo/Super Charger A Underboost Condition",
+            "meaning": "The monitored boost pressure was below the required level under monitoring conditions; this does not establish a failed turbocharger.",
+            "detected": "The controller compares measured and requested boost under enabled control conditions and detects an excessive deviation.",
+            "causes": [
+              "Leak or damage in the charge-air path"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Laddtryck A under önskad nivå",
+            "meaning": "Styrenheten registrerade laddtryck under önskad nivå under övervakningsvillkoren. Det fastställer inte att laddaren är defekt.",
+            "detected": "Styrenheten jämför uppmätt och begärt laddtryck när regleringen övervakas och registrerar en för stor avvikelse.",
+            "causes": [
+              "Läckage eller skada i laddluftsvägen"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0300",
+    "en": "Random/Multiple Cylinder Misfire Detected",
+    "ar": "رصد احتراق غير منتظم عشوائي أو في عدة أسطوانات",
+    "sv": "Slumpmässig eller multipel misständning registrerad",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0300",
+        "code": "P0300",
+        "original": "Random/Multiple Cylinder Misfire Detected",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD monitor summary 2014, misfire strategy, p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16"
+          },
+          {
+            "label": "GM bulletin 19-NA-233, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10183173-9999.pdf#page=1"
+          },
+          {
+            "label": "GM bulletin 16-NA-383, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf#page=1"
+          },
+          {
+            "label": "Volkswagen misfire diagnostic aid 2021, p.4",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198232-0001.pdf#page=4"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "رصد احتراق غير منتظم عشوائي أو في عدة أسطوانات",
+            "meaning": "رصد الكمبيوتر ضعفًا أو غيابًا متقطعًا للاحتراق في أسطوانات متعددة أو دون تحديد أسطوانة واحدة بثقة.",
+            "detected": "في أحد أساليب المراقبة يقيس الكمبيوتر تغير سرعة دوران عمود المرفق بين أحداث الاحتراق ويبحث عن ضعف تسارع مرتبط بالأسطوانة.",
+            "causes": [
+              "خلل بالإشعال في محرك البنزين",
+              "خلل بحاقن الوقود",
+              "انخفاض ضغط الانضغاط أو خلل بالصمامات"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Random/Multiple Cylinder Misfire Detected",
+            "meaning": "The engine controller detected irregular combustion events that were random, multiple or not reliably assigned to one cylinder.",
+            "detected": "One monitoring method evaluates crankshaft speed changes between combustion events to identify a weaker acceleration contribution from a cylinder.",
+            "causes": [
+              "Ignition fault on spark-ignition engines",
+              "Fuel injector fault",
+              "Low cylinder compression or valve issue"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Slumpmässig eller multipel misständning registrerad",
+            "meaning": "Motorstyrenheten registrerade slumpmässiga eller flera uteblivna eller oregelbundna förbränningar, utan säker koppling till en enda cylinder.",
+            "detected": "En övervakningsmetod bedömer förändringar i vevaxelns rotationshastighet mellan förbränningarna och upptäcker svagare acceleration från en cylinder.",
+            "causes": [
+              "Tändningsfel i bensinmotor",
+              "Fel på bränsleinsprutare",
+              "Låg kompression eller ventilproblem"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0301",
+    "en": "Cylinder 1 Misfire Detected",
+    "ar": "رصد احتراق غير منتظم في الأسطوانة 1",
+    "sv": "Misständning registrerad i cylinder 1",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0301",
+        "code": "P0301",
+        "original": "Cylinder 1 Misfire Detected",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD monitor summary 2014, misfire strategy, p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16"
+          },
+          {
+            "label": "GM bulletin 19-NA-233, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10183173-9999.pdf#page=1"
+          },
+          {
+            "label": "GM bulletin 16-NA-383, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf#page=1"
+          },
+          {
+            "label": "Volkswagen misfire diagnostic aid 2021, p.4",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198232-0001.pdf#page=4"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "رصد احتراق غير منتظم في الأسطوانة 1",
+            "meaning": "رصد الكمبيوتر ضعفًا أو غيابًا للاحتراق منسوبًا إلى الأسطوانة 1؛ لا يعني ذلك بالضرورة عطل الإشعال.",
+            "detected": "في أحد أساليب المراقبة يقيس الكمبيوتر تغير سرعة دوران عمود المرفق بين أحداث الاحتراق ويبحث عن ضعف تسارع مرتبط بالأسطوانة.",
+            "causes": [
+              "خلل بالإشعال في محرك البنزين",
+              "خلل بحاقن الوقود",
+              "انخفاض ضغط الانضغاط أو خلل بالصمامات"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 1 Misfire Detected",
+            "meaning": "The engine controller detected irregular or unsuccessful combustion events attributed to cylinder 1.",
+            "detected": "One monitoring method evaluates crankshaft speed changes between combustion events to identify a weaker acceleration contribution from a cylinder.",
+            "causes": [
+              "Ignition fault on spark-ignition engines",
+              "Fuel injector fault",
+              "Low cylinder compression or valve issue"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Misständning registrerad i cylinder 1",
+            "meaning": "Motorstyrenheten registrerade oregelbunden eller utebliven förbränning som hänfördes till cylinder 1.",
+            "detected": "En övervakningsmetod bedömer förändringar i vevaxelns rotationshastighet mellan förbränningarna och upptäcker svagare acceleration från en cylinder.",
+            "causes": [
+              "Tändningsfel i bensinmotor",
+              "Fel på bränsleinsprutare",
+              "Låg kompression eller ventilproblem"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0302",
+    "en": "Cylinder 2 Misfire Detected",
+    "ar": "رصد احتراق غير منتظم في الأسطوانة 2",
+    "sv": "Misständning registrerad i cylinder 2",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0302",
+        "code": "P0302",
+        "original": "Cylinder 2 Misfire Detected",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD monitor summary 2014, misfire strategy, p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16"
+          },
+          {
+            "label": "GM bulletin 19-NA-233, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10183173-9999.pdf#page=1"
+          },
+          {
+            "label": "GM bulletin 16-NA-383, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf#page=1"
+          },
+          {
+            "label": "Volkswagen misfire diagnostic aid 2021, p.4",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198232-0001.pdf#page=4"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "رصد احتراق غير منتظم في الأسطوانة 2",
+            "meaning": "رصد الكمبيوتر ضعفًا أو غيابًا للاحتراق منسوبًا إلى الأسطوانة 2؛ لا يعني ذلك بالضرورة عطل الإشعال.",
+            "detected": "في أحد أساليب المراقبة يقيس الكمبيوتر تغير سرعة دوران عمود المرفق بين أحداث الاحتراق ويبحث عن ضعف تسارع مرتبط بالأسطوانة.",
+            "causes": [
+              "خلل بالإشعال في محرك البنزين",
+              "خلل بحاقن الوقود",
+              "انخفاض ضغط الانضغاط أو خلل بالصمامات"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 2 Misfire Detected",
+            "meaning": "The engine controller detected irregular or unsuccessful combustion events attributed to cylinder 2.",
+            "detected": "One monitoring method evaluates crankshaft speed changes between combustion events to identify a weaker acceleration contribution from a cylinder.",
+            "causes": [
+              "Ignition fault on spark-ignition engines",
+              "Fuel injector fault",
+              "Low cylinder compression or valve issue"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Misständning registrerad i cylinder 2",
+            "meaning": "Motorstyrenheten registrerade oregelbunden eller utebliven förbränning som hänfördes till cylinder 2.",
+            "detected": "En övervakningsmetod bedömer förändringar i vevaxelns rotationshastighet mellan förbränningarna och upptäcker svagare acceleration från en cylinder.",
+            "causes": [
+              "Tändningsfel i bensinmotor",
+              "Fel på bränsleinsprutare",
+              "Låg kompression eller ventilproblem"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0303",
+    "en": "Cylinder 3 Misfire Detected",
+    "ar": "رصد احتراق غير منتظم في الأسطوانة 3",
+    "sv": "Misständning registrerad i cylinder 3",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0303",
+        "code": "P0303",
+        "original": "Cylinder 3 Misfire Detected",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD monitor summary 2014, misfire strategy, p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16"
+          },
+          {
+            "label": "GM bulletin 19-NA-233, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10183173-9999.pdf#page=1"
+          },
+          {
+            "label": "GM bulletin 16-NA-383, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf#page=1"
+          },
+          {
+            "label": "Volkswagen misfire diagnostic aid 2021, p.4",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198232-0001.pdf#page=4"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "رصد احتراق غير منتظم في الأسطوانة 3",
+            "meaning": "رصد الكمبيوتر ضعفًا أو غيابًا للاحتراق منسوبًا إلى الأسطوانة 3؛ لا يعني ذلك بالضرورة عطل الإشعال.",
+            "detected": "في أحد أساليب المراقبة يقيس الكمبيوتر تغير سرعة دوران عمود المرفق بين أحداث الاحتراق ويبحث عن ضعف تسارع مرتبط بالأسطوانة.",
+            "causes": [
+              "خلل بالإشعال في محرك البنزين",
+              "خلل بحاقن الوقود",
+              "انخفاض ضغط الانضغاط أو خلل بالصمامات"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 3 Misfire Detected",
+            "meaning": "The engine controller detected irregular or unsuccessful combustion events attributed to cylinder 3.",
+            "detected": "One monitoring method evaluates crankshaft speed changes between combustion events to identify a weaker acceleration contribution from a cylinder.",
+            "causes": [
+              "Ignition fault on spark-ignition engines",
+              "Fuel injector fault",
+              "Low cylinder compression or valve issue"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Misständning registrerad i cylinder 3",
+            "meaning": "Motorstyrenheten registrerade oregelbunden eller utebliven förbränning som hänfördes till cylinder 3.",
+            "detected": "En övervakningsmetod bedömer förändringar i vevaxelns rotationshastighet mellan förbränningarna och upptäcker svagare acceleration från en cylinder.",
+            "causes": [
+              "Tändningsfel i bensinmotor",
+              "Fel på bränsleinsprutare",
+              "Låg kompression eller ventilproblem"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0304",
+    "en": "Cylinder 4 Misfire Detected",
+    "ar": "رصد احتراق غير منتظم في الأسطوانة 4",
+    "sv": "Misständning registrerad i cylinder 4",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0304",
+        "code": "P0304",
+        "original": "Cylinder 4 Misfire Detected",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD monitor summary 2014, misfire strategy, p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16"
+          },
+          {
+            "label": "GM bulletin 19-NA-233, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10183173-9999.pdf#page=1"
+          },
+          {
+            "label": "GM bulletin 16-NA-383, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf#page=1"
+          },
+          {
+            "label": "Volkswagen misfire diagnostic aid 2021, p.4",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198232-0001.pdf#page=4"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "رصد احتراق غير منتظم في الأسطوانة 4",
+            "meaning": "رصد الكمبيوتر ضعفًا أو غيابًا للاحتراق منسوبًا إلى الأسطوانة 4؛ لا يعني ذلك بالضرورة عطل الإشعال.",
+            "detected": "في أحد أساليب المراقبة يقيس الكمبيوتر تغير سرعة دوران عمود المرفق بين أحداث الاحتراق ويبحث عن ضعف تسارع مرتبط بالأسطوانة.",
+            "causes": [
+              "خلل بالإشعال في محرك البنزين",
+              "خلل بحاقن الوقود",
+              "انخفاض ضغط الانضغاط أو خلل بالصمامات"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 4 Misfire Detected",
+            "meaning": "The engine controller detected irregular or unsuccessful combustion events attributed to cylinder 4.",
+            "detected": "One monitoring method evaluates crankshaft speed changes between combustion events to identify a weaker acceleration contribution from a cylinder.",
+            "causes": [
+              "Ignition fault on spark-ignition engines",
+              "Fuel injector fault",
+              "Low cylinder compression or valve issue"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Misständning registrerad i cylinder 4",
+            "meaning": "Motorstyrenheten registrerade oregelbunden eller utebliven förbränning som hänfördes till cylinder 4.",
+            "detected": "En övervakningsmetod bedömer förändringar i vevaxelns rotationshastighet mellan förbränningarna och upptäcker svagare acceleration från en cylinder.",
+            "causes": [
+              "Tändningsfel i bensinmotor",
+              "Fel på bränsleinsprutare",
+              "Låg kompression eller ventilproblem"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0305",
+    "en": "Cylinder 5 Misfire Detected",
+    "ar": "رصد احتراق غير منتظم في الأسطوانة 5",
+    "sv": "Misständning registrerad i cylinder 5",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0305",
+        "code": "P0305",
+        "original": "Cylinder 5 Misfire Detected",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD monitor summary 2014, misfire strategy, p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16"
+          },
+          {
+            "label": "GM bulletin 19-NA-233, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10183173-9999.pdf#page=1"
+          },
+          {
+            "label": "GM bulletin 16-NA-383, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf#page=1"
+          },
+          {
+            "label": "Volkswagen misfire diagnostic aid 2021, p.4",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198232-0001.pdf#page=4"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "رصد احتراق غير منتظم في الأسطوانة 5",
+            "meaning": "رصد الكمبيوتر ضعفًا أو غيابًا للاحتراق منسوبًا إلى الأسطوانة 5؛ لا يعني ذلك بالضرورة عطل الإشعال.",
+            "detected": "في أحد أساليب المراقبة يقيس الكمبيوتر تغير سرعة دوران عمود المرفق بين أحداث الاحتراق ويبحث عن ضعف تسارع مرتبط بالأسطوانة.",
+            "causes": [
+              "خلل بالإشعال في محرك البنزين",
+              "خلل بحاقن الوقود",
+              "انخفاض ضغط الانضغاط أو خلل بالصمامات"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 5 Misfire Detected",
+            "meaning": "The engine controller detected irregular or unsuccessful combustion events attributed to cylinder 5.",
+            "detected": "One monitoring method evaluates crankshaft speed changes between combustion events to identify a weaker acceleration contribution from a cylinder.",
+            "causes": [
+              "Ignition fault on spark-ignition engines",
+              "Fuel injector fault",
+              "Low cylinder compression or valve issue"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Misständning registrerad i cylinder 5",
+            "meaning": "Motorstyrenheten registrerade oregelbunden eller utebliven förbränning som hänfördes till cylinder 5.",
+            "detected": "En övervakningsmetod bedömer förändringar i vevaxelns rotationshastighet mellan förbränningarna och upptäcker svagare acceleration från en cylinder.",
+            "causes": [
+              "Tändningsfel i bensinmotor",
+              "Fel på bränsleinsprutare",
+              "Låg kompression eller ventilproblem"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0306",
+    "en": "Cylinder 6 Misfire Detected",
+    "ar": "رصد احتراق غير منتظم في الأسطوانة 6",
+    "sv": "Misständning registrerad i cylinder 6",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0306",
+        "code": "P0306",
+        "original": "Cylinder 6 Misfire Detected",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD monitor summary 2014, misfire strategy, p.16",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBDSM1404.pdf#page=16"
+          },
+          {
+            "label": "GM bulletin 19-NA-233, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10183173-9999.pdf#page=1"
+          },
+          {
+            "label": "GM bulletin 16-NA-383, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf#page=1"
+          },
+          {
+            "label": "Volkswagen misfire diagnostic aid 2021, p.4",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198232-0001.pdf#page=4"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "رصد احتراق غير منتظم في الأسطوانة 6",
+            "meaning": "رصد الكمبيوتر ضعفًا أو غيابًا للاحتراق منسوبًا إلى الأسطوانة 6؛ لا يعني ذلك بالضرورة عطل الإشعال.",
+            "detected": "في أحد أساليب المراقبة يقيس الكمبيوتر تغير سرعة دوران عمود المرفق بين أحداث الاحتراق ويبحث عن ضعف تسارع مرتبط بالأسطوانة.",
+            "causes": [
+              "خلل بالإشعال في محرك البنزين",
+              "خلل بحاقن الوقود",
+              "انخفاض ضغط الانضغاط أو خلل بالصمامات"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Cylinder 6 Misfire Detected",
+            "meaning": "The engine controller detected irregular or unsuccessful combustion events attributed to cylinder 6.",
+            "detected": "One monitoring method evaluates crankshaft speed changes between combustion events to identify a weaker acceleration contribution from a cylinder.",
+            "causes": [
+              "Ignition fault on spark-ignition engines",
+              "Fuel injector fault",
+              "Low cylinder compression or valve issue"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Misständning registrerad i cylinder 6",
+            "meaning": "Motorstyrenheten registrerade oregelbunden eller utebliven förbränning som hänfördes till cylinder 6.",
+            "detected": "En övervakningsmetod bedömer förändringar i vevaxelns rotationshastighet mellan förbränningarna och upptäcker svagare acceleration från en cylinder.",
+            "causes": [
+              "Tändningsfel i bensinmotor",
+              "Fel på bränsleinsprutare",
+              "Låg kompression eller ventilproblem"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0401",
+    "en": "Exhaust Gas Recirculation Flow Insufficient Detected",
+    "ar": "تدفق إعادة تدوير غازات العادم (EGR) أقل من المطلوب",
+    "sv": "EGR-flöde mindre än begärt",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=35",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0401",
+        "code": "P0401",
+        "original": "Exhaust Gas Recirculation Flow Insufficient Detected",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary 2023, EGR monitor, p.35",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=35"
+          },
+          {
+            "label": "Ford TSB 09-15-6",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3633/tsb09-15-06.htm"
+          },
+          {
+            "label": "Ford TSB 04-11-1",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3521/tsb04-11-01.htm"
+          },
+          {
+            "label": "Ford TSB 08-26-12",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3609/tsb08-26-12.htm"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "تدفق إعادة تدوير غازات العادم (EGR) أقل من المطلوب",
+            "meaning": "رصد الكمبيوتر أن كمية غاز العادم المعاد إلى مسار السحب أقل من الكمية المتوقعة.",
+            "detected": "في بعض الأنظمة يقدّر الكمبيوتر التدفق من قراءات الهواء أو فرق الضغط ويقارن التدفق المقدّر بالمطلوب أثناء عمل المراقبة.",
+            "causes": [
+              "رواسب في مسار أو مكونات EGR",
+              "خلل بقراءات تدفق الهواء أو فرق الضغط",
+              "تسريب في مسار السحب أو العادم"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Exhaust Gas Recirculation Flow Insufficient Detected",
+            "meaning": "The controller detected less recirculated exhaust gas flow than expected.",
+            "detected": "Some systems infer recirculated flow from airflow or pressure-difference measurements and compare that estimate with required flow during monitoring.",
+            "causes": [
+              "Deposits in the EGR path or components",
+              "Airflow or differential-pressure measurement fault",
+              "Intake or exhaust path leak"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "EGR-flöde mindre än begärt",
+            "meaning": "Styrenheten registrerade mindre återcirkulerat avgasflöde än förväntat.",
+            "detected": "Vissa system uppskattar flödet utifrån luftflöde eller tryckskillnad och jämför uppskattningen med begärt flöde under övervakningen.",
+            "causes": [
+              "Avlagringar i EGR-väg eller komponenter",
+              "Felaktig luftflödes- eller differenstrycksmätning",
+              "Läckage i insugs- eller avgasväg"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0402",
+    "en": "Exhaust Gas Recirculation A Flow Excessive Detected",
+    "ar": "تدفق إعادة تدوير غازات العادم (EGR) أكبر من المطلوب",
+    "sv": "EGR-flöde större än begärt",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=35",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0402",
+        "code": "P0402",
+        "original": "Exhaust Gas Recirculation A Flow Excessive Detected",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford diesel OBD summary 2023, EGR monitor, p.35",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf#page=35"
+          },
+          {
+            "label": "Ford TSB 09-15-6",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3633/tsb09-15-06.htm"
+          },
+          {
+            "label": "Ford TSB 04-11-1",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3521/tsb04-11-01.htm"
+          },
+          {
+            "label": "Ford TSB 08-26-12",
+            "url": "https://www.fordservicecontent.com/Ford_Content/pubs/content/~WT/~MUS~LEN/3609/tsb08-26-12.htm"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "تدفق إعادة تدوير غازات العادم (EGR) أكبر من المطلوب",
+            "meaning": "رصد الكمبيوتر أن كمية غاز العادم المعاد إلى مسار السحب أكبر من الكمية المتوقعة.",
+            "detected": "في بعض الأنظمة يقدّر الكمبيوتر التدفق من قراءات الهواء أو فرق الضغط ويقارن التدفق المقدّر بالمطلوب أثناء عمل المراقبة.",
+            "causes": [
+              "خلل بحساس فرق الضغط أو تراكم رواسب في مكونات EGR"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Exhaust Gas Recirculation A Flow Excessive Detected",
+            "meaning": "The controller detected greater recirculated exhaust gas flow than expected.",
+            "detected": "Some systems infer recirculated flow from airflow or pressure-difference measurements and compare that estimate with required flow during monitoring.",
+            "causes": [
+              "Differential-pressure sensor fault or deposits affecting EGR components"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "EGR-flöde större än begärt",
+            "meaning": "Styrenheten registrerade större återcirkulerat avgasflöde än förväntat.",
+            "detected": "Vissa system uppskattar flödet utifrån luftflöde eller tryckskillnad och jämför uppskattningen med begärt flöde under övervakningen.",
+            "causes": [
+              "Fel på differenstryckgivaren eller avlagringar i EGR-komponenter"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0442",
+    "en": "Evaporative Emission System Leak Detected (small leak)",
+    "ar": "رصد تسرّب صغير في نظام أبخرة الوقود (EVAP)",
+    "sv": "Litet läckage registrerat i bränsleångsystemet (EVAP)",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=7",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0442",
+        "code": "P0442",
+        "original": "Evaporative Emission System Leak Detected (small leak)",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD update 2020–2023, EVAP monitoring, p.7",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=7"
+          },
+          {
+            "label": "Ford gasoline OBD update 2020–2023, natural vacuum monitoring, p.10",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=10"
+          },
+          {
+            "label": "Mazda EVAP leak bulletin, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10129576-9999.pdf#page=1"
+          },
+          {
+            "label": "Nissan EVAP leak bulletin, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10184003-0001.pdf#page=1"
+          },
+          {
+            "label": "Infiniti EVAP leak bulletin, p.2",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190184-0001.pdf#page=2"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "رصد تسرّب صغير في نظام أبخرة الوقود (EVAP)",
+            "meaning": "لم يحافظ نظام احتواء أبخرة الوقود على الإحكام المتوقع. صنّف الكمبيوتر النتيجة كتسرّب صغير دون تحديد موقعه.",
+            "detected": "تراقب بعض الأنظمة تغيّر الضغط أو الفراغ في المسار المغلق أثناء الاختبار؛ تختلف طريقة إنشاء الفراغ ومراقبته حسب السيارة.",
+            "causes": [
+              "غطاء خزان الوقود غير محكم إذا كانت السيارة مجهّزة به",
+              "تسرّب داخلي في صمام تطهير الأبخرة"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Evaporative Emission System Leak Detected (small leak)",
+            "meaning": "The fuel-vapor containment system did not maintain the expected seal. The monitor classified the result as a small leak; it did not locate it.",
+            "detected": "Some systems track pressure or vacuum change in the closed path during a leak test; how the vacuum is created and monitored varies by vehicle.",
+            "causes": [
+              "Fuel filler cap not sealing when fitted",
+              "Internal leak through the vapor purge valve"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Litet läckage registrerat i bränsleångsystemet (EVAP)",
+            "meaning": "Bränsleångsystemet upprätthöll inte förväntad täthet. Övervakningen klassade resultatet som litet läckage utan att ange plats.",
+            "detected": "Vissa system följer hur tryck eller undertryck förändras i den slutna vägen under ett läckagetest; hur undertrycket skapas och övervakas varierar.",
+            "causes": [
+              "Otätt tanklock om ett sådant finns",
+              "Internt läckage genom avluftningsventilen (purge)"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0455",
+    "en": "Evaporative Emission System Leak Detected (large leak)",
+    "ar": "رصد تسرّب كبير في نظام أبخرة الوقود (EVAP)",
+    "sv": "Stort läckage registrerat i bränsleångsystemet (EVAP)",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=7",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0455",
+        "code": "P0455",
+        "original": "Evaporative Emission System Leak Detected (large leak)",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD update 2020–2023, EVAP monitoring, p.7",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=7"
+          },
+          {
+            "label": "Ford gasoline OBD update 2020–2023, natural vacuum monitoring, p.10",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=10"
+          },
+          {
+            "label": "Mazda EVAP leak bulletin, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10129576-9999.pdf#page=1"
+          },
+          {
+            "label": "Nissan EVAP leak bulletin, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10184003-0001.pdf#page=1"
+          },
+          {
+            "label": "Infiniti EVAP leak bulletin, p.2",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190184-0001.pdf#page=2"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "رصد تسرّب كبير في نظام أبخرة الوقود (EVAP)",
+            "meaning": "لم يحافظ نظام احتواء أبخرة الوقود على الإحكام المتوقع. صنّف الكمبيوتر النتيجة كتسرّب كبير دون تحديد موقعه.",
+            "detected": "تراقب بعض الأنظمة تغيّر الضغط أو الفراغ في المسار المغلق أثناء الاختبار؛ تختلف طريقة إنشاء الفراغ ومراقبته حسب السيارة.",
+            "causes": [
+              "غطاء خزان الوقود غير محكم إذا كانت السيارة مجهّزة به",
+              "تسرّب داخلي في صمام تطهير الأبخرة"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Evaporative Emission System Leak Detected (large leak)",
+            "meaning": "The fuel-vapor containment system did not maintain the expected seal. The monitor classified the result as a large leak; it did not locate it.",
+            "detected": "Some systems track pressure or vacuum change in the closed path during a leak test; how the vacuum is created and monitored varies by vehicle.",
+            "causes": [
+              "Fuel filler cap not sealing when fitted",
+              "Internal leak through the vapor purge valve"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Stort läckage registrerat i bränsleångsystemet (EVAP)",
+            "meaning": "Bränsleångsystemet upprätthöll inte förväntad täthet. Övervakningen klassade resultatet som stort läckage utan att ange plats.",
+            "detected": "Vissa system följer hur tryck eller undertryck förändras i den slutna vägen under ett läckagetest; hur undertrycket skapas och övervakas varierar.",
+            "causes": [
+              "Otätt tanklock om ett sådant finns",
+              "Internt läckage genom avluftningsventilen (purge)"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0456",
+    "en": "Evaporative Emission System Leak Detected (very small leak)",
+    "ar": "رصد تسرّب صغير جدًا في نظام أبخرة الوقود (EVAP)",
+    "sv": "Mycket litet läckage registrerat i bränsleångsystemet (EVAP)",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=7",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0456",
+        "code": "P0456",
+        "original": "Evaporative Emission System Leak Detected (very small leak)",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford gasoline OBD update 2020–2023, EVAP monitoring, p.7",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=7"
+          },
+          {
+            "label": "Ford gasoline OBD update 2020–2023, natural vacuum monitoring, p.10",
+            "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/OBDII/OBD-Operations-Summary-Gasoline-2020-2023-Update.pdf#page=10"
+          },
+          {
+            "label": "Mazda EVAP leak bulletin, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10129576-9999.pdf#page=1"
+          },
+          {
+            "label": "Nissan EVAP leak bulletin, p.1",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10184003-0001.pdf#page=1"
+          },
+          {
+            "label": "Infiniti EVAP leak bulletin, p.2",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190184-0001.pdf#page=2"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "رصد تسرّب صغير جدًا في نظام أبخرة الوقود (EVAP)",
+            "meaning": "لم يحافظ نظام احتواء أبخرة الوقود على الإحكام المتوقع. صنّف الكمبيوتر النتيجة كتسرّب صغير جدًا دون تحديد موقعه.",
+            "detected": "تراقب بعض الأنظمة تغيّر الضغط أو الفراغ في المسار المغلق أثناء الاختبار؛ تختلف طريقة إنشاء الفراغ ومراقبته حسب السيارة.",
+            "causes": [
+              "غطاء خزان الوقود غير محكم إذا كانت السيارة مجهّزة به",
+              "تسرّب داخلي في صمام تطهير الأبخرة"
+            ],
+            "note": "طريقة المراقبة والأسباب الموضّحة أمثلة موثّقة، وقد تختلف حسب السيارة ونظامها. الكود لا يثبت تلف قطعة بعينها."
+          },
+          "en": {
+            "definition": "Evaporative Emission System Leak Detected (very small leak)",
+            "meaning": "The fuel-vapor containment system did not maintain the expected seal. The monitor classified the result as a very small leak; it did not locate it.",
+            "detected": "Some systems track pressure or vacuum change in the closed path during a leak test; how the vacuum is created and monitored varies by vehicle.",
+            "causes": [
+              "Fuel filler cap not sealing when fitted",
+              "Internal leak through the vapor purge valve"
+            ],
+            "note": "Monitor and cause examples are documented but may vary by vehicle and system. The code does not establish a failed part."
+          },
+          "sv": {
+            "definition": "Mycket litet läckage registrerat i bränsleångsystemet (EVAP)",
+            "meaning": "Bränsleångsystemet upprätthöll inte förväntad täthet. Övervakningen klassade resultatet som mycket litet läckage utan att ange plats.",
+            "detected": "Vissa system följer hur tryck eller undertryck förändras i den slutna vägen under ett läckagetest; hur undertrycket skapas och övervakas varierar.",
+            "causes": [
+              "Otätt tanklock om ett sådant finns",
+              "Internt läckage genom avluftningsventilen (purge)"
+            ],
+            "note": "Övervakningen och orsakerna är dokumenterade exempel som kan variera mellan fordon och system. Koden bevisar inte att en viss del är defekt."
+          }
+        }
+      }
+    }
+  }
+]
