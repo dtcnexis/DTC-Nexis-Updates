@@ -1,0 +1,133 @@
+[
+  {
+    "id": "B108107:ford",
+    "en": "Temperature Door / Actuator — Mechanical Failure",
+    "ar": "خلل ميكانيكي في حركة بوابة مزج الهواء الحراري أو محرّكها",
+    "sv": "Temperaturspjäll/ställdon — mekaniskt fel",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10178009-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "B108107",
+        "code": "B1081:07",
+        "original": "Temperature Door / Actuator — Mechanical Failure",
+        "diagram": "B108107",
+        "scope": {
+          "make": "Ford",
+          "models": [
+            "F-150"
+          ],
+          "from": 2015,
+          "to": 2019,
+          "ecu": "FCIM",
+          "market": "US/CA",
+          "engineCode": null
+        },
+        "sources": [
+          {
+            "label": "Ford TSB 20-2236",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10178009-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل ميكانيكي في حركة بوابة مزج الهواء الحراري أو محرّكها",
+            "meaning": "رُصد خلل في حركة بوابة مزج الهواء الساخن والبارد، أو محرّكها، وقد لا تتغير حرارة هواء المقصورة حسب اختيار السائق.",
+            "detected": "تطلب وحدة التكييف تغيير موضع البوابة. يشير الكود إلى خلل ميكانيكي في الحركة المتوقعة؛ طريقة الرصد الدقيقة غير مبيّنة في النشرة.",
+            "causes": [
+              "انحشار بوابة مزج الهواء",
+              "تعثر أو توقف محرّك البوابة"
+            ],
+            "note": "لا يثبت الكود تلف المكيف أو المحرك حتماً. المرجع لفورد واللاحقة 07 فقط؛ انطباق نشرة 20-2236 مشروط بتجهيزات التكييف المذكورة فيها."
+          },
+          "en": {
+            "definition": "Temperature Door / Actuator — Mechanical Failure",
+            "meaning": "A mechanical movement problem was detected in the temperature blend door or its actuator; cabin outlet temperature may not follow the requested setting.",
+            "detected": "The HVAC module requests a change in door position. The code indicates a mechanical movement fault; the bulletin does not specify the exact detection method.",
+            "causes": [
+              "Blend door jammed",
+              "Actuator movement obstructed or stalled"
+            ],
+            "note": "This does not prove actuator failure. Ford reference with suffix 07 only; TSB 20-2236 applies to the climate configurations stated in the bulletin."
+          },
+          "sv": {
+            "definition": "Temperaturspjäll/ställdon — mekaniskt fel",
+            "meaning": "Ett mekaniskt rörelsefel i temperaturspjället eller ställdonet har registrerats. Lufttemperaturen kan avvika från vald inställning.",
+            "detected": "Klimatstyrenheten begär ett nytt spjälläge. Koden avser mekaniskt rörelsefel; bulletinen anger inte exakt hur det upptäcks.",
+            "causes": [
+              "Temperaturspjäll kärvar",
+              "Ställdonets rörelse hindras eller stannar"
+            ],
+            "note": "Koden bevisar inte att ställdonet är defekt. Ford-referens, suffix 07; TSB 20-2236 gäller de klimatanläggningar som anges där."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "C00312F:ram",
+    "en": "Left Front Wheel Speed Sensor — Signal Erratic",
+    "ar": "إشارة حساس سرعة العجلة الأمامية اليسرى غير منتظمة",
+    "sv": "Vänster främre hjulhastighetsgivare — oregelbunden signal",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10224950-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "C00312F",
+        "code": "C0031-2F",
+        "original": "Left Front Wheel Speed Sensor — Signal Erratic",
+        "diagram": "C00312F",
+        "scope": {
+          "make": "Ram",
+          "models": [
+            "2500",
+            "3500"
+          ],
+          "from": 2017,
+          "to": 2017,
+          "ecu": "ABS",
+          "market": "US/CA",
+          "engineCode": null
+        },
+        "sources": [
+          {
+            "label": "RAM TSB 05-005-17",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10224950-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "إشارة حساس سرعة العجلة الأمامية اليسرى غير منتظمة",
+            "meaning": "رصدت وحدة ABS اضطراب إشارة سرعة العجلة الأمامية اليسرى، فلا تمثل دورانها بصورة موثوقة.",
+            "detected": "يرسل حساس السرعة معلومات إلى ABS عند دوران العجلة. الإشارة غير المنتظمة تعني خللاً مرصوداً؛ مثال توضيحي عند ثبات السرعة هو نبضات مفقودة أو غير منتظمة. نوع الحساس ومعايير الرصد الدقيقة تختلف.",
+            "causes": [
+              "خلل في الحساس أو إشارته",
+              "تضرر أسلاك أو موصل الحساس"
+            ],
+            "note": "لا يثبت الكود أن الحساس نفسه تالف. النشرة خاصة بتجهيزات وتواريخ إنتاج محددة."
+          },
+          "en": {
+            "definition": "Left Front Wheel Speed Sensor — Signal Erratic",
+            "meaning": "The ABS module detected an erratic left-front wheel speed signal that did not reliably represent wheel rotation.",
+            "detected": "The speed sensor sends wheel-speed information to ABS. At constant wheel speed, irregular or missing pulses illustrate a possible signal disturbance; actual sensor type and detection criteria vary.",
+            "causes": [
+              "Sensor or signal fault",
+              "Damaged sensor wiring or connector"
+            ],
+            "note": "The code does not prove the sensor itself has failed. Bulletin applicability depends on the specified build and transfer-case configuration."
+          },
+          "sv": {
+            "definition": "Vänster främre hjulhastighetsgivare — oregelbunden signal",
+            "meaning": "ABS-enheten har registrerat en oregelbunden signal från vänster framhjul som inte tillförlitligt återger hjulets rotation.",
+            "detected": "Givaren skickar hastighetsinformation till ABS. Vid konstant hjulhastighet illustrerar oregelbundna eller uteblivna pulser en möjlig signalstörning; givartyp och detektionsvillkor varierar.",
+            "causes": [
+              "Fel i givaren eller signalen",
+              "Skadad ledning eller kontakt till givaren"
+            ],
+            "note": "Koden bevisar inte att själva givaren är defekt. Bulletinen gäller angivna tillverkningsdatum och fördelningslådor."
+          }
+        }
+      }
+    }
+  }
+]

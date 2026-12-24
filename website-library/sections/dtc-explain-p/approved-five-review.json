@@ -1,0 +1,130 @@
+[
+  {
+    "id": "P0420",
+    "en": "Catalyst System Efficiency Below Threshold — Bank 1",
+    "ar": "كفاءة المحوّل الحفّاز (دبّة البيئة) أقل من الحد المطلوب — Bank 1",
+    "sv": "Katalysatorsystemets verkningsgrad under gränsvärdet — Bank 1",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10160432-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0420",
+        "code": "P0420",
+        "original": "Catalyst System Efficiency Below Threshold — Bank 1",
+        "diagram": "P0420",
+        "sources": [
+          {
+            "label": "JLR SSM74404",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10160432-9999.pdf#page=1"
+          },
+          {
+            "label": "Toyota T-TT-0686-22",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10210372-9999.pdf#page=1"
+          },
+          {
+            "label": "Subaru 09-110-23",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10244906-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "كفاءة المحوّل الحفّاز (دبّة البيئة) أقل من الحد المطلوب — Bank 1",
+            "meaning": "رصد الكمبيوتر أن دبّة البيئة لا تعالج غازات العادم بالكفاءة المطلوبة. Bank 1 جهة الأسطوانات التي تحتوي على الأسطوانة رقم 1.",
+            "detected": "في محرك بنزين مثلًا، يقارن الكمبيوتر إشارتَي حسّاسَي الأكسجين قبل المحوّل وبعده. إذا تشابهت الإشارتان أكثر مما يتوقعه، قد يسجّل انخفاض الكفاءة. عادةً يقل تذبذب إشارة الحساس بعد المحوّل.",
+            "causes": [
+              "انخفاض كفاءة المحوّل الحفّاز",
+              "خلل في حساس الأكسجين",
+              "تسرّب في نظام العادم",
+              "خلل في خليط الهواء والوقود أو الاحتراق"
+            ],
+            "note": "الكود يوضح ما رصده الكمبيوتر، ولا يحدد القطعة التالفة وحدها. المثال ليس خاصًا بمحرك الديزل."
+          },
+          "en": {
+            "definition": "Catalyst System Efficiency Below Threshold — Bank 1",
+            "meaning": "The ECU detected below-required catalyst efficiency. Bank 1 contains cylinder 1.",
+            "detected": "In a conventional gasoline example, the ECU compares upstream and downstream oxygen sensor signals. Normally the downstream signal fluctuates less. Excessive similarity can indicate below-threshold efficiency.",
+            "causes": [
+              "Reduced catalytic converter efficiency",
+              "Oxygen sensor fault",
+              "Exhaust leak",
+              "Air–fuel mixture or combustion fault"
+            ],
+            "note": "The code does not identify a failed component; this example is not diesel-specific."
+          },
+          "sv": {
+            "definition": "Katalysatorsystemets verkningsgrad under gränsvärdet — Bank 1",
+            "meaning": "Styrenheten har registrerat för låg katalysatoreffektivitet. Bank 1 innehåller cylinder 1.",
+            "detected": "I ett exempel med konventionell bensinmotor jämför styrenheten signalerna från lambdasonderna före och efter katalysatorn. Signalen efter katalysatorn varierar normalt mindre. Alltför lika signaler kan indikera för låg effektivitet.",
+            "causes": [
+              "Nedsatt katalysatoreffektivitet",
+              "Fel på lambdasond",
+              "Läckage i avgassystemet",
+              "Fel i luft–bränsleblandning eller förbränning"
+            ],
+            "note": "Koden anger inte ensam vilken komponent som är defekt. Exemplet är inte dieselspecifikt."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0117",
+    "en": "Engine Coolant Temperature Sensor Circuit Low Input",
+    "ar": "انخفاض جهد إشارة دائرة حساس حرارة سائل التبريد (ECT)",
+    "sv": "Motorkylvätskans temperatursensor — låg insignal",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM803.pdf#page=19",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0117",
+        "code": "P0117",
+        "original": "Engine Coolant Temperature Sensor Circuit Low Input",
+        "diagram": "P0117",
+        "sources": [
+          {
+            "label": "Ford OBD technical summary",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM803.pdf#page=19"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "انخفاض جهد إشارة دائرة حساس حرارة سائل التبريد (ECT)",
+            "meaning": "رصد الكمبيوتر جهد إشارة أقل من الحد المسموح. المقصود الجهد، وليس انخفاض حرارة المحرك.",
+            "detected": "في حساس NTC التقليدي، عند ارتفاع الحرارة تقل المقاومة وينخفض جهد الإشارة. يسجل الكمبيوتر الكود إذا هبط الجهد دون الحد المحدد لنظام السيارة.",
+            "causes": [
+              "خلل داخلي في الحساس",
+              "تماس الإشارة مع الأرضي",
+              "مشكلة في الأسلاك أو الموصل",
+              "حرارة فعلية مرتفعة جداً بحسب النظام"
+            ],
+            "note": "لا يثبت الكود تلف الحساس أو سخونة المحرك فعلياً."
+          },
+          "en": {
+            "definition": "Engine Coolant Temperature Sensor Circuit Low Input",
+            "meaning": "The ECU detected a low ECT signal voltage, not a low engine temperature.",
+            "detected": "With a conventional NTC sensor, higher temperature reduces resistance and signal voltage. The ECU sets this code when voltage falls below its vehicle-specific limit.",
+            "causes": [
+              "Internal temperature sensor fault",
+              "Signal short to ground",
+              "Wiring or connector fault",
+              "Actual very high temperature, depending on system"
+            ],
+            "note": "The code does not prove a failed sensor or actual overheating."
+          },
+          "sv": {
+            "definition": "Motorkylvätskans temperatursensor — låg insignal",
+            "meaning": "Styrenheten har registrerat för låg signalspänning från temperatursensorn, inte låg motortemperatur.",
+            "detected": "För en konventionell NTC-givare minskar resistansen och signalspänningen när temperaturen ökar. Koden lagras när spänningen sjunker under systemets gränsvärde.",
+            "causes": [
+              "Internt givarfel",
+              "Signal kortsluten till jord",
+              "Fel i ledningar eller kontakt",
+              "Verkligt mycket hög temperatur, beroende på system"
+            ],
+            "note": "Koden bevisar inte givarfel eller faktisk överhettning."
+          }
+        }
+      }
+    }
+  }
+]
