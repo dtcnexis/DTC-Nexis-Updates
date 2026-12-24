@@ -1,0 +1,222 @@
+[
+  {
+    "id": "P0742",
+    "en": "Torque Converter Clutch Circuit Stuck On",
+    "ar": "قابض محوّل العزم (TCC): حالة بقاء القابض معشّقًا",
+    "sv": "Momentomvandlarkopplingen (TCC) bedöms vara kvar i låst läge",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2014/14OBDG06A%20Transmission%20Diagnostics.pdf#page=19",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0742",
+        "code": "P0742",
+        "original": "Torque Converter Clutch Circuit Stuck On",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM 2014 certification – torque converter clutch remains engaged after release command",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2014/14OBDG06A%20Transmission%20Diagnostics.pdf#page=19"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "قابض محوّل العزم (TCC): حالة بقاء القابض معشّقًا",
+            "meaning": "رصد الكمبيوتر حالة تتوافق مع استمرار تعشيق قابض محوّل العزم رغم أن المطلوب تحريره. لا يثبت الكود أن القابض نفسه عالق ميكانيكيًا.",
+            "detected": "في مثال GM تقارن الوحدة فرق سرعة الدوران عبر محوّل العزم عند طلب تحرير القابض؛ استمرار فرق صغير قد يدل على عدم تحقق التحرير.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Torque Converter Clutch Circuit Stuck On",
+            "meaning": "The system reported behavior consistent with the torque-converter clutch remaining engaged after a release request. This does not establish a mechanically stuck clutch.",
+            "detected": "GM documents monitoring the speed difference across the torque converter with the clutch commanded released; insufficient slip indicates the expected release did not occur.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Momentomvandlarkopplingen (TCC) bedöms vara kvar i låst läge",
+            "meaning": "Systemet registrerade ett beteende som motsvarar fortsatt låsning trots en begäran om frigöring. Koden fastställer inte att kopplingen sitter fast mekaniskt.",
+            "detected": "GM dokumenterar övervakning av varvtalsskillnaden över momentomvandlaren när frigöring begärs; för liten skillnad kan indikera utebliven frigöring.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2761",
+    "en": "Torque Converter Clutch Pressure Control Solenoid Control Circuit/Open",
+    "ar": "خلل أو انقطاع بدائرة التحكم بصمام ضغط قابض محوّل العزم",
+    "sv": "Fel eller avbrott i styrkretsen för momentomvandlarkopplingens tryckventil",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10241065-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2761",
+        "code": "P2761",
+        "original": "Torque Converter Clutch Pressure Control Solenoid Control Circuit/Open",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "FCA RAM service bulletin – exact P2761 circuit-open and ECM capacitor-leak application",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10241065-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "خلل أو انقطاع بدائرة التحكم بصمام ضغط قابض محوّل العزم",
+            "meaning": "رصدت وحدة التحكم مشكلة تتوافق مع حالة الدائرة المفتوحة في مسار تشغيل صمام ضغط القابض. لا يثبت ذلك مكان الانقطاع أو أن القابض تالف.",
+            "detected": "المعنى الكهربائي هو فقدان الاستمرارية المطلوبة بدائرة التحكم. نشرة FCA تؤكد تعريف الكود وتوثق حالة مرتبطة بوحدة التحكم نفسها في مركبات محددة، لكنها لا تحدد طريقة كشف عامة.",
+            "causes": [
+              "خلل في مكثّف وحدة التحكم بالمحرك في سيارات RAM المحددة بنشرة FCA."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Torque Converter Clutch Pressure Control Solenoid Control Circuit/Open",
+            "meaning": "The reported fault corresponds to an open circuit in the control path for the torque-converter clutch pressure solenoid. It does not locate a circuit break or establish clutch damage.",
+            "detected": "The electrical fault is loss of expected circuit continuity. FCA confirms the exact code and documents an ECM-related case in specified vehicles, without specifying a universal monitor method.",
+            "causes": [
+              "ECM capacitor fault in the RAM vehicles specified in the FCA bulletin."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Fel eller avbrott i styrkretsen för momentomvandlarkopplingens tryckventil",
+            "meaning": "Det registrerade felet motsvarar ett avbrott i styrkretsen för kopplingens tryckventil. Koden fastställer inte var avbrottet finns eller att kopplingen är skadad.",
+            "detected": "Den elektriska avvikelsen gäller förlorad förväntad kontinuitet. FCA bekräftar koden och beskriver ett styrenhetsrelaterat fall för specificerade fordon, utan en allmängiltig övervakningsmetod.",
+            "causes": [
+              "Fel i en kondensator i motorstyrenheten i de RAM-fordon som anges i FCA:s bulletin."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2769",
+    "en": "Torque Converter Clutch Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة قابض محوّل العزم (TCC)",
+    "sv": "Lågt elektriskt tillstånd i momentomvandlarkopplingens krets (TCC)",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2014/14OBDG06B%20Transmission%20Diagnostics.pdf#page=123",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2769",
+        "code": "P2769",
+        "original": "Torque Converter Clutch Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM 2014 certification – TCC enable circuit command and electrical state",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2014/14OBDG06B%20Transmission%20Diagnostics.pdf#page=123"
+          },
+          {
+            "label": "GM 2007 certification – TCC solenoid return signal low/high",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2007/07%20GRP06_All%20Transmissions.pdf#page=1"
+          },
+          {
+            "label": "GM 2008 certification – TCC enable circuit low/high electrical states",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2008/08%20GRP07%20All%20Transmissions.pdf#page=8"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة قابض محوّل العزم (TCC)",
+            "meaning": "رصدت الوحدة حالة كهربائية منخفضة بدائرة التحكم في تشغيل القابض. الكود يخص الإشارة الكهربائية وليس قياس انزلاق القابض أو الضغط الفعلي.",
+            "detected": "في مثال GM يظهر مسار المتابعة حالة عدم تنشيط رغم طلب التنشيط.",
+            "causes": [
+              "قصر إلى الأرضي أو انقطاع بالدائرة في تطبيقات GM المحددة."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Torque Converter Clutch Circuit Low",
+            "meaning": "An electrically low condition was detected in the torque-converter clutch activation circuit. It concerns electrical feedback rather than clutch slip or actual pressure.",
+            "detected": "In the documented GM example, electrical feedback indicates inactive despite an activation command.",
+            "causes": [
+              "Short to ground or open circuit in specified GM applications."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i momentomvandlarkopplingens krets (TCC)",
+            "meaning": "Ett elektriskt lågt tillstånd registrerades i kopplingens aktiveringskrets. Koden gäller elektrisk återkoppling, inte uppmätt slirning eller oljetryck.",
+            "detected": "I GM-exemplet visar återkopplingen inaktiv krets trots begärd aktivering.",
+            "causes": [
+              "Kortslutning mot jord eller kretsavbrott i specificerade GM-tillämpningar."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P2770",
+    "en": "Torque Converter Clutch Circuit High",
+    "ar": "حالة كهربائية مرتفعة بدائرة قابض محوّل العزم (TCC)",
+    "sv": "Högt elektriskt tillstånd i momentomvandlarkopplingens krets (TCC)",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2014/14OBDG06B%20Transmission%20Diagnostics.pdf#page=123",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P2770",
+        "code": "P2770",
+        "original": "Torque Converter Clutch Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM 2014 certification – TCC enable circuit command and electrical state",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2014/14OBDG06B%20Transmission%20Diagnostics.pdf#page=123"
+          },
+          {
+            "label": "GM 2007 certification – TCC solenoid return signal low/high",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2007/07%20GRP06_All%20Transmissions.pdf#page=1"
+          },
+          {
+            "label": "GM 2008 certification – TCC enable circuit low/high electrical states",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2008/08%20GRP07%20All%20Transmissions.pdf#page=8"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة بدائرة قابض محوّل العزم (TCC)",
+            "meaning": "رصدت الوحدة حالة كهربائية مرتفعة بدائرة التحكم في تشغيل القابض. الكود يخص الإشارة الكهربائية وليس قياس انزلاق القابض أو الضغط الفعلي.",
+            "detected": "في مثال GM يظهر مسار المتابعة حالة تنشيط رغم طلب الإيقاف.",
+            "causes": [
+              "قصر إلى التغذية في تطبيق GM الموثق."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Torque Converter Clutch Circuit High",
+            "meaning": "An electrically high condition was detected in the torque-converter clutch activation circuit. It concerns electrical feedback rather than clutch slip or actual pressure.",
+            "detected": "In the documented GM example, feedback indicates active despite a deactivation command.",
+            "causes": [
+              "Short to supply in the documented GM application."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i momentomvandlarkopplingens krets (TCC)",
+            "meaning": "Ett elektriskt högt tillstånd registrerades i kopplingens aktiveringskrets. Koden gäller elektrisk återkoppling, inte uppmätt slirning eller oljetryck.",
+            "detected": "I GM-exemplet visar återkopplingen aktiv krets trots begärd avaktivering.",
+            "causes": [
+              "Kortslutning mot matning i den dokumenterade GM-tillämpningen."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  }
+]
