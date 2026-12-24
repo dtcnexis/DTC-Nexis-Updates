@@ -1,0 +1,677 @@
+[
+  {
+    "id": "U0140",
+    "en": "Lost Communication With Body Control Module",
+    "ar": "فقدان الاتصال بوحدة التحكم بهيكل السيارة",
+    "sv": "Förlorad kommunikation med karossens styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10234868-9999.pdf#page=115",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0140",
+        "code": "U0140",
+        "original": "Lost Communication With Body Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Subaru factory diagnostic operation – body integrated unit CAN messages",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10234868-9999.pdf#page=115"
+          },
+          {
+            "label": "GM manufacturer communication – network connector examples",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10113715-9999.pdf#page=28"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة التحكم بهيكل السيارة",
+            "meaning": "لم تستقبل إحدى الوحدات الرسائل المتوقعة من وحدة وظائف الهيكل.",
+            "detected": "في مثال سوبارو، ترصد الوحدة غياب رسالة CAN المتوقعة من وحدة الهيكل.",
+            "causes": [
+              "تماس غير موثوق في موصلات الشبكة أو تآكلها في تطبيقات GM الموثقة"
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Body Control Module",
+            "meaning": "A receiving controller did not get expected messages from the body control module.",
+            "detected": "The Subaru example monitors missing CAN messages from the body integrated unit.",
+            "causes": [
+              "Poor or corroded network connector contact in documented GM applications"
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med karossens styrenhet",
+            "meaning": "En mottagande styrenhet fick inte väntade meddelanden från karossens styrenhet.",
+            "detected": "Subarus exempel övervakar uteblivna CAN-meddelanden från karossens styrenhet.",
+            "causes": [
+              "Dålig eller korroderad kontakt i nätverkskontakter i dokumenterade GM-tillämpningar"
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0154",
+    "en": "Lost Communication With Restraints Occupant Classification System Module",
+    "ar": "فقدان الاتصال بوحدة تصنيف شاغل المقعد لنظام الحماية",
+    "sv": "Förlorad kommunikation med passagerarklassificeringens styrenhet",
+    "source": "https://static.nhtsa.gov/odi/rcl/2009/RCSB-09V467-3018.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0154",
+        "code": "U0154",
+        "original": "Lost Communication With Restraints Occupant Classification System Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Land Rover recall documentation – missing occupant classification message",
+            "url": "https://static.nhtsa.gov/odi/rcl/2009/RCSB-09V467-3018.pdf#page=1"
+          },
+          {
+            "label": "Land Rover recall documentation – specific internal memory monitoring case",
+            "url": "https://static.nhtsa.gov/odi/rcl/2014/RCRIT-14V395-4132.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة تصنيف شاغل المقعد لنظام الحماية",
+            "meaning": "لم تصل المعلومات المتوقعة من نظام تصنيف شاغل المقعد إلى النظام المعتمد عليها.",
+            "detected": "في المثال الموثق، لم تصل رسالة تصنيف الراكب إلى وحدة نظام الحماية؛ قد يتأثر توفر وسادة الراكب في السيارات المحددة.",
+            "causes": [
+              "حالة محددة لتوقف الوحدة أثناء الفحص الذاتي بسبب تآكل ذاكرتها الداخلية في السيارات المذكورة بالمرجع"
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Restraints Occupant Classification System Module",
+            "meaning": "Expected messages from the restraints occupant classification module were not received.",
+            "detected": "The documented example monitors passenger classification messages received by the restraints controller; passenger airbag availability can be affected in the specified vehicles.",
+            "causes": [
+              "A documented self-test shutdown caused by internal memory wear in specific recalled vehicles"
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med passagerarklassificeringens styrenhet",
+            "meaning": "Förväntade meddelanden från passagerarklassificeringens styrenhet saknades.",
+            "detected": "I det dokumenterade exemplet övervakar skyddssystemet klassificeringsmeddelanden; passagerarkrockkudden kan påverkas i de specificerade fordonen.",
+            "causes": [
+              "Dokumenterad avstängning vid självtest till följd av minnesslitage i vissa återkallade fordon"
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0186",
+    "en": "Lost Communication With Audio Amplifier A",
+    "ar": "فقدان الاتصال بمضخم الصوت A",
+    "sv": "Förlorad kommunikation med ljudförstärkare A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10136973-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0186",
+        "code": "U0186",
+        "original": "Lost Communication With Audio Amplifier A",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Chrysler manufacturer communication – amplifier message loss",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10136973-9999.pdf#page=1"
+          },
+          {
+            "label": "Mazda CX-50 manufacturer communication – amplifier connector",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218776-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بمضخم الصوت A",
+            "meaning": "تغيب الرسائل المتوقعة من مضخم الصوت المحدد بالرمز A. الرمز لا يحدد موضع المضخم.",
+            "detected": "تراقب الوحدة المستقبلة وصول رسائل وحدة مضخم الصوت عبر الاتصال بين الوحدات.",
+            "causes": [
+              "مشكلة برمجية أو ضعف تلامس الموصل في تطبيقات شركتين موثقة"
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Audio Amplifier A",
+            "meaning": "The expected messages from audio amplifier A are absent. A is the identifier, not a physical location.",
+            "detected": "The receiving controller monitors expected amplifier communications.",
+            "causes": [
+              "Software issue or poor connector contact in specific documented applications"
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med ljudförstärkare A",
+            "meaning": "Väntade meddelanden från ljudförstärkare A saknas; A är en beteckning, inte en fysisk plats.",
+            "detected": "Mottagande styrenhet övervakar förväntad kommunikation från förstärkaren.",
+            "causes": [
+              "Programvaruproblem eller bristande kontakt i dokumenterade tillämpningar"
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0213",
+    "en": "Lost Communication With Mirror Control Module",
+    "ar": "فقدان الاتصال بوحدة التحكم بالمرايا",
+    "sv": "Förlorad kommunikation med speglarnas styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10187046-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0213",
+        "code": "U0213",
+        "original": "Lost Communication With Mirror Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "FCA manufacturer communication – mirror module configuration",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10187046-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة التحكم بالمرايا",
+            "meaning": "الوحدة المستقبلة لم تجد الرسائل التي تتوقعها من وحدة المرايا.",
+            "detected": "قد يسجل النظام غياب الاتصال حتى إذا كان إعداد السيارة يطلب وحدة غير مجهزة بها أصلاً، كما في مثال FCA.",
+            "causes": [
+              "إعداد تجهيز السيارة غير مطابق للتجهيز الفعلي في الحالة الموثقة"
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Mirror Control Module",
+            "meaning": "A controller is expecting communication from the mirror control module but it is absent.",
+            "detected": "The documented FCA example shows expected communication can be configured for a module that is not installed.",
+            "causes": [
+              "Configuration expecting equipment not fitted, in the documented application"
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med speglarnas styrenhet",
+            "meaning": "En styrenhet saknar förväntad kommunikation från spegelstyrenheten.",
+            "detected": "FCA:s dokumenterade exempel visar att kommunikationen kan vara konfigurerad för en enhet som inte är monterad.",
+            "causes": [
+              "Konfiguration som förväntar utrustning som inte är monterad, i den dokumenterade tillämpningen"
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0229",
+    "en": "Lost Communication With Heated Steering Wheel Module",
+    "ar": "فقدان الاتصال بوحدة تدفئة عجلة القيادة",
+    "sv": "Förlorad kommunikation med rattvärmens styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234224-9999.pdf#page=2",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0229",
+        "code": "U0229",
+        "original": "Lost Communication With Heated Steering Wheel Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM manufacturer communication – heated steering wheel option configuration",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10234224-9999.pdf#page=2"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة تدفئة عجلة القيادة",
+            "meaning": "لم تصل الرسائل المتوقعة من وحدة تدفئة عجلة القيادة.",
+            "detected": "في مثال GM، قد يظهر هذا الكود في سيارات محددة عند تعطيل التجهيز من المصنع؛ لا يعني الكود أن السيارة مزودة فعلاً بهذه الوحدة.",
+            "causes": [
+              "حالة تجهيز معطل من المصنع في السيارات المحددة بالمرجع"
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Heated Steering Wheel Module",
+            "meaning": "Expected communications from the heated steering wheel module were absent.",
+            "detected": "GM documents the code in particular vehicles where the equipment was disabled at production; the code itself does not establish fitment.",
+            "causes": [
+              "A factory-disabled equipment option in the specific documented vehicles"
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med rattvärmens styrenhet",
+            "meaning": "Förväntade meddelanden från rattvärmens styrenhet saknades.",
+            "detected": "GM dokumenterar koden i vissa fordon där utrustningen avaktiverades vid tillverkning; koden fastställer inte att utrustningen är monterad.",
+            "causes": [
+              "Utrustning avaktiverad vid tillverkning i de specificerade fordonen"
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0231",
+    "en": "Lost Communication With Rain Sensing Module",
+    "ar": "فقدان الاتصال بوحدة استشعار المطر",
+    "sv": "Förlorad kommunikation med regnsensorns styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10227758-9999.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0231",
+        "code": "U0231",
+        "original": "Lost Communication With Rain Sensing Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "FCA manufacturer communication – rain sensing module network software example",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10227758-9999.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بوحدة استشعار المطر",
+            "meaning": "لم تتلق الوحدة المستقبلة الاتصال المتوقع من وحدة استشعار المطر؛ لا يحدد الكود شدة المطر أو حالة المساحات.",
+            "detected": "في مثال FCA الموثق، يرتبط تسجيل الكود بوظيفة اتصال LIN؛ قد تختلف شبكة الاتصال حسب السيارة.",
+            "causes": [
+              "خلل متعلق ببرمجيات وحدة الهيكل في التطبيق الموثق"
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Rain Sensing Module",
+            "meaning": "Expected communication from the rain sensing module was absent, rather than a measurement of rainfall or wiper operation.",
+            "detected": "The documented FCA example concerns LIN communication functionality; other vehicles may use different communication paths.",
+            "causes": [
+              "Body-control software-related communication issue in the documented application"
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med regnsensorns styrenhet",
+            "meaning": "Förväntad kommunikation från regnsensorns styrenhet saknades; koden anger inte regnmängd eller torkarfunktion.",
+            "detected": "Det dokumenterade FCA-exemplet gäller LIN-kommunikation; andra fordon kan använda andra kommunikationsvägar.",
+            "causes": [
+              "Kommunikationsproblem relaterat till karossens programvara i dokumenterad tillämpning"
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0235",
+    "en": "Lost Communication With Cruise Control Front Distance Range Sensor",
+    "ar": "فقدان الاتصال بحساس المسافة الأمامي لمثبت السرعة",
+    "sv": "Förlorad kommunikation med farthållarens främre avståndsgivare",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11033726-0001.pdf#page=4",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0235",
+        "code": "U0235",
+        "original": "Lost Communication With Cruise Control Front Distance Range Sensor",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM manufacturer communication – missing forward long-range radar",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11033726-0001.pdf#page=4"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بحساس المسافة الأمامي لمثبت السرعة",
+            "meaning": "لم تصل بيانات المسافة الأمامية من وحدة القياس المتوقعة إلى الوحدة التي تعتمد عليها.",
+            "detected": "في المثال الموثق، تسجل وحدة المساعدة غياب الاتصال بالرادار الأمامي بعيد المدى. لا يثبت الكود أن المسافة المقاسة خاطئة أو الرادار تالف.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication With Cruise Control Front Distance Range Sensor",
+            "meaning": "Expected communication from the cruise-control front distance range sensor was missing.",
+            "detected": "The documented example reports missing forward long-range radar communication at the receiving controller, not an incorrect distance measurement.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med farthållarens främre avståndsgivare",
+            "meaning": "Förväntad kommunikation från farthållarens främre avståndsgivare saknades.",
+            "detected": "Det dokumenterade exemplet registrerar utebliven kommunikation från främre långdistansradar, inte ett felaktigt avståndsvärde.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0307",
+    "en": "Software Incompatibility with Glow Plug Control Module",
+    "ar": "عدم توافق البرمجيات مع وحدة التحكم بشمعات التسخين",
+    "sv": "Programvaruinkompatibilitet med glödstiftens styrenhet",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1301.pdf#page=140",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0307",
+        "code": "U0307",
+        "original": "Software Incompatibility with Glow Plug Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford manufacturer diesel OBD summary – glow plug module monitoring",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1301.pdf#page=140"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "عدم توافق البرمجيات مع وحدة التحكم بشمعات التسخين",
+            "meaning": "سجل النظام حالة عدم توافق برمجيات وحدة التحكم بشمعات التسخين، لا مجرد غياب الاتصال.",
+            "detected": "في مثال فورد الموثق، تراقب وحدة المحرك ما إذا أبلغت وحدة شمعات التسخين عن وضع التسخين الآمن.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Software Incompatibility with Glow Plug Control Module",
+            "meaning": "A software-compatibility fault involving the glow plug control module was registered, rather than simple loss of communication.",
+            "detected": "The documented Ford implementation monitors whether the glow plug controller reports safe-glow mode.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Programvaruinkompatibilitet med glödstiftens styrenhet",
+            "meaning": "Ett programvarukompatibilitetsfel för glödstiftens styrenhet registrerades, inte enbart utebliven kommunikation.",
+            "detected": "I Fords dokumenterade tillämpning övervakas om glödstyrningen rapporterar ett säkert glödläge.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0407",
+    "en": "Invalid Data Received From Glow Plug Control Module",
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم بشمعات التسخين",
+    "sv": "Ogiltiga data från glödstiftens styrenhet",
+    "source": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1301.pdf#page=140",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0407",
+        "code": "U0407",
+        "original": "Invalid Data Received From Glow Plug Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford manufacturer diesel OBD summary – glow plug module monitoring",
+            "url": "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1301.pdf#page=140"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم بشمعات التسخين",
+            "meaning": "البيانات المستقبلة من وحدة شمعات التسخين لا تستوفي ما يتوقعه النظام. هذا يختلف عن عدم استقبال أي رسالة.",
+            "detected": "في مثال فورد، يتحقق الكمبيوتر من وجود رقم التحقق من المعايرة ضمن بيانات الوحدة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Invalid Data Received From Glow Plug Control Module",
+            "meaning": "The data from the glow plug control module does not meet the receiver’s expectations, distinct from complete communication loss.",
+            "detected": "The documented Ford example checks for the expected calibration verification number.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Ogiltiga data från glödstiftens styrenhet",
+            "meaning": "Mottagna data från glödstyrningen uppfyller inte systemets förväntningar, vilket skiljer sig från helt utebliven kommunikation.",
+            "detected": "Fords dokumenterade exempel kontrollerar att kalibreringsverifikationsnumret finns.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0411",
+    "en": "Invalid Data Received From Drive Motor Control Module A",
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم بمحرك الدفع A",
+    "sv": "Ogiltiga data från drivmotorns styrenhet A",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241746-9999.pdf#page=61",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0411",
+        "code": "U0411",
+        "original": "Invalid Data Received From Drive Motor Control Module A",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Volkswagen manufacturer diagnostic reference – implausible drive-motor controller data",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10241746-9999.pdf#page=61"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم بمحرك الدفع A",
+            "meaning": "وصلت بيانات من وحدة التحكم بمحرك الدفع المحددة بالرمز A، لكنها لم تكن مقبولة لدى النظام المستقبِل. لا يدل الكود وحده على عطل ميكانيكي بالمحرك.",
+            "detected": "يورد مرجع فولكسفاغن مثالاً لمراقبة معقولية الرسائل المستلمة من وحدة التحكم بمحرك الدفع.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Invalid Data Received From Drive Motor Control Module A",
+            "meaning": "The receiving controller found data from drive motor control module A unacceptable, without establishing a mechanical drive-motor failure.",
+            "detected": "Volkswagen documents monitoring implausible messages from a drive motor controller; the exact module arrangement is vehicle-specific.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Ogiltiga data från drivmotorns styrenhet A",
+            "meaning": "Mottagaren bedömde data från drivmotorns styrenhet A som ogiltiga, vilket inte fastställer ett mekaniskt motorfel.",
+            "detected": "Volkswagen dokumenterar övervakning av orimliga meddelanden från en drivmotorstyrenhet; exakt moduluppbyggnad är fordonsspecifik.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0424",
+    "en": "Invalid Data Received From HVAC Control Module",
+    "ar": "استقبال بيانات غير صالحة من وحدة التحكم بالتدفئة والتهوية والتكييف",
+    "sv": "Ogiltiga data från klimatanläggningens styrenhet",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11018477-0001.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0424",
+        "code": "U0424",
+        "original": "Invalid Data Received From HVAC Control Module",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM manufacturer communication – HVAC control interface U0424",
+            "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11018477-0001.pdf#page=1"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "استقبال بيانات غير صالحة من وحدة التحكم بالتدفئة والتهوية والتكييف",
+            "meaning": "استقبل النظام بيانات من وحدة التحكم بالمناخ لم يقبلها، وليس بالضرورة أن الاتصال انقطع أو أن التبريد نفسه توقف.",
+            "detected": "تسجل الوحدة حالة عدم قبول بيانات وحدة المناخ. مرجع GM يذكر الكود في سياق واجهة التحكم الأمامية دون تحديد معيار فني موحد.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Invalid Data Received From HVAC Control Module",
+            "meaning": "The receiver found data from the HVAC control module unacceptable, rather than necessarily losing the connection or cooling operation.",
+            "detected": "The receiver detects invalid HVAC data. GM documents the code in a front HVAC control interface example, without giving a universal detection rule.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Ogiltiga data från klimatanläggningens styrenhet",
+            "meaning": "Mottagaren bedömde klimatstyrningens data som ogiltiga, vilket inte nödvändigtvis innebär avbrott i kommunikationen eller kylningen.",
+            "detected": "Mottagaren registrerar ogiltiga klimatdata; GM dokumenterar koden i samband med främre klimatpanelen utan en universell övervakningsregel.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0601",
+    "en": "Lost Communication with Particulate Filter Pressure Sensor A",
+    "ar": "فقدان الاتصال بحساس ضغط مرشح الجسيمات A",
+    "sv": "Förlorad kommunikation med partikel­filtrets tryckgivare A",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_Operation_Summary_to_Gasoline_MY_2024_2025.pdf#page=7",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0601",
+        "code": "U0601",
+        "original": "Lost Communication with Particulate Filter Pressure Sensor A",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford manufacturer gasoline OBD summary 2024–2025 – SENT pressure sensor communication monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_Operation_Summary_to_Gasoline_MY_2024_2025.pdf#page=7"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بحساس ضغط مرشح الجسيمات A",
+            "meaning": "لم تصل بيانات الحساس A المتوقعة. هذا كود اتصال وليس دليلاً على انسداد مرشح الجسيمات أو ارتفاع ضغطه.",
+            "detected": "وثقت فورد مراقبة فقدان الاتصال بحساس الضغط عبر إشارة SENT في تطبيقاتها المحددة. لا يُفترض أن كل السيارات تستخدم نفس الإشارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication with Particulate Filter Pressure Sensor A",
+            "meaning": "Expected communication from particulate-filter pressure sensor A was missing. This is a communication fault, not proof of clogging or high filter pressure.",
+            "detected": "Ford documents monitoring lost SENT communication from the pressure sensor in its specified applications; other designs may differ.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med partikel­filtrets tryckgivare A",
+            "meaning": "Förväntad kommunikation från partikelfiltrets tryckgivare A saknades. Koden gäller kommunikation, inte bevis på igensatt filter eller högt tryck.",
+            "detected": "Ford dokumenterar övervakning av utebliven SENT-kommunikation från tryckgivaren i sina specificerade tillämpningar; andra konstruktioner kan skilja sig.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "U0602",
+    "en": "Lost Communication with Particulate Filter Pressure Sensor B",
+    "ar": "فقدان الاتصال بحساس ضغط مرشح الجسيمات B",
+    "sv": "Förlorad kommunikation med partikel­filtrets tryckgivare B",
+    "source": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_Operation_Summary_to_Gasoline_MY_2024_2025.pdf#page=7",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "U0602",
+        "code": "U0602",
+        "original": "Lost Communication with Particulate Filter Pressure Sensor B",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "Ford manufacturer gasoline OBD summary 2024–2025 – SENT pressure sensor communication monitor",
+            "url": "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/OBD_Operation_Summary_to_Gasoline_MY_2024_2025.pdf#page=7"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "فقدان الاتصال بحساس ضغط مرشح الجسيمات B",
+            "meaning": "لم تصل بيانات الحساس B المتوقعة. هذا كود اتصال وليس دليلاً على انسداد مرشح الجسيمات أو ارتفاع ضغطه.",
+            "detected": "وثقت فورد مراقبة فقدان الاتصال بحساس الضغط عبر إشارة SENT في تطبيقاتها المحددة. لا يُفترض أن كل السيارات تستخدم نفس الإشارة.",
+            "causes": [
+              "المرجع يوضح حالة المراقبة فقط، ولا يحدد سببًا ماديًا بعينه."
+            ],
+            "note": "قد تختلف طريقة الاتصال والمراقبة حسب السيارة. الكود وحده لا يثبت تلف وحدة أو سلك."
+          },
+          "en": {
+            "definition": "Lost Communication with Particulate Filter Pressure Sensor B",
+            "meaning": "Expected communication from particulate-filter pressure sensor B was missing. This is a communication fault, not proof of clogging or high filter pressure.",
+            "detected": "Ford documents monitoring lost SENT communication from the pressure sensor in its specified applications; other designs may differ.",
+            "causes": [
+              "The reference describes the monitoring condition but does not establish a specific physical cause."
+            ],
+            "note": "Communication and monitoring vary by vehicle. The code alone does not establish a failed module or wire."
+          },
+          "sv": {
+            "definition": "Förlorad kommunikation med partikel­filtrets tryckgivare B",
+            "meaning": "Förväntad kommunikation från partikelfiltrets tryckgivare B saknades. Koden gäller kommunikation, inte bevis på igensatt filter eller högt tryck.",
+            "detected": "Ford dokumenterar övervakning av utebliven SENT-kommunikation från tryckgivaren i sina specificerade tillämpningar; andra konstruktioner kan skilja sig.",
+            "causes": [
+              "Referensen beskriver övervakningstillståndet men fastställer inte en fysisk felorsak."
+            ],
+            "note": "Kommunikation och övervakning varierar mellan fordon. Koden ensam fastställer inte en defekt styrenhet eller ledning."
+          }
+        }
+      }
+    }
+  }
+]
