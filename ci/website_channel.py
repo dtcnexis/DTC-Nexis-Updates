@@ -90,6 +90,8 @@ _REGISTRY_FILE = "website-library/sections.json"
 
 
 def registry_only(candidate, previous):
+    if owner.v9_initial_registry(candidate, previous):
+        return True
     old, new = previous["sections"], candidate["sections"]
     # The owner's Dec23 approved shared data paths. Exact empty registry activation
     # only, after independently deployed and verified site readers. No ordinary

@@ -55,6 +55,36 @@ class OwnerPreviewTests(unittest.TestCase):
         return dict(self.pr, state="closed", merged=True, merged_at="2026-12-19T10:01:30Z",
                     merged_by=self.owner, merge_commit_sha="f"*40)
 
+    def test_v9_one_time_atomic_registry_scope(self):
+        from copy import deepcopy
+        old = dict(revision=self.base, sections={f"existing-{i}": {"known": {"en": "existing"}} for i in range(46)},
+                   files={policy.V9_REGISTRY: policy.V9_OLD_REGISTRY_HASH, self.file: "e" * 64})
+        new_sections = {"dtc-explain-p": {"P0420": {"en": "first"}, "P0117": {"en": "second"}},
+                        "dtc-explain-b": {}, "dtc-explain-c": {}, "dtc-explain-u": {"U0100": {"en": "third"}},
+                        "dtc-explain-oem": {"B108107:ford": {"en": "fourth"}, "C00312F:ram": {"en": "fifth"}}}
+        hashes = {k: sha(encode(v)) for k, v in new_sections.items()}
+        new = dict(revision=self.head, sections={**old["sections"], **new_sections},
+                   files={**old["files"], **policy.V9_INITIAL_FILES}, changedFiles=sorted(policy.V9_INITIAL_FILES))
+        paths = [dict(filename=k, status="modified" if k == policy.V9_REGISTRY else "added") for k in policy.V9_INITIAL_FILES]
+        pr = dict(self.pr, changed_files=len(paths))
+        with patch.object(policy, "V9_INITIAL_SECTIONS", hashes):
+            self.assertTrue(policy.v9_initial_registry(new, old))
+            with patch.object(policy, "git", side_effect=[self.tree.encode(), ("\0".join(sorted(policy.V9_INITIAL_FILES))+"\0").encode()]):
+                self.assertEqual(self.bind(pr=pr, paths=paths, snapshot=new, previous=old, registry=True)["head"], self.head)
+            for change in ("old_row", "extra_file", "changed_hash", "missing_initial", "extra_route", "new_row", "retry"):
+                a,b=deepcopy(new),deepcopy(old)
+                if change == "old_row": a["sections"]["existing-0"] = {}
+                elif change == "extra_file": a["files"]["extra"] = "0" * 64
+                elif change == "changed_hash": a["files"][policy.V9_REGISTRY] = "0" * 64
+                elif change == "missing_initial": a["sections"]["dtc-explain-u"] = {}
+                elif change == "extra_route": a["sections"]["unexpected"] = {}
+                elif change == "new_row": a["sections"]["dtc-explain-p"]["P0420"]["en"] = "other"
+                elif change == "retry": b = deepcopy(a)
+                self.assertFalse(policy.v9_initial_registry(a,b),change)
+            incorrect = [dict(x) for x in paths]; incorrect[-1]["status"] = "modified"
+            with self.assertRaises(ValueError):
+                self.bind(pr=pr, paths=incorrect, snapshot=new, previous=old, registry=True)
+
     def test_exact_owner_open_is_preview_only(self):
         result = self.decide()
         self.assertEqual(result["status"], "matched-open-preview")
