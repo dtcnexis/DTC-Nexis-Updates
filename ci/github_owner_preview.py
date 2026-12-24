@@ -134,6 +134,42 @@ def verify_run(pr):
                 completed=run["updated_at"], association=association(pr, run, job))
 
 
+# V9 one-time atomic activation. Both the registry and the five already reviewed
+# explanation records are pinned; all prior data/files must remain unchanged.
+# Atomic publication avoids briefly hiding the bundled V9 examples.
+V9_REGISTRY = "website-library/sections.json"
+V9_OLD_REGISTRY_HASH = "2f4281944573477b2039672828e11f6c6c0f2be2feb2efd23edc70c955fc9979"
+V9_INITIAL_FILES = {
+    V9_REGISTRY: "7f036e846da7d626d5a5de232957f3c82f9937f55b4b6ceb0fdac13559e9dab1",
+    "website-library/sections/dtc-explain-p/approved-five-review.json": "1a1ebd37c7a0d0fbbd875fabf2279acb7e4ee7a4e2e72446619536b84f83cbfd",
+    "website-library/sections/dtc-explain-u/approved-five-review.json": "627b92f5f513fb327f2b57c8dd2902c8ad8777e1d2f3b7f90c988bf6cb2a3ae2",
+    "website-library/sections/dtc-explain-oem/approved-five-review.json": "804e4ada72b19736af9c82a03236294d4eadea17ec874dae95df32f38f7deaf0",
+}
+V9_INITIAL_SECTIONS = {
+    "dtc-explain-p": "8ab8b8e0e6d8947a793923ee8ad73ccc04e64418d74b9a984646fb99f4ea8472",
+    "dtc-explain-b": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "dtc-explain-c": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "dtc-explain-u": "3315e1017b8ce14bc70ed555d2cde32ae633c4a47d599127532493d15d985f29",
+    "dtc-explain-oem": "2e894b2e5455479501ef56e862f02b9f237921bf07b9477a1f71945d722c16f1",
+}
+
+
+def v9_initial_registry(snapshot, previous):
+    old, new = previous["sections"], snapshot["sections"]
+    files, prior = snapshot["files"], previous["files"]
+    routes = set(V9_INITIAL_SECTIONS)
+    if len(old) != 46 or set(old) & routes or set(new) != set(old) | routes:
+        return False
+    if prior.get(V9_REGISTRY) != V9_OLD_REGISTRY_HASH:
+        return False
+    if set(prior) & (set(V9_INITIAL_FILES) - {V9_REGISTRY}):
+        return False
+    return (set(snapshot["changedFiles"]) == set(V9_INITIAL_FILES)
+            and files == {**prior, **V9_INITIAL_FILES}
+            and all(new[k] == old[k] for k in old)
+            and all(sha(encode(new[k])) == digest for k, digest in V9_INITIAL_SECTIONS.items()))
+
+
 def binding(pr, permission, main, channel, paths, snapshot, previous, check, *, registry=False):
     head, base = oid(pr["head"]["sha"]), oid(pr["base"]["sha"])
     require(pr["base"]["ref"] == "main" and not pr["draft"] and pr["auto_merge"] is None
@@ -152,8 +188,12 @@ def binding(pr, permission, main, channel, paths, snapshot, previous, check, *, 
     changed = {f["filename"] for f in paths}
     require(len(changed) == len(paths) == pr["changed_files"], "incomplete PR paths")
     if registry:
-        require(changed == {"website-library/sections.json"} and paths[0]["status"] == "modified",
-                "registry activation must contain only the exact registry")
+        original_registry = changed == {"website-library/sections.json"} and paths[0]["status"] == "modified"
+        exact_v9 = (v9_initial_registry(snapshot, previous)
+                    and changed == set(V9_INITIAL_FILES)
+                    and all(f["status"] == ("modified" if f["filename"] == V9_REGISTRY else "added")
+                            for f in paths))
+        require(original_registry or exact_v9, "registry activation must contain only the exact approved registry scope")
     else:
         require(all(f["status"] in ("added", "modified") and
             (f["filename"] == "WORK_STATUS.md" or re.fullmatch(
