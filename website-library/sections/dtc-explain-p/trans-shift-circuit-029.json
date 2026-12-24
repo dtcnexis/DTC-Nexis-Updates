@@ -1,0 +1,552 @@
+[
+  {
+    "id": "P0973",
+    "en": "Shift Solenoid “A” Control Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة التحكم بصمام تبديل السرعات A",
+    "sv": "Lågt elektriskt tillstånd i styrkretsen för växlingsmagnetventil A",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2009/09OBDG12%20TRANS%20Diagnostics.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0973",
+        "code": "P0973",
+        "original": "Shift Solenoid “A” Control Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM AF17 certification – shift solenoid control signal vs feedback",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2009/09OBDG12%20TRANS%20Diagnostics.pdf#page=1"
+          },
+          {
+            "label": "GM 2007 certification – shift solenoids A/B/C monitored electrical state",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2007/07%20GRP02_All%20Transmissions.pdf#page=7"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة التحكم بصمام تبديل السرعات A",
+            "meaning": "رصدت وحدة ناقل الحركة حالة كهربائية منخفضة في دائرة الصمام المسؤول عن تبديل السرعات A. لا يدل الكود وحده على تعشيق ترس معين أو تلف ميكانيكي.",
+            "detected": "في مثال GM الموثق، تدل إشارة المتابعة على عدم التنشيط رغم طلب التنشيط. المراقبة هنا كهربائية وليست قياسًا مباشرًا لحركة الصمام.",
+            "causes": [
+              "قصر إلى الأرضي في تطبيق GM الموثق."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “A” Control Circuit Low",
+            "meaning": "An electrically low state was detected in shift solenoid A control. The code does not establish a particular gear engagement or mechanical failure.",
+            "detected": "In the documented GM example, feedback indicates an inactive circuit despite an activation request. This monitors the circuit, not the physical valve movement.",
+            "causes": [
+              "Short to ground in the documented GM example."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i styrkretsen för växlingsmagnetventil A",
+            "meaning": "Ett elektriskt lågt tillstånd registrerades i ventilens styrkrets. Koden fastställer inte en viss ilagd växel eller ett mekaniskt fel.",
+            "detected": "I det dokumenterade GM-exemplet återkopplingen visar inaktiv krets trots begärd aktivering. Detta övervakar kretsen, inte ventilens faktiska rörelse.",
+            "causes": [
+              "Kortslutning mot jord i dokumenterat GM-exempel."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0974",
+    "en": "Shift Solenoid “A” Control Circuit High",
+    "ar": "حالة كهربائية مرتفعة بدائرة التحكم بصمام تبديل السرعات A",
+    "sv": "Högt elektriskt tillstånd i styrkretsen för växlingsmagnetventil A",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2009/09OBDG12%20TRANS%20Diagnostics.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0974",
+        "code": "P0974",
+        "original": "Shift Solenoid “A” Control Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM AF17 certification – shift solenoid control signal vs feedback",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2009/09OBDG12%20TRANS%20Diagnostics.pdf#page=1"
+          },
+          {
+            "label": "GM 2007 certification – shift solenoids A/B/C monitored electrical state",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2007/07%20GRP02_All%20Transmissions.pdf#page=7"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة بدائرة التحكم بصمام تبديل السرعات A",
+            "meaning": "رصدت وحدة ناقل الحركة حالة كهربائية مرتفعة في دائرة الصمام المسؤول عن تبديل السرعات A. لا يدل الكود وحده على تعشيق ترس معين أو تلف ميكانيكي.",
+            "detected": "في مثال GM الموثق، تدل إشارة المتابعة على التنشيط رغم طلب الإيقاف. المراقبة هنا كهربائية وليست قياسًا مباشرًا لحركة الصمام.",
+            "causes": [
+              "قصر إلى التغذية أو انقطاع بالدائرة في بعض تطبيقات GM الموثقة."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “A” Control Circuit High",
+            "meaning": "An electrically high state was detected in shift solenoid A control. The code does not establish a particular gear engagement or mechanical failure.",
+            "detected": "In the documented GM example, feedback indicates an active circuit despite a deactivation request. This monitors the circuit, not the physical valve movement.",
+            "causes": [
+              "Short to supply or an open circuit in specified GM applications."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i styrkretsen för växlingsmagnetventil A",
+            "meaning": "Ett elektriskt högt tillstånd registrerades i ventilens styrkrets. Koden fastställer inte en viss ilagd växel eller ett mekaniskt fel.",
+            "detected": "I det dokumenterade GM-exemplet återkopplingen visar aktiv krets trots begärd avaktivering. Detta övervakar kretsen, inte ventilens faktiska rörelse.",
+            "causes": [
+              "Kortslutning mot matning eller avbrott i vissa dokumenterade GM-tillämpningar."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0976",
+    "en": "Shift Solenoid “B” Control Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة التحكم بصمام تبديل السرعات B",
+    "sv": "Lågt elektriskt tillstånd i styrkretsen för växlingsmagnetventil B",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2009/09OBDG12%20TRANS%20Diagnostics.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0976",
+        "code": "P0976",
+        "original": "Shift Solenoid “B” Control Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM AF17 certification – shift solenoid control signal vs feedback",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2009/09OBDG12%20TRANS%20Diagnostics.pdf#page=1"
+          },
+          {
+            "label": "GM 2007 certification – shift solenoids A/B/C monitored electrical state",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2007/07%20GRP02_All%20Transmissions.pdf#page=7"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة التحكم بصمام تبديل السرعات B",
+            "meaning": "رصدت وحدة ناقل الحركة حالة كهربائية منخفضة في دائرة الصمام المسؤول عن تبديل السرعات B. لا يدل الكود وحده على تعشيق ترس معين أو تلف ميكانيكي.",
+            "detected": "في مثال GM الموثق، تدل إشارة المتابعة على عدم التنشيط رغم طلب التنشيط. المراقبة هنا كهربائية وليست قياسًا مباشرًا لحركة الصمام.",
+            "causes": [
+              "قصر إلى الأرضي في تطبيق GM الموثق."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “B” Control Circuit Low",
+            "meaning": "An electrically low state was detected in shift solenoid B control. The code does not establish a particular gear engagement or mechanical failure.",
+            "detected": "In the documented GM example, feedback indicates an inactive circuit despite an activation request. This monitors the circuit, not the physical valve movement.",
+            "causes": [
+              "Short to ground in the documented GM example."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i styrkretsen för växlingsmagnetventil B",
+            "meaning": "Ett elektriskt lågt tillstånd registrerades i ventilens styrkrets. Koden fastställer inte en viss ilagd växel eller ett mekaniskt fel.",
+            "detected": "I det dokumenterade GM-exemplet återkopplingen visar inaktiv krets trots begärd aktivering. Detta övervakar kretsen, inte ventilens faktiska rörelse.",
+            "causes": [
+              "Kortslutning mot jord i dokumenterat GM-exempel."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0977",
+    "en": "Shift Solenoid “B” Control Circuit High",
+    "ar": "حالة كهربائية مرتفعة بدائرة التحكم بصمام تبديل السرعات B",
+    "sv": "Högt elektriskt tillstånd i styrkretsen för växlingsmagnetventil B",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2009/09OBDG12%20TRANS%20Diagnostics.pdf#page=1",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0977",
+        "code": "P0977",
+        "original": "Shift Solenoid “B” Control Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM AF17 certification – shift solenoid control signal vs feedback",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2009/09OBDG12%20TRANS%20Diagnostics.pdf#page=1"
+          },
+          {
+            "label": "GM 2007 certification – shift solenoids A/B/C monitored electrical state",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2007/07%20GRP02_All%20Transmissions.pdf#page=7"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة بدائرة التحكم بصمام تبديل السرعات B",
+            "meaning": "رصدت وحدة ناقل الحركة حالة كهربائية مرتفعة في دائرة الصمام المسؤول عن تبديل السرعات B. لا يدل الكود وحده على تعشيق ترس معين أو تلف ميكانيكي.",
+            "detected": "في مثال GM الموثق، تدل إشارة المتابعة على التنشيط رغم طلب الإيقاف. المراقبة هنا كهربائية وليست قياسًا مباشرًا لحركة الصمام.",
+            "causes": [
+              "قصر إلى التغذية أو انقطاع بالدائرة في بعض تطبيقات GM الموثقة."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “B” Control Circuit High",
+            "meaning": "An electrically high state was detected in shift solenoid B control. The code does not establish a particular gear engagement or mechanical failure.",
+            "detected": "In the documented GM example, feedback indicates an active circuit despite a deactivation request. This monitors the circuit, not the physical valve movement.",
+            "causes": [
+              "Short to supply or an open circuit in specified GM applications."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i styrkretsen för växlingsmagnetventil B",
+            "meaning": "Ett elektriskt högt tillstånd registrerades i ventilens styrkrets. Koden fastställer inte en viss ilagd växel eller ett mekaniskt fel.",
+            "detected": "I det dokumenterade GM-exemplet återkopplingen visar aktiv krets trots begärd avaktivering. Detta övervakar kretsen, inte ventilens faktiska rörelse.",
+            "causes": [
+              "Kortslutning mot matning eller avbrott i vissa dokumenterade GM-tillämpningar."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0979",
+    "en": "Shift Solenoid “C” Control Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة التحكم بصمام تبديل السرعات C",
+    "sv": "Lågt elektriskt tillstånd i styrkretsen för växlingsmagnetventil C",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=15",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0979",
+        "code": "P0979",
+        "original": "Shift Solenoid “C” Control Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM AF33-5 certification – shift solenoid C/D command and feedback",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=15"
+          },
+          {
+            "label": "GM 2007 certification – shift solenoids A/B/C monitored electrical state",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2007/07%20GRP02_All%20Transmissions.pdf#page=7"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة التحكم بصمام تبديل السرعات C",
+            "meaning": "رصدت وحدة ناقل الحركة حالة كهربائية منخفضة في دائرة الصمام المسؤول عن تبديل السرعات C. لا يدل الكود وحده على تعشيق ترس معين أو تلف ميكانيكي.",
+            "detected": "في مثال GM الموثق، تدل إشارة المتابعة على عدم التنشيط رغم طلب التنشيط. المراقبة هنا كهربائية وليست قياسًا مباشرًا لحركة الصمام.",
+            "causes": [
+              "قصر إلى الأرضي في تطبيق GM الموثق."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “C” Control Circuit Low",
+            "meaning": "An electrically low state was detected in shift solenoid C control. The code does not establish a particular gear engagement or mechanical failure.",
+            "detected": "In the documented GM example, feedback indicates an inactive circuit despite an activation request. This monitors the circuit, not the physical valve movement.",
+            "causes": [
+              "Short to ground in the documented GM example."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i styrkretsen för växlingsmagnetventil C",
+            "meaning": "Ett elektriskt lågt tillstånd registrerades i ventilens styrkrets. Koden fastställer inte en viss ilagd växel eller ett mekaniskt fel.",
+            "detected": "I det dokumenterade GM-exemplet återkopplingen visar inaktiv krets trots begärd aktivering. Detta övervakar kretsen, inte ventilens faktiska rörelse.",
+            "causes": [
+              "Kortslutning mot jord i dokumenterat GM-exempel."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0980",
+    "en": "Shift Solenoid “C” Control Circuit High",
+    "ar": "حالة كهربائية مرتفعة بدائرة التحكم بصمام تبديل السرعات C",
+    "sv": "Högt elektriskt tillstånd i styrkretsen för växlingsmagnetventil C",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=15",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0980",
+        "code": "P0980",
+        "original": "Shift Solenoid “C” Control Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM AF33-5 certification – shift solenoid C/D command and feedback",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=15"
+          },
+          {
+            "label": "GM 2007 certification – shift solenoids A/B/C monitored electrical state",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2007/07%20GRP02_All%20Transmissions.pdf#page=7"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة بدائرة التحكم بصمام تبديل السرعات C",
+            "meaning": "رصدت وحدة ناقل الحركة حالة كهربائية مرتفعة في دائرة الصمام المسؤول عن تبديل السرعات C. لا يدل الكود وحده على تعشيق ترس معين أو تلف ميكانيكي.",
+            "detected": "في مثال GM الموثق، تدل إشارة المتابعة على التنشيط رغم طلب الإيقاف. المراقبة هنا كهربائية وليست قياسًا مباشرًا لحركة الصمام.",
+            "causes": [
+              "قصر إلى التغذية أو انقطاع بالدائرة في بعض تطبيقات GM الموثقة."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “C” Control Circuit High",
+            "meaning": "An electrically high state was detected in shift solenoid C control. The code does not establish a particular gear engagement or mechanical failure.",
+            "detected": "In the documented GM example, feedback indicates an active circuit despite a deactivation request. This monitors the circuit, not the physical valve movement.",
+            "causes": [
+              "Short to supply or an open circuit in specified GM applications."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i styrkretsen för växlingsmagnetventil C",
+            "meaning": "Ett elektriskt högt tillstånd registrerades i ventilens styrkrets. Koden fastställer inte en viss ilagd växel eller ett mekaniskt fel.",
+            "detected": "I det dokumenterade GM-exemplet återkopplingen visar aktiv krets trots begärd avaktivering. Detta övervakar kretsen, inte ventilens faktiska rörelse.",
+            "causes": [
+              "Kortslutning mot matning eller avbrott i vissa dokumenterade GM-tillämpningar."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0982",
+    "en": "Shift Solenoid “D” Control Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة التحكم بصمام تبديل السرعات D",
+    "sv": "Lågt elektriskt tillstånd i styrkretsen för växlingsmagnetventil D",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=15",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0982",
+        "code": "P0982",
+        "original": "Shift Solenoid “D” Control Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM AF33-5 certification – shift solenoid C/D command and feedback",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=15"
+          },
+          {
+            "label": "GM AF23-5 certification – shift solenoid B/C/D/E circuit monitoring",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2004/2004trans1.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة التحكم بصمام تبديل السرعات D",
+            "meaning": "رصدت وحدة ناقل الحركة حالة كهربائية منخفضة في دائرة الصمام المسؤول عن تبديل السرعات D. لا يدل الكود وحده على تعشيق ترس معين أو تلف ميكانيكي.",
+            "detected": "في مثال GM الموثق، تدل إشارة المتابعة على عدم التنشيط رغم طلب التنشيط. المراقبة هنا كهربائية وليست قياسًا مباشرًا لحركة الصمام.",
+            "causes": [
+              "قصر إلى الأرضي في تطبيق GM الموثق."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “D” Control Circuit Low",
+            "meaning": "An electrically low state was detected in shift solenoid D control. The code does not establish a particular gear engagement or mechanical failure.",
+            "detected": "In the documented GM example, feedback indicates an inactive circuit despite an activation request. This monitors the circuit, not the physical valve movement.",
+            "causes": [
+              "Short to ground in the documented GM example."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i styrkretsen för växlingsmagnetventil D",
+            "meaning": "Ett elektriskt lågt tillstånd registrerades i ventilens styrkrets. Koden fastställer inte en viss ilagd växel eller ett mekaniskt fel.",
+            "detected": "I det dokumenterade GM-exemplet återkopplingen visar inaktiv krets trots begärd aktivering. Detta övervakar kretsen, inte ventilens faktiska rörelse.",
+            "causes": [
+              "Kortslutning mot jord i dokumenterat GM-exempel."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0983",
+    "en": "Shift Solenoid “D” Control Circuit High",
+    "ar": "حالة كهربائية مرتفعة بدائرة التحكم بصمام تبديل السرعات D",
+    "sv": "Högt elektriskt tillstånd i styrkretsen för växlingsmagnetventil D",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=15",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0983",
+        "code": "P0983",
+        "original": "Shift Solenoid “D” Control Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM AF33-5 certification – shift solenoid C/D command and feedback",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=15"
+          },
+          {
+            "label": "GM AF23-5 certification – shift solenoid B/C/D/E circuit monitoring",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2004/2004trans1.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة بدائرة التحكم بصمام تبديل السرعات D",
+            "meaning": "رصدت وحدة ناقل الحركة حالة كهربائية مرتفعة في دائرة الصمام المسؤول عن تبديل السرعات D. لا يدل الكود وحده على تعشيق ترس معين أو تلف ميكانيكي.",
+            "detected": "في مثال GM الموثق، تدل إشارة المتابعة على التنشيط رغم طلب الإيقاف. المراقبة هنا كهربائية وليست قياسًا مباشرًا لحركة الصمام.",
+            "causes": [
+              "قصر إلى التغذية أو انقطاع بالدائرة في بعض تطبيقات GM الموثقة."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “D” Control Circuit High",
+            "meaning": "An electrically high state was detected in shift solenoid D control. The code does not establish a particular gear engagement or mechanical failure.",
+            "detected": "In the documented GM example, feedback indicates an active circuit despite a deactivation request. This monitors the circuit, not the physical valve movement.",
+            "causes": [
+              "Short to supply or an open circuit in specified GM applications."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i styrkretsen för växlingsmagnetventil D",
+            "meaning": "Ett elektriskt högt tillstånd registrerades i ventilens styrkrets. Koden fastställer inte en viss ilagd växel eller ett mekaniskt fel.",
+            "detected": "I det dokumenterade GM-exemplet återkopplingen visar aktiv krets trots begärd avaktivering. Detta övervakar kretsen, inte ventilens faktiska rörelse.",
+            "causes": [
+              "Kortslutning mot matning eller avbrott i vissa dokumenterade GM-tillämpningar."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0985",
+    "en": "Shift Solenoid “E” Control Circuit Low",
+    "ar": "حالة كهربائية منخفضة بدائرة التحكم بصمام تبديل السرعات E",
+    "sv": "Lågt elektriskt tillstånd i styrkretsen för växlingsmagnetventil E",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0985",
+        "code": "P0985",
+        "original": "Shift Solenoid “E” Control Circuit Low",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM AF33-5 certification – shift solenoid E command and feedback",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=16"
+          },
+          {
+            "label": "GM AF23-5 certification – shift solenoid B/C/D/E circuit monitoring",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2004/2004trans1.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية منخفضة بدائرة التحكم بصمام تبديل السرعات E",
+            "meaning": "رصدت وحدة ناقل الحركة حالة كهربائية منخفضة في دائرة الصمام المسؤول عن تبديل السرعات E. لا يدل الكود وحده على تعشيق ترس معين أو تلف ميكانيكي.",
+            "detected": "في مثال GM الموثق، تدل إشارة المتابعة على عدم التنشيط رغم طلب التنشيط. المراقبة هنا كهربائية وليست قياسًا مباشرًا لحركة الصمام.",
+            "causes": [
+              "قصر إلى الأرضي في تطبيق GM الموثق."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “E” Control Circuit Low",
+            "meaning": "An electrically low state was detected in shift solenoid E control. The code does not establish a particular gear engagement or mechanical failure.",
+            "detected": "In the documented GM example, feedback indicates an inactive circuit despite an activation request. This monitors the circuit, not the physical valve movement.",
+            "causes": [
+              "Short to ground in the documented GM example."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Lågt elektriskt tillstånd i styrkretsen för växlingsmagnetventil E",
+            "meaning": "Ett elektriskt lågt tillstånd registrerades i ventilens styrkrets. Koden fastställer inte en viss ilagd växel eller ett mekaniskt fel.",
+            "detected": "I det dokumenterade GM-exemplet återkopplingen visar inaktiv krets trots begärd aktivering. Detta övervakar kretsen, inte ventilens faktiska rörelse.",
+            "causes": [
+              "Kortslutning mot jord i dokumenterat GM-exempel."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "P0986",
+    "en": "Shift Solenoid “E” Control Circuit High",
+    "ar": "حالة كهربائية مرتفعة بدائرة التحكم بصمام تبديل السرعات E",
+    "sv": "Högt elektriskt tillstånd i styrkretsen för växlingsmagnetventil E",
+    "source": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=16",
+    "values": {
+      "schemaVersion": 1,
+      "record": {
+        "key": "P0986",
+        "code": "P0986",
+        "original": "Shift Solenoid “E” Control Circuit High",
+        "diagram": null,
+        "sources": [
+          {
+            "label": "GM AF33-5 certification – shift solenoid E command and feedback",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2005/2005trans4.pdf#page=16"
+          },
+          {
+            "label": "GM AF23-5 certification – shift solenoid B/C/D/E circuit monitoring",
+            "url": "https://service-info.gm.com/gsi/mode6/pdf/2004/2004trans1.pdf#page=6"
+          }
+        ],
+        "copy": {
+          "ar": {
+            "definition": "حالة كهربائية مرتفعة بدائرة التحكم بصمام تبديل السرعات E",
+            "meaning": "رصدت وحدة ناقل الحركة حالة كهربائية مرتفعة في دائرة الصمام المسؤول عن تبديل السرعات E. لا يدل الكود وحده على تعشيق ترس معين أو تلف ميكانيكي.",
+            "detected": "في مثال GM الموثق، تدل إشارة المتابعة على التنشيط رغم طلب الإيقاف. المراقبة هنا كهربائية وليست قياسًا مباشرًا لحركة الصمام.",
+            "causes": [
+              "قصر إلى التغذية أو انقطاع بالدائرة في بعض تطبيقات GM الموثقة."
+            ],
+            "note": "تختلف طريقة المراقبة حسب السيارة. الكود وحده لا يحدد القطعة التالفة."
+          },
+          "en": {
+            "definition": "Shift Solenoid “E” Control Circuit High",
+            "meaning": "An electrically high state was detected in shift solenoid E control. The code does not establish a particular gear engagement or mechanical failure.",
+            "detected": "In the documented GM example, feedback indicates an active circuit despite a deactivation request. This monitors the circuit, not the physical valve movement.",
+            "causes": [
+              "Short to supply or an open circuit in specified GM applications."
+            ],
+            "note": "Monitoring varies by vehicle. This code alone does not identify a failed component."
+          },
+          "sv": {
+            "definition": "Högt elektriskt tillstånd i styrkretsen för växlingsmagnetventil E",
+            "meaning": "Ett elektriskt högt tillstånd registrerades i ventilens styrkrets. Koden fastställer inte en viss ilagd växel eller ett mekaniskt fel.",
+            "detected": "I det dokumenterade GM-exemplet återkopplingen visar aktiv krets trots begärd avaktivering. Detta övervakar kretsen, inte ventilens faktiska rörelse.",
+            "causes": [
+              "Kortslutning mot matning eller avbrott i vissa dokumenterade GM-tillämpningar."
+            ],
+            "note": "Övervakningen varierar mellan fordon. Koden ensam fastställer inte en defekt komponent."
+          }
+        }
+      }
+    }
+  }
+]
