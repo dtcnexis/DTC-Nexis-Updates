@@ -175,6 +175,13 @@ class OwnerPreviewTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.bind(paths=[dict(filename=self.file, status="removed")])
 
+    def test_p6_rejects_an_earlier_unpublished_pr_in_the_candidate(self):
+        snapshot = dict(self.current, changedFiles=[
+            self.file, "website-library/sections/card-vehiclesystems/se-volvo-2015-2016-abs-eba.json",
+        ])
+        with self.assertRaisesRegex(ValueError, "unexpected inputs"):
+            self.bind(snapshot=snapshot)
+
     def test_preserve_exact_payload_across_rebuild(self):
         other = dict(self.current, revision="f"*40, publishedAt="later")
         self.assertEqual(policy.content(other), policy.content(self.current))
@@ -228,6 +235,95 @@ class OwnerPreviewTests(unittest.TestCase):
         self.assertEqual(before, after)
         facts = self.bind(pr=self.merged(), main="f"*40, check=after)
         self.assertEqual(self.decide(pr=self.merged(), facts=facts)["status"], "matched-merge-preview")
+
+    def checks_discovery(self, *, extra_suite=False):
+        app = {"id": policy.ACTIONS_APP_ID}
+        repo = {"id": policy.REPO_ID}
+        run = dict(repository=repo, head_repository=repo, workflow_id=policy.WORKFLOW_ID,
+                   id=1, check_suite_id=14, run_attempt=1, status="completed", conclusion="success",
+                   event="pull_request", path=policy.WORKFLOW, head_sha=self.head,
+                   head_branch=self.pr["head"]["ref"], pull_requests=[],
+                   updated_at=self.check["completed"])
+        suite = dict(id=14, app=app, head_sha=self.head)
+        check = dict(id=2, app=app, head_sha=self.head, check_suite={"id": 14},
+                     details_url=f"https://github.com/{policy.REPO}/actions/runs/1/job/2")
+        step = dict(name=self.check["association"], status="completed", conclusion="success")
+        job = dict(id=2, run_id=1, run_attempt=1, head_sha=self.head, name="verify", steps=[step],
+                   status="completed", conclusion="success")
+        suites = [suite]
+        replies = {
+            f"actions/workflows/{policy.WORKFLOW_ID}/runs?event=pull_request&head_sha={self.head}&per_page=100":
+                dict(total_count=0, workflow_runs=[]),
+            f"commits/{self.head}/check-suites?app_id={policy.ACTIONS_APP_ID}&per_page=100":
+                dict(total_count=2 if extra_suite else 1, check_suites=suites),
+            "check-suites/14/check-runs?filter=all&per_page=100": dict(total_count=1, check_runs=[check]),
+            "actions/runs/1": run,
+            "actions/runs/1/attempts/1/jobs?per_page=100": dict(total_count=1, jobs=[job]),
+        }
+        if extra_suite:
+            suites.append(dict(suite, id=15))
+            second = dict(check, id=4, check_suite={"id": 15},
+                          details_url=f"https://github.com/{policy.REPO}/actions/runs/3/job/4")
+            replies["check-suites/15/check-runs?filter=all&per_page=100"] = dict(
+                total_count=1, check_runs=[second])
+            replies["actions/runs/3"] = dict(run, id=3, check_suite_id=15, conclusion="failure")
+        return replies
+
+    def test_p6_recovers_exact_run_via_checks_when_actions_index_is_empty(self):
+        replies = self.checks_discovery()
+        with patch.object(policy, "get", side_effect=replies.__getitem__) as get, \
+                patch.object(policy, "git", return_value=(self.base+" "+self.head).encode()):
+            self.assertEqual(policy.verify_run(self.merged()), self.check)
+        self.assertEqual([call.args[0] for call in get.call_args_list], list(replies))
+
+    def test_p6_checks_discovery_rejects_latest_failure_and_unresolved_suite(self):
+        replies = self.checks_discovery(extra_suite=True)
+        with patch.object(policy, "get", side_effect=replies.__getitem__), \
+                self.assertRaisesRegex(ValueError, "no successful check"):
+            policy.verify_run(self.merged())
+        replies["check-suites/15/check-runs?filter=all&per_page=100"] = dict(total_count=0, check_runs=[])
+        with patch.object(policy, "get", side_effect=replies.__getitem__), \
+                self.assertRaisesRegex(ValueError, "no unique workflow run"):
+            policy.verify_run(self.merged())
+
+    def test_p6_checks_discovery_rejects_invalid_links_and_run_binding(self):
+        endpoint = "check-suites/14/check-runs?filter=all&per_page=100"
+        for field, value in (("app", {"id": 1}), ("head_sha", "e"*40),
+                             ("check_suite", {"id": 15}),
+                             ("details_url", "https://github.com/other/repo/actions/runs/1/job/2")):
+            with self.subTest(field=field):
+                replies = self.checks_discovery()
+                replies[endpoint]["check_runs"][0][field] = value
+                with patch.object(policy, "get", side_effect=replies.__getitem__), \
+                        self.assertRaisesRegex(ValueError, "unexpected Actions check run"):
+                    policy.verify_run(self.merged())
+        replies = self.checks_discovery()
+        replies["actions/runs/1"]["check_suite_id"] = 15
+        with patch.object(policy, "get", side_effect=replies.__getitem__), \
+                self.assertRaisesRegex(ValueError, "inconsistent Actions run discovery"):
+            policy.verify_run(self.merged())
+
+    def test_p6_checks_discovery_still_requires_retained_marker(self):
+        replies = self.checks_discovery()
+        replies["actions/runs/1/attempts/1/jobs?per_page=100"]["jobs"][0]["steps"] = []
+        with patch.object(policy, "get", side_effect=replies.__getitem__), \
+                self.assertRaisesRegex(ValueError, "missing retained PR evidence"):
+            policy.verify_run(self.merged())
+
+    def test_actions_collection_requires_complete_unique_pages(self):
+        first = dict(total_count=101, rows=[{"id": i} for i in range(1, 101)])
+        last = dict(total_count=101, rows=[{"id": 101}])
+        endpoint = "checks?per_page=100"
+        with patch.object(policy, "get", side_effect=[first, last]) as get:
+            self.assertEqual(len(policy.complete_pages(endpoint, "rows")), 101)
+        self.assertEqual([call.args[0] for call in get.call_args_list], [endpoint, endpoint + "&page=2"])
+        for reason, second in (
+            ("incomplete", dict(total_count=100, rows=[])),
+            ("duplicate", dict(total_count=101, rows=[{"id": 1}])),
+        ):
+            with patch.object(policy, "get", side_effect=[first, second]), \
+                    self.assertRaisesRegex(ValueError, reason):
+                policy.complete_pages(endpoint, "rows")
 
     def test_p6_open_needs_link_and_legacy_never_approves(self):
         with self.assertRaises(ValueError):

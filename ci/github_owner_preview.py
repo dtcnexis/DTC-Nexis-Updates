@@ -19,6 +19,7 @@ OWNER_ID = 74399489
 OWNER = "jamilsy"
 WORKFLOW_ID = 432777037
 WORKFLOW = ".github/workflows/website-library.yml"
+ACTIONS_APP_ID = 15368
 MAX_AGE = 600
 
 
@@ -112,11 +113,64 @@ def association(pr, run, job):
     return marker
 
 
+def complete_pages(endpoint, key):
+    result = get(endpoint)
+    total = result["total_count"]
+    # Refuse results at the API's search cap: the newest result must be unambiguous.
+    require(type(total) is int and 0 <= total < 1000, "invalid or capped Actions result count")
+    rows = []
+    for offset in range(0, max(total, 1), 100):
+        if offset:
+            result = get(f"{endpoint}&page={offset // 100 + 1}")
+        batch = result[key]
+        require(result["total_count"] == total and isinstance(batch, list)
+                and len(batch) == min(100, total - offset), "incomplete Actions result pages")
+        rows.extend(batch)
+    require(len({row["id"] for row in rows}) == total, "duplicate Actions results")
+    return rows
+
+
+def retained_runs(head):
+    # Actions search can omit an existing PR run. Use the exact commit's
+    # GitHub Actions suites only to discover run IDs, then read the runs afresh.
+    suites = complete_pages(f"commits/{head}/check-suites?app_id={ACTIONS_APP_ID}&per_page=100",
+                            "check_suites")
+    candidates = []
+    for suite in suites:
+        suite_id = suite["id"]
+        require(type(suite_id) is int and suite_id > 0 and suite["head_sha"] == head
+                and suite["app"]["id"] == ACTIONS_APP_ID, "unexpected Actions check suite")
+        checks = complete_pages(f"check-suites/{suite_id}/check-runs?filter=all&per_page=100",
+                                "check_runs")
+        run_ids = set()
+        for check in checks:
+            check_id = check["id"]
+            require(type(check_id) is int and check_id > 0, "invalid Actions check run ID")
+            match = re.fullmatch(rf"https://github\.com/{re.escape(REPO)}/actions/runs/"
+                                 rf"([1-9][0-9]*)/job/{check_id}", check["details_url"])
+            require(check["app"]["id"] == ACTIONS_APP_ID and check["head_sha"] == head
+                    and check["check_suite"]["id"] == suite_id and match,
+                    "unexpected Actions check run")
+            run_ids.add(int(match[1]))
+        require(len(run_ids) == 1, "Actions check suite has no unique workflow run")
+        run_id = run_ids.pop()
+        run = get(f"actions/runs/{run_id}")
+        require(run["id"] == run_id and run["check_suite_id"] == suite_id
+                and run["head_sha"] == head and run["repository"]["id"] == REPO_ID
+                and run["head_repository"]["id"] == REPO_ID, "inconsistent Actions run discovery")
+        if run["workflow_id"] == WORKFLOW_ID and run["event"] == "pull_request":
+            candidates.append(run)
+    return candidates
+
+
 def verify_run(pr):
     head = oid(pr["head"]["sha"])
-    result = get(f"actions/workflows/{WORKFLOW_ID}/runs?event=pull_request&head_sha={head}&per_page=100")
-    require(0 < result["total_count"] == len(result["workflow_runs"]), "missing or incomplete runs")
-    run = max(result["workflow_runs"], key=lambda r: r["id"])
+    endpoint = f"actions/workflows/{WORKFLOW_ID}/runs?event=pull_request&head_sha={head}&per_page=100"
+    runs = complete_pages(endpoint, "workflow_runs")
+    if not runs:
+        runs = retained_runs(head)
+    require(runs, "no workflow runs for exact PR head")
+    run = max(runs, key=lambda r: r["id"])
     require(run["repository"]["id"] == REPO_ID and run["head_repository"]["id"] == REPO_ID
             and run["workflow_id"] == WORKFLOW_ID and run["event"] == "pull_request"
             and run["path"] == WORKFLOW and run["head_sha"] == head
