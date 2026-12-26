@@ -1,0 +1,40 @@
+# DTC NEXIS — cloud continuation
+
+Reference: DTC-NEXIS-MASTER-LIBRARY-20261216. Session: 2026-12-17.
+
+## Confirmed remote revisions
+
+- Website `dtcnexis/DTC-Nexis-Web/main`: `1ccc2acfea678469ae041c1d285b7d6be277a3e2` (approved V3 clock). Clean checkout; no website edits in this session.
+- Website `feature/oil-service`: `4587a0f`; this is an older divergent feature branch, not the latest complete website. Its common ancestor with main is `0e172f6`; its remaining change is in `dist/app.mjs`. Do not replace main with this branch. Home selection and localized return are already in the common history.
+- Updates main: `1fc1a9bd78e3a180321c290183cd9d1aeb07b299`.
+- PR #31 reviewed content head: `ba189b7aa511bcb8cdae33f75cb373d6776f5067`, branch `release/first-1969-dtc`. Open, unmerged at inspection. This status file is documentation added after that content head.
+- Published data branch: `97235fc6134a6bce14b978927b5c12b1f45f7771`.
+
+## Executed verification
+
+- `python -m unittest discover -s ci -p test_website_library.py`: 3 passed.
+- `node ci/verify_master_data.cjs`: passed, 9,589 archive records in 53 source files, 12 enhanced notes; source paths and original fingerprints preserved.
+- Built PR #31 with `ci/website_library.py` against the actual `website-data:current.json`: passed. 1,969 unique IDs with nonempty EN/AR/SV/source fields; changed content file only `website-library/sections/dtc/first-1969.json`. Section content SHA-256: `0ca9ff1a5e94d32ef7b2c7addb04e39e8641cb1a201d78183f68d2bcaf474431`.
+- Confirmed published channel has 13 empty sections. Candidate fills only `dtc`; remaining empty: can-bus, engines, fuel-types, fuses-relays, makes, models, obd2, sensors-multimeter, trailer-13-pin, trailer-7-pin, transmissions, years. These are channel counts, not a claim that the website's bundled library is empty.
+- Website bundled data retains 39 ECU records, 2,141 DTC definitions and 37 engine variants. Website data validation passed for all nine datasets.
+- Website `npm run test:premerge` was actually attempted. After resolving proxy access for lazy Git objects: feature-policy 7/7 passed; UI lock verified 112 protected files and fixed tag; syntax passed for 26 modules; unit tests 18/19 passed.
+
+## Blocking issue and test limits
+
+The remaining unit test (`qa/unit.test.mjs`, original external-source integrity) reads absolute paths from `evidence/source-before.json`, including `C:\Users\Jamil Arkawi\Documents\ChatGPT\DTC_Nexis_Web_Trial\dist\app.mjs`. Those original-machine files are absent on this Linux cloud workspace. The gate failed with ENOENT. No test was skipped, weakened, or rewritten; no substitute original was fabricated. Subsequent premerge stages and browser/visual tests did not run. Existing visual policy also requires the approved Windows/Chrome renderer. Retiring the Windows product does not by itself migrate this test dependency.
+
+Website pushes/merge/deployment remain blocked pending an approved portable integrity-verification solution or access to the existing approved verification environment. Do not follow the older commit message suggesting skipping the Windows pre-push check. No claim of full desktop/mobile/AR/EN/SV acceptance is made for this session.
+
+## Remaining work and next step
+
+1. Resolve the external-original integrity gate without removing its coverage or changing approved baselines. Preserve V1–V3 and any V4 material; do not activate unapproved V4.
+2. Continue from current website main; review only the outstanding Oil Service delta if needed, rather than replaying shared history.
+3. Use existing gap inventory on `review/website-library-gaps-20261125` (`bd96bc6`, `reviews/website-library-20261125/`) and existing review batches. Do not regenerate the archive. Source and scope each technical addition before activating any of the twelve remaining channel sections; retain shared vehicle/engine identifiers.
+4. PR #31 requires independent final-head approval plus the owner's final publication authorization. Its publisher automatically advances the live data channel after an authorized merge. Do not merge as a mere save operation.
+5. Complete technical cards and vehicle-specific references incrementally after the verification blocker is resolved. No new specifications were invented. Opel camera case remains pending a located authoritative case reference; a narrow search of the Opel brand archive did not establish it.
+
+## Save and deployment policy
+
+This document is saved on the existing Updates review branch `release/first-1969-dtc`, not main or website-data. The reviewed workflow publishes only from main, so a push here is a review save, not publication. Confirm its commit with `git ls-remote origin refs/heads/release/first-1969-dtc`; the commit containing this file is the continuation checkpoint.
+
+No website runtime, design, data-channel content, GitLab deployment, hosting, permissions, or Google Drive archives changed. The live website was not revalidated and no deployment is claimed. No backups were downloaded or modified. Repository checkouts are working copies, not new archive copies.
