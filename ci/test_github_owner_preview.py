@@ -204,7 +204,7 @@ class OwnerPreviewTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             verify(dict(run, conclusion="failure"), job)
 
-    def retained(self, *, pr=None, links=None, steps=None, run_overrides=None):
+    def retained(self, *, pr=None, links=None, steps=None, run_overrides=None, missing_index=False):
         pr = self.merged() if pr is None else pr
         repo = {"id": policy.REPO_ID}
         run = dict(repository=repo, head_repository=repo, workflow_id=policy.WORKFLOW_ID,
@@ -217,8 +217,25 @@ class OwnerPreviewTests(unittest.TestCase):
         job = dict(id=2, run_id=1, run_attempt=1, head_sha=self.head, name="verify",
                    steps=[step] if steps is None else steps, status="completed", conclusion="success")
         replies = [dict(total_count=1, workflow_runs=[run]), dict(total_count=1, jobs=[job])]
+        if missing_index:
+            replies = [dict(total_count=0, workflow_runs=[]), replies[0], run, replies[1]]
         with patch.object(policy, "get", side_effect=replies):
             return policy.verify_run(pr)
+
+    def test_missing_index_preserves_all_evidence(self):
+        with patch.object(policy, 'git', return_value=(self.base+' '+self.head).encode()):
+            self.assertEqual(self.retained(missing_index=True), self.check)
+        for changes in (dict(steps=[]), dict(run_overrides=dict(conclusion="failure")),
+                        dict(run_overrides=dict(head_branch="other"))):
+            with self.assertRaises(ValueError):
+                self.retained(missing_index=True, **changes)
+
+    def test_history_rejects_gaps_duplicates_and_conflicts(self):
+        row = dict(id=1, event="pull_request", head_sha=self.head)
+        for rows in ([row], [row, row], [row, dict(row, id=2)]):
+            with patch.object(policy, "get", side_effect=[
+                    dict(total_count=2, workflow_runs=rows), row]), self.assertRaises(ValueError):
+                policy.unfiltered_run(self.head)
 
     def test_p6_missing_link_after_merge_keeps_same_digest(self):
         before = self.retained(pr=self.pr, links=[self.pr])

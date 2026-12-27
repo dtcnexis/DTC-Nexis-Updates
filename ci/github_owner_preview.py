@@ -112,11 +112,38 @@ def association(pr, run, job):
     return marker
 
 
+def unfiltered_run(head):
+    """Recover missing index entries only from a complete workflow history."""
+    runs = {}
+    total = None
+    for page in range(1, 101):
+        batch = get(f"actions/workflows/{WORKFLOW_ID}/runs?per_page=100&page={page}")
+        if total is None:
+            total = batch["total_count"]
+        rows = batch["workflow_runs"]
+        require(total == batch["total_count"] and 0 < total <= 10000
+                and len(rows) == min(100, total - len(runs)), "incomplete workflow history")
+        for row in rows:
+            require(row["id"] not in runs, "duplicate workflow run")
+            runs[row["id"]] = row
+        if len(runs) == total:
+            break
+    matches = [r for r in runs.values() if r["event"] == "pull_request" and r["head_sha"] == head]
+    require(matches and len(runs) == total, "missing or incomplete runs")
+    latest = max(matches, key=lambda r: r["id"])
+    direct = get(f"actions/runs/{latest['id']}")
+    require(all(direct[k] == latest[k] for k in ("id", "run_attempt", "updated_at",
+                "status", "conclusion", "head_sha", "event", "workflow_id", "head_branch", "path")),
+            "conflicting workflow run")
+    return direct
+
+
 def verify_run(pr):
     head = oid(pr["head"]["sha"])
     result = get(f"actions/workflows/{WORKFLOW_ID}/runs?event=pull_request&head_sha={head}&per_page=100")
-    require(0 < result["total_count"] == len(result["workflow_runs"]), "missing or incomplete runs")
-    run = max(result["workflow_runs"], key=lambda r: r["id"])
+    rows = result["workflow_runs"]
+    require(isinstance(rows, list) and result["total_count"] == len(rows), "incomplete runs")
+    run = max(rows, key=lambda r: r["id"]) if rows else unfiltered_run(head)
     require(run["repository"]["id"] == REPO_ID and run["head_repository"]["id"] == REPO_ID
             and run["workflow_id"] == WORKFLOW_ID and run["event"] == "pull_request"
             and run["path"] == WORKFLOW and run["head_sha"] == head
