@@ -257,6 +257,22 @@ class ChannelTest(unittest.TestCase):
     def test_owner_publish_receipt_and_exact_rollback(self):
         self.roundtrip()
 
+    def test_p6_split_and_exact_rollback(self):
+        original = self.current.read_bytes()
+        with patch.object(channel, "LEGACY_LIMIT", 1):
+            receipt = self.prepare()
+        self.push()
+        index = self.current.read_bytes()
+        self.assertEqual(parse(index.decode())["format"], 2)
+        self.assertEqual(sha(index.decode()), receipt["manifest"])
+        self.assertEqual(sha(self.candidate.read_text()), receipt["approvedEnvelope"])
+        self.assertEqual(read_snapshot(self.current), parse(parse(self.candidate.read_text())["payload"]))
+        self.rollback_event()
+        self.prepare("rollback")
+        self.assertEqual(self.backup.read_bytes(), index)
+        self.assertEqual(self.current.read_bytes(), original)
+        self.assertEqual(read_snapshot(self.work / "manifest.json"), read_snapshot(self.current))
+
     def test_native_pinned_admin_contributor_roundtrip(self):
         self.comments = [dict(self.comment, author_association="CONTRIBUTOR")]
         self.roundtrip()

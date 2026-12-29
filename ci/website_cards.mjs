@@ -133,7 +133,7 @@ export function checkSections(sections){
   }
  }
 }
-if(typeof process!=='undefined'&&process.argv[1]?.endsWith('/website_cards.mjs')){
+if(typeof process!=='undefined'&&process.argv[1]?.replaceAll('\\','/').endsWith('/website_cards.mjs')){
  const {readFileSync}=await import('node:fs');
  checkSections(JSON.parse(readFileSync(0,'utf8')));
  process.stdout.write('VALID');

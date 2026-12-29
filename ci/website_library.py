@@ -39,7 +39,9 @@ def sha(text):
 
 
 def read_snapshot(path):
+    from website_manifest import restore
     envelope = parse(path.read_text(encoding="utf8"))
+    envelope = restore(envelope, lambda name: (path.parent / name).read_bytes())
     require(sha(envelope["payload"]) == envelope["sha256"], "previous snapshot digest mismatch")
     return parse(envelope["payload"])
 
