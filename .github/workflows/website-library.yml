@@ -33,6 +33,8 @@ jobs:
         run: |
           python -m unittest discover -s ci -p test_github_owner_preview.py -v
           python -m unittest discover -s ci -p test_website_channel.py -v
+          python -m unittest discover -s ci -p test_website_manifest.py -v
+          python -m unittest discover -s ci -p test_website_transition.py -v
       - name: Check PR 31 and the published channel with read-only permissions
         if: github.event_name == 'push' && github.ref == 'refs/heads/review/github-owner-policy-20261219'
         env:
@@ -85,6 +87,9 @@ jobs:
           before="$(git -C "$channel" rev-parse HEAD)"
           if [[ -z "$OPERATION" ]]; then
             OPERATION=publish
+            if [[ "$before" == 59ff975f210cc572107a934bf52f358f94d2b779 && "$(git rev-parse "$GITHUB_SHA^1")" == 402b64823368c927f54a1cbb3f56cd08c5632512 ]]; then
+              OPERATION=segment
+            fi
             python ci/website_library.py "$GITHUB_SHA" "$RUNNER_TEMP/candidate.json" --previous "$channel/current.json"
           fi
           python ci/website_channel.py "$channel" "$RUNNER_TEMP/candidate.json" "$OPERATION"

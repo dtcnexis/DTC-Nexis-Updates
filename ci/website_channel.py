@@ -5,11 +5,14 @@ import sys
 from pathlib import Path
 
 import authorize_website
+import website_transition as transport
+from website_manifest import materialize, distribute, digest
 import github_owner_preview as owner
 from website_library import encode, parse, read_snapshot, require, sha
 
 # Reviewed source only. Never accept this choice from dispatch inputs or the PR.
 ACTIVE_POLICY = "verified-data-auto"
+LEGACY_LIMIT = 32 * 1024 * 1024
 
 
 def git(root, *args):
@@ -37,13 +40,13 @@ def context(operation, revision):
     return event
 
 
-def consent(candidate, previous, tip, revision, event, *, standing=False, registry=False):
+def consent(candidate, previous, tip, revision, event, *, standing=False, registry=False, transition=False):
     require(candidate["revision"] == revision, "incorrect candidate revision")
     pulls = owner.get(f"commits/{revision}/pulls?per_page=100", pages=True)
     numbers = [pr["number"] for pr in pulls if pr["merged_at"] and pr["base"]["ref"] == "main"
                and pr["merge_commit_sha"] == revision]
     require(len(numbers) == 1, "expected exactly one merged PR")
-    result = owner.preview(numbers[0], candidate, standing=standing, registry=registry)
+    result = owner.preview(numbers[0], candidate, standing=standing, registry=registry, transition=transition)
     facts = result["evidence"]
     require(result["status"] == ("matched-standing-preview" if standing else "matched-merge-preview")
             and result["pr"] == numbers[0]
@@ -139,20 +142,20 @@ def verified(raw):
 def stage(root, candidate_path, operation, revision):
     """Validate before changing either snapshot. The workflow discards failed worktrees."""
     owner.oid(revision)
-    require(operation in ("publish", "rollback"), "unknown operation")
+    require(operation in ("publish", "rollback", "segment"), "unknown operation")
     require(ACTIVE_POLICY in ("independent", "github-owner", "verified-data-auto"), "unknown policy")
     current, backup = root / "current.json", root / "previous.json"
     require(not current.is_symlink() and not backup.is_symlink(), "linked snapshot")
     require(not git(root, "status", "--porcelain"), "unclean channel")
     tip = owner.oid(git(root, "rev-parse", "HEAD").decode().strip())
     old = current.read_bytes()
-    previous = verified(old)
+    previous = verified(materialize(root, old))
     receipt = dict(policy=ACTIVE_POLICY, operation=operation, revision=revision, channel=tip,
                    run=os.environ["GITHUB_RUN_ID"], actor=os.environ["GITHUB_ACTOR"])
     if operation == "rollback":
         target = backup.read_bytes()
-        verified(target)
-        require(target == git(root, "show", "HEAD^:current.json"), "unexpected rollback target")
+        verified(materialize(root, target))
+        transport.rollback_parent(root, git, target)
         if ACTIVE_POLICY in ("github-owner", "verified-data-auto"):
             context(operation, revision)
             permission = owner.get(f"collaborators/{owner.OWNER}/permission")
@@ -163,22 +166,57 @@ def stage(root, candidate_path, operation, revision):
         target = candidate_path.read_bytes()
         candidate = verified(target)
         require(candidate["revision"] == revision, "unrelated candidate")
-        if all(candidate[key] == previous[key] for key in ("sections", "files")):
+        if operation == "segment":
+            prior = backup.read_bytes()
+            transport.check_source(root, git, old, prior)
+            verified(prior)
+            require(ACTIVE_POLICY == "verified-data-auto", "unexpected policy")
+            event = context(operation, revision)
+            receipt["approval"] = consent(candidate, previous, tip, revision, event, transition=True)
+            require(receipt["approval"]["evidence"]["operation"] == "segment-existing"
+                    and candidate_path.read_bytes() == target, "wrong migration approval")
+            target = old
+        elif all(candidate[key] == previous[key] for key in ("sections", "files")):
             return None
-        if ACTIVE_POLICY == "independent":
+        elif ACTIVE_POLICY == "independent":
             authorize_website.authorize(candidate, previous)
         else:
             event = context(operation, revision)
             registry = ACTIVE_POLICY == "verified-data-auto" and registry_only(candidate, previous)
             standing = ACTIVE_POLICY == "verified-data-auto" and (registry or additive_only(candidate, previous))
             receipt["approval"] = consent(candidate, previous, tip, revision, event, standing=standing, registry=registry)
-        require(candidate_path.read_bytes() == target, "candidate changed")
+        if operation != "segment":
+            require(candidate_path.read_bytes() == target, "candidate changed")
     require(current.read_bytes() == old and not git(root, "status", "--porcelain"), "channel changed")
-    backup.write_bytes(old)
-    current.write_bytes(target)
+    # Only package after the original P6 approval / exact rollback checks.
+    if operation == "publish":
+        for section, rows in previous["sections"].items():
+            require(section in candidate["sections"] and all(
+                encode(candidate["sections"][section].get(key)) == encode(row)
+                for key, row in rows.items()), "segmented publication must preserve old rows")
+    full = materialize(root, target)
+    if operation == "publish":
+        from website_manifest import publication_limit
+        require(len(parse(full.decode())["payload"].encode()) <= publication_limit(), "publication capacity")
+    index, _ = distribute(root, full)
+    if operation == "rollback":
+        index = encode(dict(parse(index.decode()), operation="rollback",
+                            **{"from": sha(encode(previous))})).encode()
+    manifest = root / "manifest.json"
+    require(not manifest.is_symlink(), "linked manifest")
+    manifest.write_bytes(index)
+    if operation == "publish" and len(target) > LEGACY_LIMIT:
+        target = index
+    receipt.update(manifest=digest(index), approvedEnvelope=digest(full))
+    if operation == "segment":
+        require(digest(index) == transport.INDEX and backup.read_bytes() == prior
+                and current.read_bytes() == old, "transition changed")
+    else:
+        backup.write_bytes(old)
+        current.write_bytes(target)
     read_snapshot(current)
     read_snapshot(backup)
-    receipt.update(before=sha(old.decode()), after=sha(target.decode()))
+    receipt.update(before=digest(old), after=digest(target), backup=digest(prior if operation == "segment" else old))
     return receipt
 
 
@@ -186,11 +224,25 @@ def prepare(root, candidate_path, operation, revision):
     receipt = stage(root, candidate_path, operation, revision)
     if receipt is None:
         return
-    git(root, "add", "--", "current.json", "previous.json")
+    git(root, "add", "--", "current.json", "previous.json", "manifest.json", "parts")
+    # Check the staged object bytes, including any effects of Git attributes.
+    from website_manifest import restore
+    staged = parse(git(root, "show", ":manifest.json").decode())
+    require(digest(git(root, "show", ":manifest.json")) == receipt["manifest"], "index changed")
+    expected = {"manifest.json", "current.json", "previous.json"}
+    refs = [staged["metadata"]] + [p for s in staged["sections"] for p in s["parts"]]
+    expected.update("parts/" + ref["hash"] + ".json" for ref in refs)
+    if operation == "segment":
+        expected -= {"current.json", "previous.json"}
+    changed = set(git(root, "diff", "--cached", "--no-renames", "--name-only", "-z").decode().rstrip("\0").split("\0"))
+    require(changed <= expected and (operation != "segment" or changed == expected), "unexpected paths")
+    exact = restore(staged, lambda name: git(root, "show", ":" + name))
+    require(sha(encode(exact)) == receipt["approvedEnvelope"], "unapproved staged parts")
     git(root, "commit", "-m", f"Website library {operation} from {revision}", "-m", encode(receipt))
     require(git(root, "rev-parse", "HEAD^").decode().strip() == receipt["channel"]
+            and digest(git(root, "show", "HEAD:manifest.json")) == receipt["manifest"]
             and sha(git(root, "show", "HEAD:current.json").decode()) == receipt["after"]
-            and sha(git(root, "show", "HEAD:previous.json").decode()) == receipt["before"],
+            and sha(git(root, "show", "HEAD:previous.json").decode()) == receipt["backup"],
             "staged snapshots differ")
     return receipt
 

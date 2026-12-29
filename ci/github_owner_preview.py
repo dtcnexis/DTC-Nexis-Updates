@@ -197,7 +197,7 @@ def v9_initial_registry(snapshot, previous):
             and all(sha(encode(new[k])) == digest for k, digest in V9_INITIAL_SECTIONS.items()))
 
 
-def binding(pr, permission, main, channel, paths, snapshot, previous, check, *, registry=False):
+def binding(pr, permission, main, channel, paths, snapshot, previous, check, *, registry=False, transition=False):
     head, base = oid(pr["head"]["sha"]), oid(pr["base"]["sha"])
     require(pr["base"]["ref"] == "main" and not pr["draft"] and pr["auto_merge"] is None
             and owner(pr["user"]) and owner(permission["user"]) and permission["permission"] == "admin",
@@ -214,7 +214,12 @@ def binding(pr, permission, main, channel, paths, snapshot, previous, check, *, 
         require(git("rev-parse", main + "^{tree}").decode().strip() == tree, "merge differs")
     changed = {f["filename"] for f in paths}
     require(len(changed) == len(paths) == pr["changed_files"], "incomplete PR paths")
-    if registry:
+    extra = {}
+    if transition:
+        import website_transition as transport
+        require(not registry and check["attempt"] == 1, "explicit first verification required")
+        extra = transport.bind(base, channel, paths, snapshot, previous)
+    elif registry:
         original_registry = changed == {"website-library/sections.json"} and paths[0]["status"] == "modified"
         exact_v9 = (v9_initial_registry(snapshot, previous)
                     and changed == set(V9_INITIAL_FILES)
@@ -227,12 +232,12 @@ def binding(pr, permission, main, channel, paths, snapshot, previous, check, *, 
                 r"website-library/sections/[a-z][a-z0-9-]*/[A-Za-z0-9_-]+\.json", f["filename"]))
             for f in paths), "only scoped data changes can be proposed")
     actual = set(git("diff", "--name-only", "-z", base, head).decode().rstrip("\0").split("\0"))
-    require(actual == changed and snapshot["revision"] == head and snapshot["changedFiles"]
+    require(actual == changed and snapshot["revision"] == head and (transition or snapshot["changedFiles"])
             and set(snapshot["changedFiles"]) <= changed, "unexpected inputs")
     return dict(policy="DTC-NEXIS-AUTH-20261219-P6", repository=REPO, repository_id=REPO_ID,
                 owner_id=OWNER_ID, pr=pr["number"], head=head, base=base, tree=oid(tree),
                 destination="website-data", channel=oid(channel), previous=sha(encode(previous)),
-                content=content(snapshot), verify=check)
+                content=content(snapshot), verify=check, **extra)
 
 
 def timestamp(value):
@@ -265,12 +270,16 @@ def decision(pr, facts, comments, now):
                 comment_id=latest["id"])
 
 
-def preview(number, staged=None, *, standing=False, registry=False):
+def preview(number, staged=None, *, standing=False, registry=False, transition=False):
+    require(not transition or not (registry or standing), "explicit transport decision only")
     require(type(number) is int and number > 0, "invalid PR")
     pr = get(f"pulls/{number}")
     require(pr["number"] == number, "wrong PR")
     main, channel = tip("main"), tip("website-data")
     envelope = get(f"contents/current.json?ref={channel}", raw=True)
+    from website_manifest import restore
+    envelope = restore(envelope, lambda name: encode(
+        get(f"contents/{name}?ref={channel}", raw=True)).encode())
     require(sha(envelope["payload"]) == envelope["sha256"], "channel integrity failure")
     previous = parse(envelope["payload"])
     snapshot = rebuild(pr["head"]["sha"], previous)
@@ -285,7 +294,7 @@ def preview(number, staged=None, *, standing=False, registry=False):
               if r["state"] != "COMMENTED"}
     require("CHANGES_REQUESTED" not in latest.values(), "outstanding objections")
     permission = get(f"collaborators/{OWNER}/permission")
-    facts = binding(pr, permission, main, channel, paths, snapshot, previous, verify_run(pr), registry=registry)
+    facts = binding(pr, permission, main, channel, paths, snapshot, previous, verify_run(pr), registry=registry, transition=transition)
     comments = get(f"issues/{number}/comments?per_page=100", pages=True)
     fresh = get(f"pulls/{number}")
     require((main, channel) == (tip("main"), tip("website-data"))
@@ -318,7 +327,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pr", type=int)
     parser.add_argument("--candidate", type=Path, help="optionally compare an existing release snapshot")
+    parser.add_argument("--transition", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(preview(args.pr, read_snapshot(args.candidate) if args.candidate else None), indent=2))
+    print(json.dumps(preview(args.pr, read_snapshot(args.candidate) if args.candidate else None, transition=args.transition), indent=2))
     # Never substitute this inspection command for the fail-closed production CLI.
     raise SystemExit(2)
