@@ -50,8 +50,8 @@ jobs:
           args=()
           if git ls-remote --exit-code origin refs/heads/website-data; then
             git fetch --depth=1 origin refs/heads/website-data
-            git show FETCH_HEAD:current.json > "$RUNNER_TEMP/previous.json"
-            args+=(--previous "$RUNNER_TEMP/previous.json")
+            git worktree add --detach "$RUNNER_TEMP/verified-channel" FETCH_HEAD
+            args+=(--previous "$RUNNER_TEMP/verified-channel/current.json")
           else
             test "$?" = 2
           fi
